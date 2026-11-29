@@ -42,3 +42,15 @@ Lô 20 câu có đoạn cắt hỏng (voi: đoạn quá ngắn) – chia đôi �
 1.00  Có. Bạn ấy hát hay.  |  Có. Bạn ấy hát hay
 1.00  Bây giờ là 3 giờ.  |  Bây giờ là 3 giờ
 1.00  Ngủ rồi đấy ạ.  |  Ngủ rồi đấy ạ!
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+Lô 20 câu có đoạn cắt hỏng (khoẻ: đoạn quá ngắn) – chia đôi để đọc lại
+1.00  Mẹ gà hỏi con:  |  Mẹ gà hỏi con
+0.95  Thỏ nâu gãi đầu: “Hì! Vì con chưa biết đếm ạ.”.  |  thỏ nâu gãi đầu, vì con chưa biết đếm ạ.
+1.00  xe đạp  |  xe đạp
+1.00  Từ Thành phố Hồ Chí Minh đến Côn Đảo, đi tàu thuỷ mất bao lâu?  |  Từ thành phố Hồ Chí Minh đến Côn Đảo, đi tàu thủy mất bao lâu?
+0.00  khoẻ  |  Huệ
+1.00  Từ Huế đến Đà Nẵng, đi ô tô mất bao lâu?  |  Từ Huế đến Đà Nẵng, đi ô tô mất bao lâu?
+1.00  Từ Huế đến Đà Nẵng, đi ô tô mất khoảng 3 tiếng.  |  Từ Huế đến Đà Nẵng, đi ô tô mất khoảng 3 tiếng.
+1.00  Chú Minh đi làm bằng xe máy.  |  Chú Minh đi làm bằng xe máy.
+0.00  luỹ tre  |  Lùi chê
+0.88  Cô Huyền đi siêu thị bằng ô tô.  |  Cô Huỳnh đi siêu thị bằng ô tô.

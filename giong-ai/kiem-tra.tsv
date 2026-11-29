@@ -51,6 +51,7 @@ ma	nghe	diem
 0c65803409b8	Bạn Nam đã đi xem phim	1.0
 0d47aa6c6084	Quả chứng	0.5
 0d754922bbab	Bạn Dũng đã đi sân vận động.	1.0
+0e6e9968a1e7	xe đạp	1.0
 0e963c388110	Đây là gì của em?	0.8
 0ea0f0e919e3	Qua	0.0
 0ed775683f90	Mẹ đưa bé qua nhà bà.	1.0
@@ -73,6 +74,7 @@ ma	nghe	diem
 12f2d0828712	Cây dừa này cao, phải không?	1.0
 1302321750f3	Đây là anh họ của Nam	1.0
 1318f4221267	Bạn ấy có phải là học sinh không?	1.0
+136ae0ebab53	Từ thành phố Hồ Chí Minh đến Côn Đảo, đi tàu thủy mất bao lâu?	1.0
 13e189bf9172	Dứa đỏ	0.5
 13e6e8d3e8b9	Bạn sẽ đi chuyển lãm à!	0.83
 140060b955f8	Bạn hùng khá cao	1.0
@@ -116,6 +118,7 @@ ma	nghe	diem
 1b3398cc14b4	Phủ có nhà thờ to, có ô tô.	0.88
 1b500c4daf44	Chú ơi!	0.0
 1b8047f22010	Bạn ấy đang ăn tối.	1.0
+1c4574d1d0c5	Huệ	0.0
 1c7decab7d4a	Làm gì đó?	1.0
 1c9fd4ead7de	bì xói	0.0
 1cce1357ae18	Dạ	0.0
@@ -124,6 +127,7 @@ ma	nghe	diem
 1cfec49446c6	Bố mẹ ơi, bố mẹ cho con đi chơi với bạn nhé!	1.0
 1d0e604766b8	4. Em khuyên bạn vào nhà vệ sinh rửa tay	1.0
 1d8c973650d4	Cô ấy có phải là học sinh không?	1.0
+1e26e3e286dd	Từ Huế đến Đà Nẵng, đi ô tô mất bao lâu?	1.0
 1e3a05bf8a0d	Chiên!	0.0
 1e8de607f64f	Chú	1.0
 1ee09d01aa18	Hình này là hình chữ nhật.	1.0
@@ -143,6 +147,7 @@ ma	nghe	diem
 225dd80cdda2	Đây là bà nội của em	1.0
 2328ec5eb34c	Bạn đã được xem mùa rối nước bao giờ chưa?	0.9
 2369b27bbb5b	Đây là cây cam phải không?	1.0
+2386e2931d4e	Từ Huế đến Đà Nẵng, đi ô tô mất khoảng 3 tiếng.	1.0
 239ac9c1278a	xe máy và xe đạp Xe nào chậm hơn?	1.0
 2489892a6452	Kia là con khì.	0.75
 25c8428a9895	Chú ấy làm việc ở đâu?	1.0
@@ -155,16 +160,19 @@ ma	nghe	diem
 27579af1c4eb	Em Linh thế nào?	1.0
 28498cfb2a6b	Đông Đông	0.0
 29ba1fab41bc	Bạn ấy đang học bài	1.0
+2a3318f50c9c	Chú Minh đi làm bằng xe máy.	1.0
 2a44ce4f9d61	Bác ấy làm việc ở đâu?	1.0
 2a46ef90e3fa	Bao giờ bạn đi xem phim?	1.0
 2a59d9c59244	Nghe	0.0
 2a66b3148fd1	Bạn Liên hơi gầy	1.0
 2b93c3934ffc	Hình này là hình tròn	1.0
 2beab4c2f105	Được à! Con nhặt rau được!	0.83
+2bff62f44346	Lùi chê	0.0
 2c5ef27d5bb3	Đây là cây na phải không?	1.0
 2c70ca943f63	Không. Trong phòng bếp không có bàn ăn. Bàn ăn ở trong phòng ăn.	1.0
 2c718c645886	Em Hoàng đang viết	1.0
 2cb31e7c53a3	có 3 hình chữ nhật	1.0
+2cb5859cf66f	Cô Huỳnh đi siêu thị bằng ô tô.	0.88
 2cedfd7306d7	Ơng	0.0
 2d03c3c23030	Hôm nay trời ầm	0.75
 2d88127ee4e3	Ngày mai trời có ầm không?	0.83
@@ -986,6 +994,7 @@ f63fa7e253af	Bạn hoa, rất dễ thương!	1.0
 f6646e55eb5c	Tôi thích mặc ảo màu cam	0.83
 f67395a1b57a	Bây giờ là 11 giờ 30 phút.	1.0
 f740e96a5489	Bà đang quét dọn. Hai cháu quét giúp bà được không?	1.0
+f79a7d962d40	Mẹ gà hỏi con	1.0
 f7b76665d39f	Chú hê	0.5
 f7d9e6073052	Bây giờ ở Tokyo bao nhiêu độ?	1.0
 f86ee2b517b5	Con chó ở dưới bàn	1.0
@@ -998,6 +1007,7 @@ fa2c08f5a7d7	Mỡ	0.0
 fa4ef1e6cdfa	Bạn thích mặc váy màu gì?	1.0
 fb0430515ea9	Đây là mẹ của em	1.0
 fc26232236c8	Con không giúp mẹ được ạ, con không biết nấu cơm	1.0
+fc392797dd76	thỏ nâu gãi đầu, vì con chưa biết đếm ạ.	0.95
 fc4b89ccf628	mũ mù vàng hay mũ mù xanh đắt hơn.	0.78
 fc63f0c31fd6	Con vịt đang làm gì?	1.0
 fc7c3fd8baa3	Phải, đây là quả chuối	1.0
