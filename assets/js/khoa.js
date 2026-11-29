@@ -43,7 +43,7 @@ const KHOA = (function () {
     el.innerHTML =
       '<div class="pin-box">' +
       '<h2>Dành cho bố mẹ / giáo viên</h2>' +
-      '<p>Trả lời phép tính để mở khoá <b>Bài ' + b + '</b>.</p>' +
+      (window.VHNN && VHNN.nn() === 'en' ? '<p>Solve the sum to unlock <b>Lesson ' + b + '</b>.</p>' : '<p>Trả lời phép tính để mở khoá <b>Bài ' + b + '</b>.</p>') +
       '<div class="pin-q"><span class="pq"></span> = <input inputmode="numeric" pattern="[0-9]*" maxlength="3" aria-label="Kết quả" autocomplete="off"></div>' +
       '<p class="pin-msg" aria-live="polite"></p>' +
       '<div class="pin-act">' +

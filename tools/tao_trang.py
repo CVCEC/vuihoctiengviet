@@ -18,6 +18,11 @@ PDF = {1: '/mnt/user-data/uploads/QUYỂN_1.pdf', 2: '/mnt/user-data/uploads/QUY
 DAU = {1: [5, 8, 13, 18, 22, 25, 28, 32, 36, 40, 44, 48, 53, 58, 62, 65, 70, 76, 82, 87, 91],
        2: [5, 10, 16, 22, 28, 33, 40, 47, 54, 61, 68, 75, 83, 90, 96, 101, 108, 116, 124, 132, 143]}
 LECH = 2  # trang PDF = trang sách + 2
+# Bản tiếng Anh của dòng tác giả (chân trang, chế độ EN – tên người giữ tiếng Việt)
+TAC_GIA_EN = {
+    1: '<span lang="vi">Nguyễn Minh Thuyết, Nguyễn Khánh Hà</span> (co-editors), <span lang="vi">Hoàng Hoà Bình, Phùng Thị Thanh Lâm</span>',
+    2: '<span lang="vi">Nguyễn Minh Thuyết</span> (editor), <span lang="vi">Nguyễn Khánh Hà, Trịnh Cẩm Lan, Hoàng Anh Thi</span>',
+}
 TAC_GIA = {
     1: 'Nguyễn Minh Thuyết, Nguyễn Khánh Hà (đồng chủ biên), Hoàng Hoà Bình, Phùng Thị Thanh Lâm',
     2: 'Nguyễn Minh Thuyết (chủ biên), Nguyễn Khánh Hà, Trịnh Cẩm Lan, Hoàng Anh Thi',
@@ -52,7 +57,9 @@ KHUON = '''<!doctype html>
 <link rel="preload" href="../../assets/fonts/andika-vietnamese-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
-<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/song-ngu.js?v=1"></script>
+<script src="../../assets/js/song-ngu-chung.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/css/site.css?v=5">
 </head>
 <body data-ttv-nen="don-gian">
 <header class="top">
@@ -65,7 +72,8 @@ KHUON = '''<!doctype html>
 <main class="wrap" id="app"></main>
 <footer class="foot">
   <div class="wrap">
-    <p>Nội dung: <b>Vui học tiếng Việt – Quyển {q}</b> · {tac_gia} · Nhà xuất bản Đại học Sư phạm TP. Hồ Chí Minh.</p>
+    <p data-nn="vi">Nội dung: <b>Vui học tiếng Việt – Quyển {q}</b> · {tac_gia} · Nhà xuất bản Đại học Sư phạm TP. Hồ Chí Minh.</p>
+    <p data-nn="en" lang="en">Content: <b lang="vi">Vui học tiếng Việt – Quyển {q}</b> (Book {q}) · {tac_gia_en} · Ho Chi Minh City University of Education Publishing House.</p>
     <p>Bản tương tác do Trường Tiếng Việt Của Em (CVCEC) thực hiện.</p>
     <p class="cp">Bài hát được nhúng từ YouTube và thuộc bản quyền của tác giả, người biểu diễn.</p>
     <p class="dk"><a href="../../#dieu-khoan">Lưu ý về sử dụng tài liệu · Terms of use</a></p>
@@ -77,6 +85,7 @@ KHUON = '''<!doctype html>
 <script src="../../assets/js/khoa.js"></script>
 {plugins}
 <script src="data.js"></script>{mo_rong}{giong_ai}
+<script src="en.js"></script>
 <script src="../../assets/js/engine.js"></script>
 </body>
 </html>
@@ -102,7 +111,7 @@ def main():
         # Phần Mở rộng 15+ (Lộ trình theo khung năng lực): bài nào có mo-rong.js thì gắn dữ liệu và dạng bài
         mo_rong = ('\n<script src="mo-rong.js"></script>\n<script src="../../assets/js/mo-rong.js"></script>'
                    if (d / 'mo-rong.js').exists() else '')
-        page = KHUON.format(q=q, b=b, ten=html.escape(ten), tac_gia=TAC_GIA[q], plugins=plugins + rieng, giong_ai=giong_ai, mo_rong=mo_rong,
+        page = KHUON.format(q=q, b=b, ten=html.escape(ten), tac_gia=TAC_GIA[q], tac_gia_en=TAC_GIA_EN[q], plugins=plugins + rieng, giong_ai=giong_ai, mo_rong=mo_rong,
                             chu_mo_ta=(', học chữ ' + html.escape(chu)) if chu and '–' not in chu else '')
         (d / 'index.html').write_text(page, encoding='utf-8')
         if xuat_trang:

@@ -62,7 +62,7 @@ a{color:var(--wood-d)}
 .btn.soft{background:var(--card);color:var(--ink);border-color:var(--line)}
 .btn.wood{background:var(--wood);color:#fff}
 .btn.green{background:var(--green);color:#fff}
-.btn.rec{background:#CC312C;color:#fff}
+.btn.rec{background:var(--ttv-chinh, #C83818);color:#fff}
 .btn.small{min-height:40px;padding:6px 14px;font-size:15px}
 .btn[disabled]{opacity:.45;pointer-events:none}
 .btn.playing{box-shadow:0 0 0 4px rgba(221,170,85,.45)}
@@ -216,8 +216,8 @@ a{color:var(--wood-d)}
 /* recorder */
 .recbox{margin-top:14px;padding:12px 14px;border-radius:14px;background:#F7F2EA;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .recbox .lab{font-weight:700;font-size:16px;margin-right:auto;display:flex;align-items:center;gap:8px}
-.recbox .tm{font-variant-numeric:tabular-nums;font-weight:700;color:#CC312C}
-.recdot{width:12px;height:12px;border-radius:50%;background:#CC312C;animation:blink 1s infinite}
+.recbox .tm{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ttv-chinh, #C83818)}
+.recdot{width:12px;height:12px;border-radius:50%;background:var(--ttv-chinh, #C83818);animation:blink 1s infinite}
 @keyframes blink{50%{opacity:.25}}
 
 /* lesson footer nav */
@@ -503,3 +503,16 @@ a{color:var(--wood-d)}
 .vh-quyen-nut.nc{--c:var(--ttv-chu,#003060)}
 .nc-gt{margin:0 0 14px;font-size:16px;line-height:1.55}
 @media (max-width:640px){.books{grid-template-columns:1fr}.vh-quyen{grid-template-columns:1fr 1fr}.vh-quyen-nut.nc{grid-column:1 / -1}}
+
+/* ===== Song ngữ VI / EN (assets/js/song-ngu.js) – html[data-vh-nn] theo ngôn ngữ của bộ mẫu ===== */
+html:not([data-vh-nn="en"]) [data-nn="en"],
+html[data-vh-nn="en"] [data-nn="vi"]{display:none !important}
+/* Ở EN, lời giải thích tiếng Anh viết kèm (mr-en) đã thành dòng chính: ẩn bản lặp */
+html[data-vh-nn="en"] .mr-en{display:none}
+html[data-vh-nn="en"] .sx-bank:empty::before{content:'All placed – press “Check”.'}
+/* Điện thoại 390px: chữ tiếng Anh dài hơn – cho nút xuống dòng, không tràn ngang */
+@media (max-width:480px){
+  .btn{white-space:normal;text-align:center;line-height:1.25}
+  .tabs .tab{white-space:nowrap}
+  .mr-bang-cuon{overflow-x:auto;-webkit-overflow-scrolling:touch}
+}

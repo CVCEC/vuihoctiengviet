@@ -43,3 +43,10 @@ nguon-am-thanh/            File thu âm gốc + danh-sach.tsv
 Không cần tài khoản, không thu thập dữ liệu: tiến độ học lưu trong trình duyệt của từng máy; ghi âm và ảnh chỉ nằm trên máy người dùng.
 
 Ghi kết quả học: làm xong một bài tập (nhận sao), `assets/js/engine.js` gọi `TTV.ghiKetQua({ bai: "q1-b01", hoatDong: <id bài tập, ví dụ "tn1">, soTroChoi: <tổng số bài tập của bài>, diem, diemToiDa, sao, thoiGianGiay })` của bộ mẫu chung; cổng ghi vào tài khoản người học (ngoài cổng hoặc học thử thì không gửi gì). Điểm tính theo số lần chọn đúng / sai trong bài tập (lời nhắc kiểu "Em hãy vẽ trước nhé" không tính là sai).
+
+## Song ngữ VI / EN (29-11-2026)
+- Ngôn ngữ theo bộ mẫu chung (một nguồn sự thật): `TTV.ngonNgu()` và sự kiện `ttv-ngon-ngu` (trong khung của cổng, cổng báo ngôn ngữ cho góc). Không thêm khoá localStorage; trước khi bộ mẫu (defer) chạy xong, trang chỉ đọc khoá `ttv-ngon-ngu` của bộ mẫu.
+- `assets/js/song-ngu.js`: khi chọn English, mọi chữ hướng dẫn / giao diện (chữ, `aria-label`, `title`, `placeholder`, `alt`) có trong bảng được đổi sang tiếng Anh, kể cả chữ vẽ sau; đổi lại VI thì trả đúng chữ gốc. Câu chữ bài học (từ, câu, bài đọc) không có trong bảng nên giữ tiếng Việt và được gắn `lang="vi"`; `<html lang>` theo ngôn ngữ đang chọn.
+- Bảng chuỗi: `assets/js/song-ngu-chung.js` (giao diện chung, mẫu câu có số / tên) và `quyen-N/bai-NN/en.js` (lời hướng dẫn của từng bài, TỰ TẠO). Sửa bản tiếng Anh của lời hướng dẫn trong `tools/song-ngu/dich-bai.tsv` rồi chạy `node tools/tao_song_ngu.js` (`--thieu` liệt kê chữ còn thiếu). Trong bản tiếng Anh, `⟪…⟫` đánh dấu chữ tiếng Việt giữ nguyên.
+- Khối giới thiệu dài viết sẵn hai bản: `data-nn="vi"` / `data-nn="en"` (CSS trong `site.css` ẩn bản không dùng). Phần Mở rộng 15+: ở EN, các câu tiếng Anh có sẵn (`en`, `mucEn`, giải thích ngữ pháp) thành dòng chính.
+- Thêm bài mới: thêm lời hướng dẫn vào `dich-bai.tsv`, chạy `node tools/tao_song_ngu.js`, rồi `python3 tools/tao_trang.py` (khung trang đã gắn `song-ngu.js` và `en.js`).
