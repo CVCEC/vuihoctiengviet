@@ -516,3 +516,12 @@ html[data-vh-nn="en"] .sx-bank:empty::before{content:'All placed – press “Ch
   .tabs .tab{white-space:nowrap}
   .mr-bang-cuon{overflow-x:auto;-webkit-overflow-scrolling:touch}
 }
+
+/* ===== Vùng chạm tối thiểu 44px (iPad, điện thoại) – CVCEC duyệt 29-11-2026 ===== */
+.btn.small{min-height:44px}
+.lenh,.hero h1 .lenh{width:44px;height:44px;min-width:44px}
+.seg button{min-height:44px}
+.tab{min-height:44px}
+/* Nhãn chạm trên tranh (thẻ "?") giữ đúng cỡ vẽ, nhưng vùng chạm nở ra ít nhất 44 × 44px */
+.tag::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%);border-radius:999px}
+.foot .dk a{display:inline-flex;align-items:center;min-height:44px}

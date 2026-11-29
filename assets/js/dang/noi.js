@@ -60,7 +60,7 @@
           if (matched.length === ex.cap.length) { feedback(fb, true, 'Em đã nối đúng hết!'); ctx.win(); }
           else { fb.className = 'fb'; fb.textContent = ''; }
         } else {
-          flash(elA[a], 'bad', 450); flash(elB[b], 'bad', 450); feedback(fb, false, 'Chưa đúng, thử lại nhé!');
+          flash(elA[a], 'bad', 450); flash(elB[b], 'bad', 450); feedback(fb, false, 'Thử lại nhé!');
         }
       }
     }

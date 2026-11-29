@@ -324,7 +324,7 @@
           dots.children[k].classList.add('done'); k++;
           await wait(900); who.classList.remove('good');
           if (k < order.length) ask(); else finish();
-        } else { tries++; feedback(fb, false, 'Chưa đúng, nghe lại nhé!'); flash(who, 'bad', 450); await wait(500); play(ex.diem[want].am, again); }
+        } else { tries++; feedback(fb, false, 'Thử lại nhé! Nghe lại nhé!'); flash(who, 'bad', 450); await wait(500); play(ex.diem[want].am, again); }
       });
       pane.append(sc.el, fb);
       const ask = () => play(ex.diem[order[k]].am, again);
@@ -758,7 +758,7 @@
               dots.children[k].classList.add('done'); k++;
               const am = (ex.amCau || {})[p.dung]; if (am) await play(am); else await wait(700);
               await wait(300); t0 = performance.now(); timer = setInterval(tick, 100); next();
-            } else { total += 2; flash(b, 'bad', 450); b.classList.add('bad'); feedback(fb, false, 'Chưa đúng! Cộng thêm 2 giây.'); }
+            } else { total += 2; flash(b, 'bad', 450); b.classList.add('bad'); feedback(fb, false, 'Thử lại nhé! Cộng thêm 2 giây.'); }
           };
           opts.append(b);
         });
