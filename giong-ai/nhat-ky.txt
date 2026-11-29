@@ -10,3 +10,13 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  cau  |  Go
 1.00  Không. Bạn ấy bơi không nhanh.  |  Không, bạn ấy bơi không nhanh
 1.00  Bạn ấy học có giỏi không? (Em trả lời: Có)  |  Bạn ấy học có giỏi không?
+0.91  1. Bạn ấy đang làm gì?  |  Bạn ấy đang làm gì?
+1.00  Ngủ chưa đấy hả?  |  Ngủ chưa đấy hả?
+1.00  Bạn ấy đá bóng có giỏi không? (Em trả lời: Có)  |  Bạn ấy đá bóng có giỏi không?
+1.00  c) Bạn đi quá chậm.  |  Bạn đi quá chậm
+1.00  Nó chạy vào bếp đưa cho mẹ.  |  Nó chạy vào bếp đưa cho mẹ
+1.00  bác  |  BÁC
+0.91  Củ cà rốt nằm sâu dưới đất, nhưng nhổ không khó.  |  Cụ cà rốt nằm sâu dưới đất, nhưng nhổ không khó
+1.00  Có. Bạn ấy vẽ đẹp.  |  Có! Bạn ấy vẽ đẹp!
+1.00  Thưa cô, cô nhắc lại từ này giúp em với ạ!  |  Thưa cô, cô nhắc lại từ này giúp em với ạ?
+1.00  d) Bạn ăn quá nhiều kẹo.  |  Bạn ăn quá nhiều kẹo
