@@ -20,3 +20,15 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  Có. Bạn ấy vẽ đẹp.  |  Có! Bạn ấy vẽ đẹp!
 1.00  Thưa cô, cô nhắc lại từ này giúp em với ạ!  |  Thưa cô, cô nhắc lại từ này giúp em với ạ?
 1.00  d) Bạn ăn quá nhiều kẹo.  |  Bạn ăn quá nhiều kẹo
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+Lô 20 câu có đoạn cắt hỏng (voi: đoạn quá ngắn) – chia đôi để đọc lại
+1.00  Ngủ rồi  |  Ngủ rồi
+1.00  Mẹ bảo: “Nhổ sáu củ, con yêu nhé!”.  |  Mẹ bảo Nhổ sáu củ, con yêu nhé
+0.00  tay  |  Bye!
+1.00  Cậu học tiếng Việt với tớ nhé!  |  Cậu học tiếng Việt với tớ nhé!
+0.00  nai  |  NẠI
+1.00  Cậu đi học bơi đi!  |  Cậu đi học bơi đi!
+0.92  Buổi tối, mẹ của Nam thường xem ti vi / ít khi đi xem hát / không bao giờ đi chợ.  |  Buổi tối, mẹ của Nam thường xem TV, ít khi đi xem hát, không bao giờ đi chợ
+1.00  Buổi tối, Liên thường dùng máy tính / ít khi hát / không bao giờ đi công viên.  |  Buổi tối, Liên thường dùng máy tính, ít khi hát, không bao giờ đi công viên.
+1.00  Bạn đừng ăn nhiều kẹo quá!  |  Bạn đừng ăn nhiều kẹo quá!
+1.00  Buổi tối, bố của Nam làm gì?  |  Buổi tối, bố của Nam làm gì?
