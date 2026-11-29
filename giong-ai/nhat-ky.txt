@@ -64,3 +64,4 @@ Lô 20 câu có đoạn cắt hỏng (khoẻ: đoạn quá ngắn) – chia đô
 1.00  Từ Hà Nội đến Tokyo, đi máy bay mất bao lâu?  |  Từ Hà Nội đến Tokyo, đi máy bay mất bao lâu?
 0.94  Từ Thành phố Hồ Chí Minh đến Côn Đảo, đi tàu thuỷ mất khoảng 6 tiếng.  |  từ thành phố Hồ Chí Minh đến con đảo. Đi tàu thủy mất khoảng 6 tiếng.
 0.00  tàu thuỷ  |  đau thùy
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
