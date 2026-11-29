@@ -9,13 +9,16 @@
 <link rel="icon" href="../../assets/img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
-<link rel="stylesheet" href="../tc.css?v=2">
+<script src="../../assets/js/song-ngu.js?v=1"></script>
+<script src="../../assets/js/song-ngu-chung.js?v=1"></script>
+<link rel="stylesheet" href="../tc.css?v=3">
 </head>
 <body data-ttv-nen="don-gian">
 <div class="tc-wrap">
   <nav class="tc-top"><a href="../../">← Vui học tiếng Việt</a></nav>
   <main id="app"></main>
-  <p class="tc-chan">Vui học nâng cao – bài do Trường Tiếng Việt Của Em (CVCEC) biên soạn cho Lộ trình 15+, tham chiếu Bậc 3 của Khung năng lực tiếng Việt dùng cho người nước ngoài (Thông tư 17/2015/TT-BGDĐT). Đây là bài học, không phải chứng chỉ. Giọng đọc: giọng AI của trường; câu chưa có tệp thì tạm đọc bằng giọng máy của thiết bị.</p>
+  <p class="tc-chan" data-nn="vi">Vui học nâng cao – bài do Trường Tiếng Việt Của Em (CVCEC) biên soạn cho Lộ trình 15+, tham chiếu Bậc 3 của Khung năng lực tiếng Việt dùng cho người nước ngoài (Thông tư 17/2015/TT-BGDĐT). Đây là bài học, không phải chứng chỉ. Giọng đọc: giọng AI của trường; câu chưa có tệp thì tạm đọc bằng giọng máy của thiết bị.</p>
+  <p class="tc-chan" data-nn="en" lang="en">Advanced course – a lesson written by <span lang="vi">Trường Tiếng Việt Của Em</span> (CVCEC) for the 15+ Pathway, with reference to Level 3 of the Vietnamese Language Proficiency Framework for Foreigners (Circular 17/2015/TT-BGDĐT). This is a lesson, not a certificate. Voice: the school’s AI voice; sentences without a recording are read for now by the device’s built-in voice.</p>
 </div>
 <script>
 /* Vui học nâng cao – Bài 1 (mẫu, chờ CVCEC duyệt). Bậc 3, chủ điểm le-tet. CVCEC tự viết toàn bộ văn bản (26-11-2026).
@@ -146,7 +149,58 @@ const BAI_HOC = {
   ]
 };
 </script>
-<script src="../tc.js?v=2"></script>
+<script>
+/* Bản tiếng Anh của lời hướng dẫn trong bài này (song ngữ VI/EN – assets/js/song-ngu.js). Bài đọc, hội thoại, câu hỏi đọc hiểu giữ tiếng Việt. */
+window.VHNN && VHNN.them({
+  'Vui học nâng cao · Bậc 3 · Bài 1': 'Advanced · Level 3 · Lesson 1',
+  'Lễ Tết, phong tục': 'Festivals and customs',
+  'Nghe hiểu ý chính một cuộc trò chuyện về việc chuẩn bị Tết.': 'Understand the main ideas of a conversation about getting ready for Tết.',
+  'Đọc hiểu bài văn kể về Tết, tìm được chi tiết làm bằng chứng.': 'Read a text about Tết and find details as evidence.',
+  'Kể lại việc theo trình tự: trước tiên, sau đó, tiếp theo, cuối cùng.': 'Retell events in order: ⟪trước tiên, sau đó, tiếp theo, cuối cùng⟫.',
+  'Viết đoạn văn 6–8 câu có mở đầu, thân đoạn, kết đoạn về một ngày lễ.': 'Write a 6–8 sentence paragraph about a festival, with an opening, a body and an ending.',
+  'Làm một câu vè 4 tiếng có vần.': 'Write a rhyming four-syllable line of folk verse (⟪vè⟫).',
+  'Khởi động': 'Warm-up', 'Nghe hội thoại': 'Listen to the dialogue', 'Bạn nghe hiểu không?': 'Did you understand?',
+  'Đọc hiểu': 'Reading comprehension', 'Trả lời câu hỏi bài đọc': 'Answer the reading questions',
+  'Ngữ pháp: kể theo trình tự': 'Grammar: telling events in order', 'Luyện tập: xếp câu theo trình tự': 'Practice: put the sentences in order',
+  'Chính tả': 'Spelling', 'Viết đoạn văn': 'Write a paragraph', 'Làm vè Tết': 'Tết folk verse', 'Bạn làm vè': 'Write your own verse',
+  'Kết nối với đời sống': 'Connect with daily life',
+  'Ở nơi bạn sống, ngày lễ nào cả gia đình quây quần bên nhau?': 'Where you live, which festival brings the whole family together?',
+  'Bạn đã từng đón Tết Nguyên Đán chưa? Nếu có, bạn nhớ nhất điều gì?': 'Have you ever celebrated Tết (Lunar New Year)? If so, what do you remember most?',
+  '👀 Bạn nhìn thấy gì?': '👀 What do you see?', '👂 Bạn nghe thấy gì?': '👂 What do you hear?',
+  '👃 Bạn ngửi thấy mùi gì?': '👃 What do you smell?', '💛 Bạn cảm thấy thế nào?': '💛 How do you feel?',
+  'Bấm "Nghe cả bài" và nghe hai lần, chưa nhìn chữ. Sau đó trả lời câu hỏi ở phần dưới. Cần thì bấm "Hiện lời hội thoại".': 'Press “Play all” and listen twice without looking at the text. Then answer the questions below. If you need to, press “Show the script”.',
+  'Nghe và đọc các từ. Bấm EN nếu cần gợi ý tiếng Anh.': 'Listen and read the words. Press EN for an English hint if you need one.',
+  'Nghe mẫu từng đoạn, đọc to theo, rồi đọc thầm cả bài. Sau đó trả lời câu hỏi ở phần dưới.': 'Listen to each paragraph, read it aloud, then read the whole text silently. Then answer the questions below.',
+  'Chạm vào các câu theo đúng thứ tự để kể lại việc gói bánh chưng.': 'Tap the sentences in the right order to retell how ⟪bánh chưng⟫ is wrapped.',
+  'Chọn cách viết đúng.': 'Choose the correct spelling.',
+  'Đọc bài vè Tết của Trâu Con (mỗi câu 4 tiếng, tiếng cuối các câu 1, 2, 4 cùng vần "ây"). Chọn câu hợp để đọc tiếp.': 'Read ⟪Trâu Con⟫’s Tết verse (4 syllables per line; the last syllables of lines 1, 2 and 4 share the rhyme ⟪“ây”⟫). Choose the line that continues it best.',
+  'Viết thêm một câu vè nữa: đúng 4 tiếng, tiếng cuối có vần "ây" (như đây, đầy, vầy, mây, cây, …).': 'Write one more line: exactly 4 syllables, with the last syllable rhyming in ⟪“ây”⟫ (like ⟪đây, đầy, vầy, mây, cây⟫, …).',
+  'Ví dụ: "Pháo hoa lên mây" (4 tiếng; "mây" có vần "ây"). Lưu ý: "tay", "hay" có vần "ay", không phải "ây".': 'Example: ⟪“Pháo hoa lên mây”⟫ (4 syllables; ⟪“mây”⟫ rhymes in ⟪“ây”⟫). Note: ⟪“tay”, “hay”⟫ have the rhyme ⟪“ay”⟫, not ⟪“ây”⟫.',
+  'Để kể lại một việc, dùng từ chỉ thứ tự: trước tiên → sau đó → tiếp theo → cuối cùng.': 'To retell events, use sequence words: ⟪trước tiên → sau đó → tiếp theo → cuối cùng⟫ (first → then → next → finally).',
+  'Dùng "trước khi" / "sau khi" + việc làm: "Trước khi gói bánh, em rửa lá dong."': 'Use ⟪“trước khi” / “sau khi”⟫ (before / after) + an action: ⟪“Trước khi gói bánh, em rửa lá dong.”⟫',
+  'Dùng mốc thời gian: trước Tết một tuần, chiều hai mươi chín Tết, đêm giao thừa, sáng mùng Một.': 'Use time markers: ⟪trước Tết một tuần, chiều hai mươi chín Tết, đêm giao thừa, sáng mùng Một⟫.',
+  'Từ chỉ thứ tự đứng đầu câu thì có dấu phẩy sau nó: "Sau đó, cả nhà xem pháo hoa."': 'A sequence word at the start of a sentence is followed by a comma: ⟪“Sau đó, cả nhà xem pháo hoa.”⟫',
+  'Viết một đoạn văn (6–8 câu) kể về một ngày lễ hoặc ngày Tết ở nhà bạn.': 'Write a paragraph (6–8 sentences) about a festival or Tết in your home.',
+  'Mở đầu: đó là ngày lễ gì? Nhà bạn đón lễ ở đâu, với ai?': 'Opening: which festival is it? Where and with whom does your family celebrate it?',
+  'Thân đoạn: kể các việc theo trình tự thời gian; dùng ít nhất 3 từ chỉ trình tự.': 'Body: tell the events in time order; use at least 3 sequence words.',
+  'Kết đoạn: bạn cảm thấy thế nào? Vì sao bạn thích ngày lễ đó?': 'Ending: how do you feel? Why do you like that festival?',
+  'Hỏi một người thân: "Ngày lễ quan trọng nhất ở nhà mình là ngày nào? Mọi người thường làm gì?" Kể lại bằng tiếng Việt.': 'Ask a relative: ⟪“Ngày lễ quan trọng nhất ở nhà mình là ngày nào? Mọi người thường làm gì?”⟫ Then retell it in Vietnamese.',
+  'So sánh Tết Nguyên Đán với một ngày lễ ở nơi bạn sống: giống nhau ở điểm nào, khác nhau ở điểm nào?': 'Compare Tết with a festival where you live: how are they similar, and how are they different?',
+  'Nếu là Lan, năm nay bạn muốn làm thêm việc gì để giúp gia đình đón Tết? Vì sao?': 'If you were Lan, what else would you like to do this year to help your family get ready for Tết? Why?',
+  'Vào bếp: nem rán là món thường có trên mâm cỗ Tết miền Bắc. Học làm nem rán cùng gia đình Việt trong Về Nhà Em.': 'In the kitchen: ⟪nem rán⟫ (fried spring rolls) is a common dish at a northern Tết feast. Learn to make it with a Vietnamese family in ⟪Về Nhà Em⟫.',
+  'Vào bếp làm nem rán (Về Nhà Em) →': 'Cook ⟪nem rán⟫ in the kitchen (⟪Về Nhà Em⟫) →',
+  'Nhận biết': 'Recall', 'Hình thức': 'Form',
+  'Lan cùng bà gói bánh chưng – đó là bằng chứng trong bài.': 'Lan wraps ⟪bánh chưng⟫ with her grandmother – that is the evidence in the text.',
+  'Câu cuối bài nói rõ lí do.': 'The last sentence of the text gives the reason.',
+  'Bài dùng các mốc thời gian để kể theo trình tự.': 'The text uses time markers to tell events in order.',
+  '"sắm" viết với s.': '⟪“sắm”⟫ is written with ⟪s⟫.', '"bánh chưng" viết với ch.': '⟪“bánh chưng”⟫ is written with ⟪ch⟫.',
+  '"giao thừa" viết với gi.': '⟪“giao thừa”⟫ is written with ⟪gi⟫.',
+  '"ngũ" (năm) có dấu ngã; "ngủ" là đi ngủ.': '⟪“ngũ”⟫ (five) has the ⟪ngã⟫ tone; ⟪“ngủ”⟫ means to sleep.',
+  '"khoẻ" có dấu hỏi.': '⟪“khoẻ”⟫ has the ⟪hỏi⟫ tone.',
+  '"Ông bà vui vầy" có 4 tiếng, tiếng cuối "vầy" có vần "ây".': '⟪“Ông bà vui vầy”⟫ has 4 syllables; the last one, ⟪“vầy”⟫, rhymes in ⟪“ây”⟫.'
+});
+</script>
+<script src="../tc.js?v=3"></script>
 <script>
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => TC.chay(BAI_HOC)); else TC.chay(BAI_HOC);
 </script>

@@ -57,3 +57,7 @@ body { margin: 0; background: var(--ttv-nen); color: var(--ttv-chu); font-family
 .tc-ghi-chu { font-size: .9rem; color: var(--ttv-chu-phu); }
 .tc-lien-ket { display: inline-flex; align-items: center; text-decoration: none; }
 @media (max-width: 600px) { .tc-giac { grid-template-columns: 1fr; } }
+
+/* Song ngữ VI / EN (assets/js/song-ngu.js) */
+html:not([data-vh-nn="en"]) [data-nn="en"],
+html[data-vh-nn="en"] [data-nn="vi"]{display:none !important}
