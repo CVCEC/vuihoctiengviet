@@ -73,7 +73,7 @@
           sc.items.forEach(it => it.who.classList.remove('good'));
           if (k < order.length) ask(); else finish();
         } else {
-          feedback(fb, false, 'Chưa đúng, nghe lại nhé!'); flash(who, 'bad', 450);
+          feedback(fb, false, 'Thử lại nhé! Nghe lại nhé!'); flash(who, 'bad', 450);
           await wait(500); if (clip) play(clip, again);
         }
       });

@@ -90,7 +90,7 @@ button.ds-o.bad{animation:shake .4s}
         if (blanks.every(x => x.done)) { cur = -1; if (!won) { won = true; ctx.win(); feedback(fb, true, 'Giỏi quá! Em đã điền đúng hết các số.'); } return; }
         const n = blanks.findIndex((x, j) => j > cur && !x.done); select(n >= 0 ? n : blanks.findIndex(x => !x.done));
       } else {
-        flash(b.el, 'bad', 450); feedback(fb, false, 'Chưa đúng, em đếm lại nhé!');
+        flash(b.el, 'bad', 450); feedback(fb, false, 'Thử lại nhé! Đếm lại nhé!');
         setTimeout(() => { if (!b.done) { b.val = ''; show(blanks.indexOf(b)); } }, 500);
       }
     }

@@ -140,7 +140,7 @@
             dots.children[k].classList.add('done'); k++;
             await wait(900);
             if (k < order.length) ask(); else finish();
-          } else { flash(b, 'bad', 450); feedback(fb, false, 'Chưa đúng, nghe lại nhé!'); await wait(500); ask(); }
+          } else { flash(b, 'bad', 450); feedback(fb, false, 'Thử lại nhé! Nghe lại nhé!'); await wait(500); ask(); }
         };
       });
       again.onclick = ask;
