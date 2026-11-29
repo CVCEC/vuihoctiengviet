@@ -54,3 +54,13 @@ Lô 20 câu có đoạn cắt hỏng (khoẻ: đoạn quá ngắn) – chia đô
 1.00  Chú Minh đi làm bằng xe máy.  |  Chú Minh đi làm bằng xe máy.
 0.00  luỹ tre  |  Lùi chê
 0.88  Cô Huyền đi siêu thị bằng ô tô.  |  Cô Huỳnh đi siêu thị bằng ô tô.
+1.00  Từ Hà Nội đến Lào Cai, đi tàu hoả mất bao lâu?  |  Từ Hà Nội đến Lào Cai, đi tàu hỏa mất bao lâu?
+1.00  Khoa đi chơi nhiều nhưng cảm thấy rất khoẻ.  |  Khoa đi chơi nhiều, nhưng cảm thấy rất khỏe.
+0.00  huơ tay  |  Hóa đáy
+1.00  Từ Hà Nội đến Lào Cai, đi tàu hoả mất khoảng 8 tiếng.  |  từ Hà Nội đến Lào Cai, đi tàu hỏa mất khoảng 8 tiếng.
+0.88  An và Vy đi chơi bằng xe đạp.  |  Anh và Vy đi chơi bằng xe đạp.
+1.00  ô tô  |  Ô Tô
+1.00  Mùa hè, Khoa đi du lịch ở thành phố Huế.  |  Mùa hè, Khoa đi du lịch ở thành phố Huế.
+1.00  Từ Hà Nội đến Tokyo, đi máy bay mất bao lâu?  |  Từ Hà Nội đến Tokyo, đi máy bay mất bao lâu?
+0.94  Từ Thành phố Hồ Chí Minh đến Côn Đảo, đi tàu thuỷ mất khoảng 6 tiếng.  |  từ thành phố Hồ Chí Minh đến con đảo. Đi tàu thủy mất khoảng 6 tiếng.
+0.00  tàu thuỷ  |  đau thùy
