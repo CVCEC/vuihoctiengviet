@@ -32,3 +32,13 @@ Lô 20 câu có đoạn cắt hỏng (voi: đoạn quá ngắn) – chia đôi �
 1.00  Buổi tối, Liên thường dùng máy tính / ít khi hát / không bao giờ đi công viên.  |  Buổi tối, Liên thường dùng máy tính, ít khi hát, không bao giờ đi công viên.
 1.00  Bạn đừng ăn nhiều kẹo quá!  |  Bạn đừng ăn nhiều kẹo quá!
 1.00  Buổi tối, bố của Nam làm gì?  |  Buổi tối, bố của Nam làm gì?
+0.83  Có. Bạn ấy đá bóng giỏi.  |  Có, bạn ấy đã bóng giỏi
+1.00  a) Bạn em chưa biết bơi.  |  Bạn em chưa biết bơi
+0.92  Một lát sau, thỏ nâu đã nhổ được rất nhiều cà rốt.  |  Một lá sau, thỏ nâu đã nhổ được rất nhiều cà rốt.
+0.00  voi  |  
+1.00  Bạn ấy bơi có nhanh không? (Em trả lời: Không)  |  Bạn ấy bơi có nhanh không?
+1.00  Buổi tối, mẹ của Nam làm gì?  |  Buổi tối, mẹ của Nam làm gì?
+0.50  Cả đàn nhao nhao:  |  Cả đàn nhau nhau
+1.00  Có. Bạn ấy hát hay.  |  Có. Bạn ấy hát hay
+1.00  Bây giờ là 3 giờ.  |  Bây giờ là 3 giờ
+1.00  Ngủ rồi đấy ạ.  |  Ngủ rồi đấy ạ!
