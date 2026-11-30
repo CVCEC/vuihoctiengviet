@@ -312,7 +312,7 @@ def luu(tom_tat):
     (OUT / 'nhat-ky.txt').write_text('\n'.join(NK[-600:]) + '\n', encoding='utf-8')
     subprocess.run(['node', 'tools/thieu_tieng.js', '--gan'], cwd=ROOT, check=True)
     subprocess.run([sys.executable, 'tools/tao_trang.py'], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
-    subprocess.run(['git', 'add', 'am-ai', 'giong-ai', 'quyen-1', 'quyen-2'], cwd=ROOT, check=True)
+    subprocess.run(['git', 'add', 'am-ai', 'giong-ai', 'quyen-1', 'quyen-2', 'chuong-trinh'], cwd=ROOT, check=True)
     if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=ROOT).returncode == 0:
         return
     subprocess.run(['git', 'commit', '-q', '-m', 'Giọng đọc AI: thêm câu cho các bài'], cwd=ROOT, check=True)

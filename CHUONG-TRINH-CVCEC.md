@@ -1,0 +1,454 @@
+# Chương trình CVCEC · Bậc 2–5 (khung chương trình)
+
+**CVCEC duyệt hướng ngày 30-11-2026.** Trong Lộ trình cho người học từ 15 tuổi:
+
+| Phần | Bậc | Nội dung |
+|---|---|---|
+| Quyển 1 · Bậc 0 | 0 – Làm quen | Sách *Vui học tiếng Việt* Quyển 1 (20 bài, `quyen-1/`) |
+| Quyển 2 · Bậc 1 | 1 – Sơ cấp | Sách *Vui học tiếng Việt* Quyển 2 (20 bài, `quyen-2/`) |
+| **Chương trình CVCEC** · Bậc 2–5 | 2–5 | **Bài do Trường Tiếng Việt Của Em tự soạn**, đặt ngay trong kho này (`chuong-trinh/`, và bài cũ `trung-cap/bai-01`) |
+
+- Chương trình **tham chiếu** Khung năng lực tiếng Việt dùng cho người nước ngoài (6 bậc, ban hành kèm Thông tư 17/2015/TT-BGDĐT). Chỉ ghi "tham chiếu"; không ghi "đạt chuẩn", không gọi là chứng chỉ.
+- Mỗi bậc **10 chủ điểm (10 bài)**, tổng **40 bài**. Mỗi bài đặt trên một chủ điểm và các câu "Mình làm được…" của `TTV_LO_TRINH` (`mau-chung/v1/ttv-lo-trinh.js`). Cột "đối chiếu" ghi câu gốc theo dạng `B2 · Nói 1` (bậc · kỹ năng · thứ tự câu trong `lam_duoc`).
+- Mỗi bài theo **vòng học 5 bước** (CLAUDE.md, "Gamification, ít chữ"): Nghe câu mục tiêu → Xem mẫu (hình động 2 giây) → Chơi 3–5 lượt mỗi trò → Sao 1–3 và bưu thiếp văn hoá → "Bài tiếp" hoặc "Ôn lại" khi dưới 80%. Bậc 2 có lời hướng dẫn tiếng Anh đầy đủ; Bậc 3 trở đi giảm dần.
+- **Ngữ pháp vui**: 6 điểm mỗi bậc (danh sách đã duyệt), mỗi điểm là trọng tâm của ít nhất một bài; các bài còn lại ôn lại điểm đã học (ghi "ôn"). Mã đề xuất cho tuyến Ngữ pháp vui: `np-b<bậc>-<tên>`.
+- **Ví dụ, câu bài, trò chơi, giải thích do CVCEC tự soạn, không chép sách.** Thứ tự kiến thức ngữ pháp tham chiếu: Binh Ngo, *Vietnamese: An Essential Grammar* (Routledge, 2020); Tri C. Tran, *Essential Vietnamese Grammar* (Tuttle).
+- **Bài liên quan ở nguphap.cvcec.org**: chỉ ghi khi có; nhãn bậc theo `TTV_LO_TRINH.nhanBai.nguphap`. Bài có nhãn khác bậc được ghi rõ nhãn để đọc thêm (ôn hoặc chuẩn bị). Ngữ pháp tiếng Việt chưa có bài nhãn Bậc 5. Đường dẫn: `https://nguphap.cvcec.org/bai.html#bai-N`.
+- Mã bài: `cv-b<bậc>-<NN>`. Riêng Bậc 3 · Bài 1 là bài "Tết ở nhà em" đã có ở `trung-cap/bai-01`: **giữ mã `tc-b01` và đường dẫn cũ**.
+- Mục lục cho trang chủ: `chuong-trinh/muc-luc.js` (`CV_MUC_LUC`). Bộ máy bài: `chuong-trinh/cv.js` + `cv.css` (dựa trên `trung-cap/tc.css`). Bài mẫu: `chuong-trinh/cv-b2-01/`.
+
+**Trạng thái:** khung 40 chủ điểm và bài mẫu `cv-b2-01` chờ CVCEC duyệt (CLAUDE.md: soạn mẫu, duyệt rồi mới làm tiếp). Các bài còn lại hiện "Đang soạn" trên trang chủ.
+
+---
+
+## Bậc 2 · Sơ cấp ("Chợ quê")
+
+Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/bằng · muốn/thích/cần + động từ · ở/trong/trên/dưới · trước khi/sau khi.
+
+### cv-b2-01 · Tôi muốn gọi món / I'd like to order — chủ điểm `mon-an` · **bài mẫu đã làm**
+- Mình làm được: Mình gọi được món và nói được điều mình muốn, thích, cần. (đối chiếu B2 · Nói 1, B2 · Nói 3)
+- Nghe: nghe câu gọi món, chọn tranh món ăn, đồ uống đúng (trò Chọn tranh).
+- Nói: nghe và nói theo 3 câu mẫu; đọc câu gọi món trên bưu thiếp.
+- Đọc: đọc câu có chỗ trống, chọn muốn / thích / cần hợp ngữ cảnh (trò Điền từ).
+- Viết: ghép mảnh từ thành câu đúng trật tự (trò Xếp câu).
+- Ngữ pháp vui: **muốn / thích / cần + động từ** (`np-b2-muon-thich-can`).
+- Bưu thiếp: Phở – "bát phở" (Bắc), "tô phở" (Nam); "Cho tôi một bát phở bò tái."
+- nguphap: Bài 12 "Đại từ và cách xưng hô" (nhãn Bậc 2).
+
+### cv-b2-02 · Đi chợ, hỏi giá / At the market: asking prices — `mon-an`
+- Mình làm được: Mình hỏi giá, so sánh và mua được đồ ở chợ. (B2 · Nói 1, B2 · Nghe 2)
+- Nghe: nghe người bán nói giá, chọn số tiền đúng.
+- Nói: đóng vai mua bán: "Bao nhiêu tiền một cân?", trả giá nhẹ nhàng.
+- Đọc: đọc bảng giá ở sạp hoa quả, tìm món rẻ nhất.
+- Viết: viết danh sách đi chợ 5 món kèm số lượng.
+- Ngữ pháp vui: **so sánh hơn / nhất / bằng** (đắt hơn, rẻ nhất, to bằng).
+- Bưu thiếp: Chợ nổi Cái Răng – mua bán trên ghe, "cây bẹo" treo hàng.
+- nguphap: Bài 10 "Tính từ và mức độ", Bài 11 "Số từ, số lượng và thứ tự" (nhãn Bậc 2).
+
+### cv-b2-03 · Một ngày của tôi / My day — `sinh-hoat`
+- Mình làm được: Mình kể được một ngày của mình theo thứ tự. (B2 · Nói 2, B2 · Viết 1)
+- Nghe: nghe một bạn kể ngày của mình, xếp tranh theo giờ.
+- Nói: kể 4–5 việc trong ngày với giờ giấc.
+- Đọc: đọc nhật ký ngắn, trả lời "làm gì, lúc mấy giờ".
+- Viết: viết đoạn 3–5 câu về một ngày của mình.
+- Ngữ pháp vui: **trước khi / sau khi**.
+- Bưu thiếp: Cà phê sáng vỉa hè – ghế nhựa thấp, "cà phê sữa đá".
+- nguphap: Bài 8 "Danh từ và nhóm danh từ" (nhãn Bậc 2).
+
+### cv-b2-04 · Hẹn gặp: ngày và giờ / Making plans: days and times — `thoi-gian`
+- Mình làm được: Mình hẹn được ngày giờ và nói việc đã làm, đang làm, sẽ làm. (B2 · Nghe 2, B2 · Nói 2)
+- Nghe: nghe tin nhắn thoại hẹn gặp, ghi ngày và giờ.
+- Nói: gọi điện hẹn bạn đi ăn, đổi lịch hẹn.
+- Đọc: đọc lịch tuần, tìm buổi còn trống.
+- Viết: viết tin nhắn hẹn gặp có ngày, giờ, nơi gặp.
+- Ngữ pháp vui: **đã / đang / sẽ**.
+- Bưu thiếp: Lịch âm – ngày rằm, mùng một; "Hẹn gặp nhau vào mùng Hai Tết".
+- nguphap: Bài 31 "Câu tường thuật và câu nghi vấn" (nhãn Bậc 2).
+
+### cv-b2-05 · Thời tiết bốn mùa / Weather and seasons — `thoi-tiet`
+- Mình làm được: Mình hiểu bản tin thời tiết ngắn và nói về thời tiết nơi mình sống. (B2 · Nghe 3, B2 · Đọc 1)
+- Nghe: nghe dự báo thời tiết ngắn, chọn biểu tượng nắng, mưa, nhiệt độ.
+- Nói: so sánh thời tiết nơi mình sống với Hà Nội, TP. Hồ Chí Minh.
+- Đọc: đọc đoạn văn về bốn mùa ở miền Bắc.
+- Viết: viết 3–4 câu về mùa mình thích và lý do.
+- Ngữ pháp vui: ôn **đã / đang / sẽ** (ngày mai sẽ mưa) và **so sánh hơn** (lạnh hơn).
+- Bưu thiếp: Mùa mưa miền Nam – mưa rào buổi chiều, áo mưa bên đường.
+- nguphap: Bài 10 "Tính từ và mức độ" (nhãn Bậc 2).
+
+### cv-b2-06 · Hỏi đường / Asking the way — `hoi-duong`
+- Mình làm được: Mình hỏi đường và hiểu lời chỉ đường ngắn. (B2 · Nghe 1, B2 · Nói 1)
+- Nghe: nghe lời chỉ đường, đi theo trên bản đồ phố.
+- Nói: hỏi đường lịch sự: "Xin lỗi, cho tôi hỏi… ở đâu ạ?"
+- Đọc: đọc biển báo, bảng chỉ dẫn trong ga, bệnh viện.
+- Viết: viết lời chỉ đường từ nhà mình tới một nơi gần nhà.
+- Ngữ pháp vui: **ở / trong / trên / dưới**.
+- Bưu thiếp: Phố cổ Hà Nội – 36 phố phường, tên phố theo nghề.
+- nguphap: Bài 31 "Câu tường thuật và câu nghi vấn" (nhãn Bậc 2).
+
+### cv-b2-07 · Việc nhà / Housework — `sinh-hoat`
+- Mình làm được: Mình hỏi và trả lời được việc gì đã làm xong, việc gì chưa làm. (B2 · Nói 2, B2 · Đọc 2)
+- Nghe: nghe cuộc trò chuyện trong gia đình, đánh dấu việc đã xong.
+- Nói: chia việc nhà, hỏi "Con rửa bát chưa?" – "Con rửa rồi."
+- Đọc: đọc giấy nhắn việc nhà dán trên tủ lạnh.
+- Viết: viết giấy nhắn việc cho người trong nhà.
+- Ngữ pháp vui: **chưa / rồi**.
+- Bưu thiếp: Mâm cơm gia đình – mời cả nhà trước khi ăn: "Mời bố mẹ ăn cơm."
+- nguphap: Bài 33 "Câu phủ định" (nhãn Bậc 2).
+
+### cv-b2-08 · Đi khám bệnh / Seeing a doctor — `suc-khoe`
+- Mình làm được: Mình nói được mình bị đau ở đâu và hiểu lời dặn của bác sĩ. (B2 · Nghe 3, B2 · Nói 1)
+- Nghe: nghe bác sĩ dặn, chọn việc cần làm, việc không nên làm.
+- Nói: kể triệu chứng: "Tôi bị đau đầu từ hôm qua."
+- Đọc: đọc nhãn thuốc, đơn thuốc ngắn (sáng, trưa, tối).
+- Viết: viết tin nhắn xin nghỉ học, nghỉ làm vì ốm.
+- Ngữ pháp vui: ôn **cần + động từ** và **chưa / rồi** (uống thuốc chưa?).
+- Bưu thiếp: Cháo hành – món người Việt nấu khi ốm, "ăn cháo cho mau khoẻ".
+- nguphap: Bài 32 "Câu mệnh lệnh và câu cảm thán" (nhãn Bậc 2).
+
+### cv-b2-09 · Sở thích, thể thao / Hobbies and sport — `so-thich`
+- Mình làm được: Mình nói được điều mình thích và không thích, kèm lý do ngắn. (B2 · Nói 3)
+- Nghe: nghe hai bạn nói về sở thích, nối người với hoạt động.
+- Nói: hỏi – đáp về sở thích cuối tuần.
+- Đọc: đọc thông báo câu lạc bộ thể thao, tìm giờ tập.
+- Viết: viết 3–5 câu giới thiệu sở thích của mình.
+- Ngữ pháp vui: ôn **thích + động từ** và **so sánh** (thích bơi hơn chạy).
+- Bưu thiếp: Đá cầu – trò chơi đường phố, công viên buổi sáng.
+- nguphap: Bài 10 "Tính từ và mức độ" (nhãn Bậc 2).
+
+### cv-b2-10 · Tin nhắn và thiệp chúc mừng / Messages and greeting cards — `thoi-gian` · ôn tập Bậc 2
+- Mình làm được: Mình viết được tin nhắn, thiệp chúc mừng ngắn. (B2 · Viết 2, B2 · Đọc 2)
+- Nghe: nghe lời chúc sinh nhật, chúc Tết, chọn dịp đúng.
+- Nói: nói lời chúc ngắn hợp người nghe (ông bà, bạn bè).
+- Đọc: đọc thiệp, tin nhắn, tìm thông tin ngày giờ, nơi.
+- Viết: viết thiệp chúc mừng 3–4 câu.
+- Ngữ pháp vui: ôn tổng hợp 6 điểm Bậc 2 (đã/đang/sẽ, chưa/rồi, so sánh, muốn/thích/cần, ở/trong/trên/dưới, trước khi/sau khi).
+- Bưu thiếp: Lời chúc Tết – "An khang thịnh vượng", "Vạn sự như ý".
+- nguphap: Bài 12 "Đại từ và cách xưng hô" (nhãn Bậc 2).
+
+---
+
+## Bậc 3 · Trung cấp ("Trường làng")
+
+Ngữ pháp vui Bậc 3: vì…nên · nếu…thì · tuy…nhưng · bị/được · hãy/đừng/nhé/đi · mệnh đề với "mà".
+
+### tc-b01 (vị trí cv-b3-01) · Tết ở nhà em / Tết at home — `le-tet` · **bài đã có** (`trung-cap/bai-01`, giữ mã và đường dẫn)
+- Mình làm được: Mình kể lại được một lễ hội theo trình tự. (B3 · Nói 1, B3 · Viết 1)
+- Nghe: nghe hội thoại chuẩn bị Tết (ẩn chữ, nghe trước).
+- Nói: kể việc nhà mình làm dịp lễ, dùng từ chỉ trình tự.
+- Đọc: đọc bài văn kể về Tết, câu hỏi 4 mức.
+- Viết: đoạn văn 6–8 câu có mở – thân – kết; làm câu vè 4 tiếng.
+- Ngữ pháp: kể theo trình tự (trước tiên, sau đó, tiếp theo, cuối cùng) – nội dung bài giữ nguyên; điểm Ngữ pháp vui của Bậc 3 nằm ở các bài 02–10.
+- Bưu thiếp: Bánh chưng ngày Tết (gợi ý, thêm khi CVCEC duyệt bài theo vòng 5 bước).
+- nguphap: Bài 1 "Ngữ pháp quanh em" (nhãn Bậc 3).
+
+### cv-b3-02 · Trung thu và Rằm tháng Giêng / Mid-Autumn and the first full moon — `le-tet`
+- Mình làm được: Mình so sánh được hai ngày lễ và kể điều mình thích. (B3 · Đọc 1, B3 · Nói 1)
+- Nghe: nghe kể về đêm Trung thu, chọn chi tiết đúng.
+- Nói: kể về một đồ vật gắn với ngày lễ ("chiếc đèn mà bà làm cho mình").
+- Đọc: đọc hai đoạn về Trung thu và Rằm tháng Giêng, điền bảng giống – khác.
+- Viết: viết đoạn so sánh hai ngày lễ.
+- Ngữ pháp vui: **mệnh đề với "mà"** (cái đèn mà tôi thích nhất…).
+- Bưu thiếp: Đèn ông sao – năm cánh, rước đèn đêm rằm tháng Tám.
+- nguphap: Bài 18 "Cụm danh từ" (nhãn Bậc 3).
+
+### cv-b3-03 · Kể lại một truyện cổ tích / Retelling a folk tale — `truyen-ke`
+- Mình làm được: Mình kể lại được một truyện ngắn bằng lời của mình. (B3 · Nói 1, B3 · Nghe 1)
+- Nghe: nghe một truyện cổ tích do CVCEC kể lại, xếp tranh theo diễn biến.
+- Nói: kể lại truyện, có nhân vật bị hại và được giúp.
+- Đọc: đọc truyện, tìm câu cho thấy tính cách nhân vật.
+- Viết: viết tóm tắt truyện 5–6 câu.
+- Ngữ pháp vui: **bị / được** (bị lừa, được giúp).
+- Bưu thiếp: Tranh Đông Hồ – "Đám cưới chuột", giấy điệp.
+- nguphap: Bài 23 "Các kiểu vị ngữ và câu bị động" (nhãn Bậc 3).
+
+### cv-b3-04 · Chuyến về quê / A trip to the countryside — `que-huong`
+- Mình làm được: Mình kể được một chuyến đi và giải thích lý do. (B3 · Nói 1, B3 · Nói 2)
+- Nghe: nghe bạn kể chuyến về quê, trả lời "vì sao".
+- Nói: kể chuyến đi đáng nhớ, nói vì sao nhớ.
+- Đọc: đọc bài văn tả làng quê, tìm từ chỉ cảnh vật.
+- Viết: viết đoạn kể chuyến đi có nguyên nhân – kết quả.
+- Ngữ pháp vui: **vì… nên…**.
+- Bưu thiếp: Cánh đồng lúa chín – mùa gặt, trâu trên bờ ruộng.
+- nguphap: Bài 14 "Kết từ và quan hệ giữa các ý", Bài 29 "Câu ghép có vế phụ" (nhãn Bậc 3).
+
+### cv-b3-05 · Đi lại ở Việt Nam / Travelling around Vietnam — `que-huong`
+- Mình làm được: Mình đặt vé, đặt phòng và xử lý tình huống khi đi lại. (B3 · Nói 3, B3 · Nghe 2)
+- Nghe: nghe thông báo ở ga, bến xe, chọn giờ tàu.
+- Nói: đặt vé tàu, đặt phòng qua điện thoại; nêu điều kiện.
+- Đọc: đọc lịch tàu, xác nhận đặt phòng.
+- Viết: viết email ngắn hỏi phòng trống.
+- Ngữ pháp vui: **nếu… thì…**.
+- Bưu thiếp: Tàu Thống Nhất – Bắc Nam hơn 1.700 km.
+- nguphap: Bài 29 "Câu ghép có vế phụ" (nhãn Bậc 3).
+
+### cv-b3-06 · Đến chơi nhà người Việt / Visiting a Vietnamese home — `dao-duc`
+- Mình làm được: Mình chào hỏi, mời, khuyên đúng phép lịch sự khi đến chơi nhà. (B3 · Nói 3, B3 · Nghe 2)
+- Nghe: nghe cuộc thăm nhà, nhận ra lời mời, lời khuyên.
+- Nói: mời, khuyên, nhắc nhẹ: "Bác ngồi đi ạ", "Đừng khách sáo nhé".
+- Đọc: đọc mẹo "nhập gia tùy tục" khi đến nhà người Việt.
+- Viết: viết lời nhắn cảm ơn sau khi đến chơi.
+- Ngữ pháp vui: **hãy / đừng / nhé / đi**.
+- Bưu thiếp: Mời trà – ấm trà xanh đón khách.
+- nguphap: Bài 15 "Tiểu từ, trợ từ và tình thái từ", Bài 37 "Cùng một ý, nói với ai?" (nhãn Bậc 3).
+
+### cv-b3-07 · Ca dao, tục ngữ về gia đình / Folk verses and proverbs about family — `ca-dao-tuc-ngu`
+- Mình làm được: Mình hiểu nghĩa thường gặp của ca dao, tục ngữ quen về gia đình. (B3 · Đọc 2)
+- Nghe: nghe đọc ca dao, chọn hình ảnh được nhắc tới.
+- Nói: giải thích một câu tục ngữ bằng lời của mình.
+- Đọc: nối câu tục ngữ với tình huống.
+- Viết: viết 2–3 câu dùng một câu tục ngữ đã học.
+- Ngữ pháp vui: ôn **vì… nên…** (giải thích nghĩa).
+- Bưu thiếp: "Công cha như núi Thái Sơn…".
+- nguphap: Bài 28 "Câu ghép và các vế ngang hàng" (nhãn Bậc 3).
+
+### cv-b3-08 · Thành ngữ trong đời sống / Idioms in everyday life — `ca-dao-tuc-ngu`
+- Mình làm được: Mình nhận ra và dùng được vài thành ngữ quen trong câu. (B3 · Đọc 2, B3 · Nói 2)
+- Nghe: nghe đoạn hội thoại có thành ngữ, chọn nghĩa.
+- Nói: kể một tình huống, chèn thành ngữ hợp.
+- Đọc: đọc mẩu chuyện, tìm thành ngữ.
+- Viết: viết câu dùng thành ngữ cho sẵn.
+- Ngữ pháp vui: ôn **mệnh đề với "mà"** (người mà…, việc mà…).
+- Bưu thiếp: "Uống nước nhớ nguồn".
+- nguphap: Bài 19 "Cụm động từ" (nhãn Bậc 3).
+
+### cv-b3-09 · Theo bạn thì sao? / What do you think? — `dao-duc`
+- Mình làm được: Mình nêu được ý kiến và giải thích lý do. (B3 · Nói 2, B3 · Viết 1)
+- Nghe: nghe hai ý kiến trái ngược, chọn lý do của mỗi bên.
+- Nói: nêu ý kiến về một tình huống ứng xử, thừa nhận điểm khác.
+- Đọc: đọc thư bạn đọc, tìm ý kiến và lý do.
+- Viết: viết đoạn nêu ý kiến có "tuy… nhưng…".
+- Ngữ pháp vui: **tuy… nhưng…**.
+- Bưu thiếp: "Tiên học lễ, hậu học văn".
+- nguphap: Bài 28 "Câu ghép và các vế ngang hàng", Bài 14 "Kết từ và quan hệ giữa các ý" (nhãn Bậc 3).
+
+### cv-b3-10 · Đọc thơ, viết thư / Reading poems, writing letters — `tho-ca` · ôn tập Bậc 3
+- Mình làm được: Mình viết được thư kể lại việc đã xảy ra. (B3 · Viết 2, B3 · Đọc 1)
+- Nghe: nghe đọc một bài thơ ngắn do CVCEC viết, chọn cảm xúc.
+- Nói: đọc diễn cảm, nói cảm nghĩ.
+- Đọc: đọc một lá thư, tìm việc được kể.
+- Viết: viết thư cho ông bà kể việc đã qua.
+- Ngữ pháp vui: ôn tổng hợp 6 điểm Bậc 3 (vì…nên, nếu…thì, tuy…nhưng, bị/được, hãy/đừng/nhé/đi, "mà").
+- Bưu thiếp: Thể thơ lục bát – câu 6 chữ, câu 8 chữ.
+- nguphap: Bài 22 "Câu và nòng cốt chủ – vị", Bài 34 "Ôn tập qua một cuộc gọi" (nhãn Bậc 3).
+
+---
+
+## Bậc 4 · Trung cấp ("Lên phố")
+
+Ngữ pháp vui Bậc 4: à/ư/nhỉ/chứ/mà cuối câu · càng…càng · không những…mà còn · từ láy · nói gián tiếp (bảo, nói rằng) · liên kết đoạn (trước hết, ngoài ra, cuối cùng).
+
+### cv-b4-01 · Môi trường quanh ta / Our environment — `xa-hoi`
+- Mình làm được: Mình hiểu bài nói về môi trường và nêu được nguyên nhân – hệ quả. (B4 · Nghe 1, B4 · Đọc 1)
+- Nghe: nghe phóng sự ngắn về rác nhựa, ghi ý chính.
+- Nói: nói về thay đổi ở nơi mình sống.
+- Đọc: đọc bài báo ngắn, tìm số liệu và kết luận.
+- Viết: viết đoạn nêu nguyên nhân – hệ quả.
+- Ngữ pháp vui: **càng… càng…** (thành phố càng đông, rác càng nhiều).
+- Bưu thiếp: Ngày Chủ nhật xanh – dọn rác bãi biển.
+- nguphap: Bài 25 "Mở rộng nòng cốt câu" (nhãn Bậc 4).
+
+### cv-b4-02 · Công nghệ và mạng xã hội / Technology and social media — `xa-hoi`
+- Mình làm được: Mình đọc bài báo và nêu được lợi, hại của một vấn đề. (B4 · Đọc 1, B4 · Viết 2)
+- Nghe: nghe cuộc phỏng vấn, nhận ra thái độ người nói.
+- Nói: trao đổi về thói quen dùng điện thoại.
+- Đọc: đọc bài báo, phân loại lợi – hại.
+- Viết: viết đoạn nêu lợi và hại.
+- Ngữ pháp vui: **không những… mà còn…**.
+- Bưu thiếp: Chữ Quốc ngữ – từ chữ viết trên giấy tới bàn phím.
+- nguphap: Bài 30 "Tách vế và câu ghép nhiều bậc" (nhãn Bậc 4).
+
+### cv-b4-03 · Sống giữa hai nền văn hoá / Living between two cultures — `xa-hoi`
+- Mình làm được: Mình trò chuyện tự nhiên và nhận ra thái độ của người nói. (B4 · Nói 1, B4 · Nghe 2)
+- Nghe: nghe hội thoại tự nhiên, đoán thái độ qua từ cuối câu.
+- Nói: kể trải nghiệm sống ở hai nền văn hoá.
+- Đọc: đọc bài tâm sự, tìm điểm giống – khác.
+- Viết: viết đoạn so sánh hai phong tục.
+- Ngữ pháp vui: **à / ư / nhỉ / chứ / mà cuối câu**.
+- Bưu thiếp: Áo dài – trang phục của những ngày quan trọng.
+- nguphap: Bài 36 "Người nghe còn hiểu thêm gì?" (nhãn Bậc 4); đọc thêm Bài 15 "Tiểu từ, trợ từ và tình thái từ" (nhãn Bậc 3).
+
+### cv-b4-04 · Chọn cái nào? / Which one to choose? — `lap-luan`
+- Mình làm được: Mình so sánh và nêu ưu, nhược điểm của các lựa chọn. (B4 · Nói 3, B4 · Viết 2)
+- Nghe: nghe hai người bàn chọn nơi ở, ghi ưu – nhược.
+- Nói: thuyết phục bạn chọn một phương án.
+- Đọc: đọc hai quảng cáo, so sánh.
+- Viết: viết đoạn so sánh có kết luận.
+- Ngữ pháp vui: ôn **không những… mà còn…** và **càng… càng…**.
+- Bưu thiếp: Xe máy – phương tiện của phố phường Việt Nam.
+- nguphap: Bài 24 "Câu đơn đặc biệt và câu rút gọn" (nhãn Bậc 4).
+
+### cv-b4-05 · Bản tin ngắn / Short news reports — `xa-hoi`
+- Mình làm được: Mình hiểu bản tin và kể lại lời người khác. (B4 · Nghe 1, B4 · Nói 1)
+- Nghe: nghe bản tin, chọn ý đúng.
+- Nói: kể lại bản tin bằng lời gián tiếp.
+- Đọc: đọc tin vắn, tìm ai – làm gì – ở đâu – khi nào.
+- Viết: viết lại một câu nói trực tiếp thành gián tiếp.
+- Ngữ pháp vui: **nói gián tiếp** (bảo, nói rằng, cho biết).
+- Bưu thiếp: Loa phường – "Thông báo… thông báo…".
+- nguphap: Bài 35 "Câu nói trực tiếp điều gì?" (nhãn Bậc 4).
+
+### cv-b4-06 · Thuyết trình ngắn / A short presentation — `lap-luan`
+- Mình làm được: Mình thuyết trình ngắn và trả lời câu hỏi. (B4 · Nói 2)
+- Nghe: nghe một bài thuyết trình mẫu, đánh dấu từ nối.
+- Nói: thuyết trình 2 phút có mở – thân – kết.
+- Đọc: đọc dàn ý, sắp xếp các ý.
+- Viết: viết dàn ý thuyết trình.
+- Ngữ pháp vui: **liên kết đoạn** (trước hết, ngoài ra, cuối cùng).
+- Bưu thiếp: Hội Lim – hát quan họ đối đáp.
+- nguphap: Bài 27 "Câu trong văn bản" (nhãn Bậc 4).
+
+### cv-b4-07 · Phố phường và làng quê / Town and village life — `xa-hoi`
+- Mình làm được: Mình miêu tả được cảnh vật, âm thanh sống động. (B4 · Viết 1, B4 · Đọc 1)
+- Nghe: nghe đoạn tả phố chợ, chọn từ láy nghe được.
+- Nói: tả nơi mình sống bằng từ láy.
+- Đọc: đọc đoạn văn miêu tả, tìm từ láy và sắc thái.
+- Viết: viết đoạn tả cảnh có ít nhất 4 từ láy.
+- Ngữ pháp vui: **từ láy** (lấp lánh, rì rào, tấp nập).
+- Bưu thiếp: Gánh hàng rong – tiếng rao trên phố.
+- nguphap: Bài 5 "Ranh giới từ và sự biến đổi nghĩa" (nhãn Bậc 4); đọc thêm Bài 4 "Từ láy và sắc thái biểu đạt" (nhãn Bậc 3).
+
+### cv-b4-08 · Từ Hán-Việt quanh ta / Sino-Vietnamese words around us — `xa-hoi`
+- Mình làm được: Mình hiểu từ Hán-Việt thường gặp và hàm ý đơn giản. (B4 · Đọc 2)
+- Nghe: nghe câu có từ Hán-Việt, chọn nghĩa.
+- Nói: kể lại lời người khác dùng từ Hán-Việt.
+- Đọc: đoán nghĩa từ theo yếu tố (học, gia, quốc…).
+- Viết: viết câu dùng cặp từ thuần Việt – Hán-Việt hợp văn cảnh.
+- Ngữ pháp vui: ôn **nói gián tiếp** và **từ láy** (so với từ Hán-Việt).
+- Bưu thiếp: Câu đối Tết – chữ Hán, chữ Nôm, chữ Quốc ngữ.
+- nguphap: Bài 6 "Từ vay mượn và dạng ghép", Bài 16 "Thực từ, hư từ và chuyển di từ loại" (nhãn Bậc 4).
+
+### cv-b4-09 · Viết bài nêu quan điểm / Writing an opinion piece — `lap-luan`
+- Mình làm được: Mình viết được bài rõ ràng, chi tiết, giải thích quan điểm. (B4 · Viết 1)
+- Nghe: nghe tranh luận ngắn, ghi luận điểm.
+- Nói: trình bày quan điểm có dẫn chứng.
+- Đọc: đọc bài nghị luận mẫu, tìm luận điểm – dẫn chứng – kết luận.
+- Viết: viết bài 3 đoạn nêu quan điểm.
+- Ngữ pháp vui: ôn **liên kết đoạn** và **không những… mà còn…**.
+- Bưu thiếp: Văn Miếu – Quốc Tử Giám, bia tiến sĩ.
+- nguphap: Bài 21 "Phân tích câu thành cụm từ" (nhãn Bậc 4).
+
+### cv-b4-10 · Tranh luận lịch sự / Polite debate — `lap-luan` · ôn tập Bậc 4
+- Mình làm được: Mình trao đổi trôi chảy, đồng ý hoặc phản đối lịch sự. (B4 · Nói 1, B4 · Nói 3)
+- Nghe: nghe cuộc tranh luận, nhận ra thái độ qua từ cuối câu.
+- Nói: tranh luận theo cặp về một chủ đề quen.
+- Đọc: đọc biên bản ngắn, tóm tắt ý mỗi bên.
+- Viết: viết đoạn tổng kết hai ý kiến.
+- Ngữ pháp vui: ôn tổng hợp 6 điểm Bậc 4.
+- Bưu thiếp: "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao".
+- nguphap: Bài 26 "Thành phần phụ của từ", Bài 17 "Từ và cụm từ" (nhãn Bậc 4).
+
+---
+
+## Bậc 5 · Cao cấp ("Văn Miếu")
+
+Ngữ pháp vui Bậc 5: thành ngữ trong câu · bị động trang trọng · văn viết và văn nói · tuy nhiên/do đó/mặt khác · xưng hô trong thư và email · nhấn mạnh (chính, đến cả).
+
+Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dưới đây ghi rõ nhãn bậc để đọc thêm.
+
+### cv-b5-01 · Email trang trọng / Formal emails — `cong-viec`
+- Mình làm được: Mình viết được email trang trọng đúng cách xưng hô. (B5 · Viết 2)
+- Nghe: nghe tin nhắn thoại công việc, ghi việc cần làm.
+- Nói: gọi điện cho văn phòng, xưng hô đúng vai.
+- Đọc: đọc ba email, nhận ra mức trang trọng.
+- Viết: viết email xin gặp, mở đầu – kết thư đúng phép.
+- Ngữ pháp vui: **xưng hô trong thư và email** (Kính gửi…, Trân trọng…).
+- Bưu thiếp: Thư tay ngày xưa – "Kính thư".
+- nguphap: đọc thêm Bài 12 "Đại từ và cách xưng hô" (nhãn Bậc 2), Bài 37 "Cùng một ý, nói với ai?" (nhãn Bậc 3).
+
+### cv-b5-02 · Phỏng vấn xin việc / Job interviews — `cong-viec`
+- Mình làm được: Mình trình bày rõ về bản thân, có dẫn chứng. (B5 · Nói 3, B5 · Nói 2)
+- Nghe: nghe buổi phỏng vấn mẫu, nhận ra câu hỏi mở.
+- Nói: trả lời phỏng vấn, nhấn mạnh điểm mạnh.
+- Đọc: đọc tin tuyển dụng, tìm yêu cầu.
+- Viết: viết thư xin việc ngắn.
+- Ngữ pháp vui: **nhấn mạnh** (chính, đến cả).
+- Bưu thiếp: Làng nghề – "Chính bàn tay người thợ làm nên tiếng tăm".
+- nguphap: đọc thêm Bài 15 "Tiểu từ, trợ từ và tình thái từ" (nhãn Bậc 3).
+
+### cv-b5-03 · Họp bàn: đồng ý và phản bác / Meetings: agreeing and disagreeing — `cong-viec`
+- Mình làm được: Mình đồng ý, phản bác lịch sự và lập luận nhiều chiều. (B5 · Nói 2, B5 · Nghe 1)
+- Nghe: nghe cuộc họp, nhận ra ý không nói thẳng.
+- Nói: đóng vai họp bàn, đưa ý kiến trái chiều lịch sự.
+- Đọc: đọc biên bản họp, tìm quyết định.
+- Viết: viết đoạn tóm tắt cuộc họp có liên từ lập luận.
+- Ngữ pháp vui: **tuy nhiên / do đó / mặt khác**.
+- Bưu thiếp: Đình làng – nơi dân làng họp bàn việc chung.
+- nguphap: đọc thêm Bài 27 "Câu trong văn bản" (nhãn Bậc 4).
+
+### cv-b5-04 · Những mốc lịch sử Việt Nam / Milestones in Vietnamese history — `lich-su`
+- Mình làm được: Mình đọc hiểu văn bản dài và tóm tắt được. (B5 · Đọc 1)
+- Nghe: nghe bài giới thiệu lịch sử, xếp mốc thời gian.
+- Nói: thuyết minh ngắn về một mốc lịch sử.
+- Đọc: đọc văn bản dài, tóm tắt từng đoạn.
+- Viết: viết đoạn thuyết minh dùng câu bị động.
+- Ngữ pháp vui: **bị động trang trọng** (được xây dựng vào…, do… khởi công).
+- Bưu thiếp: Đền Hùng – Giỗ Tổ mùng 10 tháng Ba.
+- nguphap: đọc thêm Bài 23 "Các kiểu vị ngữ và câu bị động" (nhãn Bậc 3).
+
+### cv-b5-05 · Di sản văn hoá / Cultural heritage — `lich-su`
+- Mình làm được: Mình viết được bài thuyết minh rõ ràng, đúng văn phong. (B5 · Viết 1, B5 · Viết 2)
+- Nghe: nghe hướng dẫn viên, chọn thông tin chính.
+- Nói: giới thiệu một di sản như hướng dẫn viên.
+- Đọc: đọc bài thuyết minh, tìm từ Hán-Việt chuyên đề.
+- Viết: viết bài thuyết minh 3 đoạn.
+- Ngữ pháp vui: ôn **bị động trang trọng** và **văn viết**.
+- Bưu thiếp: Phố cổ Hội An – đèn lồng, chùa Cầu.
+- nguphap: đọc thêm Bài 6 "Từ vay mượn và dạng ghép" (nhãn Bậc 4).
+
+### cv-b5-06 · Đọc truyện ngắn Việt Nam / Reading Vietnamese short stories — `van-hoc`
+- Mình làm được: Mình đọc hiểu tác phẩm văn học và nhận ra hàm ý. (B5 · Đọc 1, B5 · Đọc 2)
+- Nghe: nghe đọc trích đoạn, nhận ra giọng kể và lời thoại.
+- Nói: bàn về nhân vật, chi tiết, hàm ý.
+- Đọc: đọc truyện ngắn (CVCEC viết hoặc tác phẩm đã hết hạn bản quyền).
+- Viết: chuyển một đoạn lời thoại thành lời kể.
+- Ngữ pháp vui: **văn viết và văn nói**.
+- Bưu thiếp: Sách và tủ sách gia đình – "Nét chữ nết người".
+- nguphap: đọc thêm Bài 24 "Câu đơn đặc biệt và câu rút gọn" (nhãn Bậc 4).
+
+### cv-b5-07 · Thơ lục bát / Lục bát poetry — `van-hoc`
+- Mình làm được: Mình nhận ra phong cách, cảm xúc của người viết trong thơ. (B5 · Đọc 2)
+- Nghe: nghe ngâm thơ, nhận ra nhịp 6 – 8.
+- Nói: đọc diễn cảm, bình một hình ảnh.
+- Đọc: đọc thơ lục bát (văn học dân gian, tác phẩm hết hạn bản quyền hoặc CVCEC viết).
+- Viết: viết 2 câu lục bát đúng luật vần.
+- Ngữ pháp vui: ôn **văn viết và văn nói**, **nhấn mạnh**.
+- Bưu thiếp: Ngâm thơ – giọng ngâm ngày Tết, ngày hội.
+- nguphap: đọc thêm Bài 4 "Từ láy và sắc thái biểu đạt" (nhãn Bậc 3).
+
+### cv-b5-08 · Thành ngữ trong văn chương và báo chí / Idioms in literature and the press — `van-hoc`
+- Mình làm được: Mình hiểu và dùng được thành ngữ đúng văn cảnh. (B5 · Đọc 2, B5 · Nói 1)
+- Nghe: nghe bình luận có thành ngữ, chọn nghĩa.
+- Nói: dùng thành ngữ trong lời bình luận.
+- Đọc: tìm thành ngữ trong bài báo, giải thích tác dụng.
+- Viết: viết đoạn bình luận dùng 2 thành ngữ.
+- Ngữ pháp vui: **thành ngữ trong câu** (vị trí, kết hợp từ).
+- Bưu thiếp: "Nước chảy đá mòn".
+- nguphap: chưa có bài liên quan.
+
+### cv-b5-09 · Báo cáo và bài luận / Reports and essays — `cong-viec`
+- Mình làm được: Mình viết bài rõ ràng, chặt chẽ về chủ đề phức tạp. (B5 · Viết 1)
+- Nghe: nghe bài trình bày số liệu, ghi chú.
+- Nói: trình bày một báo cáo ngắn.
+- Đọc: đọc bài luận mẫu, tìm cấu trúc lập luận.
+- Viết: viết bài luận có mở – thân – kết, liên từ lập luận.
+- Ngữ pháp vui: ôn **tuy nhiên / do đó / mặt khác** và **văn viết**.
+- Bưu thiếp: Thư viện Quốc gia – "Học, học nữa, học mãi".
+- nguphap: đọc thêm Bài 27 "Câu trong văn bản", Bài 30 "Tách vế và câu ghép nhiều bậc" (nhãn Bậc 4).
+
+### cv-b5-10 · Bàn luận một vấn đề / Discussing an issue — `lich-su` · ôn tập Bậc 5
+- Mình làm được: Mình dùng tiếng Việt linh hoạt để bàn luận, có dẫn chứng. (B5 · Nói 2, B5 · Nói 3)
+- Nghe: nghe chương trình bàn tròn, tóm tắt các ý.
+- Nói: bàn luận theo nhóm về giữ gìn tiếng Việt ở nước ngoài.
+- Đọc: đọc bài nghị luận nhiều chiều.
+- Viết: viết bài nghị luận ngắn.
+- Ngữ pháp vui: ôn tổng hợp 6 điểm Bậc 5.
+- Bưu thiếp: "Nhập gia tùy tục".
+- nguphap: đọc thêm Bài 36 "Người nghe còn hiểu thêm gì?" (nhãn Bậc 4).
+
+---
+
+## Ghi chú cho người soạn
+
+- Mỗi bài mới: sao chép `chuong-trinh/cv-b2-01/`, sửa `data.js` (const `BAI_HOC`), đặt `href` cho bài trong `chuong-trinh/muc-luc.js`, chạy `node tools/thieu_tieng.js` để thêm câu vào `giong-ai/can-doc.tsv` (robot giọng AI Kore đọc dần), rồi `node tools/thieu_tieng.js --gan` khi đã có tệp.
+- Kết quả gửi lên cổng: `TTV.ghiKetQua({ bai: "cv-b2-01", hoatDong: "chon-tranh" | "xep-cau" | "dien-tu", soTroChoi: 3, … })`. Khi CVCEC duyệt, thêm nhãn `{ ma: "cv-b2-(0[1-9]|10)", bac: 2, … }` vào `TTV_LO_TRINH.nhanBai.vuihoc` (mau-chung) và tên vào `TEN_LUAT` của cổng.
+- Bài `cv-…` không tạo khoá localStorage nào.

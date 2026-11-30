@@ -1,5 +1,7 @@
 # Vui học nâng cao (Bậc 3–5) · CVCEC biên soạn
 
+> **Cập nhật 30-11-2026:** phần này nay thuộc **Chương trình CVCEC · Bậc 2–5** (xem `../CHUONG-TRINH-CVCEC.md`, khung đó thay cho bảng 28 bài dưới đây). Bài `bai-01` (mã `tc-b01`) là Bậc 3 · Bài 1 của chương trình, giữ mã và đường dẫn.
+
 Phần thứ ba của Lộ trình 15+, cạnh Vui học tiếng Việt Quyển 1–2 và Về Nhà Em (CVCEC đồng ý 26-11-2026). **Không lấy bài của các góc Làng học tập.** Bốn mạch: Nghe · Ngữ pháp trong ngữ cảnh · Viết văn · Viết thơ, vè – cùng đọc hiểu. Sách "Vui học tiếng Việt" chỉ có Quyển 1–2 (Bậc 1–2), nên mọi bài ở đây **do CVCEC tự viết**, không chép sách hay trang khác. Ghi "tham chiếu" Khung năng lực tiếng Việt dùng cho người nước ngoài (TT 17/2015/TT-BGDĐT); không gọi là chứng chỉ hay "đạt chuẩn".
 
 **Trạng thái (26-11-2026): bài mẫu `bai-01` "Tết ở nhà em" đã làm lại theo khuôn được duyệt, chờ CVCEC duyệt nội dung** (CLAUDE.md: soạn mẫu, duyệt rồi mới làm tiếp). Bài mẫu chưa gắn vào mục lục và tab Lộ trình.

@@ -50,3 +50,10 @@ Ghi kết quả học: làm xong một bài tập (nhận sao), `assets/js/engin
 - Bảng chuỗi: `assets/js/song-ngu-chung.js` (giao diện chung, mẫu câu có số / tên) và `quyen-N/bai-NN/en.js` (lời hướng dẫn của từng bài, TỰ TẠO). Sửa bản tiếng Anh của lời hướng dẫn trong `tools/song-ngu/dich-bai.tsv` rồi chạy `node tools/tao_song_ngu.js` (`--thieu` liệt kê chữ còn thiếu). Trong bản tiếng Anh, `⟪…⟫` đánh dấu chữ tiếng Việt giữ nguyên.
 - Khối giới thiệu dài viết sẵn hai bản: `data-nn="vi"` / `data-nn="en"` (CSS trong `site.css` ẩn bản không dùng). Phần Mở rộng 15+: ở EN, các câu tiếng Anh có sẵn (`en`, `mucEn`, giải thích ngữ pháp) thành dòng chính.
 - Thêm bài mới: thêm lời hướng dẫn vào `dich-bai.tsv`, chạy `node tools/tao_song_ngu.js`, rồi `python3 tools/tao_trang.py` (khung trang đã gắn `song-ngu.js` và `en.js`).
+
+## Chương trình CVCEC · Bậc 2–5 (CVCEC duyệt 30-11-2026)
+- Lộ trình 15+: **Quyển 1 = Bậc 0, Quyển 2 = Bậc 1**; từ Bậc 2 đến Bậc 5 là **Chương trình CVCEC** do trường tự soạn, đặt trong kho này. Trang chủ chia 3 phần: "Quyển 1 · Bậc 0", "Quyển 2 · Bậc 1", "Chương trình CVCEC · Bậc 2–5" (`#quyen-1`, `#quyen-2`, `#cvcec`; liên kết cũ `#nang-cao` vẫn mở phần này).
+- Khung 40 chủ điểm (10 mỗi bậc), Ngữ pháp vui, bưu thiếp, bài liên quan ở nguphap: `CHUONG-TRINH-CVCEC.md`. Mục lục: `chuong-trinh/muc-luc.js`.
+- Bộ máy vòng học 5 bước: `chuong-trinh/cv.js`, `chuong-trinh/cv.css` (dựa trên `trung-cap/tc.css`). Bài mẫu: `chuong-trinh/cv-b2-01/` (`data.js` + `am-ai.js`). Bài "Tết ở nhà em" (`trung-cap/bai-01`, mã `tc-b01`) xếp vào Bậc 3 của chương trình, giữ mã và đường dẫn.
+- Giọng đọc: câu của bài cv nằm trong `giong-ai/can-doc.tsv` (`node tools/thieu_tieng.js`), tệp gắn bằng `--gan` vào `chuong-trinh/<bài>/am-ai.js`; câu chưa có tệp thì `TTV.phat` tạm đọc bằng giọng máy.
+- Các khối giới thiệu dài của trang chủ (Tổng quan, Bạn đồng hành, Hướng dẫn cha mẹ & thầy cô) đã chuyển sang Sổ tay học tập của cổng (`https://vietclass.cvcec.org/guide-book/#goc-vuihoc`, nút "Sổ tay hướng dẫn / Guide book").
