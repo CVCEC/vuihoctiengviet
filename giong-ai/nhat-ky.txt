@@ -12,3 +12,13 @@ Lô 5 câu có 4 câu lệch nhiều – có thể cắt sai, chia đôi để �
 0.88  Hương và Sơn đi học bằng xe buýt.  |  Hương và Sơm đi học bằng xe buýt
 1.00  đêm khuya  |  Đêm khuya
 0.86  Hương và Sơn đi học bằng gì?  |  Hương và Sơm đi học bằng gì?
+0.00  Huế  |  Hói!
+0.50  máy bay  |  Mày bay!
+1.00  Từ Hà Nội đến Tokyo, đi máy bay mất khoảng 5 tiếng.  |  Từ Hà Nội đến Tokyo, đi máy bay mất khoảng 5 tiếng
+0.88  Khoa vui vẻ huơ tay chào mọi người.  |  Khoa vui vẻ! Hô tay chào mọi người!
+1.00  Cô Huyền đi siêu thị bằng gì?  |  Cô huyền đi siêu thị bằng gì?
+0.00  tàu hoả  |  đậu hòa
+0.88  Chị Mây đi du lịch bằng máy bay.  |  Chị May đi du lịch bằng máy bay
+1.00  Từ nhà đến trường, đi xe đạp mất khoảng 30 phút.  |  Từ nhà đến trường, đi xe đạp mất khoảng 30 phút.
+0.00  thuở bé  |  thuộc mẻ
+1.00  Chú Minh đi làm bằng gì?  |  Chú Minh đi làm bằng gì?
