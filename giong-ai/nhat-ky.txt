@@ -7,3 +7,8 @@ Lô 5 câu có 4 câu lệch nhiều – có thể cắt sai, chia đôi để �
 0.86  An và Vy đi chơi bằng gì?  |  Anh và Vy đi chơi bằng gì?
 0.00  khuy áo  |  Huy ảo
 0.00  xum xuê  |  Sùm suối
+0.00  khoá  |  Hóa
+0.50  xe máy  |  xe mầy
+0.88  Hương và Sơn đi học bằng xe buýt.  |  Hương và Sơm đi học bằng xe buýt
+1.00  đêm khuya  |  Đêm khuya
+0.86  Hương và Sơn đi học bằng gì?  |  Hương và Sơm đi học bằng gì?
