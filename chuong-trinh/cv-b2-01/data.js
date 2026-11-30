@@ -93,7 +93,7 @@ const BAI_HOC = {
       { chu: 'Cho tôi một bát phở bò tái.', en: 'A bowl of rare-beef phở, please.', noi: true }
     ]
   },
-  // 5. Bài tiếp (bài 2 đang soạn: về danh sách Chương trình CVCEC)
-  tiep: { href: '../../#cvcec' }
+  // 5. Bài tiếp: Bậc 2 · Bài 2 "Đi chợ, hỏi giá"
+  tiep: { href: '../cv-b2-02/' }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = BAI_HOC;

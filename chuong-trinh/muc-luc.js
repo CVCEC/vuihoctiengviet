@@ -1,6 +1,6 @@
 /* Mục lục "Chương trình CVCEC" (Bậc 2–5) – Lộ trình 15+ của Vui học tiếng Việt (CVCEC duyệt 30-11-2026).
    Quyển 1 = Bậc 0, Quyển 2 = Bậc 1; từ Bậc 2 đến Bậc 5 là bài do CVCEC tự soạn. Khung chi tiết: CHUONG-TRINH-CVCEC.md.
-   Mỗi bài: { ma, bac, so, chuDiem, vi, en, href? (bài đã có), mau? (bài mẫu chờ duyệt) }.
+   Mỗi bài: { ma, bac, so, chuDiem, vi, en, href? (bài đã có), mau? (bài mẫu) }.
    Bậc 3 · Bài 1 là bài "Tết ở nhà em" đã có ở trung-cap/bai-01 (giữ mã tc-b01 và đường dẫn cũ). */
 (function (root) {
   'use strict';
@@ -8,15 +8,15 @@
   const CV_MUC_LUC = [
     { bac: 2, vi: 'Bậc 2 · Sơ cấp', en: 'Level 2 · Elementary', bai: B(2, [
       { chuDiem: 'mon-an', vi: 'Tôi muốn gọi món', en: 'I’d like to order', href: 'chuong-trinh/cv-b2-01/', mau: true },
-      { chuDiem: 'mon-an', vi: 'Đi chợ, hỏi giá', en: 'At the market: asking prices' },
-      { chuDiem: 'sinh-hoat', vi: 'Một ngày của tôi', en: 'My day' },
-      { chuDiem: 'thoi-gian', vi: 'Hẹn gặp: ngày và giờ', en: 'Making plans: days and times' },
-      { chuDiem: 'thoi-tiet', vi: 'Thời tiết bốn mùa', en: 'Weather and seasons' },
-      { chuDiem: 'hoi-duong', vi: 'Hỏi đường', en: 'Asking the way' },
-      { chuDiem: 'sinh-hoat', vi: 'Việc nhà', en: 'Housework' },
-      { chuDiem: 'suc-khoe', vi: 'Đi khám bệnh', en: 'Seeing a doctor' },
-      { chuDiem: 'so-thich', vi: 'Sở thích, thể thao', en: 'Hobbies and sport' },
-      { chuDiem: 'thoi-gian', vi: 'Tin nhắn và thiệp chúc mừng', en: 'Messages and greeting cards' }
+      { chuDiem: 'mon-an', vi: 'Đi chợ, hỏi giá', en: 'At the market: asking prices', href: 'chuong-trinh/cv-b2-02/' },
+      { chuDiem: 'sinh-hoat', vi: 'Một ngày của tôi', en: 'My day', href: 'chuong-trinh/cv-b2-03/' },
+      { chuDiem: 'thoi-gian', vi: 'Hẹn gặp: ngày và giờ', en: 'Making plans: days and times', href: 'chuong-trinh/cv-b2-04/' },
+      { chuDiem: 'thoi-tiet', vi: 'Thời tiết bốn mùa', en: 'Weather and seasons', href: 'chuong-trinh/cv-b2-05/' },
+      { chuDiem: 'hoi-duong', vi: 'Hỏi đường', en: 'Asking the way', href: 'chuong-trinh/cv-b2-06/' },
+      { chuDiem: 'sinh-hoat', vi: 'Việc nhà', en: 'Housework', href: 'chuong-trinh/cv-b2-07/' },
+      { chuDiem: 'suc-khoe', vi: 'Đi khám bệnh', en: 'Seeing a doctor', href: 'chuong-trinh/cv-b2-08/' },
+      { chuDiem: 'so-thich', vi: 'Sở thích, thể thao', en: 'Hobbies and sport', href: 'chuong-trinh/cv-b2-09/' },
+      { chuDiem: 'thoi-gian', vi: 'Tin nhắn và thiệp chúc mừng', en: 'Messages and greeting cards', href: 'chuong-trinh/cv-b2-10/' }
     ]) },
     { bac: 3, vi: 'Bậc 3 · Trung cấp', en: 'Level 3 · Intermediate', bai: B(3, [
       { ma: 'tc-b01', chuDiem: 'le-tet', vi: 'Tết ở nhà em', en: 'Tết at home', href: 'trung-cap/bai-01/', mau: true, nguon: 'tc' },
