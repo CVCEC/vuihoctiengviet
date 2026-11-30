@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
 <script src="assets/js/song-ngu.js?v=1"></script>
-<script src="assets/js/song-ngu-chung.js?v=2"></script>
+<script src="assets/js/song-ngu-chung.js?v=3"></script>
 <!-- Cảnh làng quê dùng chung với cổng vietclass.cvcec.org -->
 <script src="https://vietclass.cvcec.org/chung/canh.js" defer></script>
 <link rel="stylesheet" href="assets/css/site.css?v=6">
@@ -32,19 +32,18 @@
       <p class="vh-eyebrow">Trường Tiếng Việt Của Em</p>
       <h1 id="vh-tieu-de">Vui học <span>tiếng Việt</span></h1>
       <div class="vh-quyen" role="group" aria-label="Chọn quyển">
-        <a class="vh-quyen-nut q1" href="#quyen-1" data-q="1"><b>Quyển 1</b><small>Nghe – nói, làm quen mặt chữ</small></a>
-        <a class="vh-quyen-nut q2" href="#quyen-2" data-q="2"><b>Quyển 2</b><small>Luyện nói, bắt đầu đọc – viết</small></a>
-        <a class="vh-quyen-nut nc" href="#nang-cao" data-q="nc"><b>Nâng cao</b><small>Bậc 3–5: nghe, đọc hiểu, viết văn, làm vè</small></a>
+        <a class="vh-quyen-nut q1" href="#quyen-1" data-q="1"><b>Quyển 1 · Bậc 0</b><small>Nghe – nói, làm quen mặt chữ</small></a>
+        <a class="vh-quyen-nut q2" href="#quyen-2" data-q="2"><b>Quyển 2 · Bậc 1</b><small>Luyện nói, bắt đầu đọc – viết</small></a>
+        <a class="vh-quyen-nut nc" href="#cvcec" data-q="cv"><b>Chương trình CVCEC · Bậc 2–5</b><small>Bài do CVCEC biên soạn</small></a>
       </div>
-      <p class="vh-phu">Quyển 1 · Nghe – nói và làm quen mặt chữ</p>
       <dl class="vh-sach">
-        <div><dt>Sách</dt><dd><b>Vui học tiếng Việt – Quyển 1</b></dd></div>
-        <div><dt>Tác giả</dt><dd>Nguyễn Minh Thuyết, Nguyễn Khánh Hà (đồng chủ biên), Hoàng Hoà Bình, Phùng Thị Thanh Lâm</dd></div>
+        <div><dt>Sách</dt><dd><b>Vui học tiếng Việt – Quyển 1, 2</b></dd></div>
         <div><dt>Nhà xuất bản</dt><dd>Nhà xuất bản Đại học Sư phạm TP. Hồ Chí Minh</dd></div>
       </dl>
       <div class="vh-nut-hang">
         <a class="btn vh-nut-chinh" id="vh-nut-bat-dau" href="quyen-1/bai-01/">Học thử Bài 1</a>
         <a class="btn soft" id="vh-nut-dang-nhap" href="https://vietclass.cvcec.org/dang-nhap/?ve=%2F%23vuihoc" target="_top" hidden>Đăng nhập để học trọn bộ</a>
+        <a class="ttv-nut-phu ttv-nut-nho" href="https://vietclass.cvcec.org/guide-book/#goc-vuihoc" data-ttv-so-tay="vuihoc">Sổ tay hướng dẫn / Guide book</a>
       </div>
       <p class="vh-thuc-hien">Bản tương tác do Trường Tiếng Việt Của Em (CVCEC) thực hiện</p>
     </div>
@@ -54,191 +53,12 @@
 
 <main class="wrap">
 
-  <!-- 2. Tổng quan & Mục tiêu -->
-  <details class="vh-khoi" id="tong-quan" data-mo-rong>
-    <summary><span class="vh-khoi-ten"><span aria-hidden="true">📘</span> Tổng quan &amp; Mục tiêu khoá học</span><span class="vh-them">Xem thêm</span></summary>
-    <div class="vh-khoi-ruot">
-    <div data-nn="vi">
-      <h3>Cuốn sách này có gì?</h3>
-      <p><b>Vui học tiếng Việt – Quyển 1</b> là bước đầu tiên để các bạn nhỏ <b>nghe hiểu, nói được và nhận ra mặt chữ</b> tiếng Việt. Cuốn sách đi từ những điều gần gũi nhất quanh bé:</p>
-      <ul class="vh-chu-de">
-        <li><span aria-hidden="true">🏠</span><span><b>Gia đình</b> (Bài 1–5): <i>Đây là ai?</i> · <i>Con chào mẹ ạ.</i> · <i>Em làm gì đó?</i> · <i>Bố mẹ em thế nào?</i></span></li>
-        <li><span aria-hidden="true">🌳</span><span><b>Thiên nhiên</b> (Bài 6–10): <i>Kia là con gì?</i> · <i>Cây cam có mấy quả?</i> · <i>Con hổ đang làm gì?</i></span></li>
-        <li><span aria-hidden="true">🏫</span><span><b>Trường lớp</b> (Bài 11–15): <i>Em có biết vẽ không?</i> · <i>Hình này là hình gì?</i> · <i>Hôm nay là thứ mấy?</i></span></li>
-        <li><span aria-hidden="true">🏘️</span><span><b>Cộng đồng</b> (Bài 16–20): <i>Cô ấy làm nghề gì?</i> · <i>Trường em ở đâu?</i> · <i>Xe nào nhanh hơn?</i></span></li>
-      </ul>
-      <p>Tổng cộng <b>20 bài</b>: 16 bài học mới và 4 bài ôn tập, mỗi chủ đề khép lại bằng một bài ôn.</p>
-
-      <h3>Mỗi bài học gồm</h3>
-      <ul class="vh-phan">
-        <li><b>Từ ngữ</b>: nhìn tranh, nghe và nhắc lại.</li>
-        <li><b>Hội thoại</b>: nghe các bạn trong sách nói chuyện, rồi đóng vai hỏi – đáp.</li>
-        <li><b>Tiếng Việt vui</b>: trò chơi, bài hát.</li>
-        <li><b>Học chữ</b>: nghe tên chữ, nhắc lại, tìm và tô màu chữ.</li>
-      </ul>
-
-      <h3>Học xong Quyển 1, bé có thể</h3>
-      <ul class="vh-dich">
-        <li><b>Nghe hiểu</b> các câu nói hằng ngày về gia đình, con vật, đồ vật, trường lớp và nghề nghiệp.</li>
-        <li><b>Nói</b> câu ngắn để giới thiệu (“Đây là mẹ tôi.”), chào hỏi lễ phép (“Con chào mẹ ạ.”) và hỏi – đáp (“Kia là con gì?”).</li>
-        <li><b>Dùng đúng từ xưng hô</b> trong họ nội, họ ngoại, và biết rằng có nơi gọi “bố, mẹ”, có nơi gọi “ba, má”.</li>
-        <li><b>Nhận ra toàn bộ bảng chữ cái</b> và các chữ ghép như ch, gh, gi, kh, ng, ngh, nh, qu, th, tr, từ a, ă, â đến s, x, v.</li>
-        <li><b>Nói về thời gian, màu sắc, hình dạng và số lượng</b> đơn giản.</li>
-        <li><b>Tự tin và yêu thích tiếng Việt</b>: đây là nền tảng để sang Quyển 2 bắt đầu đọc và viết.</li>
-      </ul>
-      <p class="vh-meo"><span aria-hidden="true">💡</span><span>Mỗi bài xây trên bài trước. Học <b>trọn 20 bài theo thứ tự</b> thì bé có đủ vốn từ và đủ mặt chữ để bước sang Quyển 2 một cách nhẹ nhàng.</span></p>
-    </div>
-    <div data-nn="en" lang="en">
-      <h3>What is in this book?</h3>
-      <p><b lang="vi">Vui học tiếng Việt – Quyển 1</b> (Book 1) is the first step towards <b>understanding, speaking and recognising written</b> Vietnamese. The book starts from the things closest to the learner:</p>
-      <ul class="vh-chu-de">
-        <li><span aria-hidden="true">🏠</span><span><b>Family</b> (Lessons 1–5): <i lang="vi">Đây là ai?</i> · <i lang="vi">Con chào mẹ ạ.</i> · <i lang="vi">Em làm gì đó?</i> · <i lang="vi">Bố mẹ em thế nào?</i></span></li>
-        <li><span aria-hidden="true">🌳</span><span><b>Nature</b> (Lessons 6–10): <i lang="vi">Kia là con gì?</i> · <i lang="vi">Cây cam có mấy quả?</i> · <i lang="vi">Con hổ đang làm gì?</i></span></li>
-        <li><span aria-hidden="true">🏫</span><span><b>School</b> (Lessons 11–15): <i lang="vi">Em có biết vẽ không?</i> · <i lang="vi">Hình này là hình gì?</i> · <i lang="vi">Hôm nay là thứ mấy?</i></span></li>
-        <li><span aria-hidden="true">🏘️</span><span><b>Community</b> (Lessons 16–20): <i lang="vi">Cô ấy làm nghề gì?</i> · <i lang="vi">Trường em ở đâu?</i> · <i lang="vi">Xe nào nhanh hơn?</i></span></li>
-      </ul>
-      <p>There are <b>20 lessons</b> in all: 16 new lessons and 4 review lessons; each topic ends with a review.</p>
-
-      <h3>Each lesson has</h3>
-      <ul class="vh-phan">
-        <li><b>Words</b>: look at the pictures, listen and repeat.</li>
-        <li><b>Dialogue</b>: listen to the characters talking, then role-play the questions and answers.</li>
-        <li><b>Fun with Vietnamese</b>: games and songs.</li>
-        <li><b>Letters</b>: hear the letter names, repeat them, then find and colour the letters.</li>
-      </ul>
-
-      <h3>After Book 1, learners can</h3>
-      <ul class="vh-dich">
-        <li><b>Understand</b> everyday sentences about family, animals, things, school and jobs.</li>
-        <li><b>Say</b> short sentences to introduce people (<span lang="vi">“Đây là mẹ tôi.”</span>), greet politely (<span lang="vi">“Con chào mẹ ạ.”</span>) and ask and answer (<span lang="vi">“Kia là con gì?”</span>).</li>
-        <li><b>Use the right family words</b> for the father’s and mother’s sides, and know that some families say <span lang="vi">“bố, mẹ”</span> and others <span lang="vi">“ba, má”</span>.</li>
-        <li><b>Recognise the whole alphabet</b> and letter combinations such as <span lang="vi">ch, gh, gi, kh, ng, ngh, nh, qu, th, tr</span>, from <span lang="vi">a, ă, â</span> to <span lang="vi">s, x, v</span>.</li>
-        <li><b>Talk simply about time, colours, shapes and numbers</b>.</li>
-        <li><b>Feel confident and enjoy Vietnamese</b>: the foundation for starting to read and write in Book 2.</li>
-      </ul>
-      <p class="vh-meo"><span aria-hidden="true">💡</span><span>Each lesson builds on the one before. Studying <b>all 20 lessons in order</b> gives enough words and letters to move on to Book 2 smoothly.</span></p>
-    </div>
-    </div>
-  </details>
-
-  <!-- 3. Nhân vật -->
-  <details class="vh-khoi" id="nhan-vat">
-    <summary><span class="vh-khoi-ten"><span aria-hidden="true">👫</span> Bạn đồng hành trong sách</span><span class="vh-them">Xem thêm</span></summary>
-    <div class="vh-khoi-ruot">
-    <div data-nn="vi">
-      <div class="vh-trau-noi">
-        <img src="https://mau.cvcec.org/assets/trau-wave.png" alt="" width="84" height="84">
-        <p class="vh-bong">Các bạn ơi, trong sách có nhiều bạn nhỏ sẽ cùng học, cùng chơi với các bạn đấy. Mình giới thiệu nhé!<small>— Trâu Con</small></p>
-      </div>
-      <ul class="vh-nv">
-        <li><img src="quyen-1/bai-03/img/av-nam.webp" alt="Nam" width="80" height="80" loading="lazy"><div><b>Nam</b><p>Cậu bạn hay hỏi, hay kể chuyện. Nhà Nam có <b>bố, mẹ</b> và <b>chị Liên</b>. Nam còn dẫn các bạn đi thăm họ nội, họ ngoại của mình.</p></div></li>
-        <li><img src="quyen-1/bai-03/img/av-mai.webp" alt="Mai" width="80" height="80" loading="lazy"><div><b>Mai</b><p>Cô bạn vui vẻ, thân thiện. Nhà Mai có <b>ba, má, anh Dũng</b> và em nhỏ. Các bạn sẽ được dự sinh nhật Mai cùng cả lớp.</p></div></li>
-        <li><img src="quyen-1/bai-03/img/av-dung.webp" alt="Anh Dũng" width="80" height="80" loading="lazy"><div><b>Anh Dũng</b><p>Anh trai của Mai, hay dẫn hai em đi chơi, đi vườn thú.</p></div></li>
-        <li><span class="vh-nv-bieu" aria-hidden="true">🧑‍🏫</span><div><b>Các bạn cùng lớp và cô giáo</b><p>Lan, Tùng, Hương… cùng cô giáo sẽ gặp các bạn ở trường, ở sân chơi.</p></div></li>
-      </ul>
-      <p class="vh-meo"><span aria-hidden="true">🗣️</span><span>Nam gọi “bố, mẹ”, Mai gọi “ba, má”. Nhờ hai bạn, bé biết được cả hai cách gọi của người Việt.</span></p>
-    </div>
-    <div data-nn="en" lang="en">
-      <div class="vh-trau-noi">
-        <img src="https://mau.cvcec.org/assets/trau-wave.png" alt="" width="84" height="84">
-        <p class="vh-bong">Hello everyone! In the book there are many friends who will learn and play with you. Let me introduce them!<small>— <span lang="vi">Trâu Con</span></small></p>
-      </div>
-      <ul class="vh-nv">
-        <li><img src="quyen-1/bai-03/img/av-nam.webp" alt="Nam" width="80" height="80" loading="lazy"><div><b>Nam</b><p>A boy who loves asking questions and telling stories. Nam’s family has his <b>dad, mum</b> and his older sister <b lang="vi">Liên</b>. Nam also takes you to visit his relatives on both sides of the family.</p></div></li>
-        <li><img src="quyen-1/bai-03/img/av-mai.webp" alt="Mai" width="80" height="80" loading="lazy"><div><b>Mai</b><p>A cheerful, friendly girl. Mai’s family has her <b>dad, mum, older brother <span lang="vi">Dũng</span></b> and a little sibling. You will go to Mai’s birthday party with the whole class.</p></div></li>
-        <li><img src="quyen-1/bai-03/img/av-dung.webp" alt="Dũng" width="80" height="80" loading="lazy"><div><b lang="vi">Dũng</b><p>Mai’s older brother, who often takes the two younger children out to play and to the zoo.</p></div></li>
-        <li><span class="vh-nv-bieu" aria-hidden="true">🧑‍🏫</span><div><b>Classmates and the teacher</b><p><span lang="vi">Lan, Tùng, Hương</span>… and the teacher will meet you at school and in the playground.</p></div></li>
-      </ul>
-      <p class="vh-meo"><span aria-hidden="true">🗣️</span><span>Nam says <span lang="vi">“bố, mẹ”</span>, Mai says <span lang="vi">“ba, má”</span>. Thanks to them, you learn both ways Vietnamese people say “dad” and “mum”.</span></p>
-    </div>
-    </div>
-  </details>
-
-  <!-- 4. Hướng dẫn cho Cha mẹ & Giáo viên -->
-  <details class="vh-khoi" id="huong-dan">
-    <summary><span class="vh-khoi-ten"><span aria-hidden="true">🧭</span> Hướng dẫn cho Cha mẹ &amp; Giáo viên</span><span class="vh-them">Xem thêm</span></summary>
-    <div class="vh-khoi-ruot vh-hd">
-    <div data-nn="vi">
-      <section>
-        <h3>Mỗi buổi học</h3>
-        <ol>
-          <li><b>Ngắn và đều</b>: 15–20 phút mỗi lần, 3–4 lần một tuần, tốt hơn học dồn một buổi dài.</li>
-          <li><b>Ngồi cùng bé</b>, nhất là với các bé 5–7 tuổi. Bé cần người cùng hỏi – đáp.</li>
-          <li><b>Theo thứ tự trong bài</b>: Từ ngữ → Hội thoại → Tiếng Việt vui → Học chữ.</li>
-          <li><b>Bật âm thanh</b>: bé nghe giọng đọc chuẩn rồi nhắc lại thành tiếng. Nói to quan trọng hơn bấm đúng.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Đồng hành hiệu quả</h3>
-        <ul>
-          <li><b>Đóng vai cùng bé</b>: cha mẹ làm Nam, bé làm Mai, rồi đổi vai.</li>
-          <li><b>Đưa bài học vào đời sống</b>: học xong bài gia đình thì chỉ ảnh nhà mình và hỏi “Đây là ai?”.</li>
-          <li><b>Khen nỗ lực, không chỉ khen kết quả</b>: “Con nói to và rõ quá!”</li>
-          <li><b>Bé làm sai thì gợi ý nhẹ nhàng</b>, rồi cho bé thử lại. Không làm thay bé.</li>
-          <li><b>Đừng bỏ bài Ôn tập</b>: đây là lúc bé ghép các phần đã học lại với nhau.</li>
-        </ul>
-      </section>
-      <section>
-        <h3>Với giáo viên</h3>
-        <ul>
-          <li>Mỗi chủ đề (5 bài) có thể dạy trong <b>khoảng 3–5 tuần</b>, tuỳ nhịp lớp.</li>
-          <li>Dùng phần <b>Hội thoại</b> để luyện nói theo cặp trên lớp, còn <b>Học chữ</b> và <b>Tiếng Việt vui</b> giao cho bé làm ở nhà.</li>
-        </ul>
-      </section>
-      <section>
-        <h3>Sao, khoá bài và dữ liệu</h3>
-        <ul>
-          <li>Xong mỗi bài tập, bé được một ngôi sao. Bé cần <b>đủ sao</b> ở một bài thì bài tiếp theo mới mở. Nếu đổi máy, hoặc thầy cô muốn cho học trước, người lớn bấm vào bài đang khoá và trả lời một phép tính nhỏ để mở.</li>
-          <li>Nút ghi âm giúp bé nghe lại giọng mình để so với giọng mẫu. Bản ghi âm và ảnh gia đình chỉ nằm trên máy của bạn, không được gửi lên mạng.</li>
-          <li>Nếu có sách giấy, bạn có thể bấm “Xem trang sách” trong mỗi bài để đối chiếu.</li>
-        </ul>
-      </section>
-    </div>
-    <div data-nn="en" lang="en">
-      <section>
-        <h3>Each session</h3>
-        <ol>
-          <li><b>Short and regular</b>: 15–20 minutes at a time, 3–4 times a week works better than one long session.</li>
-          <li><b>Sit with young children</b>, especially ages 5–7. They need someone to ask and answer with.</li>
-          <li><b>Follow the lesson order</b>: Words → Dialogue → Fun with Vietnamese → Letters.</li>
-          <li><b>Turn the sound on</b>: listen to the model voice and repeat aloud. Speaking aloud matters more than tapping the right answer.</li>
-        </ol>
-      </section>
-      <section>
-        <h3>Learning together</h3>
-        <ul>
-          <li><b>Role-play together</b>: one person plays Nam, the other Mai, then swap.</li>
-          <li><b>Bring the lesson into daily life</b>: after the family lesson, point to a family photo and ask <span lang="vi">“Đây là ai?”</span>.</li>
-          <li><b>Praise effort, not only results</b>: <span lang="vi">“Con nói to và rõ quá!”</span> (You spoke so loudly and clearly!)</li>
-          <li><b>When there is a mistake, give a gentle hint</b> and let the learner try again. Don’t do it for them.</li>
-          <li><b>Don’t skip the Review lessons</b>: this is where the parts come together.</li>
-        </ul>
-      </section>
-      <section>
-        <h3>For teachers</h3>
-        <ul>
-          <li>Each topic (5 lessons) can take <b>about 3–5 weeks</b>, depending on the class.</li>
-          <li>Use <b>Dialogue</b> for pair speaking practice in class, and set <b>Letters</b> and <b>Fun with Vietnamese</b> for home.</li>
-        </ul>
-      </section>
-      <section>
-        <h3>Stars, locked lessons and data</h3>
-        <ul>
-          <li>Each finished activity earns a star. A lesson needs <b>all its stars</b> before the next one opens. If you change devices, or a teacher wants to open lessons early, an adult can tap a locked lesson and solve a small sum to unlock it.</li>
-          <li>The record button lets learners hear their own voice and compare it with the model. Recordings and family photos stay only on your device; they are never sent online.</li>
-          <li>If you have the printed book, tap “See the book page” in each lesson to compare.</li>
-        </ul>
-      </section>
-    </div>
-    </div>
-  </details>
-
-  <!-- 5. Danh sách bài học -->
+  <!-- Danh sách bài học: 3 phần (CVCEC duyệt 30-11-2026) – Quyển 1 · Bậc 0, Quyển 2 · Bậc 1, Chương trình CVCEC · Bậc 2–5 -->
   <h2 class="vh-ds-tieu-de" id="ds-bai">Danh sách bài học</h2>
   <div class="books" role="group" aria-label="Chọn quyển">
-    <button class="book q1" type="button" data-q="1" aria-pressed="true"><b>Quyển 1</b><small>Nghe – nói, làm quen mặt chữ · 20 bài</small></button>
-    <button class="book q2" type="button" data-q="2" aria-pressed="false"><b>Quyển 2</b><small>Luyện nói, bắt đầu đọc – viết · 20 bài</small></button>
-    <button class="book nc" type="button" data-q="nc" aria-pressed="false"><b>Nâng cao</b><small>Vui học nâng cao · Bậc 3–5 · CVCEC biên soạn</small></button>
+    <button class="book q1" type="button" data-q="1" aria-pressed="true"><b>Quyển 1 · Bậc 0</b><small>Nghe – nói, làm quen mặt chữ · 20 bài</small></button>
+    <button class="book q2" type="button" data-q="2" aria-pressed="false"><b>Quyển 2 · Bậc 1</b><small>Luyện nói, bắt đầu đọc – viết · 20 bài</small></button>
+    <button class="book nc" type="button" data-q="cv" aria-pressed="false"><b>Chương trình CVCEC · Bậc 2–5</b><small>CVCEC biên soạn · 40 bài</small></button>
   </div>
 
   <div id="list"></div>
@@ -301,6 +121,7 @@
 
 <script src="assets/js/bao-ve.js"></script>
 <script src="assets/js/muc-luc.js"></script>
+<script src="chuong-trinh/muc-luc.js?v=1"></script>
 <script src="assets/js/khoa.js"></script>
 <script>
 (function () {
@@ -329,42 +150,41 @@
     d.querySelector('[data-dang-ky]').href = duongDangNhap(true);
     return d;
   }
-  /* Vui học nâng cao (Bậc 3–5) – bài do CVCEC biên soạn, ở trung-cap/bai-NN/. Sao lưu ở khoá vhtv:tc:<mã>. */
-  const NANG_CAO = [
-    { so: 1, ma: 'tc-b01', ten: 'Tết ở nhà em', bac: 3, san: true, mau: true },
-    { so: 2, ten: 'Trung thu và Rằm tháng Giêng', bac: 3 },
-    { so: 3, ten: 'Kể lại một câu chuyện', bac: 3 },
-    { so: 4, ten: 'Chuyến về quê', bac: 3 }
-  ];
-  function saoNC(ma) { try { const s = JSON.parse(localStorage.getItem('vhtv:tc:' + ma)) || {}; const t = Object.values(s).reduce((a, x) => a + x, 0); return t ? t + ' sao' : ''; } catch (e) { return ''; } }
-  function showNC() {
-    qHien = 'nc';
+  /* Chương trình CVCEC (Bậc 2–5, CVCEC duyệt 30-11-2026): mục lục ở chuong-trinh/muc-luc.js (CV_MUC_LUC).
+     Bậc 3 · Bài 1 là bài "Tết ở nhà em" (trung-cap/bai-01, mã tc-b01, sao ở khoá cũ vhtv:tc:tc-b01 – chỉ đọc). Bài cv-… không lưu gì trên máy. */
+  function saoTC(ma) { try { const s = JSON.parse(localStorage.getItem('vhtv:tc:' + ma)) || {}; const t = Object.values(s).reduce((a, x) => a + x, 0); return t ? t + ' sao' : ''; } catch (e) { return ''; } }
+  function showCV() {
+    qHien = 'cv';
     const thu = cheDo() === 'thu';
-    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.q === 'nc')));
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.q === 'cv')));
     list.innerHTML = '';
     const p = document.createElement('p'); p.className = 'nc-gt';
-    p.textContent = 'Vui học nâng cao dành cho người học từ 15 tuổi đã học xong Quyển 1–2: luyện nghe, đọc hiểu, ngữ pháp, viết văn và làm thơ, vè, tham chiếu Bậc 3–5 của Khung năng lực tiếng Việt. Bài do Trường Tiếng Việt Của Em biên soạn.';
+    p.textContent = 'Tham chiếu Bậc 2–5 của Khung năng lực tiếng Việt dùng cho người nước ngoài (TT 17/2015/TT-BGDĐT). Đây là bài học, không phải chứng chỉ.';
     list.append(p);
     if (thu) list.append(daiMoi());
-    const h = document.createElement('h2'); h.className = 'chap'; h.textContent = 'Bậc 3 · Trung cấp'; list.append(h);
-    const g = document.createElement('div'); g.className = 'grid'; list.append(g);
-    NANG_CAO.forEach(b => {
-      const a = document.createElement(!b.san ? 'div' : 'a');
-      a.className = 'les' + (b.san ? '' : ' soon') + (thu && b.san ? ' lock' : '');
-      a.style.setProperty('--c', 'var(--ttv-chu, #003060)');
-      if (b.san) { if (thu) { a.href = duongDangNhap(false); a.target = '_top'; } else a.href = 'trung-cap/bai-' + String(b.so).padStart(2, '0') + '/'; }
-      a.innerHTML = '<span class="n">' + b.so + '</span><span><span class="t"></span><br><span class="s"></span></span>';
-      a.querySelector('.t').textContent = b.ten;
-      const sub = a.querySelector('.s');
-      if (!b.san) sub.textContent = 'Đang soạn';
-      else if (thu) { sub.innerHTML = ICON_KHOA; sub.append('Đăng nhập để học'); }
-      else sub.textContent = (saoNC(b.ma) || 'Bắt đầu học') + (b.mau ? ' · bài mẫu' : '');
-      g.append(a);
+    (window.CV_MUC_LUC || []).forEach(bac => {
+      const h = document.createElement('h2'); h.className = 'chap'; h.textContent = bac.vi; list.append(h);
+      const g = document.createElement('div'); g.className = 'grid'; list.append(g);
+      bac.bai.forEach(b => {
+        const san = !!b.href;
+        const a = document.createElement(!san ? 'div' : 'a');
+        a.className = 'les' + (san ? '' : ' soon') + (thu && san ? ' lock' : '');
+        a.style.setProperty('--c', 'var(--ttv-chu, #003060)');
+        a.dataset.ma = b.ma;
+        if (san) { if (thu) { a.href = duongDangNhap(false); a.target = '_top'; } else a.href = b.href; }
+        a.innerHTML = '<span class="n">' + b.so + '</span><span><span class="t"></span><br><span class="s"></span></span>';
+        a.querySelector('.t').textContent = b.vi;
+        const sub = a.querySelector('.s');
+        if (!san) sub.textContent = 'Đang soạn';
+        else if (thu) { sub.innerHTML = ICON_KHOA; sub.append('Đăng nhập để học'); }
+        else sub.textContent = ((b.nguon === 'tc' && saoTC(b.ma)) || 'Bắt đầu học') + (b.mau ? ' · bài mẫu' : '');
+        g.append(a);
+      });
     });
-    try { history.replaceState(null, '', '#nang-cao'); } catch (e) {}
+    try { history.replaceState(null, '', '#cvcec'); } catch (e) {}
   }
   function show(q) {
-    if (q === 'nc') return showNC();
+    if (q === 'cv') return showCV();
     qHien = q;
     const thu = cheDo() === 'thu';
     const book = MUC_LUC.find(x => x.quyen === q);
@@ -412,18 +232,13 @@
     if (cheDo() === 'hoc') { chinh.textContent = 'Chọn bài học'; chinh.href = '#ds-bai'; }
     else { chinh.textContent = 'Học thử Bài 1'; chinh.href = 'quyen-1/bai-01/'; }
   }
-  btns.forEach(b => b.addEventListener('click', () => show(b.dataset.q === 'nc' ? 'nc' : +b.dataset.q)));
+  btns.forEach(b => b.addEventListener('click', () => show(b.dataset.q === 'cv' ? 'cv' : +b.dataset.q)));
   // Hai nút Quyển 1 / Quyển 2 trên banner: chọn quyển rồi cuộn xuống danh sách bài
   document.querySelectorAll('.vh-quyen-nut').forEach(a => a.addEventListener('click', e => {
-    e.preventDefault(); show(a.dataset.q === 'nc' ? 'nc' : +a.dataset.q);
+    e.preventDefault(); show(a.dataset.q === 'cv' ? 'cv' : +a.dataset.q);
     document.getElementById('ds-bai').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
   document.addEventListener('ttv-che-do', () => { capNhatBanner(); show(qHien); });
-
-  // Điện thoại: thu gọn ba khối giới thiệu để bé thấy danh sách bài sớm
-  if (window.matchMedia && matchMedia('(max-width: 640px)').matches) {
-    document.querySelectorAll('details.vh-khoi').forEach(d => d.removeAttribute('open'));
-  }
 
   // Cảnh làng quê (vẽ trong canh.js của cổng); thiếu tệp thì giữ nền trời
   function veCanh() {
@@ -435,7 +250,7 @@
   window.addEventListener('DOMContentLoaded', () => { veCanh(); capNhatBanner(); });
 
   capNhatBanner();
-  show(location.hash === '#nang-cao' ? 'nc' : location.hash === '#quyen-2' ? 2 : 1);
+  show(/^#(cvcec|nang-cao)$/.test(location.hash) ? 'cv' : location.hash === '#quyen-2' ? 2 : 1);
 })();
 </script>
 </body>

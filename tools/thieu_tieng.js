@@ -34,6 +34,22 @@ for (const b of dsBai) {
     cau.get(k).bai.add(b.ten);
   });
 }
+// Chương trình CVCEC (Bậc 2–5): chuong-trinh/cv-bX-NN/data.js – mọi câu do CV.cauCanDoc liệt kê, giọng Kore
+const CV = require(path.join(ROOT, 'chuong-trinh/cv.js'));
+const dsCV = [];
+const dCV = path.join(ROOT, 'chuong-trinh');
+if (fs.existsSync(dCV)) for (const b of fs.readdirSync(dCV).sort()) {
+  const f = path.join(dCV, b, 'data.js');
+  if (!/^cv-b\d-\d\d$/.test(b) || !fs.existsSync(f)) continue;
+  delete require.cache[require.resolve(f)];
+  const D = require(f), ds = CV.cauCanDoc(D);
+  dsCV.push({ thuMuc: path.join(dCV, b), ten: 'chuong-trinh/' + b, D, ds });
+  ds.forEach(chu => {
+    const k = G.khoa(CV.GIONG, chu);
+    if (!cau.has(k)) cau.set(k, { ma: ma(k), giong: CV.GIONG, chu: G.khoa(CV.GIONG, chu).slice(CV.GIONG.length + 1), bai: new Set() });
+    cau.get(k).bai.add('chuong-trinh/' + b);
+  });
+}
 
 const OUT = path.join(ROOT, 'giong-ai');
 fs.mkdirSync(OUT, { recursive: true });
@@ -87,6 +103,19 @@ for (const b of dsBai) {
     tong += ds.length;
     nhom.push({ ten: b.ten, tieuDe: 'Quyển ' + D.quyen + ' – Bài ' + D.bai + ': ' + D.ten, ds });
   } else if (fs.existsSync(f)) fs.unlinkSync(f);
+}
+
+// Chương trình CVCEC: chuong-trinh/cv-bX-NN/am-ai.js (luôn có tệp, kể cả khi chưa có câu nào: AM_AI = {})
+for (const b of dsCV) {
+  const map = {}, ds = [];
+  b.ds.forEach(chu => {
+    const k = G.khoa(CV.GIONG, chu), c = cau.get(k);
+    if (!c || !coFile(c) || tat.has(c.ma) || map[k]) return;
+    map[k] = '../../am-ai/' + c.ma + '.mp3'; ds.push(c);
+  });
+  fs.writeFileSync(path.join(b.thuMuc, 'am-ai.js'), '/* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */\nvar AM_AI = ' + JSON.stringify(map, null, 0).replace(/","/g, '",\n"') + ';\n');
+  tong += ds.length;
+  if (ds.length) nhom.push({ ten: b.ten, tieuDe: 'Chương trình CVCEC – ' + b.D.ma + ': ' + b.D.ten, ds });
 }
 
 // Trang nghe thử

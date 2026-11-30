@@ -198,6 +198,12 @@
     'Xem thêm': 'Show more', 'Sắp có': 'Coming soon', 'Đang soạn': 'In preparation', 'Bắt đầu học': 'Start learning', 'Học thử': 'Free trial',
     'Đăng nhập để học': 'Sign in to study', 'Đăng nhập để học tiếp': 'Sign in to continue', 'Tạo tài khoản': 'Create an account',
     'Bậc 3 · Trung cấp': 'Level 3 · Intermediate',
+    /* Chương trình CVCEC (CVCEC duyệt 30-11-2026): Quyển 1 = Bậc 0, Quyển 2 = Bậc 1, Bậc 2–5 do CVCEC soạn */
+    'Quyển 1 · Bậc 0': 'Book 1 · Level 0', 'Quyển 2 · Bậc 1': 'Book 2 · Level 1', 'Chương trình CVCEC · Bậc 2–5': 'CVCEC Programme · Levels 2–5',
+    'CVCEC biên soạn · 40 bài': 'Written by CVCEC · 40 lessons', 'Bài do CVCEC biên soạn': 'Lessons written by CVCEC',
+    'Bậc 2 · Sơ cấp': 'Level 2 · Elementary', 'Bậc 4 · Trung cấp': 'Level 4 · Intermediate', 'Bậc 5 · Cao cấp': 'Level 5 · Advanced',
+    'Vui học tiếng Việt – Quyển 1, 2': '⟪Vui học tiếng Việt⟫ – Books 1, 2',
+    'Tham chiếu Bậc 2–5 của Khung năng lực tiếng Việt dùng cho người nước ngoài (TT 17/2015/TT-BGDĐT). Đây là bài học, không phải chứng chỉ.': 'With reference to Levels 2–5 of the Vietnamese Language Proficiency Framework for Foreigners (Circular 17/2015/TT-BGDĐT). These are lessons, not a certificate.',
     'Vui học nâng cao dành cho người học từ 15 tuổi đã học xong Quyển 1–2: luyện nghe, đọc hiểu, ngữ pháp, viết văn và làm thơ, vè, tham chiếu Bậc 3–5 của Khung năng lực tiếng Việt. Bài do Trường Tiếng Việt Của Em biên soạn.': 'The Advanced course is for learners aged 15+ who have finished Books 1–2: listening, reading comprehension, grammar, writing, and composing poems and folk verse, with reference to Levels 3–5 of the Vietnamese Language Proficiency Framework. Lessons are written by ⟪Trường Tiếng Việt Của Em⟫.'
   });
 
@@ -207,6 +213,7 @@
   /* ----- trang bài ----- */
   M(/^Bài (\d+): (.+) – Vui học tiếng Việt (\d)$/, m => 'Lesson ' + m[1] + ': ' + m[2] + ' – Vui học tiếng Việt ' + m[3]);
   M(/^Quyển (\d) · Bài (\d+)$/, 'Book $1 · Lesson $2');
+  M(/^Bài (\d+): (.+) – Chương trình CVCEC \(Bậc (\d)\)$/, m => 'Lesson ' + m[1] + ': ' + m[2] + ' – CVCEC Programme (Level ' + m[3] + ')');
   M(/^Bài (\d+): (.+) – Vui học nâng cao \(Bậc (\d)\)$/, m => 'Lesson ' + m[1] + ': ' + m[2] + ' – Vui học tiếng Việt Advanced (Level ' + m[3] + ')');
   M(/^Quyển (\d)$/, 'Book $1');
   M(/^Chủ đề: (.+?)(?: · Chữ: (.+))?$/, (m, d) => 'Topic: ' + d(m[1]) + (m[2] ? ' · Letters: ' + vi(m[2]) : ''));
