@@ -63,3 +63,4 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Đây là ai? / Đây là gì?  |  Đây là ai? Đây là gì?
 0.50  nhoẻn cười  |  nguyện cười
 0.83  Xuân thì thích xem chú hề.  |  Xuân thì thích xem chủ hề
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
