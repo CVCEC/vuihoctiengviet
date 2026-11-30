@@ -1,5 +1,6 @@
 ma	nghe	diem
 0028372d64b2	Anh Dũng đang bơi	1.0
+002f31923668	Hai mẹ con này đang làm gì?	1.0
 003b022d9872	Con không giúp bố được ạ Con không biết tưới cây	1.0
 00403d317984	Bây giờ là 2 giờ 50 phút.	1.0
 00be21c66e0c	MÈ, LÝ, BỒ	0.0
@@ -24,6 +25,7 @@ ma	nghe	diem
 052d2ebd54d6	Đây là con mèo	1.0
 0542025ef7c8	Con mẹ bạn	0.67
 0580ebb42211	dòng sông.	1.0
+05dbf636b44a	Bạn này đang làm gì?	1.0
 063595077320	tàu thủy và thuyền, cái nào nặng hơn?	1.0
 063717094bef	Ê	0.0
 0668594a6f41	Mẹ đang rửa rau, phải không?	1.0
@@ -32,6 +34,7 @@ ma	nghe	diem
 06f7295177df	Phải, đây là quả táo	1.0
 070ab109b3d7	cây na có bậy quả	0.8
 077ed8f8aca7	Bạn thích đội mũ màu gì?	1.0
+078157c89380	Sũ 6. Đây là gì?	0.8
 07893783a4c4	Cà phê	1.0
 07e21ba94f15	Bóng cục	0.0
 0820651af318	Bạn Ha thế nào?	0.75
@@ -42,11 +45,13 @@ ma	nghe	diem
 0960a209e710	Bủi túi Nam thường học bài Ít khi vẽ Không bao giờ đá bóng	0.86
 09a980ce8e55	Qua ớt	0.5
 09f95cb5d0ae	Thì mà sáng súng, đường phú đã hết sắc.	0.56
+0a394ff2f3a9	Mùa xuân	1.0
 0a74a26df9f7	Hình vuông mưu zi	0.5
 0ac9e65fe35e	Mẹ đang làm gì?	1.0
 0b4c13f5b5f8	Bạn Hùng khá thân thiệt	0.8
 0b7b8c740baf	Dì Lê đưa bé Ly đi bộ	1.0
 0bba37a6fc7b	Ngô	1.0
+0bcd32f0f32d	Số 2. Đây là gì?	1.0
 0c2a7c22cb27	Hả?	0.0
 0c65803409b8	Bạn Nam đã đi xem phim	1.0
 0d47aa6c6084	Quả chứng	0.5
@@ -59,7 +64,9 @@ ma	nghe	diem
 0f402eb38217	Có bao nhiêu hình tròn?	1.0
 0fe4e46add9a	Chị gái em rất chăm chỉ	1.0
 0ff478a35225	Hôm nay là ngày 19.	1.0
+0ffdd49069f6	Công viên cách đây bao xa à?	0.86
 1097687d06b3	Mẹ đăng nũ cơm	0.5
+10a22e04947f	Trốn thoát	1.0
 10b78bf920b9	Có, tử hay vẽ	0.75
 10e5ecb4f7ee	Bà ấy có phải là thợ may không?	1.0
 111453874d81	Đây là em họ của em	1.0
@@ -94,6 +101,7 @@ ma	nghe	diem
 16d9d369aad2	bạn sẽ đi nhà H.A.	0.67
 16f0c094aa5b	Tạch chào!	0.0
 17009479cafb	có một hình tròn.	1.0
+17964993ff38	Bác cho cháu hỏi bảo tàng ở đâu ạ?	1.0
 17a1d35ced7a	Em xem TV à!	0.44
 17c6c12ba29b	Về	0.0
 17e0c38acf91	Em gài tử rất dễ thương	0.67
@@ -119,6 +127,7 @@ ma	nghe	diem
 1b500c4daf44	Chú ơi!	0.0
 1b8047f22010	Bạn ấy đang ăn tối.	1.0
 1c4574d1d0c5	Huệ	0.0
+1c59551503fc	Đây là xe buýt	1.0
 1c7decab7d4a	Làm gì đó?	1.0
 1c9fd4ead7de	bì xói	0.0
 1cce1357ae18	Dạ	0.0
@@ -149,16 +158,21 @@ ma	nghe	diem
 2369b27bbb5b	Đây là cây cam phải không?	1.0
 2386e2931d4e	Từ Huế đến Đà Nẵng, đi ô tô mất khoảng 3 tiếng.	1.0
 239ac9c1278a	xe máy và xe đạp Xe nào chậm hơn?	1.0
+23f89b356cb2	Nhà cách công viên khoảng 500m	0.88
 2489892a6452	Kia là con khì.	0.75
 25c8428a9895	Chú ấy làm việc ở đâu?	1.0
 26106a699db2	Đây là ông nội của Nam.	1.0
 26253ffa5a9b	con cơm mì	0.0
 2653c5cf446a	Chuông	1.0
+26606d533cf9	Quyền truyện	0.5
 2665b55a49f6	3. Không chạy qua đường	1.0
 2670e4acbdfc	4. Không vẽ lên tường	1.0
 26e30a93a5c6	Công viên	1.0
+26f7039cee27	Đây là hai bạn học sinh	1.0
 27579af1c4eb	Em Linh thế nào?	1.0
+27f927583e38	Bác cho cháu hỏi, đu điện ở đâu ạ?	0.89
 28498cfb2a6b	Đông Đông	0.0
+29456ed6fb62	thành phố Hồ Chí Minh cách côn đảo bao xa.	1.0
 29ba1fab41bc	Bạn ấy đang học bài	1.0
 2a3318f50c9c	Chú Minh đi làm bằng xe máy.	1.0
 2a44ce4f9d61	Bác ấy làm việc ở đâu?	1.0
@@ -932,11 +946,13 @@ de0052cf65d2	kiến nép bên gốc nấm	1.0
 de41cef0e31f	Bạn ấy bơi có nhanh không?	1.0
 de449d320a61	Cái bàn nhỏ có cao không?	1.0
 de78362188e1	Anh trai tớ rất thân thiện	1.0
+df51c0a4dee3	Chị May đi du lịch bằng gì?	0.86
 e00c46cf3b0a	Lan thích mặt màu gì?	0.6
 e02c43291a11	Ni	0.0
 e03cf83bee4a	Tù mù xanh, cao hôn tù mù nấu	0.25
 e042fcd0781a	ô tô màu vàng hay ô tô màu đỏ rẻ hơn.	1.0
 e067573f161b	bông súng	1.0
+e092b90c2c4e	Từ nhà đến trường, đi xe đạp mất bao lâu?	1.0
 e0f003bfc805	Bạn đã đi đến trường chưa?	1.0
 e181c1c9fc5d	Con khỉ có mấy tai?	1.0
 e19c566ff3dc	Bút chỉ màu xanh có dài không?	0.86
@@ -947,6 +963,7 @@ e2f3267534ff	Êng	0.0
 e30347fe66cc	Sóc	1.0
 e3111c304799	chính lịch	0.0
 e3606957285c	U Gà Bé Bé	0.5
+e3d87248f90d	Cái loa	1.0
 e3ee71509855	Em nói thế nào?	1.0
 e45f5cb4ac04	Tớ rửa mặt lúc 6 giờ 15 phút.	1.0
 e56560f2c869	xe điện, xe tét, canh nhanh Bẩn quá!	0.62
@@ -980,8 +997,10 @@ eb3a824a4da0	Bố tôi rất khỏe	1.0
 ebbf07f9816c	Các bạn ấy đang mua	0.8
 ec22bf667ebb	1. Dỗ em	1.0
 ec23a05bd41b	Con khỉ đang chơi	1.0
+eca4e83741ca	Khoa đi chơi trên sông Hương bằng tàu thủy.	1.0
 ecd85b323d54	Con ngựa đang đi	1.0
 ed32a0f94977	Em chú ý ạ	0.57
+ed42c3d81ad6	Hủy có sông hương rất đẹp	0.83
 ed9375b56b6f	Tớ ăn trưa lúc 11 giờ 30 phút.	1.0
 edaa2f4d1232	dòng kênh	1.0
 edb9b6b0d8a0	Cô My, rất hiền	1.0
@@ -1035,6 +1054,7 @@ fa1711320325	Cầm	0.0
 fa19e9e9f7d1	Còn mấy hình tam giác	0.8
 fa2c08f5a7d7	Mỡ	0.0
 fa4ef1e6cdfa	Bạn thích mặc váy màu gì?	1.0
+faf070f8b718	xích lô	1.0
 fb0430515ea9	Đây là mẹ của em	1.0
 fc26232236c8	Con không giúp mẹ được ạ, con không biết nấu cơm	1.0
 fc392797dd76	thỏ nâu gãi đầu, vì con chưa biết đếm ạ.	0.95

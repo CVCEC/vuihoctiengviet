@@ -22,3 +22,23 @@ Lô 5 câu có 4 câu lệch nhiều – có thể cắt sai, chia đôi để �
 1.00  Từ nhà đến trường, đi xe đạp mất khoảng 30 phút.  |  Từ nhà đến trường, đi xe đạp mất khoảng 30 phút.
 0.00  thuở bé  |  thuộc mẻ
 1.00  Chú Minh đi làm bằng gì?  |  Chú Minh đi làm bằng gì?
+0.86  Chị Mây đi du lịch bằng gì?  |  Chị May đi du lịch bằng gì?
+1.00  Từ nhà đến trường, đi xe đạp mất bao lâu?  |  Từ nhà đến trường, đi xe đạp mất bao lâu?
+1.00  cái loa  |  Cái loa
+1.00  Khoa đi chơi trên sông Hương bằng tàu thuỷ.  |  Khoa đi chơi trên sông Hương bằng tàu thủy.
+0.83  Huế có sông Hương rất đẹp.  |  Hủy có sông hương rất đẹp
+1.00  xích lô  |  xích lô
+1.00  Hai mẹ con này đang làm gì?  |  Hai mẹ con này đang làm gì?
+1.00  Bạn này đang làm gì?  |  Bạn này đang làm gì?
+0.80  Số 6: Đây là gì?  |  Sũ 6. Đây là gì?
+1.00  mùa xuân  |  Mùa xuân
+1.00  Số 2: Đây là gì?  |  Số 2. Đây là gì?
+0.86  Công viên cách đây bao xa ạ?  |  Công viên cách đây bao xa à?
+1.00  trốn thoát  |  Trốn thoát
+1.00  Bác cho cháu hỏi, bảo tàng ở đâu ạ?  |  Bác cho cháu hỏi bảo tàng ở đâu ạ?
+1.00  Đây là xe buýt.  |  Đây là xe buýt
+0.88  Nhà cách công viên khoảng 500 mét.  |  Nhà cách công viên khoảng 500m
+0.50  quyển truyện  |  Quyền truyện
+1.00  Đây là hai bạn học sinh.  |  Đây là hai bạn học sinh
+0.89  Bác cho cháu hỏi, bưu điện ở đâu ạ?  |  Bác cho cháu hỏi, đu điện ở đâu ạ?
+1.00  Thành phố Hồ Chí Minh cách Côn Đảo bao xa?  |  thành phố Hồ Chí Minh cách côn đảo bao xa.
