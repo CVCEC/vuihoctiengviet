@@ -8,7 +8,7 @@
               xep-cau    { luot: [{ manh: [[chữ, vai]], tron: [thứ tự hiện] }], goiY: { 'vaiĐúng>vaiChạm' | chu | phu | khac: {vi,en} } }
               dien-tu    { luot: [{ truoc, sau, chon: [..], dung, goiY: [{vi,en}|null] }] }
      4. Sao 1–3 và quà văn hoá (bưu thiếp) – 0 sao thì Trâu Con động viên, không khen
-     5. "Bài tiếp" (đạt từ 80%) hoặc "Ôn lại" (dưới 80%)
+     5. "Bài tiếp" (đạt từ 80%, tới BAI_HOC.tiep.href) hoặc "Ôn lại" (dưới 80%, kèm "Về danh sách bài": BAI_HOC.danhSach hoặc ../../#cvcec)
    Song ngữ: theo ngôn ngữ của bộ mẫu (VHNN.nn(), sự kiện "ttv-ngon-ngu" qua assets/js/song-ngu.js). Chữ hướng dẫn { vi, en }
    được vẽ với lang tương ứng; câu chữ bài học luôn tiếng Việt (lang="vi"). Đổi ngôn ngữ thì vẽ lại màn đang mở, giữ tiến độ.
    Âm thanh (quy tắc 7): TTV.phat({ tep, chu }); tep lấy từ window.AM_AI ('Kore|câu' → '../../am-ai/<mã>.mp3', do
@@ -346,7 +346,7 @@
       const b = $('button', 'tc-nut cv-nut-phu', UI.onLai); b.type = 'button'; b.addEventListener('pointerup', onLai); hang.append(b);
     } else {
       hang.append(nutChinh(UI.onLai, onLai));
-      const a = $('a', 'tc-nut cv-nut-phu cv-a', UI.veDs); a.href = B.tiep.href; hang.append(a);
+      const a = $('a', 'tc-nut cv-nut-phu cv-a', UI.veDs); a.href = B.danhSach || '../../#cvcec'; hang.append(a);
     }
     the.append(hang);
   }

@@ -17,7 +17,7 @@
 - Mã bài: `cv-b<bậc>-<NN>`. Riêng Bậc 3 · Bài 1 là bài "Tết ở nhà em" đã có ở `trung-cap/bai-01`: **giữ mã `tc-b01` và đường dẫn cũ**.
 - Mục lục cho trang chủ: `chuong-trinh/muc-luc.js` (`CV_MUC_LUC`). Bộ máy bài: `chuong-trinh/cv.js` + `cv.css` (dựa trên `trung-cap/tc.css`). Bài mẫu: `chuong-trinh/cv-b2-01/`.
 
-**Trạng thái:** khung 40 chủ điểm và bài mẫu `cv-b2-01` chờ CVCEC duyệt (CLAUDE.md: soạn mẫu, duyệt rồi mới làm tiếp). Các bài còn lại hiện "Đang soạn" trên trang chủ.
+**Trạng thái:** CVCEC đã duyệt khung 40 chủ điểm và bài mẫu `cv-b2-01` (30-11-2026). **Bậc 2 đã làm đủ 10 bài** (`cv-b2-01` … `cv-b2-10`, nối nhau bằng nút "Bài tiếp"; `cv-b2-10` nối sang `tc-b01`). Bậc 3–5: soạn mẫu, duyệt rồi mới làm tiếp; các bài chưa làm hiện "Đang soạn" trên trang chủ.
 
 ---
 
@@ -25,7 +25,7 @@
 
 Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/bằng · muốn/thích/cần + động từ · ở/trong/trên/dưới · trước khi/sau khi.
 
-### cv-b2-01 · Tôi muốn gọi món / I'd like to order — chủ điểm `mon-an` · **bài mẫu đã làm**
+### cv-b2-01 · Tôi muốn gọi món / I'd like to order — chủ điểm `mon-an` · **bài mẫu đã làm, CVCEC duyệt 30-11-2026**
 - Mình làm được: Mình gọi được món và nói được điều mình muốn, thích, cần. (đối chiếu B2 · Nói 1, B2 · Nói 3)
 - Nghe: nghe câu gọi món, chọn tranh món ăn, đồ uống đúng (trò Chọn tranh).
 - Nói: nghe và nói theo 3 câu mẫu; đọc câu gọi món trên bưu thiếp.
@@ -35,7 +35,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Bưu thiếp: Phở – "bát phở" (Bắc), "tô phở" (Nam); "Cho tôi một bát phở bò tái."
 - nguphap: Bài 12 "Đại từ và cách xưng hô" (nhãn Bậc 2).
 
-### cv-b2-02 · Đi chợ, hỏi giá / At the market: asking prices — `mon-an`
+### cv-b2-02 · Đi chợ, hỏi giá / At the market: asking prices — `mon-an` · **đã làm** (`chuong-trinh/cv-b2-02/`)
 - Mình làm được: Mình hỏi giá, so sánh và mua được đồ ở chợ. (B2 · Nói 1, B2 · Nghe 2)
 - Nghe: nghe người bán nói giá, chọn số tiền đúng.
 - Nói: đóng vai mua bán: "Bao nhiêu tiền một cân?", trả giá nhẹ nhàng.
@@ -45,7 +45,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Bưu thiếp: Chợ nổi Cái Răng – mua bán trên ghe, "cây bẹo" treo hàng.
 - nguphap: Bài 10 "Tính từ và mức độ", Bài 11 "Số từ, số lượng và thứ tự" (nhãn Bậc 2).
 
-### cv-b2-03 · Một ngày của tôi / My day — `sinh-hoat`
+### cv-b2-03 · Một ngày của tôi / My day — `sinh-hoat` · **đã làm** (`chuong-trinh/cv-b2-03/`)
 - Mình làm được: Mình kể được một ngày của mình theo thứ tự. (B2 · Nói 2, B2 · Viết 1)
 - Nghe: nghe một bạn kể ngày của mình, xếp tranh theo giờ.
 - Nói: kể 4–5 việc trong ngày với giờ giấc.
@@ -55,7 +55,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Bưu thiếp: Cà phê sáng vỉa hè – ghế nhựa thấp, "cà phê sữa đá".
 - nguphap: Bài 8 "Danh từ và nhóm danh từ" (nhãn Bậc 2).
 
-### cv-b2-04 · Hẹn gặp: ngày và giờ / Making plans: days and times — `thoi-gian`
+### cv-b2-04 · Hẹn gặp: ngày và giờ / Making plans: days and times — `thoi-gian` · **đã làm** (`chuong-trinh/cv-b2-04/`)
 - Mình làm được: Mình hẹn được ngày giờ và nói việc đã làm, đang làm, sẽ làm. (B2 · Nghe 2, B2 · Nói 2)
 - Nghe: nghe tin nhắn thoại hẹn gặp, ghi ngày và giờ.
 - Nói: gọi điện hẹn bạn đi ăn, đổi lịch hẹn.
@@ -65,7 +65,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Bưu thiếp: Lịch âm – ngày rằm, mùng một; "Hẹn gặp nhau vào mùng Hai Tết".
 - nguphap: Bài 31 "Câu tường thuật và câu nghi vấn" (nhãn Bậc 2).
 
-### cv-b2-05 · Thời tiết bốn mùa / Weather and seasons — `thoi-tiet`
+### cv-b2-05 · Thời tiết bốn mùa / Weather and seasons — `thoi-tiet` · **đã làm** (`chuong-trinh/cv-b2-05/`)
 - Mình làm được: Mình hiểu bản tin thời tiết ngắn và nói về thời tiết nơi mình sống. (B2 · Nghe 3, B2 · Đọc 1)
 - Nghe: nghe dự báo thời tiết ngắn, chọn biểu tượng nắng, mưa, nhiệt độ.
 - Nói: so sánh thời tiết nơi mình sống với Hà Nội, TP. Hồ Chí Minh.
@@ -75,7 +75,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Bưu thiếp: Mùa mưa miền Nam – mưa rào buổi chiều, áo mưa bên đường.
 - nguphap: Bài 10 "Tính từ và mức độ" (nhãn Bậc 2).
 
-### cv-b2-06 · Hỏi đường / Asking the way — `hoi-duong`
+### cv-b2-06 · Hỏi đường / Asking the way — `hoi-duong` · **đã làm** (`chuong-trinh/cv-b2-06/`)
 - Mình làm được: Mình hỏi đường và hiểu lời chỉ đường ngắn. (B2 · Nghe 1, B2 · Nói 1)
 - Nghe: nghe lời chỉ đường, đi theo trên bản đồ phố.
 - Nói: hỏi đường lịch sự: "Xin lỗi, cho tôi hỏi… ở đâu ạ?"
@@ -85,7 +85,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Bưu thiếp: Phố cổ Hà Nội – 36 phố phường, tên phố theo nghề.
 - nguphap: Bài 31 "Câu tường thuật và câu nghi vấn" (nhãn Bậc 2).
 
-### cv-b2-07 · Việc nhà / Housework — `sinh-hoat`
+### cv-b2-07 · Việc nhà / Housework — `sinh-hoat` · **đã làm** (`chuong-trinh/cv-b2-07/`)
 - Mình làm được: Mình hỏi và trả lời được việc gì đã làm xong, việc gì chưa làm. (B2 · Nói 2, B2 · Đọc 2)
 - Nghe: nghe cuộc trò chuyện trong gia đình, đánh dấu việc đã xong.
 - Nói: chia việc nhà, hỏi "Con rửa bát chưa?" – "Con rửa rồi."
@@ -95,7 +95,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Bưu thiếp: Mâm cơm gia đình – mời cả nhà trước khi ăn: "Mời bố mẹ ăn cơm."
 - nguphap: Bài 33 "Câu phủ định" (nhãn Bậc 2).
 
-### cv-b2-08 · Đi khám bệnh / Seeing a doctor — `suc-khoe`
+### cv-b2-08 · Đi khám bệnh / Seeing a doctor — `suc-khoe` · **đã làm** (`chuong-trinh/cv-b2-08/`)
 - Mình làm được: Mình nói được mình bị đau ở đâu và hiểu lời dặn của bác sĩ. (B2 · Nghe 3, B2 · Nói 1)
 - Nghe: nghe bác sĩ dặn, chọn việc cần làm, việc không nên làm.
 - Nói: kể triệu chứng: "Tôi bị đau đầu từ hôm qua."
@@ -105,7 +105,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Bưu thiếp: Cháo hành – món người Việt nấu khi ốm, "ăn cháo cho mau khoẻ".
 - nguphap: Bài 32 "Câu mệnh lệnh và câu cảm thán" (nhãn Bậc 2).
 
-### cv-b2-09 · Sở thích, thể thao / Hobbies and sport — `so-thich`
+### cv-b2-09 · Sở thích, thể thao / Hobbies and sport — `so-thich` · **đã làm** (`chuong-trinh/cv-b2-09/`)
 - Mình làm được: Mình nói được điều mình thích và không thích, kèm lý do ngắn. (B2 · Nói 3)
 - Nghe: nghe hai bạn nói về sở thích, nối người với hoạt động.
 - Nói: hỏi – đáp về sở thích cuối tuần.
@@ -115,7 +115,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Bưu thiếp: Đá cầu – trò chơi đường phố, công viên buổi sáng.
 - nguphap: Bài 10 "Tính từ và mức độ" (nhãn Bậc 2).
 
-### cv-b2-10 · Tin nhắn và thiệp chúc mừng / Messages and greeting cards — `thoi-gian` · ôn tập Bậc 2
+### cv-b2-10 · Tin nhắn và thiệp chúc mừng / Messages and greeting cards — `thoi-gian` · ôn tập Bậc 2 · **đã làm** (`chuong-trinh/cv-b2-10/`)
 - Mình làm được: Mình viết được tin nhắn, thiệp chúc mừng ngắn. (B2 · Viết 2, B2 · Đọc 2)
 - Nghe: nghe lời chúc sinh nhật, chúc Tết, chọn dịp đúng.
 - Nói: nói lời chúc ngắn hợp người nghe (ông bà, bạn bè).
