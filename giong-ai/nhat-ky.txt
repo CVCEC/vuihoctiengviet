@@ -42,3 +42,24 @@ Lô 5 câu có 4 câu lệch nhiều – có thể cắt sai, chia đôi để �
 1.00  Đây là hai bạn học sinh.  |  Đây là hai bạn học sinh
 0.89  Bác cho cháu hỏi, bưu điện ở đâu ạ?  |  Bác cho cháu hỏi, đu điện ở đâu ạ?
 1.00  Thành phố Hồ Chí Minh cách Côn Đảo bao xa?  |  thành phố Hồ Chí Minh cách côn đảo bao xa.
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.60  Số 8: Đây là ai?  |  Sũ tảm Đây là ai?
+0.88  Bưu điện cách đây khoảng 400 mét.  |  bưu điện cách đây khoảng 400m.
+1.00  Nhà sách cách đây bao xa ạ?  |  Nhà sách cách đây bao xa ạ?
+1.00  Bảo tàng cách đây bao xa ạ?  |  Bảo Tàng, cách đây bao xa ạ?
+0.00  ngoạm  |  Ngoa
+0.78  Huế cách Đà Nẵng khoảng 100 ki lô mét.  |  Huế cách Đà Nẵng khoảng 100 km
+0.88  Bảo tàng cách đây khoảng 200 mét.  |  Bảo tàng cách đây khoảng 200m.
+0.50  chỗ ngoặt  |  Chỗ mọt
+0.00  soát vé  |  Swap về
+0.00  đoạt giải  |  .zai
+1.00  Đây là hai mẹ con.  |  Đây là hai mẹ con.
+0.50  màn tuyn  |  màn tuyến
+0.86  Nhà cách trường khoảng 900 mét.  |  nhà cách trường khoảng 900m.
+1.00  Đây là xe đạp.  |  Đây là xe đạp
+1.00  Huyền và Xuân là hai chị em.  |  Huyền và Xuân là hai chị em.
+1.00  Cháu đi thẳng đường này, qua ngã tư.  |  Cháu đi thẳng đường này, qua ngã tư.
+1.00  Đây là xe máy.  |  Đây là xe máy
+1.00  Đây là ai? / Đây là gì?  |  Đây là ai? Đây là gì?
+0.50  nhoẻn cười  |  nguyện cười
+0.83  Xuân thì thích xem chú hề.  |  Xuân thì thích xem chủ hề
