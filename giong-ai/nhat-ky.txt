@@ -162,3 +162,24 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.40  Mèo loay hoay nghĩ kế.  |  Mẹo loài hoài nghĩ kế?
 1.00  Bạn bị đau răng, phải không?  |  bạn bị đau răng, phải không?
 1.00  Bạn ấy bị cảm lạnh.  |  Bạn ấy bị cảm lạnh.
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+1.00  Anh ấy bị đau đầu.  |  Anh ấy bị đau đầu
+1.00  Chị ấy bị làm sao?  |  Chị ấy bị làm sao?
+0.67  Tớ bị ốm (bệnh).  |  tử bị ốm
+1.00  Bạn ấy bị tiêu chảy.  |  Bạn ấy bị tiêu chảy
+0.75  Bạn ấy bị ốm.  |  Bạn ấy bị úm
+0.00  khoai tây  |  Hóa đầy!
+0.83  Mèo còn lên chức đội trưởng.  |  Mèo còn lên chức đội trường
+1.00  Bệnh nhân: Cháu ăn nhiều được không?  |  Bệnh nhân, cháu ăn nhiều được không?
+1.00  Vì sao bạn cần nghỉ ngơi?  |  Vì sao bạn cần nghỉ ngơi?
+0.50  ngoái lại  |  Ngoảy lại
+1.00  Vì tôi bị ho.  |  Vì tôi bị ho
+1.00  Bạn ấy bị làm sao?  |  Bạn ấy bị làm sao?
+1.00  Cháu không nên uống nước lạnh.  |  Cháu không nên uống nước lạnh
+1.00  Bệnh nhân: Cháu uống nước lạnh được không?  |  Bệnh nhân, cháu uống nước lạnh được không?
+1.00  Cậu cần nghỉ ngơi.  |  Cậu cần nghỉ ngơi.
+0.44  Huy hí hoáy vẽ.  |  huy hí hóa y vệ
+1.00  Bạn ấy (Anh ấy / Chị ấy) bị làm sao?  |  Bạn ấy bị làm sao?
+1.00  Vì sao bạn cần đo nhiệt độ?  |  Vì sao bạn cần đo nhiệt độ?
+0.73  Cháu không nên xem ti vi.  |  Cháu không nên xem TV
+1.00  Nhưng vì có tài, mèo vẫn được giữ lại.  |  Nhưng vì có tài, mèo vẫn được giữ lại.
