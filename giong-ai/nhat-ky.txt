@@ -100,3 +100,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Vì sao bạn không thích ớt?  |  Vì sao bạn không thích ớt?
 1.00  Món ăn này ngọt.  |  Món ăn này ngọt!
 1.00  xoạc chân  |  xoạc chân
+0.50  khoanh bánh  |  khoanh bảnh
+1.00  Món ăn này ngon.  |  Món ăn này ngon!
+1.00  Cảm ơn bạn, nhưng tôi không thích nước chanh.  |  Cảm ơn bạn, nhưng tôi không thích nước chanh.
+1.00  Cảm ơn bạn, nhưng tôi không thích bánh mì.  |  Cảm ơn bạn nhưng tôi không thích bánh mì
+1.00  Tôi là người Mỹ.  |  Tôi là người Mỹ
+0.00  sữa  |  SỤ?
+1.00  Mời bạn ăn kem!  |  Mời bạn ăn kem!
+1.00  Cảm ơn bạn, nhưng tôi không thích ớt.  |  Cảm ơn bạn nhưng tôi không thích ớt
+1.00  Tôi là người Nhật Bản.  |  Tôi là người Nhật Bản
+0.50  bún chả  |  Bún cha
+0.80  Misa là người nước nào?  |  Missa là người nước nào?
+0.00  nem rán  |  NAME RUN
+0.78  Nhưng luýnh quýnh mãi, chú vẫn không bay được.  |  Nhưng luyến quính mãi, chú vẫn không bay được.
+0.91  May quá, bố chú ghi tên chú vào lớp nhảy dù.  |  May quá, bố chú ghi tên chú vào lớp nhảy du.
+1.00  Victor là người nước nào?  |  Victor là người nước nào?
+1.00  Món ăn này cay.  |  Món ăn này cay
+1.00  Yuto là người nước nào?  |  Yuto là người nước nào?
+1.00  Cảm ơn bạn, tôi rất thích sữa.  |  Cảm ơn bạn! Tôi rất thích sữa!
+1.00  Món ăn này thế nào?  |  Món ăn này thế nào?
+0.80  Mời bạn ăn bún chả!  |  Mời bạn ăn bún trà!

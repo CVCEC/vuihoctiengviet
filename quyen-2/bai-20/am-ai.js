@@ -1,5 +1,8 @@
 /* Giọng đọc AI cho câu sách không có file thu âm – tạo tự động bằng tools/thieu_tieng.js --gan */
-const AM_AI = {"Kore|Leo là người nước nào?":"../../am-ai/0c2fffd88e96.mp3",
+const AM_AI = {"Kore|Victor là người nước nào?":"../../am-ai/d22e8ee07c52.mp3",
+"Kore|Leo là người nước nào?":"../../am-ai/0c2fffd88e96.mp3",
+"Kore|Misa là người nước nào?":"../../am-ai/c086527a2dfc.mp3",
+"Kore|Yuto là người nước nào?":"../../am-ai/dd7ad79135ae.mp3",
 "Kore|Lý Long là người nước nào?":"../../am-ai/2cb940ad3235.mp3",
 "Kore|Emma là người nước nào?":"../../am-ai/19acc2a4dd66.mp3",
 "Kore|Từ Hà Nội đến Tokyo, đi máy bay mất bao lâu?":"../../am-ai/45c3445a56c1.mp3",

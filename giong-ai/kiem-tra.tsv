@@ -808,6 +808,7 @@ a2c8dde89f34	xoạc chân	1.0
 a2cea2b67660	Bạn thích đi tất màu gì?	1.0
 a2cf0cfc51eb	Có hai quyền vợ	0.5
 a2d4c3cf0093	Hói!	0.0
+a342f4a099c1	khoanh bảnh	0.5
 a375c9785824	Con gà đang làm gì?	1.0
 a3c18f797b78	2. Gọi em dạy	0.75
 a3c261e9e6fc	Chào!	0.0
@@ -854,6 +855,7 @@ ab9cd161686a	Rồi Năm kia, tớ đã được gói bánh chưng rồi. Chưa, 
 aba2583b49de	Mẹ chỉ cho bé Giữa hồ có tháp dùa	0.89
 abcaba06f514	Trong phòng khách có một bộ sofa, một cái TV và một bức tranh	0.8
 ac5f31fd34e8	có một hình chữ nhật.	1.0
+ac7bce9a0ffb	Món ăn này ngon!	1.0
 ad42405e83a8	Từ Hà Nội đến Tokyo, đi máy bay mất khoảng 5 tiếng	1.0
 ad476083a96a	Nhà cách trường bao xa?	1.0
 ad56fe578c69	Con cua có mấy chân?	1.0
@@ -862,6 +864,7 @@ ad827ab34970	Qua chanh	0.5
 ad9257c94faa	Khoa vui vẻ! Hô tay chào mọi người!	0.88
 ade282c7c765	Phải, cái bàn này cao	1.0
 adf5a734912f	Không phải! Đây là quả dừa!	1.0
+ae32cd2f71b2	Cảm ơn bạn, nhưng tôi không thích nước chanh.	1.0
 ae6810bffb7f	Mẹ đang nấu cơm Con cho mèo ăn giúp mẹ được không?	1.0
 ae6e7e5631d2	Đây là ông nội của em	1.0
 aee03c915f9f	Phải, đây là quả bưởi	1.0
@@ -871,9 +874,11 @@ af3e06fcc655	Có 10 hình tròn	1.0
 af43eace753d	Em họ em rất dễ thương	1.0
 afa4e3d8d420	Trong phòng ăn, có gì?	1.0
 afc42efc2b30	Cô huyền đi siêu thị bằng gì?	1.0
+b0202dc8e305	Cảm ơn bạn nhưng tôi không thích bánh mì	1.0
 b02070ee1adc	Nhà tử có 6 phòng Phòng khách, phòng bếp, 2 phòng ngủ và 2 phòng tắm	0.94
 b0358c1574f9	Tớ đánh răng lúc 6 giờ 10 phút.	1.0
 b03cc91cf46c	hoạt hình	1.0
+b07e183cc074	Tôi là người Mỹ	1.0
 b109534f24f7	Đây là em	1.0
 b1929b76bd68	có, tựu rất thích không, tựu không thích	0.75
 b1edcaa1c0f6	Đây là gì tôi?	0.75
@@ -892,6 +897,7 @@ b3c1c05670fc	Bạn có thích bơi không?	1.0
 b3ef5e8a292a	Hôm nay là ngày 8	1.0
 b430dca908e7	Dọn nha!	0.0
 b438fab80db4	Cậu học tiếng Việt với tớ nhé!	1.0
+b440bf0873d8	SỤ?	0.0
 b51ec9d10677	Được ạ, con giặt quần áo được.	1.0
 b54efaa83334	Anh ấy làm nghề gì?	1.0
 b56c04d59dc5	Đây là chị họ của Nam.	1.0
@@ -901,6 +907,7 @@ b5df0a8f06a6	Cẩm Bơi	0.5
 b612110ed4de	Tôi thích đội mũ màu trắng.	1.0
 b62aa891ab34	Số 5. Đây là gì?	1.0
 b658160e8b05	Không! Ông ấy không phải là kỹ sư.	0.88
+b664266567c2	Mời bạn ăn kem!	1.0
 b6a4a6f2ea78	Đây là ô tô	1.0
 b6c55bff2ba2	Chút tuyệt.	0.0
 b6d97a51e28a	xe buýt và ô tô con xe nào nhỏ hơn	1.0
@@ -923,12 +930,14 @@ bb0fce610d09	Hình chữ nhật màu gì?	1.0
 bb2628c8c627	Cô ấy có phải là cảnh sát không?	1.0
 bb59cc29096e	3. Giờ nghỉ, em rủ bạn lên tầng 2.	1.0
 bb5c930d386d	Con mèo đang ngủ	1.0
+bb60daf8e34e	Cảm ơn bạn nhưng tôi không thích ớt	1.0
 bbb030b1152e	vườn mít	1.0
 bc2bda9d7913	chi	0.0
 bc59ca01db3d	Buổi tối, mẹ của Nam thường xem TV, ít khi đi xem hát, không bao giờ đi chợ	0.92
 bc68b3dfbefa	Cái bàn này dài!	1.0
 bce0f7a41ad3	Trong phòng ngủ có một cái giường, một cái ghế và một cái tủ quần áo	1.0
 bcf2272b4ac6	hình tam giác màu vàng.	1.0
+bd1cc0c28bb1	Tôi là người Nhật Bản	1.0
 bd359725801e	Anh ấy là bác sĩ.	1.0
 bdeeeba0bd25	Tớ đi rồi.	1.0
 be1aed9d395a	Mấy giờ bạn tập thể giúp?	0.83
@@ -939,17 +948,21 @@ beacc60162fd	Không phải, đây là quả mít.	1.0
 bed42c77b534	Người này đang làm gì?	1.0
 bf31721e08ef	hình chữ nhật màu nâu Có	0.91
 c028cf03cc31	Ông	1.0
+c030523f7ebe	Bún cha	0.5
+c086527a2dfc	Missa là người nước nào?	0.8
 c0e78cac2a19	Buổi tối, Liên thường dùng máy tính, ít khi hát, không bao giờ đi công viên.	1.0
 c0f49ad34bb7	Bạn đừng ăn nhiều kẹo quá!	1.0
 c1541c460b34	Go!	0.0
 c15540325eb9	Cái bàn	1.0
 c161c6ac353f	Buổi tối, bố của Nam làm gì?	1.0
+c1a85801422f	NAME RUN	0.0
 c1efb79b2caa	Ba huyền làm nghề gì?	0.8
 c2698b281707	cua đá	1.0
 c2d9469bd4b0	Chích	1.0
 c306a234152a	Bạn sống ở đâu?	1.0
 c30dabb4221e		0.0
 c312c8804887	quyền sách ở trên cái bàn.	0.83
+c34bec28bea6	Nhưng luyến quính mãi, chú vẫn không bay được.	0.78
 c36dfcde9fef	Mìa?	0.0
 c3ca31aeb319	3. Nói với mẹ cho đi công viên	1.0
 c3ef72082faf	Con khỉ có hai tay, phải không?	1.0
@@ -999,10 +1012,12 @@ d0c1e5558324	Hôm nay là ngày 5	0.8
 d0c294bae4b9	Chị Tâm thế nào?	1.0
 d112cc200722	Bạn liên thế nào?	1.0
 d13b806f7894	bơi lội	1.0
+d179c4435b8d	May quá, bố chú ghi tên chú vào lớp nhảy du.	0.91
 d182ede9c86e	Nhà bà ở phố Nhà thơ	0.83
 d19eb1bf11da		0.0
 d1ce1c4e322c	Không, tớ đi vũng tàu vào mùa hè, gió biển mát lắm.	1.0
 d1d202752786	2. Giờ nghỉ, em rủ bạn ra sân chơi	1.0
+d22e8ee07c52	Victor là người nước nào?	1.0
 d27e25b65bce	Còn lượt	0.0
 d2927f33876e	Con gà đang chạy	1.0
 d2a24d5cb701	cửa hàng ở bên cạnh bệnh viện.	1.0
@@ -1044,6 +1059,7 @@ da82d0d294f5	Bạn thích quảng khăn màu gì?	0.83
 da8e13f36180	Có, anh tới nhảy dây giỏi.	0.83
 dac0f241439a	Các chú ấy có phải là thợ xây không?	1.0
 dbc05c21f45c	trong phòng làm việc có một cái bàn, một cái máy tính và một cái ghế.	1.0
+dbe279201af6	Món ăn này cay	1.0
 dc89c27b76f4	Hôm nay trời mát 22 độ	1.0
 dc945415cb52	Quyền vở màu trắng có to không?	0.86
 dce1f40d5fdf	Mũ đỏ	1.0
@@ -1052,11 +1068,13 @@ dd1492527875	Ai vui vẻ nhất?	1.0
 dd1aacf6d4f5	Mai thích mặc váy màu cam, đội mũ màu vàng	0.4
 dd690e9d388b	Tử đi học bằng xe đạp	0.83
 dd752297ff44	một quyển màu trắng, một quyển màu vàng.	1.0
+dd7ad79135ae	Yuto là người nước nào?	1.0
 de0052cf65d2	kiến nép bên gốc nấm	1.0
 de41cef0e31f	Bạn ấy bơi có nhanh không?	1.0
 de449d320a61	Cái bàn nhỏ có cao không?	1.0
 de78362188e1	Anh trai tớ rất thân thiện	1.0
 df51c0a4dee3	Chị May đi du lịch bằng gì?	0.86
+df80c43d9c42	Cảm ơn bạn! Tôi rất thích sữa!	1.0
 e00c46cf3b0a	Lan thích mặt màu gì?	0.6
 e02c43291a11	Ni	0.0
 e03cf83bee4a	Tù mù xanh, cao hôn tù mù nấu	0.25
@@ -1069,6 +1087,7 @@ e181c1c9fc5d	Con khỉ có mấy tai?	1.0
 e19c566ff3dc	Bút chỉ màu xanh có dài không?	0.86
 e1a0bdce7881	Phòng khách ở tầng 1	1.0
 e1a5ae8b8374	trong phòng ăn có tủ bếp phải không?	1.0
+e1b2405f38d4	Món ăn này thế nào?	1.0
 e1fa56e8703e	Huyền thích xem phim hoạt hình, con Xuân thích xem xiếc.	0.91
 e2aa7d1d85eb	Đây là mẹ của Nam.	1.0
 e2f3267534ff	Êng	0.0
@@ -1101,6 +1120,7 @@ e92c1a734ce9	Chim trả lời.	1.0
 e93f2841ded0	Xong!	0.0
 e94decee94cf	sẩm chấp	0.0
 e9abe025a7f4	Bạn hùng thế nào?	1.0
+e9d7285e942a	Mời bạn ăn bún trà!	0.8
 ea329e061429	Hình này là hình vuông	1.0
 ea3b931bb78c	Chào chào chú à!	0.5
 ea75578dbf09	trong phòng khách có gì?	1.0
