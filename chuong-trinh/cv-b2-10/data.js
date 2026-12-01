@@ -8,7 +8,7 @@ const BAI_HOC = {
   ma: 'cv-b2-10', bac: 2, so: 10, chuDiem: 'thoi-gian',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 10 · Ôn tập', en: 'CVCEC Programme · Level 2 · Lesson 10 · Review' },
   ten: 'Tin nhắn và thiệp chúc mừng', tenEn: 'Messages and greeting cards',
-  mucTieu: { chu: 'Mình viết được tin nhắn, thiệp chúc mừng ngắn.', en: 'I can write short messages and greeting cards.' },
+  mucTieu: { chu: 'Tôi viết được tin nhắn, thiệp chúc mừng ngắn.', en: 'I can write short messages and greeting cards.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Cháu', 'chúc', 'ông bà', 'mạnh khoẻ!'],
@@ -42,6 +42,26 @@ const BAI_HOC = {
           goiY: [
             { vi: 'Bà ngủ rồi thì không gọi được.', en: 'Once she’s asleep, you can’t call.' }, null,
             { vi: 'Trước động từ, dùng “trước khi”.', en: 'Before a verb, use “trước khi”.' }
+          ] },
+        { truoc: 'Cảm ơn bạn đã đến dự tiệc. Đây là món quà đẹp', sau: 'mình nhận được hôm nay.', chon: ['hơn', 'nhất', 'bằng'], dung: 1,
+          goiY: [
+            { vi: 'So với mọi món quà: dùng “nhất”.', en: 'Compared with every gift: use “nhất”.' }, null,
+            { vi: 'So với mọi món quà: dùng “nhất”.', en: 'Compared with every gift: use “nhất”.' }
+          ] },
+        { truoc: '– Bạn đã nhận được thiệp mời chưa? – Mình nhận', sau: 'rồi, cảm ơn bạn nhé!', chon: ['được', 'chưa', 'đang'], dung: 0,
+          goiY: [ null,
+            { vi: 'Có “rồi” ở sau: “nhận được rồi”.', en: '“rồi” follows: “nhận được rồi” (got it).' },
+            { vi: 'Có “rồi” ở sau: “nhận được rồi”.', en: '“rồi” follows: “nhận được rồi” (got it).' }
+          ] },
+        { truoc: 'Cháu', sau: 'gửi lời chúc Tết đến ông bà sớm, vì Tết này cháu không về được.', chon: ['muốn', 'cần', 'thích'], dung: 0,
+          goiY: [ null,
+            { vi: 'Đây là mong muốn của cháu: dùng “muốn”.', en: 'This is the grandchild’s wish: use “muốn”.' },
+            { vi: '“Thích” nói sở thích lâu dài, không phải mong muốn lúc này.', en: '“Thích” is a lasting liking, not a wish right now.' }
+          ] },
+        { truoc: 'Thiệp mời ghi: tiệc cưới tổ chức', sau: 'nhà hàng Sen Vàng, sáu giờ tối chủ nhật.', chon: ['ở', 'trên', 'dưới'], dung: 0,
+          goiY: [ null,
+            { vi: 'Nói nơi tổ chức: “ở nhà hàng…”.', en: 'For the venue: “ở nhà hàng…”.' },
+            { vi: 'Nói nơi tổ chức: “ở nhà hàng…”.', en: 'For the venue: “ở nhà hàng…”.' }
           ] }
       ] },
     { ma: 'xep-cau', loai: 'xep-cau', soTay: 'xep-cau', mang: 'viet',
@@ -50,7 +70,11 @@ const BAI_HOC = {
       luot: [
         { manh: [['Chúc', 'chuc'], ['bạn', 'ng'], ['tuổi mới', 'tm'], ['thật vui!', 'bo']], tron: [2, 0, 3, 1] },
         { manh: [['Mình', 'chu'], ['muốn', 'tt'], ['mời', 'dt'], ['bạn', 'ng2'], ['đi ăn tối.', 'bo']], tron: [3, 0, 4, 2, 1] },
-        { manh: [['Bạn', 'chu'], ['nhận', 'dt'], ['được', 'duoc'], ['thiệp', 'bo'], ['chưa?', 'cr']], tron: [4, 2, 0, 3, 1] }
+        { manh: [['Bạn', 'chu'], ['nhận', 'dt'], ['được', 'duoc'], ['thiệp', 'bo'], ['chưa?', 'cr']], tron: [4, 2, 0, 3, 1] },
+        { manh: [['Chúc', 'chuc'], ['ông bà', 'ng'], ['năm mới', 'tm'], ['mạnh khoẻ!', 'bo']], tron: [3, 1, 0, 2] },
+        { manh: [['Mình', 'chu'], ['muốn', 'tt'], ['mời', 'dt'], ['cả nhà', 'ng2'], ['đến dự sinh nhật.', 'bo']], tron: [2, 4, 0, 3, 1] },
+        { manh: [['Bạn', 'chu'], ['nhận', 'dt'], ['được', 'duoc'], ['quà', 'bo'], ['chưa?', 'cr']], tron: [3, 4, 1, 0, 2] },
+        { manh: [['Chúc', 'chuc'], ['cô', 'ng'], ['ngày Nhà giáo', 'tm'], ['vui vẻ!', 'bo']], tron: [2, 0, 3, 1] }
       ],
       goiY: {
         'chuc>ng': { vi: 'Lời chúc mở đầu bằng “Chúc”.', en: 'A wish starts with “Chúc”.' },
@@ -90,9 +114,69 @@ const BAI_HOC = {
           { bieu: '🎂', ten: 'sinh nhật', loi: 'nghia', goiY: { vi: '“Trăm năm hạnh phúc” là lời chúc đám cưới.', en: '“A hundred years of happiness” is a wedding wish.' } },
           { bieu: '💒', ten: 'đám cưới' },
           { bieu: '🎓', ten: 'tốt nghiệp', loi: 'nghia', goiY: { vi: '“Trăm năm hạnh phúc” là lời chúc đám cưới.', en: '“A hundred years of happiness” is a wedding wish.' } }
+        ] },
+        { chu: 'Chúc mừng bạn tốt nghiệp! Chúc bạn sớm tìm được việc tốt.', tu: 'tốt nghiệp', dung: 1, tranh: [
+          { bieu: '🎂', ten: 'sinh nhật', loi: 'nghia', goiY: { vi: '“Tốt nghiệp” là học xong.', en: '“Tốt nghiệp” means graduating.' } },
+          { bieu: '🎓', ten: 'tốt nghiệp' },
+          { bieu: '🧧', ten: 'Tết', loi: 'nghia', goiY: { vi: '“Tốt nghiệp” là học xong.', en: '“Tốt nghiệp” means graduating.' } }
+        ] },
+        { chu: 'Chúc mừng anh chị có em bé! Chúc bé ngoan, mau lớn.', tu: 'có em bé', dung: 2, tranh: [
+          { bieu: '💒', ten: 'đám cưới', loi: 'nghia', goiY: { vi: '“Bé ngoan, mau lớn”: lời chúc em bé mới sinh.', en: '“Be good, grow fast”: a wish for a newborn.' } },
+          { bieu: '🏠', ten: 'nhà mới', loi: 'nghia', goiY: { vi: '“Bé ngoan, mau lớn”: lời chúc em bé mới sinh.', en: '“Be good, grow fast”: a wish for a newborn.' } },
+          { bieu: '👶', ten: 'có em bé' }
+        ] },
+        { chu: 'Chúc mừng nhà mới! Chúc anh chị nhiều niềm vui ở tổ ấm mới.', tu: 'nhà mới', dung: 0, tranh: [
+          { bieu: '🏠', ten: 'nhà mới' },
+          { bieu: '🎓', ten: 'tốt nghiệp', loi: 'nghia', goiY: { vi: '“Tổ ấm mới” là ngôi nhà mới.', en: '“A new nest” means a new home.' } },
+          { bieu: '👶', ten: 'có em bé', loi: 'nghia', goiY: { vi: '“Tổ ấm mới” là ngôi nhà mới.', en: '“A new nest” means a new home.' } }
+        ] },
+        { chu: 'Chúc ông bà năm mới sống lâu trăm tuổi.', tu: 'Tết', dung: 1, tranh: [
+          { bieu: '🎂', ten: 'sinh nhật', loi: 'nghia', goiY: { vi: '“Năm mới” là dịp Tết.', en: '“Năm mới” (new year) means Tết.' } },
+          { bieu: '🧧', ten: 'Tết' },
+          { bieu: '💒', ten: 'đám cưới', loi: 'nghia', goiY: { vi: '“Năm mới” là dịp Tết.', en: '“Năm mới” (new year) means Tết.' } }
         ] }
       ] }
   ],
+  // Đợt C: đoạn nghe (tính vào Nghe) và nhiệm vụ viết (thiệp chúc mừng, máy chấm hình thức)
+  doanNghe: {
+    bieu: '📱', kieu: { vi: 'Tin nhắn thoại', en: 'Voice message' },
+    tinhHuong: { vi: 'Thảo gửi tin nhắn thoại mời bạn dự sinh nhật.', en: 'Thảo sends you a voice message inviting you to her birthday party.' },
+    cau: [
+      'Chào bạn, mình là Thảo đây.',
+      'Thứ bảy tuần này là sinh nhật mình, mình muốn mời bạn đến dự.',
+      'Tiệc bắt đầu lúc sáu giờ rưỡi tối, ở nhà hàng Sen Vàng, trên tầng ba.',
+      'Nhà hàng ở đường Lê Lợi, đối diện bưu điện.',
+      'Mình đã mời các bạn trong lớp tiếng Việt, cả cô giáo nữa.',
+      'Bạn không cần mang quà đâu, bạn đến là mình vui rồi.',
+      'Nếu bạn đi xe máy thì gửi xe ở dưới tầng hầm nhé.',
+      'Trước khi đến, bạn nhắn cho mình một tin để mình xuống đón.',
+      'Bạn đã nhận được thiệp mời mình gửi qua email chưa?',
+      'Nếu chưa nhận được thì nhắn mình, mình gửi lại.',
+      'Nhà hàng có món lẩu rất ngon, mình đã đặt bàn cho mười người rồi.',
+      'Hẹn gặp bạn tối thứ bảy nhé!'
+    ],
+    hoi: [
+      { hoi: 'Tiệc sinh nhật bắt đầu lúc mấy giờ?', en: 'What time does the party start?', chon: ['Sáu giờ tối', 'Sáu giờ rưỡi tối', 'Bảy giờ rưỡi tối'], dung: 1 },
+      { hoi: 'Nhà hàng ở đâu?', en: 'Where is the restaurant?', chon: ['Đường Lê Lợi, đối diện bưu điện', 'Cạnh lớp tiếng Việt', 'Đường Lê Lợi, cạnh chợ'], dung: 0 },
+      { hoi: 'Thảo đã mời những ai?', en: 'Who has Thảo invited?', chon: ['Chỉ gia đình', 'Các bạn lớp tiếng Việt và cô giáo', 'Đồng nghiệp ở công ty'], dung: 1 },
+      { hoi: 'Trước khi đến, bạn cần làm gì?', en: 'What should you do before you arrive?', chon: ['Mua quà', 'Nhắn tin cho Thảo', 'Gửi email'], dung: 1 }
+    ]
+  },
+  nhiemVu: {
+    loai: 'viet', kieu: 'cau', soCau: [3, 6],
+    tinhHuong: { vi: 'Một người bạn Việt Nam sắp sinh nhật (hoặc sắp đến Tết). Viết thiệp chúc mừng gửi bạn ấy.', en: 'A Vietnamese friend has a birthday coming up (or Tết is coming). Write them a greeting card.' },
+    y: [
+      { vi: 'Gọi tên người nhận.', en: 'Address the person.' },
+      { vi: 'Lời chúc: Chúc… / Chúc mừng…', en: 'A wish: Chúc… / Chúc mừng…' },
+      { vi: 'Một câu về bạn ấy hoặc một kỷ niệm, rồi ký tên.', en: 'A line about them or a memory, then sign your name.' }
+    ],
+    canDung: [
+      { ten: { vi: 'Chúc / Chúc mừng', en: 'Chúc / Chúc mừng' }, tu: ['chúc'] },
+      { ten: { vi: 'lời chúc: vui, khoẻ, hạnh phúc…', en: 'a wish word: vui, khoẻ, hạnh phúc…' }, tu: ['vui', 'khoẻ', 'khỏe', 'hạnh phúc', 'thành công', 'may mắn', 'bình an', 'an khang', 'như ý', 'thịnh vượng'] },
+      { ten: { vi: 'ôn Bậc 2: đã / sẽ / muốn / hơn…', en: 'Level 2 review: đã / sẽ / muốn / hơn…' }, tu: ['đã', 'đang', 'sẽ', 'muốn', 'thích', 'cần', 'hơn', 'nhất', 'rồi', 'chưa', 'trước khi', 'sau khi'] }
+    ],
+    mau: 'Hà thân mến,\nChúc mừng sinh nhật bạn!\nChúc bạn tuổi mới luôn khoẻ mạnh, vui vẻ và thành công hơn.\nCảm ơn bạn đã giúp mình học tiếng Việt suốt năm qua.\nThân mến, Anna'
+  },
   qua: {
     bieu: '🧧', ten: 'Lời chúc Tết',
     dong: [

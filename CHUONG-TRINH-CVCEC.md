@@ -10,7 +10,7 @@
 
 - Chương trình **tham chiếu** Khung năng lực tiếng Việt dùng cho người nước ngoài (6 bậc, ban hành kèm Thông tư 17/2015/TT-BGDĐT). Chỉ ghi "tham chiếu"; không ghi "đạt chuẩn", không gọi là chứng chỉ.
 - Mỗi bậc **10 chủ điểm (10 bài)**, tổng **40 bài**. Mỗi bài đặt trên một chủ điểm và các câu "Mình làm được…" của `TTV_LO_TRINH` (`mau-chung/v1/ttv-lo-trinh.js`). Cột "đối chiếu" ghi câu gốc theo dạng `B2 · Nói 1` (bậc · kỹ năng · thứ tự câu trong `lam_duoc`).
-- Mỗi bài theo **vòng học 5 bước** (CLAUDE.md, "Gamification, ít chữ"): Nghe câu mục tiêu → Xem mẫu (hình động 2 giây) → Chơi 3–5 lượt mỗi trò → Sao 1–3 và bưu thiếp văn hoá → "Bài tiếp" hoặc "Ôn lại" khi dưới 80%. Bậc 2 có lời hướng dẫn tiếng Anh đầy đủ; Bậc 3 trở đi giảm dần.
+- Mỗi bài theo **vòng học 5 bước** (CLAUDE.md, "Gamification, ít chữ"): Nghe câu mục tiêu → Xem mẫu (hình động 2 giây) → Chơi 3–5 lượt mỗi trò (Bậc 2 từ Đợt C: 6–8 lượt, thêm đoạn nghe và một nhiệm vụ Nói hoặc Viết) → Sao 1–3 và bưu thiếp văn hoá → "Bài tiếp" hoặc "Ôn lại" khi dưới 80%. Bậc 2 có lời hướng dẫn tiếng Anh đầy đủ; Bậc 3 trở đi giảm dần.
 - **Ngữ pháp vui**: 6 điểm mỗi bậc (danh sách đã duyệt), mỗi điểm là trọng tâm của ít nhất một bài; các bài còn lại ôn lại điểm đã học (ghi "ôn"). Mã đề xuất cho tuyến Ngữ pháp vui: `np-b<bậc>-<tên>`.
 - **Ví dụ, câu bài, trò chơi, giải thích do CVCEC tự soạn, không chép sách.** Thứ tự kiến thức ngữ pháp tham chiếu: Binh Ngo, *Vietnamese: An Essential Grammar* (Routledge, 2020); Tri C. Tran, *Essential Vietnamese Grammar* (Tuttle).
 - **Bài liên quan ở nguphap.cvcec.org**: chỉ ghi khi có; nhãn bậc theo `TTV_LO_TRINH.nhanBai.nguphap`. Bài có nhãn khác bậc được ghi rõ nhãn để đọc thêm (ôn hoặc chuẩn bị). Ngữ pháp tiếng Việt chưa có bài nhãn Bậc 5. Đường dẫn: `https://nguphap.cvcec.org/bai.html#bai-N`.
@@ -19,7 +19,30 @@
 
 **Trạng thái:** CVCEC đã duyệt khung 40 chủ điểm và bài mẫu `cv-b2-01` (30-11-2026). **Bậc 2 đã làm đủ 10 bài** (`cv-b2-01` … `cv-b2-10`, nối nhau bằng nút "Bài tiếp"; `cv-b2-10` nối sang `tc-b01`). Bậc 3–5: soạn mẫu, duyệt rồi mới làm tiếp; các bài chưa làm hiện "Đang soạn" trên trang chủ.
 
-**Kỹ năng trên trang bài (bình duyệt, 01-12-2026):** bước 1 và bước 5 chỉ báo kỹ năng có trò đo thật: Chọn tranh = Nghe; Điền từ và Xếp câu (ghép mảnh có sẵn) = Đọc. Nghe loa, nói theo câu mẫu không tính là Nói; Xếp câu không tính là Viết. Các dòng "Nói", "Viết" dưới đây là mục tiêu của chủ điểm; nhiệm vụ nói/viết thật làm ở Đợt C. `hoatDong` gửi cổng vẫn là mã trò (`chon-tranh`, `dien-tu`, `xep-cau`).
+**Kỹ năng trên trang bài (bình duyệt, 01-12-2026):** bước 1 và bước 5 chỉ báo kỹ năng có trò đo thật: Chọn tranh và Đoạn nghe = Nghe; Điền từ và Xếp câu (ghép mảnh có sẵn) = Đọc; nhiệm vụ nói = Nói; nhiệm vụ viết = Viết. Nghe loa, nói theo câu mẫu không tính là Nói; Xếp câu không tính là Viết. `hoatDong` gửi cổng là mã trò (`chon-tranh`, `dien-tu`, `xep-cau`), `nghe` (đoạn nghe), `noi` hoặc `viet` (nhiệm vụ); `soTroChoi` = 5.
+
+**Bậc 2 · Đợt C (bình duyệt N5, CVCEC duyệt 01-12-2026):** trước Đợt C mỗi bài có 3 trò × 3 lượt (khoảng 90 lượt cả bậc), nên ngưỡng 80% trên 3 lượt thực chất là 100%. Nay mỗi bài Bậc 2 có:
+- **3 trò × 7 lượt** (giữ 3 lượt cũ, thêm 4 lượt cùng chủ điểm, cùng điểm ngữ pháp).
+- **Một đoạn nghe** khoảng 120–150 tiếng (60–90 giây) đúng kiểu khung đã hứa (tin nhắn thoại, lời người bán, bản tin thời tiết, lời chỉ đường, lời dặn của bác sĩ…), có 4 câu hỏi chọn đáp án. Nghe cả bài hoặc từng câu (`TTV.phat`, chưa có tệp giọng thì tạm giọng máy); lời chỉ hiện khi trả lời xong hoặc bấm "Xem lời". Tính vào Nghe.
+- **Một nhiệm vụ thật**, xen kẽ: **Nói** ở bài 1, 3, 5, 7, 9 (đóng vai, có 3 ý cần nói, câu mẫu có loa; ghi âm chỉ trên máy bằng MediaRecorder, nghe lại bản của mình và so với bản mẫu, tự đánh dấu 3 tiêu chí; không nhận dạng giọng nói, không gửi, không lưu bản ghi, đóng trang là mất; không có micro thì nói thành tiếng rồi bấm "Tôi đã nói"). **Viết** ở bài 2, 4, 6, 8, 10 (danh sách hoặc 2–6 câu; máy chấm hình thức trên máy: số câu/dòng, từ cần dùng, so chữ đã chuẩn hoá NFC; có bài mẫu để tự so; bài viết không lưu, không gửi).
+- Ngưỡng 80% tính trên 25 lượt đo khách quan (21 lượt trò chơi + 4 câu hỏi nghe). Nhiệm vụ Nói (tự đánh giá) và Viết (chấm hình thức) hiện riêng ở bước 5, không chặn "Bài tiếp".
+- Câu mục tiêu và nhãn đổi xưng "Tôi" cho người học 15+: "Tôi làm được…" / "I can…".
+- Kiểm tra dữ liệu: `node tools/kiem-cv.js` (6–8 lượt mỗi trò, đoạn nghe 120–200 tiếng với 3–4 câu hỏi, đúng một nhiệm vụ, đáp án nằm trong lựa chọn, bài mẫu viết đạt, chữ NFC).
+
+| Bài | Đoạn nghe | Nhiệm vụ |
+|---|---|---|
+| cv-b2-01 | Tin nhắn thoại: nhờ mua đồ ăn trưa cho cả nhóm | **Nói**: đóng vai gọi món ở quán phở |
+| cv-b2-02 | Lời người bán hoa quả nói giá (giọng miền Nam: ký, trái cây) | **Viết**: danh sách đi chợ 5–7 dòng, có số lượng và một ghi chú so sánh |
+| cv-b2-03 | Lời kể: một ngày làm việc của anh Tuấn | **Nói**: kể một ngày của mình, có giờ, trước khi / sau khi |
+| cv-b2-04 | Tin nhắn thoại hẹn gặp (ngày, giờ, nơi) | **Viết**: tin nhắn hẹn đi ăn tối (ngày, giờ, nơi, đã/đang/sẽ) |
+| cv-b2-05 | Bản tin thời tiết trên đài | **Nói**: gọi video kể thời tiết nơi mình sống, so sánh với Hà Nội / TP. Hồ Chí Minh |
+| cv-b2-06 | Lời chỉ đường đến bưu điện | **Viết**: lời chỉ đường từ một nơi gần nhà đến nhà mình |
+| cv-b2-07 | Tin nhắn thoại của mẹ: việc nào xong rồi, việc nào chưa | **Nói**: chia việc nhà với người cùng nhà (… chưa? → … rồi / chưa …) |
+| cv-b2-08 | Lời dặn của bác sĩ khi bị cảm cúm | **Viết**: tin nhắn xin nghỉ làm / nghỉ học vì ốm |
+| cv-b2-09 | Lời giới thiệu sở thích ở câu lạc bộ tiếng Việt | **Nói**: giới thiệu sở thích, thích A hơn B, vì… |
+| cv-b2-10 | Tin nhắn thoại mời dự sinh nhật (ôn tập) | **Viết**: thiệp chúc mừng sinh nhật hoặc Tết |
+
+Bậc 3 vẫn tạm dừng: chờ CVCEC duyệt bài mẫu rồi mới làm tiếp.
 
 ---
 
@@ -28,7 +51,7 @@
 Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/bằng · muốn/thích/cần + động từ · ở/trong/trên/dưới · trước khi/sau khi.
 
 ### cv-b2-01 · Tôi muốn gọi món / I'd like to order — chủ điểm `mon-an` · **bài mẫu đã làm, CVCEC duyệt 30-11-2026**
-- Mình làm được: Mình gọi được món và nói được điều mình muốn, thích, cần. (đối chiếu B2 · Nói 1, B2 · Nói 3)
+- Tôi làm được: Tôi gọi được món và nói được điều tôi muốn, thích, cần. (đối chiếu B2 · Nói 1, B2 · Nói 3)
 - Nghe: nghe câu gọi món, chọn tranh món ăn, đồ uống đúng (trò Chọn tranh).
 - Nói: nghe và nói theo 3 câu mẫu; đọc câu gọi món trên bưu thiếp.
 - Đọc: đọc câu có chỗ trống, chọn muốn / thích / cần hợp ngữ cảnh (trò Điền từ).
@@ -36,9 +59,10 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: **muốn / thích / cần + động từ** (`np-b2-muon-thich-can`).
 - Bưu thiếp: Phở – "bát phở" (Bắc), "tô phở" (Nam); "Cho tôi một bát phở bò tái."
 - nguphap: Bài 12 "Đại từ và cách xưng hô" (nhãn Bậc 2).
+- Đợt C: đoạn nghe tin nhắn thoại nhờ mua đồ ăn trưa; nhiệm vụ **Nói**: đóng vai gọi món ở quán phở.
 
 ### cv-b2-02 · Đi chợ, hỏi giá / At the market: asking prices — `mon-an` · **đã làm** (`chuong-trinh/cv-b2-02/`)
-- Mình làm được: Mình hỏi giá, so sánh và mua được đồ ở chợ. (B2 · Nói 1, B2 · Nghe 2)
+- Tôi làm được: Tôi hỏi giá, so sánh và mua được đồ ở chợ. (B2 · Nói 1, B2 · Nghe 2)
 - Nghe: nghe người bán nói giá, chọn số tiền đúng.
 - Nói: đóng vai mua bán: "Bao nhiêu tiền một cân?", trả giá nhẹ nhàng.
 - Đọc: đọc bảng giá ở sạp hoa quả, tìm món rẻ nhất.
@@ -46,9 +70,10 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: **so sánh hơn / nhất / bằng** (đắt hơn, rẻ nhất, to bằng).
 - Bưu thiếp: Chợ nổi Cái Răng – mua bán trên ghe, "cây bẹo" treo hàng.
 - nguphap: Bài 10 "Tính từ và mức độ", Bài 11 "Số từ, số lượng và thứ tự" (nhãn Bậc 2).
+- Đợt C: đoạn nghe lời người bán nói giá (giọng miền Nam); nhiệm vụ **Viết**: danh sách đi chợ có số lượng.
 
 ### cv-b2-03 · Một ngày của tôi / My day — `sinh-hoat` · **đã làm** (`chuong-trinh/cv-b2-03/`)
-- Mình làm được: Mình kể được một ngày của mình theo thứ tự. (B2 · Nói 2, B2 · Viết 1)
+- Tôi làm được: Tôi kể được một ngày của tôi theo thứ tự. (B2 · Nói 2, B2 · Viết 1)
 - Nghe: nghe một bạn kể ngày của mình, xếp tranh theo giờ.
 - Nói: kể 4–5 việc trong ngày với giờ giấc.
 - Đọc: đọc nhật ký ngắn, trả lời "làm gì, lúc mấy giờ".
@@ -56,9 +81,10 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: **trước khi / sau khi**.
 - Bưu thiếp: Cà phê sáng vỉa hè – ghế nhựa thấp, "cà phê sữa đá".
 - nguphap: Bài 8 "Danh từ và nhóm danh từ" (nhãn Bậc 2).
+- Đợt C: đoạn nghe một người kể ngày làm việc; nhiệm vụ **Nói**: kể một ngày của mình.
 
 ### cv-b2-04 · Hẹn gặp: ngày và giờ / Making plans: days and times — `thoi-gian` · **đã làm** (`chuong-trinh/cv-b2-04/`)
-- Mình làm được: Mình hẹn được ngày giờ và nói việc đã làm, đang làm, sẽ làm. (B2 · Nghe 2, B2 · Nói 2)
+- Tôi làm được: Tôi hẹn được ngày giờ và nói việc đã làm, đang làm, sẽ làm. (B2 · Nghe 2, B2 · Nói 2)
 - Nghe: nghe tin nhắn thoại hẹn gặp, ghi ngày và giờ.
 - Nói: gọi điện hẹn bạn đi ăn, đổi lịch hẹn.
 - Đọc: đọc lịch tuần, tìm buổi còn trống.
@@ -66,9 +92,10 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: **đã / đang / sẽ**.
 - Bưu thiếp: Lịch âm – ngày rằm, mùng một; "Hẹn gặp nhau vào mùng Hai Tết".
 - nguphap: Bài 31 "Câu tường thuật và câu nghi vấn" (nhãn Bậc 2).
+- Đợt C: đoạn nghe tin nhắn thoại hẹn gặp; nhiệm vụ **Viết**: tin nhắn hẹn gặp có ngày, giờ, nơi.
 
 ### cv-b2-05 · Thời tiết bốn mùa / Weather and seasons — `thoi-tiet` · **đã làm** (`chuong-trinh/cv-b2-05/`)
-- Mình làm được: Mình hiểu bản tin thời tiết ngắn và nói về thời tiết nơi mình sống. (B2 · Nghe 3, B2 · Đọc 1)
+- Tôi làm được: Tôi hiểu bản tin thời tiết ngắn và nói về thời tiết nơi tôi sống. (B2 · Nghe 3, B2 · Đọc 1)
 - Nghe: nghe dự báo thời tiết ngắn, chọn biểu tượng nắng, mưa, nhiệt độ.
 - Nói: so sánh thời tiết nơi mình sống với Hà Nội, TP. Hồ Chí Minh.
 - Đọc: đọc đoạn văn về bốn mùa ở miền Bắc.
@@ -76,9 +103,10 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: ôn **đã / đang / sẽ** (ngày mai sẽ mưa) và **so sánh hơn** (lạnh hơn).
 - Bưu thiếp: Mùa mưa miền Nam – mưa rào buổi chiều, áo mưa bên đường.
 - nguphap: Bài 10 "Tính từ và mức độ" (nhãn Bậc 2).
+- Đợt C: đoạn nghe bản tin thời tiết; nhiệm vụ **Nói**: kể và so sánh thời tiết nơi mình sống.
 
 ### cv-b2-06 · Hỏi đường / Asking the way — `hoi-duong` · **đã làm** (`chuong-trinh/cv-b2-06/`)
-- Mình làm được: Mình hỏi đường và hiểu lời chỉ đường ngắn. (B2 · Nghe 1, B2 · Nói 1)
+- Tôi làm được: Tôi hỏi đường và hiểu lời chỉ đường ngắn. (B2 · Nghe 1, B2 · Nói 1)
 - Nghe: nghe lời chỉ đường, đi theo trên bản đồ phố.
 - Nói: hỏi đường lịch sự: "Xin lỗi, cho tôi hỏi… ở đâu ạ?"
 - Đọc: đọc biển báo, bảng chỉ dẫn trong ga, bệnh viện.
@@ -86,9 +114,10 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: **ở / trong / trên / dưới**.
 - Bưu thiếp: Phố cổ Hà Nội – 36 phố phường, tên phố theo nghề.
 - nguphap: Bài 31 "Câu tường thuật và câu nghi vấn" (nhãn Bậc 2).
+- Đợt C: đoạn nghe lời chỉ đường; nhiệm vụ **Viết**: lời chỉ đường đến nhà mình.
 
 ### cv-b2-07 · Việc nhà / Housework — `sinh-hoat` · **đã làm** (`chuong-trinh/cv-b2-07/`)
-- Mình làm được: Mình hỏi và trả lời được việc gì đã làm xong, việc gì chưa làm. (B2 · Nói 2, B2 · Đọc 2)
+- Tôi làm được: Tôi hỏi và trả lời được việc gì đã làm xong, việc gì chưa làm. (B2 · Nói 2, B2 · Đọc 2)
 - Nghe: nghe cuộc trò chuyện trong gia đình, đánh dấu việc đã xong.
 - Nói: chia việc nhà, hỏi "Con rửa bát chưa?" – "Con rửa rồi."
 - Đọc: đọc giấy nhắn việc nhà dán trên tủ lạnh.
@@ -96,9 +125,10 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: **chưa / rồi**.
 - Bưu thiếp: Mâm cơm gia đình – mời cả nhà trước khi ăn: "Mời bố mẹ ăn cơm."
 - nguphap: Bài 33 "Câu phủ định" (nhãn Bậc 2).
+- Đợt C: đoạn nghe tin nhắn thoại của mẹ về việc nhà; nhiệm vụ **Nói**: chia việc nhà. Từ mới hai miền: bố, mẹ (Bắc) / ba, má (Nam).
 
 ### cv-b2-08 · Đi khám bệnh / Seeing a doctor — `suc-khoe` · **đã làm** (`chuong-trinh/cv-b2-08/`)
-- Mình làm được: Mình nói được mình bị đau ở đâu và hiểu lời dặn của bác sĩ. (B2 · Nghe 3, B2 · Nói 1)
+- Tôi làm được: Tôi nói được tôi bị đau ở đâu và hiểu lời dặn của bác sĩ. (B2 · Nghe 3, B2 · Nói 1)
 - Nghe: nghe bác sĩ dặn, chọn việc cần làm, việc không nên làm.
 - Nói: kể triệu chứng: "Tôi bị đau đầu từ hôm qua."
 - Đọc: đọc nhãn thuốc, đơn thuốc ngắn (sáng, trưa, tối).
@@ -106,9 +136,10 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: ôn **cần + động từ** và **chưa / rồi** (uống thuốc chưa?).
 - Bưu thiếp: Cháo hành – món người Việt nấu khi ốm, "ăn cháo cho mau khoẻ".
 - nguphap: Bài 32 "Câu mệnh lệnh và câu cảm thán" (nhãn Bậc 2).
+- Đợt C: đoạn nghe lời dặn của bác sĩ; nhiệm vụ **Viết**: tin nhắn xin nghỉ vì ốm.
 
 ### cv-b2-09 · Sở thích, thể thao / Hobbies and sport — `so-thich` · **đã làm** (`chuong-trinh/cv-b2-09/`)
-- Mình làm được: Mình nói được điều mình thích và không thích, kèm lý do ngắn. (B2 · Nói 3)
+- Tôi làm được: Tôi nói được điều tôi thích và không thích, kèm lý do ngắn. (B2 · Nói 3)
 - Nghe: nghe hai bạn nói về sở thích, nối người với hoạt động.
 - Nói: hỏi – đáp về sở thích cuối tuần.
 - Đọc: đọc thông báo câu lạc bộ thể thao, tìm giờ tập.
@@ -116,9 +147,10 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: ôn **thích + động từ** và **so sánh** (thích bơi hơn chạy).
 - Bưu thiếp: Đá cầu – trò chơi đường phố, công viên buổi sáng.
 - nguphap: Bài 10 "Tính từ và mức độ" (nhãn Bậc 2).
+- Đợt C: đoạn nghe lời giới thiệu sở thích ở câu lạc bộ; nhiệm vụ **Nói**: giới thiệu sở thích.
 
 ### cv-b2-10 · Tin nhắn và thiệp chúc mừng / Messages and greeting cards — `thoi-gian` · ôn tập Bậc 2 · **đã làm** (`chuong-trinh/cv-b2-10/`)
-- Mình làm được: Mình viết được tin nhắn, thiệp chúc mừng ngắn. (B2 · Viết 2, B2 · Đọc 2)
+- Tôi làm được: Tôi viết được tin nhắn, thiệp chúc mừng ngắn. (B2 · Viết 2, B2 · Đọc 2)
 - Nghe: nghe lời chúc sinh nhật, chúc Tết, chọn dịp đúng.
 - Nói: nói lời chúc ngắn hợp người nghe (ông bà, bạn bè).
 - Đọc: đọc thiệp, tin nhắn, tìm thông tin ngày giờ, nơi.
@@ -126,6 +158,7 @@ Ngữ pháp vui Bậc 2: đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/
 - Ngữ pháp vui: ôn tổng hợp 6 điểm Bậc 2 (đã/đang/sẽ, chưa/rồi, so sánh, muốn/thích/cần, ở/trong/trên/dưới, trước khi/sau khi).
 - Bưu thiếp: Lời chúc Tết – "An khang thịnh vượng", "Vạn sự như ý".
 - nguphap: Bài 12 "Đại từ và cách xưng hô" (nhãn Bậc 2).
+- Đợt C: đoạn nghe tin nhắn thoại mời dự sinh nhật; nhiệm vụ **Viết**: thiệp chúc mừng.
 
 ---
 
@@ -452,5 +485,6 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 ## Ghi chú cho người soạn
 
 - Mỗi bài mới: sao chép `chuong-trinh/cv-b2-01/`, sửa `data.js` (const `BAI_HOC`), đặt `href` cho bài trong `chuong-trinh/muc-luc.js`, chạy `node tools/thieu_tieng.js` để thêm câu vào `giong-ai/can-doc.tsv` (robot giọng AI Kore đọc dần), rồi `node tools/thieu_tieng.js --gan` khi đã có tệp.
-- Kết quả gửi lên cổng: `TTV.ghiKetQua({ bai: "cv-b2-01", hoatDong: "chon-tranh" | "xep-cau" | "dien-tu", soTroChoi: 3, … })`. Khi CVCEC duyệt, thêm nhãn `{ ma: "cv-b2-(0[1-9]|10)", bac: 2, … }` vào `TTV_LO_TRINH.nhanBai.vuihoc` (mau-chung) và tên vào `TEN_LUAT` của cổng.
-- Bài `cv-…` không tạo khoá localStorage nào.
+- Kết quả gửi lên cổng: `TTV.ghiKetQua({ bai: "cv-b2-01", hoatDong: "chon-tranh" | "xep-cau" | "dien-tu" | "nghe" | "noi" | "viet", soTroChoi: 5, … })`. Nhiệm vụ nói/viết không gửi chữ hay âm thanh của người học (không có `cau`). Khi CVCEC duyệt, thêm nhãn `{ ma: "cv-b2-(0[1-9]|10)", bac: 2, … }` vào `TTV_LO_TRINH.nhanBai.vuihoc` (mau-chung) và tên vào `TEN_LUAT` của cổng.
+- Bài `cv-…` không tạo khoá localStorage nào. Bản ghi âm (nhiệm vụ Nói) và bài viết (nhiệm vụ Viết) chỉ nằm trong bộ nhớ trang.
+- Kiểm tra dữ liệu trước khi đẩy: `node tools/kiem-cv.js`.
