@@ -80,3 +80,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.00  quạ khoang  |  quả hóa
 0.89  Chú chọn một bãi rộng, khuỳnh chân lấy đà.  |  Chú chọn một bãi rộng, khuình chân lấy đà.
 1.00  Vì ớt rất cay.  |  Vì ớt rất cay
+1.00  nước chanh  |  Nước chanh
+0.80  Vì bún chả rất ngon.  |  vì bún trà rất ngon
+1.00  bánh mì  |  Bánh mì
+1.00  Vì sao bạn thích kem?  |  Vì sao bạn thích kem?
+1.00  Bạn ấy là người Mỹ.  |  Bạn ấy là người Mỹ
+1.00  đèn huỳnh quang  |  đèn huỳnh quang
+1.00  Mời bạn uống sữa!  |  Mời bạn uống sữa!
+1.00  Món ăn này chua.  |  Món ăn này chua
+1.00  Vì bánh mì không ngon.  |  Vì bánh mì không ngon.
+1.00  Bạn ấy là người Nhật Bản.  |  Bạn ấy là người Nhật Bản.
+1.00  Vì sao bạn thích nước dừa?  |  Vì sao bạn thích nước dừa?
+1.00  Bạn là người nước nào?  |  Bạn là người nước nào?
+1.00  Mời bạn uống nước dừa!  |  Mời bạn uống nước dừa.
+1.00  Cảm ơn bạn, tôi rất thích kem.  |  Cảm ơn bạn, tôi rất thích kem
+0.67  khoác ba lô  |  hoặc ba lô
+1.00  Bạn ấy là người Pháp.  |  Bạn ấy là người Pháp
+0.33  dấu ngoặc đơn  |  Dẫu hoặc đơn
+1.00  Vì sao bạn không thích ớt?  |  Vì sao bạn không thích ớt?
+1.00  Món ăn này ngọt.  |  Món ăn này ngọt!
+1.00  xoạc chân  |  xoạc chân
