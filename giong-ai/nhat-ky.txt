@@ -19,3 +19,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.50  hoa xoan  |  Hoa suân
 1.00  Đây là hai bạn học sinh. / Đây là đèn giao thông.  |  Đây là hai bạn học sinh. Đây là đèn giao thông.
 0.83  Cháu đi sang đường, rẽ trái.  |  Cháu đi sang đường, dễ trái
+0.50  dầu luyn  |  dầu luyện
+1.00  Bạn ấy đang đi xe đạp.  |  Bạn ấy đang đi xe đạp
+1.00  Số 7: Đây là ai?  |  Số 7. Đây là ai?
+0.00  khuya khoắt  |  huy hóa
+1.00  Cháu đi thẳng đường này, đến ngã ba, rẽ trái.  |  Cháu đi thẳng đường này, đến ngã 3, rẽ trái.
+0.50  thuyền buồm  |  thuyền buông.
+1.00  Số 3: Đây là gì?  |  Số 3. Đây là gì?
+1.00  Nhà cách trường bao xa?  |  Nhà cách trường bao xa?
+1.00  hoạt hình  |  hoạt hình
+1.00  Hai bạn này đang làm gì?  |  Hai bạn này đang làm gì?
+1.00  ảo thuật  |  Ảo thuật
+1.00  Số 5: Đây là gì?  |  Số 5. Đây là gì?
+1.00  Đây là ô tô.  |  Đây là ô tô
+0.00  trượt tuyết  |  Chút tuyệt.
+1.00  Người này đang làm gì?  |  Người này đang làm gì?
+0.88  Công viên cách đây khoảng 800 mét.  |  công viên cách đây khoảng 800m.
+1.00  Siêu thị cách nhà bao xa?  |  siêu thị cách nhà bao xa?
+1.00  Người ấy đang đi xe máy.  |  Người ấy đang đi xe máy
+1.00  Hai mẹ con ấy đang đi bộ.  |  hai mẹ con ấy đang đi bộ.
+0.91  Huyền thích xem phim hoạt hình, còn Xuân thích xem xiếc.  |  Huyền thích xem phim hoạt hình, con Xuân thích xem xiếc.

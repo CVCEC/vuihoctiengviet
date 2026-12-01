@@ -738,9 +738,13 @@ ma	nghe	diem
 9e098c73fe09	Hẻ phố có phờ, có cả cà phê.	0.75
 9e591878139f	Liên đang rửa cúc chén.	0.8
 9e97c768a16d	Đây là quả táo, phải không?	1.0
+9efaa3949726	dầu luyện	0.5
 9f6cf7bb8835	Gà cổng ngu	0.33
+a027f1b52c33	Bạn ấy đang đi xe đạp	1.0
 a02edbdc6563	Bạn đã được múa sạp bao giờ chưa?	1.0
 a0a09b5a6a88	Gê	0.0
+a0a81c9f09df	Số 7. Đây là ai?	1.0
+a0c40c72fdff	huy hóa	0.0
 a0fdef0ab71d	Chú ấy làm việc ở công trường.	1.0
 a15d17558333	Zoi	0.0
 a1ab80df92a5	Không lo, chim ơi!	1.0
@@ -769,7 +773,9 @@ a56365589016	Các chị ấy đang vẽ	1.0
 a62d1c51b1cd	Mẹ bảo Nhổ sáu củ, con yêu nhé	1.0
 a70e9cd7b51c	bà nội	1.0
 a74bb00baf93	có 8 hình chữ nhật	1.0
+a756871bae42	Cháu đi thẳng đường này, đến ngã 3, rẽ trái.	1.0
 a756e8a54abd	Không phải, đây là cây dứa	1.0
+a75f811bb67f	thuyền buông.	0.5
 a76fb247a268	Còn chú Thanh	1.0
 a778f2f606f4	Có, tự biết vẽ	0.75
 a7b6bdfd892b	Mày bay!	0.5
@@ -781,6 +787,7 @@ a8d6d389810e	Có, tôi biết đọc	1.0
 a8df083954e2	Tủ màu xanh hay tủ màu nâu nặng hơn	1.0
 a8ef680dfdaa	Bệnh viện ở đâu?	1.0
 a99261973471	Em ơi! Em dậy đi!	1.0
+a9a3aa3b46a0	Số 3. Đây là gì?	1.0
 a9c9b5877b9c	xe buýt và ô tô con xe nào to hơn	1.0
 a9d5f8f78414	Đồng hồ ở đâu?	1.0
 aa6e7475026d	trong phòng làm việc có gì?	1.0
@@ -796,6 +803,7 @@ aba2583b49de	Mẹ chỉ cho bé Giữa hồ có tháp dùa	0.89
 abcaba06f514	Trong phòng khách có một bộ sofa, một cái TV và một bức tranh	0.8
 ac5f31fd34e8	có một hình chữ nhật.	1.0
 ad42405e83a8	Từ Hà Nội đến Tokyo, đi máy bay mất khoảng 5 tiếng	1.0
+ad476083a96a	Nhà cách trường bao xa?	1.0
 ad56fe578c69	Con cua có mấy chân?	1.0
 ad78ae4794ee	Ui!	0.0
 ad827ab34970	Qua chanh	0.5
@@ -813,10 +821,13 @@ afa4e3d8d420	Trong phòng ăn, có gì?	1.0
 afc42efc2b30	Cô huyền đi siêu thị bằng gì?	1.0
 b02070ee1adc	Nhà tử có 6 phòng Phòng khách, phòng bếp, 2 phòng ngủ và 2 phòng tắm	0.94
 b0358c1574f9	Tớ đánh răng lúc 6 giờ 10 phút.	1.0
+b03cc91cf46c	hoạt hình	1.0
 b109534f24f7	Đây là em	1.0
 b1929b76bd68	có, tựu rất thích không, tựu không thích	0.75
 b1edcaa1c0f6	Đây là gì tôi?	0.75
 b1feaca4ecd6	Em gái em thế nào?	1.0
+b1fff50b020b	Hai bạn này đang làm gì?	1.0
+b219869d33a8	Ảo thuật	1.0
 b22730b39559	Ông ấy là bác sĩ	1.0
 b2bc336b920a	Nghĩ?	1.0
 b2c16124f683	Ngỉ hè, cả nhà vũ về quê	0.86
@@ -836,7 +847,10 @@ b576a76299f3	Chim bay trên trời	1.0
 b5d728b3167e	không phải con hổ có bốn chân	1.0
 b5df0a8f06a6	Cẩm Bơi	0.5
 b612110ed4de	Tôi thích đội mũ màu trắng.	1.0
+b62aa891ab34	Số 5. Đây là gì?	1.0
 b658160e8b05	Không! Ông ấy không phải là kỹ sư.	0.88
+b6a4a6f2ea78	Đây là ô tô	1.0
+b6c55bff2ba2	Chút tuyệt.	0.0
 b6d97a51e28a	xe buýt và ô tô con xe nào nhỏ hơn	1.0
 b7e07b63157f	Cái bàn này thấp	1.0
 b7e106a145b7	Chào chào tí mạc!	0.25
@@ -870,6 +884,7 @@ be3b10af4ac0	trong phòng khách có tủ lạnh, phải không?	1.0
 be4a49bb0c3d	Không phải. Đây là cây bưởi.	1.0
 be83859384ec	Bạn thích mặc áo màu gì?	1.0
 beacc60162fd	Không phải, đây là quả mít.	1.0
+bed42c77b534	Người này đang làm gì?	1.0
 bf31721e08ef	hình chữ nhật màu nâu Có	0.91
 c028cf03cc31	Ông	1.0
 c0e78cac2a19	Buổi tối, Liên thường dùng máy tính, ít khi hát, không bao giờ đi công viên.	1.0
@@ -908,6 +923,8 @@ c9c9a6353b46	năng	0.0
 c9ecddc87855	Sao?	0.0
 ca0dd79f6419	ô tô con hay xe buýt to hơn	1.0
 ca1dae4b02f4	Nam thích mặt màu gì?	0.0
+cabf76ab8144	công viên cách đây khoảng 800m.	0.88
+caf265a14c3a	siêu thị cách nhà bao xa?	1.0
 cb057aeea5dc	Cô ơi! Cô dạy em hát tiếng Việt với ạ!	1.0
 cb2dd4e97bc7	Thế rồi hai bạn cùng đi chơi.	1.0
 cb3429299810	Chị May đi du lịch bằng máy bay	0.88
@@ -960,6 +977,7 @@ d6f153098f27	Vũng tàu có biển xanh. Đẹp lắm!	1.0
 d708e2d5212c	Chị gái em, thế nào?	1.0
 d73949588678	Nhà ha, có hù	0.5
 d77dcd647e62		0.0
+d7bd724bb3f8	Người ấy đang đi xe máy	1.0
 d815269b50f5	Hôm nay là ngày 1.	1.0
 d8318e96fa94	Bạn đi khi nào?	1.0
 d86fa6892e78	Chị Liên đang hát	1.0
@@ -993,11 +1011,13 @@ e03cf83bee4a	Tù mù xanh, cao hôn tù mù nấu	0.25
 e042fcd0781a	ô tô màu vàng hay ô tô màu đỏ rẻ hơn.	1.0
 e067573f161b	bông súng	1.0
 e092b90c2c4e	Từ nhà đến trường, đi xe đạp mất bao lâu?	1.0
+e0b6c20b8921	hai mẹ con ấy đang đi bộ.	1.0
 e0f003bfc805	Bạn đã đi đến trường chưa?	1.0
 e181c1c9fc5d	Con khỉ có mấy tai?	1.0
 e19c566ff3dc	Bút chỉ màu xanh có dài không?	0.86
 e1a0bdce7881	Phòng khách ở tầng 1	1.0
 e1a5ae8b8374	trong phòng ăn có tủ bếp phải không?	1.0
+e1fa56e8703e	Huyền thích xem phim hoạt hình, con Xuân thích xem xiếc.	0.91
 e2aa7d1d85eb	Đây là mẹ của Nam.	1.0
 e2f3267534ff	Êng	0.0
 e30347fe66cc	Sóc	1.0
