@@ -14,7 +14,11 @@
    Âm thanh (quy tắc 7): TTV.phat({ tep, chu }); tep lấy từ window.AM_AI ('Kore|câu' → '../../am-ai/<mã>.mp3', do
    tools/thieu_tieng.js --gan tạo); câu chưa có tệp thì bộ mẫu tạm đọc bằng giọng máy. Danh sách câu cần đọc: CV.cauCanDoc(BAI_HOC).
    Kết quả: xong mỗi trò gọi TTV.ghiKetQua({ bai, hoatDong: mã trò, soTroChoi, diem, diemToiDa, sao, thoiGianGiay, xong, cau }).
-   KHÔNG tạo khoá localStorage nào (tiến độ của bài chỉ nằm trong trang; cổng ghi kết quả vào tài khoản). */
+   KHÔNG tạo khoá localStorage nào (tiến độ của bài chỉ nằm trong trang; cổng ghi kết quả vào tài khoản).
+   Bàn phím (bình duyệt 01-12-2026, WCAG 2.1.1): mọi nút là <button> và nghe "click", nên Enter/Space đều dùng được;
+   sau khi vẽ lại, tiêu điểm chuyển tới nút hợp lý (nút Tiếp, lựa chọn đầu tiên, hoặc tiêu đề bước). Không có kéo thả.
+   Kỹ năng ở bước 5: chỉ báo kỹ năng có trò đo thật (chọn tranh = Nghe; điền từ, xếp câu = Đọc). Nghe loa không phải Nói,
+   xếp câu không phải Viết; bài chưa có nhiệm vụ nói/viết thì không báo Nói/Viết. hoatDong gửi cổng giữ mã trò. */
 (function (root) {
   'use strict';
   const GIONG = 'Kore';
@@ -47,6 +51,8 @@
     return e;
   }
   const VI = (tag, cls, chu) => { const e = $(tag, cls); e.textContent = nfc(chu); e.lang = 'vi'; return e; };
+  const CONG = 'https://vietclass.cvcec.org';
+  let daTuongTac = false; // người học đã bấm trong bài: từ đó mới chuyển tiêu điểm sau khi vẽ lại
   const UI = {
     loa: { vi: 'Nghe', en: 'Listen' }, tiep: { vi: 'Tiếp →', en: 'Next →' }, batDau: { vi: 'Bắt đầu →', en: 'Start →' },
     dung: { vi: 'Đúng rồi!', en: 'Correct!' }, sai: { vi: 'Thử lại nhé', en: 'Try again' },
@@ -64,16 +70,18 @@
     dongVien: { vi: 'Không sao. Mình cùng ôn lại nhé!', en: 'That’s OK. Let’s review together!' },
     datNguong: { vi: 'Bạn đã đạt ngưỡng 80%.', en: 'You reached the 80% mark.' },
     chuaNguong: { vi: 'Chưa tới 80%: ôn lại một lần nhé.', en: 'Below 80%: review once more.' },
-    noiTheo: { vi: 'nói theo câu mẫu', en: 'repeated the model sentences' }
+    tuMoi: { vi: 'Từ mới', en: 'New words' }
   };
   const KY_NANG = { nghe: { vi: 'Nghe', en: 'Listening', bieu: '🎧' }, noi: { vi: 'Nói', en: 'Speaking', bieu: '🗣️' }, doc: { vi: 'Đọc', en: 'Reading', bieu: '📖' }, viet: { vi: 'Viết', en: 'Writing', bieu: '✍️' } };
-  // trò nào luyện kỹ năng nào (để vẽ tiến độ 4 kỹ năng ở bước 5)
-  const KY_NANG_TRO = { 'chon-tranh': 'nghe', 'xep-cau': 'viet', 'dien-tu': 'doc' };
+  // trò nào đo kỹ năng nào (để vẽ tiến độ kỹ năng ở bước 5). Xếp câu từ mảnh có sẵn là đọc hiểu trật tự câu, không phải viết.
+  const KY_NANG_TRO = { 'chon-tranh': 'nghe', 'xep-cau': 'doc', 'dien-tu': 'doc' };
 
   let B = null, app = null, S = null;
+  // Kỹ năng bài thật sự đo bằng trò (theo thứ tự Nghe, Nói, Đọc, Viết). B.kyNang là mục tiêu của chủ điểm, chưa có trò nói/viết.
+  const kyNangDo = () => Object.keys(KY_NANG).filter(k => B.troChoi.some(t => (KY_NANG_TRO[t.loai] || KY_NANG_TRO[t.ma]) === k));
 
   function moi() {
-    return { buoc: 1, tro: 0, luot: 0, dongLuot: null, daNghe: 0, diem: [], cau: [], batDauTro: Date.now(), daGui: {} };
+    return { buoc: 1, tro: 0, luot: 0, dongLuot: null, diem: [], cau: [], batDauTro: Date.now(), daGui: {} };
   }
   function trangThaiLuot() {
     if (!S.dongLuot) S.dongLuot = { sai: [], xong: false, da: [], ph: null, lanDau: true };
@@ -89,7 +97,7 @@
   function nutLoa(chu, lon) {
     const b = $('button', 'tc-loa cv-loa' + (lon ? ' lon' : ''));
     b.type = 'button'; b.textContent = lon ? '🔊' : '🔊'; b.setAttribute('aria-label', tx(UI.loa) + ': ' + sach(chu)); b.lang = nn();
-    b.addEventListener('pointerup', () => { phat(chu, b); if (S.buoc === 2) S.daNghe++; });
+    b.addEventListener('click', () => phat(chu, b));
     return b;
   }
 
@@ -106,20 +114,42 @@
     app.append(dau);
     const the = $('section', 'tc-the-phan cv-man');
     const tt = $('div', 'cv-tieu-de');
-    tt.append($('h2', 'cv-lenh', tieuDe));
+    const h2 = $('h2', 'cv-lenh', tieuDe); h2.tabIndex = -1; tt.append(h2);
     the.append(tt);
     app.append(the);
     return { the, tt };
   }
   function nutChinh(chu, fn, cls) {
     const b = $('button', 'tc-nut chinh ' + (cls || ''), chu); b.type = 'button';
-    b.addEventListener('pointerup', fn); return b;
+    b.addEventListener('click', fn); return b;
   }
-  function ve() {
+  // Sau khi vẽ lại: đưa tiêu điểm tới chỗ người học cần bấm tiếp (bàn phím, trình đọc màn hình).
+  //   moi = true (sang bước mới / trò mới): tiêu đề bước; còn lại: nút Tiếp, rồi lựa chọn đầu tiên còn bấm được.
+  //   moi = 'giu' (đổi ngôn ngữ từ thanh của bộ mẫu): không chuyển tiêu điểm.
+  function datTieuDiem(moi) {
+    if (!daTuongTac || !app || moi === 'giu') return;
+    const el = (!moi && (app.querySelector('.cv-tiep') ||
+      app.querySelector('.cv-tranh button:not(:disabled), .cv-nguon button:not(:disabled), .cv-chon button:not(:disabled)'))) ||
+      app.querySelector('.cv-lenh');
+    if (el) { try { el.focus({ preventScroll: !!moi }); } catch (e) { el.focus(); } }
+  }
+  function ve(moi) {
     if (!B) return;
     ({ 1: veB1, 2: veB2, 3: veB3, 4: veB4, 5: veB5 })[S.buoc]();
+    datTieuDiem(moi);
   }
-  function sang(buoc) { S.buoc = buoc; S.dongLuot = null; ve(); try { root.scrollTo({ top: 0 }); } catch (e) {} }
+  function sang(buoc) { S.buoc = buoc; S.dongLuot = null; ve(true); try { root.scrollTo({ top: 0 }); } catch (e) {} }
+  // Nút "?" mở thẻ hướng dẫn của trò trong Guide book của cổng (không mở lồng cả cổng trong khung).
+  //   Có bộ mẫu mới: TTV.moHuongDan(the). Bộ mẫu cũ, trong khung: tự gửi {loai:"cvcec-mo-so-tay", the} cho cổng.
+  //   Ngoài khung: chuyển tới Guide book cùng tab. href giữ làm đường dự phòng khi không chạy JS.
+  function moHuongDan(the) {
+    the = /^[a-z0-9-]{1,40}$/.test(String(the || '')) ? String(the) : '';
+    try { if (root.TTV && typeof TTV.moHuongDan === 'function') { TTV.moHuongDan(the); return; } } catch (e) {}
+    let trongKhung = true;
+    try { trongKhung = root.self !== root.top; } catch (e) {}
+    if (trongKhung) { try { root.parent.postMessage({ loai: 'cvcec-mo-so-tay', the }, CONG); } catch (e) {} return; }
+    root.location.href = CONG + '/guide-book/' + (the ? '#' + the : '');
+  }
 
   /* ---------- 1. Nghe câu mục tiêu ---------- */
   function veB1() {
@@ -131,7 +161,7 @@
     if (nn() === 'en') c.append($('p', 'cv-dich', { vi: B.mucTieu.en, en: B.mucTieu.en }));
     o.append(c); the.append(o);
     const kn = $('ul', 'cv-ky-nang');
-    B.kyNang.forEach(k => { const li = $('li', '', { vi: KY_NANG[k].bieu + ' ' + KY_NANG[k].vi, en: KY_NANG[k].bieu + ' ' + KY_NANG[k].en }); kn.append(li); });
+    kyNangDo().forEach(k => { const li = $('li', '', { vi: KY_NANG[k].bieu + ' ' + KY_NANG[k].vi, en: KY_NANG[k].bieu + ' ' + KY_NANG[k].en }); kn.append(li); });
     the.append(kn);
     the.append(nutChinh(UI.batDau, () => sang(2)));
   }
@@ -144,7 +174,7 @@
     B.mau.hinhDong.forEach((m, i) => { const s = VI('span', 'cv-manh' + (i === 1 ? ' nhan' : ''), m); s.style.animationDelay = (i * 2 / n).toFixed(2) + 's'; hd.append(s); });
     the.append(hd);
     const lai = $('button', 'tc-nut cv-nut-phu', UI.xemLai); lai.type = 'button';
-    lai.addEventListener('pointerup', () => { hd.classList.remove('chay'); void hd.offsetWidth; hd.classList.add('chay'); });
+    lai.addEventListener('click', () => { hd.classList.remove('chay'); void hd.offsetWidth; hd.classList.add('chay'); });
     hd.classList.add('chay');
     const ct = $('div', 'cv-cong-thuc');
     B.mau.congThuc.forEach((p, i) => {
@@ -160,6 +190,17 @@
       li.append(d); ul.append(li);
     });
     the.append(ul);
+    if (B.mau.tuMoi && B.mau.tuMoi.length) {
+      const tm = $('p', 'cv-tu-moi');
+      tm.append($('span', 'cv-nho', UI.tuMoi), doc.createTextNode(' '));
+      B.mau.tuMoi.forEach((t, i) => {
+        if (i) tm.append(doc.createTextNode(' / '));
+        tm.append(VI('b', '', t.chu), doc.createTextNode(' ('), $('span', '', t.nhan), doc.createTextNode(')'));
+      });
+      const en = B.mau.tuMoi.map(t => t.en).filter(Boolean)[0];
+      if (nn() === 'en' && en) tm.append(doc.createTextNode(' = '), $('span', '', { vi: en, en }));
+      the.append(tm);
+    }
     the.append(nutChinh(UI.choi, () => { S.tro = 0; S.luot = 0; S.batDauTro = Date.now(); sang(3); }));
   }
 
@@ -168,7 +209,10 @@
     const tc = B.troChoi[S.tro], l = tc.luot[S.luot], st = trangThaiLuot();
     const { the, tt } = khung(tc.lenh);
     const hoi = $('a', 'tc-nut cv-hoi', { vi: '?', en: '?' });
-    hoi.href = 'https://vietclass.cvcec.org/guide-book/#' + tc.soTay; hoi.setAttribute('aria-label', tx(UI.huongDan)); hoi.lang = nn();
+    hoi.href = CONG + '/guide-book/#' + tc.soTay; hoi.setAttribute('aria-label', tx(UI.huongDan)); hoi.lang = nn();
+    hoi.setAttribute('role', 'button');
+    hoi.addEventListener('click', e => { e.preventDefault(); moHuongDan(tc.soTay); });
+    hoi.addEventListener('keydown', e => { if (e.key === ' ' || e.key === 'Spacebar') { e.preventDefault(); moHuongDan(tc.soTay); } });
     tt.append(hoi);
     const tien = $('p', 'cv-tien-do');
     tien.textContent = tx(UI.tro) + ' ' + (S.tro + 1) + '/' + B.troChoi.length + ' · ' + tx(UI.luot) + ' ' + (S.luot + 1) + '/' + tc.luot.length; tien.lang = nn();
@@ -209,7 +253,7 @@
       b.append(bieu, VI('span', 'cv-ten-tranh', t.ten));
       if (st.sai.includes(k)) { b.classList.add('sai'); b.disabled = true; }
       if (st.xong) { b.disabled = true; if (k === l.dung) b.classList.add('dung'); }
-      b.addEventListener('pointerup', () => {
+      b.addEventListener('click', () => {
         if (b.disabled) return;
         if (k === l.dung) { ghiLuot(tc, l, true); phat(l.chu); xongLuot(); }
         else { ghiLuot(tc, l, false, t.loi || 'nghia'); st.sai.push(k); saiLuot(t.goiY); }
@@ -229,7 +273,7 @@
     (l.tron || l.manh.map((m, k) => k)).forEach(k => {
       if (st.da.includes(k)) return;
       const b = VI('button', 'cv-manh chon', l.manh[k][0]); b.type = 'button';
-      b.addEventListener('pointerup', () => {
+      b.addEventListener('click', () => {
         const can = st.da.length;
         if (k === can) {
           st.da.push(k);
@@ -259,7 +303,7 @@
       const b = VI('button', 'tc-nut cv-o-chu', c); b.type = 'button';
       if (st.sai.includes(k)) { b.classList.add('sai'); b.disabled = true; }
       if (st.xong) { b.disabled = true; if (k === l.dung) b.classList.add('dung'); }
-      b.addEventListener('pointerup', () => {
+      b.addEventListener('click', () => {
         if (b.disabled) return;
         if (k === l.dung) { ghiLuot(tc, l, true); phat(l.truoc + ' ' + c + ' ' + l.sau); xongLuot(); }
         else { ghiLuot(tc, l, false, 'nghia'); st.sai.push(k); saiLuot((l.goiY || [])[k] || null); }
@@ -284,7 +328,7 @@
     S.dongLuot = null;
     if (S.luot < tc.luot.length - 1) { S.luot++; ve(); return; }
     guiKetQua(S.tro);
-    if (S.tro < B.troChoi.length - 1) { S.tro++; S.luot = 0; S.batDauTro = Date.now(); ve(); try { root.scrollTo({ top: 0 }); } catch (e) {} return; }
+    if (S.tro < B.troChoi.length - 1) { S.tro++; S.luot = 0; S.batDauTro = Date.now(); ve(true); try { root.scrollTo({ top: 0 }); } catch (e) {} return; }
     sang(4);
   }
 
@@ -327,23 +371,24 @@
     if (nn() === 'en') c.append($('p', 'cv-dich', { vi: B.mucTieu.en, en: B.mucTieu.en }));
     mt.append(c); the.append(mt);
     const kn = $('ul', 'cv-tien-ky-nang');
-    B.kyNang.forEach(k => {
+    // Chỉ kỹ năng có trò đo thật; cộng mọi trò của cùng kỹ năng (Đọc = điền từ + xếp câu)
+    Object.keys(KY_NANG).forEach(k => {
+      let d = 0, toi = 0;
+      B.troChoi.forEach((t, i) => { if ((KY_NANG_TRO[t.loai] || KY_NANG_TRO[t.ma]) === k) { toi += t.luot.length; d += S.diem[i] || 0; } });
+      if (!toi) return;
       const li = $('li');
       li.append($('span', 'cv-kn-ten', { vi: KY_NANG[k].bieu + ' ' + KY_NANG[k].vi, en: KY_NANG[k].bieu + ' ' + KY_NANG[k].en }));
-      const i = B.troChoi.findIndex(t => KY_NANG_TRO[t.ma] === k);
       const thanh = $('span', 'cv-thanh'); const dau = $('span'); thanh.append(dau);
-      let ghi;
-      if (i >= 0) { const toi = B.troChoi[i].luot.length, d = S.diem[i] || 0; dau.style.width = Math.round(d / toi * 100) + '%'; ghi = { vi: d + '/' + toi, en: d + '/' + toi }; }
-      else { const co = S.daNghe > 0; dau.style.width = co ? '100%' : '0%'; ghi = co ? { vi: '✓ ' + UI.noiTheo.vi, en: '✓ ' + UI.noiTheo.en } : { vi: '–', en: '–' }; }
-      li.append(thanh, $('span', 'cv-kn-so', ghi)); kn.append(li);
+      dau.style.width = Math.round(d / toi * 100) + '%';
+      li.append(thanh, $('span', 'cv-kn-so', { vi: d + '/' + toi, en: d + '/' + toi })); kn.append(li);
     });
     the.append(kn);
     the.append($('p', 'cv-nguong ' + (dat ? 'dat' : 'chua'), dat ? UI.datNguong : UI.chuaNguong));
     const hang = $('div', 'cv-hang-nut');
-    const onLai = () => { const g = S.daNghe; S = moi(); S.daNghe = g; sang(2); };
+    const onLai = () => { S = moi(); sang(2); };
     if (dat) {
       const a = $('a', 'tc-nut chinh cv-a', UI.baiTiep); a.href = B.tiep.href; hang.append(a);
-      const b = $('button', 'tc-nut cv-nut-phu', UI.onLai); b.type = 'button'; b.addEventListener('pointerup', onLai); hang.append(b);
+      const b = $('button', 'tc-nut cv-nut-phu', UI.onLai); b.type = 'button'; b.addEventListener('click', onLai); hang.append(b);
     } else {
       hang.append(nutChinh(UI.onLai, onLai));
       const a = $('a', 'tc-nut cv-nut-phu cv-a', UI.veDs); a.href = B.danhSach || '../../#cvcec'; hang.append(a);
@@ -353,9 +398,10 @@
 
   function chay(D) {
     B = D; S = moi(); app = doc.getElementById('app');
+    app.addEventListener('click', () => { daTuongTac = true; }, true);
     ve();
-    if (root.VHNN) VHNN.khiDoi(() => ve());
-    else doc.addEventListener('ttv-ngon-ngu', () => ve());
+    if (root.VHNN) VHNN.khiDoi(() => ve('giu'));
+    else doc.addEventListener('ttv-ngon-ngu', () => ve('giu'));
   }
   root.CV = { chay, cauCanDoc, _trangThai: () => S };
 })(typeof window !== 'undefined' ? window : globalThis);

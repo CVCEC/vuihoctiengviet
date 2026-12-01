@@ -85,7 +85,7 @@ const BAI_HOC = {
   qua: {
     bieu: '🌧️', ten: 'Mùa mưa miền Nam',
     dong: [
-      { chu: 'Ở miền Nam, mùa mưa thường từ tháng Năm đến tháng Mười một.', en: 'In the South, the rainy season usually lasts from May to November.' },
+      { chu: 'Ở miền Nam, mùa mưa thường từ tháng năm đến tháng mười một.', en: 'In the South, the rainy season usually lasts from May to November.' },
       { chu: 'Mưa rào hay đến vào buổi chiều, rồi tạnh rất nhanh.', en: 'Showers often come in the afternoon and stop quickly.' },
       { chu: 'Chiều nay trời sẽ mưa, nhớ mang áo mưa nhé!', en: 'It will rain this afternoon – remember your raincoat!', noi: true }
     ]

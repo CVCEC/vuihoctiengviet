@@ -19,6 +19,8 @@
 
 **Trạng thái:** CVCEC đã duyệt khung 40 chủ điểm và bài mẫu `cv-b2-01` (30-11-2026). **Bậc 2 đã làm đủ 10 bài** (`cv-b2-01` … `cv-b2-10`, nối nhau bằng nút "Bài tiếp"; `cv-b2-10` nối sang `tc-b01`). Bậc 3–5: soạn mẫu, duyệt rồi mới làm tiếp; các bài chưa làm hiện "Đang soạn" trên trang chủ.
 
+**Kỹ năng trên trang bài (bình duyệt, 01-12-2026):** bước 1 và bước 5 chỉ báo kỹ năng có trò đo thật: Chọn tranh = Nghe; Điền từ và Xếp câu (ghép mảnh có sẵn) = Đọc. Nghe loa, nói theo câu mẫu không tính là Nói; Xếp câu không tính là Viết. Các dòng "Nói", "Viết" dưới đây là mục tiêu của chủ điểm; nhiệm vụ nói/viết thật làm ở Đợt C. `hoatDong` gửi cổng vẫn là mã trò (`chon-tranh`, `dien-tu`, `xep-cau`).
+
 ---
 
 ## Bậc 2 · Sơ cấp ("Chợ quê")

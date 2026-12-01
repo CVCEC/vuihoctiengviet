@@ -21,7 +21,7 @@ const BAI_HOC = {
     cau: [
       { chu: 'Chúc mừng sinh nhật bạn!', en: 'Happy birthday!' },
       { chu: 'Cháu chúc ông bà năm mới mạnh khoẻ, sống lâu.', en: 'Grandma and Grandpa, I wish you good health and a long life in the new year.' },
-      { chu: 'Bảy giờ tối thứ Bảy, mời bạn đến nhà mình nhé.', en: 'Please come to my place at 7 pm on Saturday.' }
+      { chu: 'Bảy giờ tối thứ bảy, mời bạn đến nhà mình nhé.', en: 'Please come to my place at 7 pm on Saturday.' }
     ]
   },
   troChoi: [

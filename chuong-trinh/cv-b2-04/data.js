@@ -18,7 +18,7 @@ const BAI_HOC = {
     cau: [
       { chu: 'Hôm qua tôi đã gọi cho chị Mai.', en: 'Yesterday I called Mai.' },
       { chu: 'Bây giờ anh ấy đang ăn trưa.', en: 'He is having lunch right now.' },
-      { chu: 'Thứ Bảy này chúng ta sẽ đi xem phim.', en: 'This Saturday we will go to the cinema.' }
+      { chu: 'Thứ bảy này chúng ta sẽ đi xem phim.', en: 'This Saturday we will go to the cinema.' }
     ]
   },
   troChoi: [
@@ -30,12 +30,12 @@ const BAI_HOC = {
           { bieu: '🌙', ten: '7 giờ tối' },
           { bieu: '🕗', ten: '8 giờ tối', loi: 'nghia', goiY: { vi: 'Nghe lại số giờ.', en: 'Listen again for the hour.' } }
         ] },
-        { chu: 'Thứ Sáu này tôi sẽ rảnh.', tu: 'thứ Sáu', dung: 2, tranh: [
-          { bieu: '🗓️', ten: 'thứ Năm', loi: 'nghia', goiY: { vi: 'Nghe lại: thứ mấy?', en: 'Listen again: which day?' } },
-          { bieu: '🗓️', ten: 'thứ Bảy', loi: 'nghia', goiY: { vi: 'Nghe lại: thứ mấy?', en: 'Listen again: which day?' } },
-          { bieu: '🗓️', ten: 'thứ Sáu' }
+        { chu: 'Thứ sáu này tôi sẽ rảnh.', tu: 'thứ sáu', dung: 2, tranh: [
+          { bieu: '🗓️', ten: 'thứ năm', loi: 'nghia', goiY: { vi: 'Nghe lại: thứ mấy?', en: 'Listen again: which day?' } },
+          { bieu: '🗓️', ten: 'thứ bảy', loi: 'nghia', goiY: { vi: 'Nghe lại: thứ mấy?', en: 'Listen again: which day?' } },
+          { bieu: '🗓️', ten: 'thứ sáu' }
         ] },
-        { chu: 'Chúng ta hẹn nhau ngày mười lăm tháng Ba.', tu: 'ngày 15 tháng 3', dung: 0, tranh: [
+        { chu: 'Chúng ta hẹn nhau ngày mười lăm tháng ba.', tu: 'ngày 15 tháng 3', dung: 0, tranh: [
           { bieu: '📆', ten: 'ngày 15 tháng 3' },
           { bieu: '📆', ten: 'ngày 5 tháng 3', loi: 'nghia', goiY: { vi: 'Nghe lại: “mười lăm”, không phải “năm”.', en: 'Listen again: “mười lăm” (15), not “năm” (5).' } },
           { bieu: '📆', ten: 'ngày 15 tháng 4', loi: 'nghia', goiY: { vi: 'Nghe lại tháng.', en: 'Listen again for the month.' } }
@@ -85,7 +85,7 @@ const BAI_HOC = {
     dong: [
       { chu: 'Người Việt dùng cả lịch dương và lịch âm.', en: 'Vietnamese people use both the solar and the lunar calendar.' },
       { chu: 'Vào mùng một và ngày rằm âm lịch, nhiều nhà thắp hương.', en: 'On the 1st and the full-moon 15th of each lunar month, many families burn incense.' },
-      { chu: 'Hẹn gặp nhau vào mùng Hai Tết nhé!', en: 'See you on the second day of Tết!', noi: true }
+      { chu: 'Hẹn gặp nhau vào mùng hai Tết nhé!', en: 'See you on the second day of Tết!', noi: true }
     ]
   },
   tiep: { href: '../cv-b2-05/' }
