@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu sách không có file thu âm – tạo tự động bằng tools/thieu_tieng.js --gan */
 const AM_AI = {"Kore|Từ Hà Nội đến Tokyo, đi máy bay mất bao lâu?":"../../am-ai/45c3445a56c1.mp3",
+"Kore|Siêu thị cách đây khoảng 1 ki lô mét.":"../../am-ai/927ef7759707.mp3",
 "Kore|khoá":"../../am-ai/759f57daf184.mp3",
 "Kore|khoẻ":"../../am-ai/1c4574d1d0c5.mp3",
 "Kore|Huế":"../../am-ai/a2d4c3cf0093.mp3",
