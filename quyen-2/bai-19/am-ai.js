@@ -1,0 +1,18 @@
+/* Giọng đọc AI cho câu sách không có file thu âm – tạo tự động bằng tools/thieu_tieng.js --gan */
+const AM_AI = {"Kore|Bạn ấy bị ho.":"../../am-ai/310a44275cfd.mp3",
+"Kore|Tớ bị ốm (bệnh). – Cậu cần nghỉ ngơi.":"../../am-ai/304a342dceac.mp3",
+"Kore|Tớ bị đau bụng. – Cậu cần khám bệnh.":"../../am-ai/0a2c7f2a7171.mp3",
+"Kore|Tớ bị tiêu chảy. – Cậu cần uống thuốc.":"../../am-ai/096755469f3e.mp3",
+"Kore|Tớ bị sốt. – Cậu cần đo nhiệt độ.":"../../am-ai/3e1f0035e609.mp3",
+"Kore|Cháu bị đau đầu.":"../../am-ai/1e3b1f4127a7.mp3",
+"Kore|Cháu xem ti vi được không?":"../../am-ai/0a9b4d4890f2.mp3",
+"Kore|Bệnh nhân: Cháu bị đau răng.":"../../am-ai/2b2240aa40cc.mp3",
+"Kore|Mèo muốn làm thám tử.":"../../am-ai/3caa53a70a57.mp3",
+"Kore|Nó hoá trang thành chó và trúng tuyển.":"../../am-ai/3ed49e852c77.mp3",
+"Kore|Cả đội rất vui mừng.":"../../am-ai/100a24fbec6d.mp3",
+"Kore|lốc xoáy":"../../am-ai/2b141b733fc5.mp3",
+"Kore|Đúng, tôi bị đau răng.":"../../am-ai/35ea4dcfd925.mp3",
+"Kore|Đúng, tôi bị tiêu chảy.":"../../am-ai/2e2d208f6a81.mp3",
+"Kore|Bạn bị tiêu chảy, phải không?":"../../am-ai/31e703a8fcb7.mp3",
+"Kore|Đúng, tôi bị cảm lạnh.":"../../am-ai/0fdeee812662.mp3",
+"Kore|Vì sao bạn cần chữa răng?":"../../am-ai/183e588f50ef.mp3"};

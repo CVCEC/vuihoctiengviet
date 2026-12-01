@@ -120,3 +120,24 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Cảm ơn bạn, tôi rất thích sữa.  |  Cảm ơn bạn! Tôi rất thích sữa!
 1.00  Món ăn này thế nào?  |  Món ăn này thế nào?
 0.80  Mời bạn ăn bún chả!  |  Mời bạn ăn bún trà!
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Tôi là người Trung Quốc.  |  Tôi là người Trung Quốc
+1.00  Tôi là người Nga.  |  Tôi là người Nga
+1.00  Mời bạn ăn bánh mì!  |  Mời bạn ăn bánh mì!
+1.00  Tớ bị tiêu chảy. – Cậu cần uống thuốc.  |  Tớ bị tiêu chảy Cậu cần uống thuốc
+1.00  Tớ bị đau bụng. – Cậu cần khám bệnh.  |  Tớ bị đau bụng Cậu cần khám bệnh
+0.73  Cháu xem ti vi được không?  |  Cháu xem TV được không?
+1.00  Đúng, tôi bị cảm lạnh.  |  Đúng, tôi bị cảm lạnh.
+1.00  Cả đội rất vui mừng.  |  Cả đội rất vui mừng
+1.00  Vì sao bạn cần chữa răng?  |  Vì sao bạn cần chữa răng?
+1.00  Cháu bị đau đầu.  |  Cháu bị đau đầu
+0.00  lốc xoáy  |  lúc suẩy
+1.00  Bệnh nhân: Cháu bị đau răng.  |  Bệnh nhân Cháu bị đau răng
+0.60  Đúng, tôi bị tiêu chảy.  |  Đúng, tôi bị cảm lạnh
+1.00  Tớ bị ốm (bệnh). – Cậu cần nghỉ ngơi.  |  Tớ bị ốm Cậu cần nghỉ ngơi
+1.00  Bạn ấy bị ho.  |  Bạn ấy bị ho
+1.00  Bạn bị tiêu chảy, phải không?  |  Bạn bị tiêu chảy, phải không?
+0.80  Đúng, tôi bị đau răng.  |  Đúng, tôi bị đau dăng.
+0.80  Mèo muốn làm thám tử.  |  Mèo muốn làm thảm tử
+0.88  Tớ bị sốt. – Cậu cần đo nhiệt độ.  |  Tớ bị xốt Cậu cần đo nhiệt độ
+1.00  Nó hoá trang thành chó và trúng tuyển.  |  Nó hóa trang thành chó và trúng tuyển.
