@@ -20,6 +20,11 @@ const BAI_HOC = {
       { chu: 'Xoài rẻ hơn nho.', en: 'Mangoes are cheaper than grapes.' },
       { chu: 'Sầu riêng đắt nhất chợ.', en: 'Durian is the most expensive fruit in the market.' },
       { chu: 'Cam đắt bằng quýt.', en: 'Oranges cost the same as mandarins.' }
+    ],
+    // Từ mới của bài: hai miền gọi khác nhau, giữ cả hai (bình duyệt 01-12-2026)
+    tuMoi: [
+      { chu: 'cân', nhan: { vi: 'miền Bắc', en: 'North' }, en: '1 kilo' },
+      { chu: 'ký', nhan: { vi: 'miền Nam', en: 'South' }, en: '1 kilo' }
     ]
   },
   troChoi: [
@@ -83,7 +88,7 @@ const BAI_HOC = {
     dong: [
       { chu: 'Chợ nổi Cái Răng ở Cần Thơ họp trên sông từ sáng sớm.', en: 'Cái Răng floating market in Cần Thơ opens on the river at dawn.' },
       { chu: 'Mỗi ghe treo hàng lên “cây bẹo” để khách nhìn từ xa.', en: 'Each boat hangs its goods on a tall pole, the “cây bẹo”, so buyers can see from afar.' },
-      { chu: 'Chị ơi, xoài bao nhiêu tiền một ký?', en: 'Excuse me, how much is a kilo of mangoes? (In the South, “ký” = “cân”.)', noi: true }
+      { chu: 'Chị ơi, xoài bao nhiêu tiền một ký?', en: 'Excuse me, how much is a kilo of mangoes? (“ký” in the South = “cân” in the North.)', noi: true }
     ]
   },
   tiep: { href: '../cv-b2-03/' }

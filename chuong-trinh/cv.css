@@ -108,3 +108,10 @@
   .cv-kn-so { grid-column: 1 / -1; }
   .cv-chon { grid-template-columns: 1fr; }
 }
+
+/* Từ mới hai miền (cân / ký) ở bước Xem mẫu – bình duyệt 01-12-2026 */
+.cv-tu-moi { margin: 12px 0 0; padding: 10px 14px; border-radius: 16px; background: var(--ttv-nen); line-height: 1.5; }
+.cv-tu-moi .cv-nho { display: inline; }
+/* Tiêu đề bước nhận tiêu điểm bằng mã (tabindex=-1) sau khi chuyển bước: không cần viền */
+.cv-lenh:focus { outline: none; }
+.cv-lenh:focus-visible { outline: 3px solid var(--ttv-chu); outline-offset: 3px; border-radius: 6px; }
