@@ -316,6 +316,7 @@ ma	nghe	diem
 40cd199287bc	Con gấu đang làm gì?	1.0
 410c86f4712b	Dạ, con và em quyết dọn được ạ.	0.88
 410cc7fec822	Chỗ mọt	0.5
+4152f3071858	Không, tôi bị đau đầu	1.0
 41936af84d54	Phải, đây là cây khế	1.0
 422de6dccf08	4. Mượn bút màu của bạn	1.0
 423e54d60b05	Cậu đi học bằng gì?	1.0
@@ -344,7 +345,9 @@ ma	nghe	diem
 46691d4a026f	Bờ hù có nho, có na, có khỉ	0.75
 4680de16084e	Cái dựa	0.0
 4689acd3705a	Bạn ấy đang bơi	1.0
+46aae0eb9a14	Bệnh nhân, cháu bị đau đầu	1.0
 46c69c0c941c	Con hồ thế nào?	0.75
+46ea1f5ff406	Bệnh nhân, cháu bị cảm lạnh	1.0
 47114c6dc9cc	Bạn ấy là người Nga.	1.0
 47451b281b9d	Hình tròn, màu đỏ	1.0
 47aa9ad32340	Mẹ sai thỏ nâu ra vườn rau nhổ cà rốt.	1.0
@@ -364,6 +367,7 @@ ma	nghe	diem
 4a8d078dbd89	Em đừng trêu con vật	1.0
 4acbccd85fd4	Con nai	1.0
 4b1a20d5d9fa	Có mấy con gà	1.0
+4b31e124ee90	Vì sao bạn cần khám bệnh?	1.0
 4b778892c8ad	ô tô và xe đạp Xe nào rẻ hơn?	1.0
 4b7ff2f0584a	Trường ngôi sao ở đâu?	1.0
 4b9f28383221	Món ăn này dở!	1.0
@@ -375,6 +379,7 @@ ma	nghe	diem
 4e886749dc2e	ô tô và xe đạp Xe nào đắt hơn?	1.0
 4e89e9f82838	màn tuyến	0.5
 4f494e7a9ae1	Đây là bố tôi.	1.0
+4f5276250092	nhưng đội thám tử chỉ tuyển chó.	1.0
 4f56e84e97a3	Có mấy cái bàn	1.0
 4f6b8dc68c63	Phòng ngủ ở tầng 2	1.0
 4fa809b064b4	nhà cách trường khoảng 900m.	0.86
@@ -407,6 +412,7 @@ ma	nghe	diem
 55fab1781461	Bạn Dũng đánh dấu tranh này, em nói thế nào?	1.0
 56325a5ee7c4	Con cua có 10 chân	1.0
 56444085db2d	Bây giờ là 9 giờ rưỡi	1.0
+5666e1d9f925	Bạn bị ho phải không?	1.0
 5672256aa956	Con vịt đang bơi	1.0
 56ecbe913d07	Tôi thích quảng khăn màu xanh	0.83
 57e75ec8d74b	BOOM!	0.0
@@ -461,10 +467,13 @@ ma	nghe	diem
 5f2d0aeeddb7	Còn sao?	0.0
 5f41ae74386d	Trong phòng ngủ có một cái dương, một cái ghế và một cái tủ quần áo.	0.94
 5f66420f5fb8	Không phải, cây cam có 10 quả	1.0
+5f673bcea947	Cháu nên uống thuốc	1.0
 5f6d487176fa	Lực sĩ	1.0
+5fae02bd08df	Đúng lúc được nhà vua trao huân trương, mèo khoái trí liền kêu mèo.	0.79
 5fcf02fd587f	Đây là bố của Nam	1.0
 5fdaa1c271fb	tâu thủy và thuyền. Cái nào nhẹ hơn?	0.88
 5fe407242df0	lớp mình hùng cao nhất.	1.0
+5feac0e12d6e	Em vẽ con mèo đang nằm xoài trên chiếc ghế xoay.	1.0
 6017d2df67ea	Chim có biết bơi?	1.0
 606005116ccc	Chìm hợp	0.0
 60a4553ad77a	Cái bàn này cao, phải không?	1.0
@@ -475,10 +484,12 @@ ma	nghe	diem
 6240d9a045f9	Cây cam có 8 quà, phải không?	0.86
 62645c2a3b35	Đây là cây dừa, phải không?	1.0
 62a79fb169f2	Hãy subscribe cho kênh lalaschool Để không bỏ lỡ những video hấp dẫn	0.0
+62adf4a68073	Điện thoại	1.0
 62bce3a338d7	O tô màu vàng đẹp hơn o tô màu đỏ, nhưng o tô màu đỏ rẻ hơn o tô màu vàng	0.81
 62c51ceaec69	Bạn đọc quá nhỏ	1.0
 62eb7a3e5741	Hôm nay, thời tiết Tokyo thế nào?	1.0
 62ed782db04c	Phong khách ở đâu?	0.75
+63125b4ceb2a	Anh ấy bị làm sao?	1.0
 6324be59dc97	Con khỉ, đang làm gì?	1.0
 6381326eaba4	ô tô con hay xe buýt nhanh hơn.	1.0
 638d09b8f3d6	Bạn thích đi bảo tàng chứ?	1.0
@@ -488,6 +499,7 @@ ma	nghe	diem
 64256bb928c8	Bạn hồng hiền nhất	1.0
 64f6a0394c9b	nụ hôn	1.0
 652643f83ca6	Cậu vào nhà vệ sinh rửa tay đi!	1.0
+654b215e608d	Bệnh nhân, cháu xem tivi được không?	0.8
 65708aa8d39b	Còn quét dọn giúp bố được không?	0.86
 65723cd29339	hỡi	0.0
 657e5a0612c1	Hôm nay, có gió nhẹ	1.0
@@ -497,6 +509,7 @@ ma	nghe	diem
 66352b20c1dc	Bạn ấy vẽ có đẹp không?	1.0
 6641c2fc733e	FIỆC NỨC	0.0
 6667c253403c	quả bóng ở dưới cái bàn.	1.0
+66762dc2cd4c	Cháu nên chữa răng	1.0
 66ca2e166850	Quyền sách	0.5
 66cea064023a	Tối	0.0
 670722ea91e6	Bạn thích leo núi chứ!	1.0
@@ -515,6 +528,8 @@ ma	nghe	diem
 69a35750402b	bố đang lau bát đĩa.	1.0
 69c0297038af	Em Hà rất dễ thương.	1.0
 69f18bda33c5	Huy ảo	0.0
+69fe0178dcb5	Bạn ấy bị sốt	1.0
+6a571d3e44e2	Qua xoay!	0.0
 6a68eed5f309	Cá bơi dưới suối, thấy chim hót trên cây, bèn rụ	0.91
 6ab5e6c8d23a	Bạn ấy đang hát	1.0
 6aef772d4c90	tơ	0.0
@@ -546,10 +561,12 @@ ma	nghe	diem
 6e6a987aef02	Đây là bà nội của Nam	1.0
 6e720c522078	4	0.0
 6e8eaeed6f3a	Em Tùng, Đáng Đọc	0.75
+6eac9d6d0160	Khuỷ bụt	0.0
 6ed558c889b9	Tớ ăn túi lúc 7 giờ kém 15 phút	0.9
 6efe1581fb70	3. Bạn ấy đang làm gì?	1.0
 6f4a4b626d43	Bàn tính	1.0
 6f5d3a558846	MÀO HÀM	0.0
+6f95a34478b6	bạn bị cảm lạnh, phải không?	1.0
 6f9a3ed9c65c	Đây là dựng của em	0.8
 6fc3e3adb0fb	Buổi tối, nam làm gì?	1.0
 6ff230f07ef5	Bạn có biết đọc không?	1.0
@@ -586,12 +603,15 @@ ma	nghe	diem
 762207d30f4c	Có, tôi biết viết	1.0
 768cb132f57f	Anh	1.0
 76978f05e01a	Nam học ở trường Nguy Sao	0.83
+76b15cf20de4	Mẹo loài hoài nghĩ kế?	0.4
 76e58a42c520	Ruông	0.0
 76fbcc8d78ab	Nước chanh	1.0
+7755e22964b3	bạn bị đau răng, phải không?	1.0
 77751de0bb21	Anh của bạn hát hay không?	1.0
 77d1536aeff8	Đây là ai?	1.0
 782fc0c9c0e8	vì bún trà rất ngon	0.8
 78860b9105fa	Số 4. Đây là gì?	1.0
+78ca89036496	Bạn ấy bị cảm lạnh.	1.0
 78e5c5a283ac	Con sóc đang múa	1.0
 79233300e060	2. Bạn ấy đang làm gì?	1.0
 7982a31c3d7e	Bánh mì	1.0

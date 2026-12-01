@@ -141,3 +141,24 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.80  Mèo muốn làm thám tử.  |  Mèo muốn làm thảm tử
 0.88  Tớ bị sốt. – Cậu cần đo nhiệt độ.  |  Tớ bị xốt Cậu cần đo nhiệt độ
 1.00  Nó hoá trang thành chó và trúng tuyển.  |  Nó hóa trang thành chó và trúng tuyển.
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+1.00  Không, tôi bị đau đầu.  |  Không, tôi bị đau đầu
+1.00  Bệnh nhân: Cháu bị đau đầu.  |  Bệnh nhân, cháu bị đau đầu
+1.00  Bệnh nhân: Cháu bị cảm lạnh.  |  Bệnh nhân, cháu bị cảm lạnh
+1.00  Vì sao bạn cần khám bệnh?  |  Vì sao bạn cần khám bệnh?
+1.00  Nhưng đội thám tử chỉ tuyển chó.  |  nhưng đội thám tử chỉ tuyển chó.
+1.00  Bạn bị ho, phải không?  |  Bạn bị ho phải không?
+1.00  Cháu nên uống thuốc.  |  Cháu nên uống thuốc
+0.79  Đúng lúc được nhà vua trao huân chương, mèo khoái chí, liền kêu “Meo!”.  |  Đúng lúc được nhà vua trao huân trương, mèo khoái trí liền kêu mèo.
+1.00  Em vẽ con mèo đang nằm xoài trên chiếc ghế xoay.  |  Em vẽ con mèo đang nằm xoài trên chiếc ghế xoay.
+1.00  điện thoại  |  Điện thoại
+1.00  Anh ấy bị làm sao?  |  Anh ấy bị làm sao?
+0.80  Bệnh nhân: Cháu xem ti vi được không?  |  Bệnh nhân, cháu xem tivi được không?
+1.00  Cháu nên chữa răng.  |  Cháu nên chữa răng
+1.00  Bạn ấy bị sốt.  |  Bạn ấy bị sốt
+0.00  quả xoài  |  Qua xoay!
+0.00  khuấy bột  |  Khuỷ bụt
+1.00  Bạn bị cảm lạnh, phải không?  |  bạn bị cảm lạnh, phải không?
+0.40  Mèo loay hoay nghĩ kế.  |  Mẹo loài hoài nghĩ kế?
+1.00  Bạn bị đau răng, phải không?  |  bạn bị đau răng, phải không?
+1.00  Bạn ấy bị cảm lạnh.  |  Bạn ấy bị cảm lạnh.
