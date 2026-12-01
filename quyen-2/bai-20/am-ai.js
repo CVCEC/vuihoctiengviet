@@ -8,6 +8,7 @@ const AM_AI = {"Kore|Victor là người nước nào?":"../../am-ai/d22e8ee07c5
 "Kore|Từ Hà Nội đến Tokyo, đi máy bay mất bao lâu?":"../../am-ai/45c3445a56c1.mp3",
 "Kore|Siêu thị cách đây khoảng 1 ki lô mét.":"../../am-ai/927ef7759707.mp3",
 "Kore|Cháu nên uống thuốc.":"../../am-ai/5f673bcea947.mp3",
+"Kore|Cháu không nên ăn nhiều.":"../../am-ai/ef9d025502e3.mp3",
 "Kore|Cháu bị đau đầu.":"../../am-ai/1e3b1f4127a7.mp3",
 "Kore|khoá":"../../am-ai/759f57daf184.mp3",
 "Kore|khoẻ":"../../am-ai/1c4574d1d0c5.mp3",

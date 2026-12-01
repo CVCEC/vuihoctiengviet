@@ -875,12 +875,14 @@ a491ae514efe	Bạn thích đi giày màu gì?	1.0
 a491e4ff8cbe	Bây giờ là 9 giờ	1.0
 a4a7335a573c	Bạn đã đi Vịnh Hạ Long chưa?	1.0
 a4c6e2323320	Phải, gãy hủy này nâng	0.4
+a4ec015b52c3	Rồi, xoay!	0.5
 a4f6d62c5939	Sang 5. Tử sẽ lên lớp 2.	0.86
 a50627708c71	Con không giúp bố được ạ. Con không biết nấu cơm.	1.0
 a547b0f32ff0	Con mèo có mấy chân?	1.0
 a55dcaa61736	bạn Tú vui vẻ nhất	1.0
 a56365589016	Các chị ấy đang vẽ	1.0
 a62d1c51b1cd	Mẹ bảo Nhổ sáu củ, con yêu nhé	1.0
+a68e4030aec9	vì tôi bị cảm lạnh.	1.0
 a70e9cd7b51c	bà nội	1.0
 a74bb00baf93	có 8 hình chữ nhật	1.0
 a756871bae42	Cháu đi thẳng đường này, đến ngã 3, rẽ trái.	1.0
@@ -896,6 +898,7 @@ a8d2a479887d	Còn voi này thế nào?	0.8
 a8d6d389810e	Có, tôi biết đọc	1.0
 a8df083954e2	Tủ màu xanh hay tủ màu nâu nặng hơn	1.0
 a8ef680dfdaa	Bệnh viện ở đâu?	1.0
+a93584ab0236	Bệnh nhân, cháu bị ho	1.0
 a99261973471	Em ơi! Em dậy đi!	1.0
 a9a3aa3b46a0	Số 3. Đây là gì?	1.0
 a9c9b5877b9c	xe buýt và ô tô con xe nào to hơn	1.0
@@ -913,12 +916,14 @@ aba2583b49de	Mẹ chỉ cho bé Giữa hồ có tháp dùa	0.89
 abcaba06f514	Trong phòng khách có một bộ sofa, một cái TV và một bức tranh	0.8
 ac5f31fd34e8	có một hình chữ nhật.	1.0
 ac7bce9a0ffb	Món ăn này ngon!	1.0
+ace78b6ce189	Không, tôi bị ho	1.0
 ad42405e83a8	Từ Hà Nội đến Tokyo, đi máy bay mất khoảng 5 tiếng	1.0
 ad476083a96a	Nhà cách trường bao xa?	1.0
 ad56fe578c69	Con cua có mấy chân?	1.0
 ad78ae4794ee	Ui!	0.0
 ad827ab34970	Qua chanh	0.5
 ad9257c94faa	Khoa vui vẻ! Hô tay chào mọi người!	0.88
+adaae27147dc	Vì tôi bị ốm	1.0
 ade282c7c765	Phải, cái bàn này cao	1.0
 adf5a734912f	Không phải! Đây là quả dừa!	1.0
 ae32cd2f71b2	Cảm ơn bạn, nhưng tôi không thích nước chanh.	1.0
@@ -971,6 +976,7 @@ b6d97a51e28a	xe buýt và ô tô con xe nào nhỏ hơn	1.0
 b7e07b63157f	Cái bàn này thấp	1.0
 b7e106a145b7	Chào chào tí mạc!	0.25
 b8e78c6b576f	6. Nhờ một bác chỉnh đường đến thư viện	0.89
+b93a408db7ee	chị ấy bị đau bụng	1.0
 b96317ba6858	NẠI	0.0
 b97b85eca90c	Ấy	0.0
 b9afc59a800a	Cậu đi học bơi đi!	1.0
@@ -981,6 +987,7 @@ ba1781acf544	5. Không hải hoa	0.75
 ba559a14be1d	đậu hòa	0.0
 ba8f32ff92d3	Bà của Nga đã già	1.0
 baa960971b55	Ta cùng đi chơi	1.0
+bac90e5822fd	Vào đội, mèo khám phá ra một vụ trộm lớn.	1.0
 bae80f9e149d	Hình tròn màu gì?	1.0
 bb0303992a6c	Ơi	0.0
 bb0fce610d09	Hình chữ nhật màu gì?	1.0
@@ -1000,9 +1007,11 @@ bdeeeba0bd25	Tớ đi rồi.	1.0
 be1aed9d395a	Mấy giờ bạn tập thể giúp?	0.83
 be3b10af4ac0	trong phòng khách có tủ lạnh, phải không?	1.0
 be4a49bb0c3d	Không phải. Đây là cây bưởi.	1.0
+be50f9f53279	Vì tôi bị sốt	1.0
 be83859384ec	Bạn thích mặc áo màu gì?	1.0
 beacc60162fd	Không phải, đây là quả mít.	1.0
 bed42c77b534	Người này đang làm gì?	1.0
+bf2a7f28fc6b	Cháu không nên nói nhiều	1.0
 bf31721e08ef	hình chữ nhật màu nâu Có	0.91
 c028cf03cc31	Ông	1.0
 c030523f7ebe	Bún cha	0.5
@@ -1023,6 +1032,7 @@ c34bec28bea6	Nhưng luyến quính mãi, chú vẫn không bay được.	0.78
 c36dfcde9fef	Mìa?	0.0
 c3ca31aeb319	3. Nói với mẹ cho đi công viên	1.0
 c3ef72082faf	Con khỉ có hai tay, phải không?	1.0
+c3f7b90d696e	Vì sao bạn cần ăn cháo nóng?	1.0
 c3fc3d2f0880	Cẩm lửa	0.5
 c4c33c368757	Tở dậy lúc 6 giờ.	0.8
 c512b4811351	Chú tôi trẻ lắm	1.0
@@ -1038,6 +1048,7 @@ c6d0c317cd6a	Con thỏ này to, phải không?	1.0
 c6df7f97f14b	Cái ghế này nặng, phải không?	1.0
 c73138c23b3b	ngỡ, cõ, cò	0.0
 c83702e452b5	Trong phòng ăn có một bộ bàn ăn và một cái tủ lạnh	1.0
+c893ac4a26cb	Anh ấy bị đau răng	1.0
 c8f8a4b6942b	Có hai cài gửi	0.5
 c930304eee2c	Có, tớ đã đi vũng tàu.	1.0
 c9506ef3c12c	Con khỉ có 4 tai, phải không?	1.0
@@ -1062,6 +1073,7 @@ ced600a26cc2	gửi thư	1.0
 cef0994de107	Cậu có hay đi xe không?	1.0
 cf09f5bc5ad9	Đây là em họ của Nam.	1.0
 cf6cbb7a6067	Có, bạn ấy đã bóng giỏi	0.83
+cf98499e328a	Bệnh nhân Cháu nói nhiều được không?	1.0
 cfa914a080fe	Bạn đi vũng tàu vào mùa đông à?	1.0
 cfb2bb04d640	Ngã ở nhà bà	0.0
 d02472bc73aa	Bạn ấy đang tập thể dục.	1.0
@@ -1112,6 +1124,7 @@ d8ad62407b5e	sua	0.0
 d90262cff195	Đúng, cô ấy là cảnh sát	1.0
 d919f7a23e78	Bây giờ là 6 giờ	1.0
 d9d9fee9767a	hầu, gõ, gã, to	0.25
+da402aa98e25	Thấy mèo, họ nguy nguy bỏ đi	0.71
 da82d0d294f5	Bạn thích quảng khăn màu gì?	0.83
 da8e13f36180	Có, anh tới nhảy dây giỏi.	0.83
 dac0f241439a	Các chú ấy có phải là thợ xây không?	1.0
@@ -1132,6 +1145,7 @@ de449d320a61	Cái bàn nhỏ có cao không?	1.0
 de78362188e1	Anh trai tớ rất thân thiện	1.0
 df51c0a4dee3	Chị May đi du lịch bằng gì?	0.86
 df80c43d9c42	Cảm ơn bạn! Tôi rất thích sữa!	1.0
+dfd2a579606f	Bạn ấy bị đau bụng	1.0
 e00c46cf3b0a	Lan thích mặt màu gì?	0.6
 e02c43291a11	Ni	0.0
 e03cf83bee4a	Tù mù xanh, cao hôn tù mù nấu	0.25
@@ -1146,6 +1160,7 @@ e1a0bdce7881	Phòng khách ở tầng 1	1.0
 e1a5ae8b8374	trong phòng ăn có tủ bếp phải không?	1.0
 e1b2405f38d4	Món ăn này thế nào?	1.0
 e1fa56e8703e	Huyền thích xem phim hoạt hình, con Xuân thích xem xiếc.	0.91
+e2a74b045e65	Cháu nên nghỉ ngơi	1.0
 e2aa7d1d85eb	Đây là mẹ của Nam.	1.0
 e2f3267534ff	Êng	0.0
 e30347fe66cc	Sóc	1.0
@@ -1184,6 +1199,7 @@ ea75578dbf09	trong phòng khách có gì?	1.0
 eae63b4a9dc6	Mấy giờ bạn rửa mặt?	1.0
 eb3a824a4da0	Bố tôi rất khỏe	1.0
 ebbf07f9816c	Các bạn ấy đang mua	0.8
+ebd67c339673	Tớ bị cảm lạnh Cậu cần uống nước ấm	1.0
 ec22bf667ebb	1. Dỗ em	1.0
 ec23a05bd41b	Con khỉ đang chơi	1.0
 eca4e83741ca	Khoa đi chơi trên sông Hương bằng tàu thủy.	1.0
@@ -1203,18 +1219,22 @@ ef13ca47ebb8	THOÀN THOÁT	0.0
 ef25eeb0c377	Bũ nổi thế nào?	0.5
 ef3a860e1ba0	Bạn Mai đánh dấu tranh này, em nói thế nào?	1.0
 ef72781f7644	Cô ấy là thợ may.	1.0
+ef7b63be3dfe	Tớ bị đau răng Tộ cần chữa răng	0.88
 ef8df959a24c	Tôi biết đọc	1.0
+ef9d025502e3	Cháu không nên ăn nhiều	1.0
 efa6dbbc4fe5	Tôi là người Nga	1.0
 f00d6e4d460d	Chú hề làm ảo thuật với con vẹt mỏ khoằm.	1.0
 f02c1395dc7c	Phải, mẹ đang rửa rau Không phải, mẹ đang nấu cơm	1.0
 f0429362a5d3	Con gấu đang đọc sách	1.0
 f083de3e185c	Không, trong phòng khách không có tủ lạnh	1.0
+f0ba2e617257	Chảo nên ăn chảo nóng	0.6
 f0e5beebf35c	Cười tôi!	0.5
 f12c0eec3df7	Bút chỉ màu vàng có dai không?	0.71
 f12e3ae644eb	bà đưa bé Lân đi nhà trẻ.	1.0
 f17842b7815c	Hôm nay trời nắng	1.0
 f17f03958c35	có hai hình tròn	1.0
 f1a65c82611a	Cháu đi thẳng đường này, đi qua cầu	1.0
+f1b060f2e4a2	Không, tôi bị sốt	1.0
 f2637556a7b5	Cái bàn này thế nào?	1.0
 f27f3d0b6a42	Buổi tối, mẹ của Nam làm gì?	1.0
 f2816cc6f42b	Chê!	0.0

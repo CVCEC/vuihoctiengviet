@@ -183,3 +183,25 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  Vì sao bạn cần đo nhiệt độ?  |  Vì sao bạn cần đo nhiệt độ?
 0.73  Cháu không nên xem ti vi.  |  Cháu không nên xem TV
 1.00  Nhưng vì có tài, mèo vẫn được giữ lại.  |  Nhưng vì có tài, mèo vẫn được giữ lại.
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.50  ghế xoay  |  Rồi, xoay!
+1.00  Vì tôi bị cảm lạnh.  |  vì tôi bị cảm lạnh.
+1.00  Bệnh nhân: Cháu bị ho.  |  Bệnh nhân, cháu bị ho
+1.00  Không, tôi bị ho.  |  Không, tôi bị ho
+1.00  Vì tôi bị ốm.  |  Vì tôi bị ốm
+1.00  Chị ấy bị đau bụng.  |  chị ấy bị đau bụng
+1.00  Vào đội, mèo khám phá ra một vụ trộm lớn.  |  Vào đội, mèo khám phá ra một vụ trộm lớn.
+1.00  Vì tôi bị sốt.  |  Vì tôi bị sốt
+1.00  Cháu không nên nói nhiều.  |  Cháu không nên nói nhiều
+1.00  Vì sao bạn cần ăn cháo nóng?  |  Vì sao bạn cần ăn cháo nóng?
+1.00  Anh ấy bị đau răng.  |  Anh ấy bị đau răng
+1.00  Bệnh nhân: Cháu nói nhiều được không?  |  Bệnh nhân Cháu nói nhiều được không?
+0.71  Thấy mèo, họ nguây nguẩy bỏ đi.  |  Thấy mèo, họ nguy nguy bỏ đi
+1.00  Bạn ấy (Anh ấy / Chị ấy) bị đau bụng.  |  Bạn ấy bị đau bụng
+1.00  Cháu nên nghỉ ngơi.  |  Cháu nên nghỉ ngơi
+1.00  Tớ bị cảm lạnh. – Cậu cần uống nước ấm.  |  Tớ bị cảm lạnh Cậu cần uống nước ấm
+0.88  Tớ bị đau răng. – Cậu cần chữa răng.  |  Tớ bị đau răng Tộ cần chữa răng
+1.00  Cháu không nên ăn nhiều.  |  Cháu không nên ăn nhiều
+0.60  Cháu nên ăn cháo nóng.  |  Chảo nên ăn chảo nóng
+1.00  Không, tôi bị sốt.  |  Không, tôi bị sốt
