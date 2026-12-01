@@ -156,7 +156,9 @@ ma	nghe	diem
 1f2d7e7b57a4	Đây là quả bười, phải không?	0.83
 1fdbc2acdbfa	ô tô đắt hơn xe đạp	1.0
 1fe87b03db95	Không, cô ấy không phải là học sinh	1.0
+1ffc8005e71b	vì kem rất ngọt	1.0
 2036eed8e65f	Còn mèo có hai tai?	0.8
+209d741257e6	Chí Mũi	0.0
 20cfeb8f3d8e	phô	0.0
 20eb577c57f9	Bạn sẽ đi sáp hả?	0.55
 21426d72f53c	Đây là cái gì?	1.0
@@ -169,6 +171,7 @@ ma	nghe	diem
 2328ec5eb34c	Bạn đã được xem mùa rối nước bao giờ chưa?	0.9
 2369b27bbb5b	Đây là cây cam phải không?	1.0
 2386e2931d4e	Từ Huế đến Đà Nẵng, đi ô tô mất khoảng 3 tiếng.	1.0
+2388547164e3	Vì sao bạn không thích bánh mì?	1.0
 239ac9c1278a	xe máy và xe đạp Xe nào chậm hơn?	1.0
 23f89b356cb2	Nhà cách công viên khoảng 500m	0.88
 2489892a6452	Kia là con khì.	0.75
@@ -192,14 +195,17 @@ ma	nghe	diem
 2a46ef90e3fa	Bao giờ bạn đi xem phim?	1.0
 2a59d9c59244	Nghe	0.0
 2a66b3148fd1	Bạn Liên hơi gầy	1.0
+2af6a95e2b79	Bạn ấy là người Trung Quốc.	1.0
 2b93c3934ffc	Hình này là hình tròn	1.0
 2beab4c2f105	Được à! Con nhặt rau được!	0.83
 2bff62f44346	Lùi chê	0.0
+2c286864facb	vì nước dừa rất ngọt.	1.0
 2c5ef27d5bb3	Đây là cây na phải không?	1.0
 2c70ca943f63	Không. Trong phòng bếp không có bàn ăn. Bàn ăn ở trong phòng ăn.	1.0
 2c718c645886	Em Hoàng đang viết	1.0
 2cb31e7c53a3	có 3 hình chữ nhật	1.0
 2cb5859cf66f	Cô Huỳnh đi siêu thị bằng ô tô.	0.88
+2cb940ad3235	Lý Long là người nước nào?	1.0
 2cedfd7306d7	Ơng	0.0
 2d03c3c23030	Hôm nay trời ầm	0.75
 2d88127ee4e3	Ngày mai trời có ầm không?	0.83
@@ -283,6 +289,7 @@ ma	nghe	diem
 3f0f4efa0390	Mấy giờ rồi?	1.0
 3f798e5498a7	Chào!	0.0
 3f87c117aaec	Cậu cho tớ mượn bút màu nhé!	1.0
+3f8a1adb35ac	Để giảm cân, sáng sáng, chú chạy huynh huịch	0.78
 3fa4d3e13fdf	Cháu chào ông ạ!	1.0
 3faf5a424c03	Anh và Vy đi chơi bằng xe đạp.	0.88
 3fe16a8a5ff6	Đàm	0.0
@@ -296,12 +303,15 @@ ma	nghe	diem
 422de6dccf08	4. Mượn bút màu của bạn	1.0
 423e54d60b05	Cậu đi học bằng gì?	1.0
 424258feb195	Cô ấy có phải là giáo viên không?	1.0
+4250457ec310	Cảm ơn bạn! Tôi rất thích bún trà!	0.88
 42648cf39f5a	Swap về	0.0
 42a9e1967992	Không, trong phòng làm việc không có tủ quần áo.	1.0
 42ab0798242a	Hôm nay là chủ nhật	1.0
 42b9c9b43e8c	.zai	0.0
 431c3fda9648	Hợp đồng.	0.0
 436c1c073360	Ăn	0.0
+43afc1b90a29	Chú nghĩ, mình nặng quá!	1.0
+43ddbb1783c5	Tôi là người Pháp	1.0
 4404a17a0f62	Tàu thủy nhanh hơn thuyền	1.0
 4485ea32625a	Phải Đây là quả cam	1.0
 44a12f07b0dc	mũ có nơ	1.0
@@ -318,15 +328,19 @@ ma	nghe	diem
 4680de16084e	Cái dựa	0.0
 4689acd3705a	Bạn ấy đang bơi	1.0
 46c69c0c941c	Con hồ thế nào?	0.75
+47114c6dc9cc	Bạn ấy là người Nga.	1.0
 47451b281b9d	Hình tròn, màu đỏ	1.0
 47aa9ad32340	Mẹ sai thỏ nâu ra vườn rau nhổ cà rốt.	1.0
+47d774c5e23c	Khoảng một tuần, Hà Mã đã bay được lên bầu trời.	1.0
 47fa0148353b	phôi	0.0
+4847a56064a5	Hà Mã muốn bay	1.0
 4896316fb9f1	Bố tử xích nghiêm	0.5
 48ba114c9682	Mấy giờ bạn ăn sáng?	1.0
 48ddf7a2d487	có sẩu hình tam giác.	0.8
 49616bae7250	Chẩu chào cô ạ!	0.75
 496802b088c6	Em gái em rất xinh	1.0
 4974403e6b9b	Chú em thế nào?	1.0
+497c00f18e28	Nước dừa	1.0
 49c2b80f7f87	Con mèo đang làm gì?	1.0
 49deb1a1427a	Trong phòng bếp, có một cái bếp, một cái tủ bếp và một cái tủ lạnh	1.0
 4a1a1b6f0504	Vâng! Đúng rồi!	1.0
@@ -335,6 +349,7 @@ ma	nghe	diem
 4b1a20d5d9fa	Có mấy con gà	1.0
 4b778892c8ad	ô tô và xe đạp Xe nào rẻ hơn?	1.0
 4b7ff2f0584a	Trường ngôi sao ở đâu?	1.0
+4b9f28383221	Món ăn này dở!	1.0
 4bad8ad473a1	Bà em thế nào?	1.0
 4d6dc9a17fee	Đúng, tỡ thích leo núi Không, tỡ không thích leo núi	0.82
 4db93ff26b03	Không, bà ấy không phải là thợ may.	1.0
@@ -353,6 +368,7 @@ ma	nghe	diem
 50c9a5667343	Hôm nay là thứ 3	1.0
 516b4c9c67c8	Lọ hoa ở trên cái bàn	1.0
 519f2f18afa3	Con mèo đang hát	1.0
+51c741abbe7a	Vì sao bạn thích bún chả?	1.0
 5222abf70ffb	Đây là con gì?	1.0
 522f89edac9a	Mấy giờ bạn đi ngủ?	1.0
 523eae748e77	từ thành phố Hồ Chí Minh đến con đảo. Đi tàu thủy mất khoảng 6 tiếng.	0.94
@@ -367,6 +383,7 @@ ma	nghe	diem
 533a54a2d1bd	Cậu có hay đi bơi không?	1.0
 5398d217b940	Cái đèn ở đâu?	1.0
 53cf5fed3b47	Tư nào đúng với hình?	0.8
+54f3db3dd855	game	0.0
 550bee2c366a	Mẹ ơi, mẹ cho con đi công viên nhé!	1.0
 552eb41bbb66	Tim không biết bơi	0.75
 55573933a3d2	Không, anh tử bơi chậm	0.8
@@ -381,6 +398,7 @@ ma	nghe	diem
 586f5ef0a877	Em hát à	0.67
 58f638a6a5f1	Ông Nội	1.0
 58f66b76ffad	Đây là xe máy	1.0
+58f8e43f7512	quả hóa	0.0
 5916405cc010	Chủ nhật, tớ sẽ đi xem phim	1.0
 592eba913724	Dùa	0.0
 59342a658141	Kỳng!	0.0
@@ -398,6 +416,7 @@ ma	nghe	diem
 5b4dab3c5fde	Con trả lời thế nào?	1.0
 5b55c216b91e	Lớp mình ai cao nhất?	1.0
 5b56104b5462	Đây là quả dứa, phải không?	1.0
+5b827169b654	Chú chọn một bãi rộng, khuình chân lấy đà.	0.89
 5ba492df0a7f	Quê nhạc	0.5
 5bc45b019742	Bỏng	0.0
 5bcce74827b0	Đây là bác gái của Nam	1.0
@@ -472,6 +491,7 @@ ma	nghe	diem
 685fe3494753	nơ đỏ	1.0
 687b137c9c5d	Anh và Vy đi chơi bằng gì?	0.86
 693eb58db3db	Bạn ấy đang đá bóng	1.0
+69460d8db31d	Vì ớt rất cay	1.0
 6974baafb9a7	Xuân thì thích xem chủ hề	0.83
 697891645870	Nhà cậu cách trường bao xa	1.0
 6994e2ef746f	Bạn có biết vẽ không?	1.0

@@ -60,3 +60,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Bạn ấy là người Đức.  |  Bạn ấy là người Đức
 1.00  Mời bạn ăn ớt!  |  Mời bạn ăn ớt
 1.00  Tôi là người Đức.  |  Tôi là người Đức
+1.00  Vì kem rất ngọt.  |  vì kem rất ngọt
+0.00  chim oanh  |  Chí Mũi
+1.00  Vì sao bạn không thích bánh mì?  |  Vì sao bạn không thích bánh mì?
+1.00  Bạn ấy là người Trung Quốc.  |  Bạn ấy là người Trung Quốc.
+1.00  Vì nước dừa rất ngọt.  |  vì nước dừa rất ngọt.
+1.00  Lý Long là người nước nào?  |  Lý Long là người nước nào?
+0.78  Để giảm cân, sáng sáng, chú chạy huỳnh huỵch.  |  Để giảm cân, sáng sáng, chú chạy huynh huịch
+0.88  Cảm ơn bạn, tôi rất thích bún chả.  |  Cảm ơn bạn! Tôi rất thích bún trà!
+1.00  Chú nghĩ: “Mình nặng quá!”.  |  Chú nghĩ, mình nặng quá!
+1.00  Tôi là người Pháp.  |  Tôi là người Pháp
+1.00  Bạn ấy là người Nga.  |  Bạn ấy là người Nga.
+1.00  Khoảng một tuần, hà mã đã bay được lên bầu trời.  |  Khoảng một tuần, Hà Mã đã bay được lên bầu trời.
+1.00  Hà mã muốn bay.  |  Hà Mã muốn bay
+1.00  nước dừa  |  Nước dừa
+1.00  Món ăn này dở.  |  Món ăn này dở!
+1.00  Vì sao bạn thích bún chả?  |  Vì sao bạn thích bún chả?
+0.00  kem  |  game
+0.00  quạ khoang  |  quả hóa
+0.89  Chú chọn một bãi rộng, khuỳnh chân lấy đà.  |  Chú chọn một bãi rộng, khuình chân lấy đà.
+1.00  Vì ớt rất cay.  |  Vì ớt rất cay
