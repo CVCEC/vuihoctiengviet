@@ -8,6 +8,7 @@ ma	nghe	diem
 00d5551bc6e4	cây na, cổ, mỷ, quả	0.6
 013423fa7f4a	Phải, cây dừa này cao	1.0
 016beaf96d5d	Có, bạn ấy học giỏi	1.0
+019d61c001b7	Mời bạn uống nước chanh!	1.0
 01eefa5cc8cb	Đây là bác tôi	1.0
 02b85836afb0	Có, quyền vở màu trắng to	0.83
 02bdf6388f53	trong phòng làm việc có tủ quần áo, phải không?	1.0
@@ -16,7 +17,9 @@ ma	nghe	diem
 02f5372188f2	Chào chào mọi người!	0.25
 02ff407d7355	Chú Thanh rất thân thiện.	1.0
 03416708d6f1	Bao giờ bạn đi?	1.0
+03a6aa3f7ce0	Sau một tháng, chú leo lên mỏm đá, nhảy vọt lên nhưng lại ngã hoạch xuống đất.	0.94
 03c79bb87832	Mùi tối	0.5
+03f76683c0c0	Ngã hụt	0.5
 044cdea3ac33	Xe đạp rẻ hơn ô tô	1.0
 046d8fbbd72b	Ai hiền nhất	1.0
 04b5a3167914	Anh của bạn đã cầu giỏi không?	0.86
@@ -53,6 +56,7 @@ ma	nghe	diem
 0bba37a6fc7b	Ngô	1.0
 0bcd32f0f32d	Số 2. Đây là gì?	1.0
 0c2a7c22cb27	Hả?	0.0
+0c2fffd88e96	Leo là người nước nào?	1.0
 0c65803409b8	Bạn Nam đã đi xem phim	1.0
 0d47aa6c6084	Quả chứng	0.5
 0d754922bbab	Bạn Dũng đã đi sân vận động.	1.0
@@ -69,6 +73,7 @@ ma	nghe	diem
 10a22e04947f	Trốn thoát	1.0
 10b78bf920b9	Có, tử hay vẽ	0.75
 10e5ecb4f7ee	Bà ấy có phải là thợ may không?	1.0
+10fd2e4096df	Vì sao bạn thích sữa?	1.0
 111453874d81	Đây là em họ của em	1.0
 111c252c0cde	Tôi thích đội mũ màu vàng.	1.0
 115559669f95	Hấp Hấp	1.0
@@ -77,6 +82,7 @@ ma	nghe	diem
 1241f28c8133	Em đang trồng cây, anh tưới nước giúp em được không?	1.0
 12679bb4b4a5	Cô Na thì nào?	0.75
 12a17bcf62e7	Hôm nay, trời nóng, 35 độ	1.0
+12d597b8acd3	Cảm ơn bạn. Tôi rất thích nước dừa.	1.0
 12dd6f9df793	Buồn	0.0
 12f2d0828712	Cây dừa này cao, phải không?	1.0
 1302321750f3	Đây là anh họ của Nam	1.0
@@ -89,6 +95,7 @@ ma	nghe	diem
 14425462c847	Cái ghế ở đâu?	1.0
 144d64080a58	Con sóc đang làm gì?	1.0
 146a64d8b165	Đây là con vịt	1.0
+14cdd5687d32	Nhờ được học lớp nhảy du, khoảng một tuần, Hà Mã đã bay được lên bầu trời.	0.94
 14d26b9dd530	chê	0.0
 14d8dabd6bfb	Cảm ơn.	0.0
 150cad42a9ed	cây rứa này thế nào?	0.8
@@ -101,6 +108,7 @@ ma	nghe	diem
 16d9d369aad2	bạn sẽ đi nhà H.A.	0.67
 16f0c094aa5b	Tạch chào!	0.0
 17009479cafb	có một hình tròn.	1.0
+178a2840e8bd	Vì sữa rất ngon	1.0
 17964993ff38	Bác cho cháu hỏi bảo tàng ở đâu ạ?	1.0
 17a1d35ced7a	Em xem TV à!	0.44
 17c6c12ba29b	Về	0.0
@@ -115,6 +123,7 @@ ma	nghe	diem
 191e53e9b970	Gotcha!	0.0
 1944864b6753	xe máy và xe đạp Xe nào nhanh hơn?	1.0
 195fe00f9b93	Bây giờ là 2 giờ	1.0
+19acc2a4dd66	Emma là người nước nào?	1.0
 1a00922ca687	Anh của bạn nhảy dây giỏi không?	1.0
 1a2d7205a1f4	Con chó ở đâu?	1.0
 1a309b654cbf	5. Bạn ấy đang làm gì?	1.0
@@ -130,8 +139,10 @@ ma	nghe	diem
 1c59551503fc	Đây là xe buýt	1.0
 1c7decab7d4a	Làm gì đó?	1.0
 1c9fd4ead7de	bì xói	0.0
+1ccae2c8512e	Bạn ấy là người Đức	1.0
 1cce1357ae18	Dạ	0.0
 1cee31c997a7	Bạn đã đi Đà Lạt chưa?	1.0
+1cf99edba750	Mời bạn ăn ớt	1.0
 1cfb5dd57cb1	Sáng sáng, xe rác lặng lẽ đi làm.	1.0
 1cfec49446c6	Bố mẹ ơi, bố mẹ cho con đi chơi với bạn nhé!	1.0
 1d0e604766b8	4. Em khuyên bạn vào nhà vệ sinh rửa tay	1.0
@@ -139,6 +150,7 @@ ma	nghe	diem
 1e26e3e286dd	Từ Huế đến Đà Nẵng, đi ô tô mất bao lâu?	1.0
 1e3a05bf8a0d	Chiên!	0.0
 1e8de607f64f	Chú	1.0
+1eb2a04fff38	Tôi là người Đức	1.0
 1ee09d01aa18	Hình này là hình chữ nhật.	1.0
 1f0327324399	Bác ơi, bác chỉ cho cháu đường đến thư viện với ạ.	1.0
 1f2d7e7b57a4	Đây là quả bười, phải không?	0.83
@@ -1069,10 +1081,12 @@ eebcb907da76	Mày?	0.0
 eeedae5985a4	Có, tôi thích chạy	1.0
 eef4909b7291	Tớ đi ngủ lúc 9 giờ.	1.0
 eefd3c146a66	Tui	0.0
+ef13ca47ebb8	THOÀN THOÁT	0.0
 ef25eeb0c377	Bũ nổi thế nào?	0.5
 ef3a860e1ba0	Bạn Mai đánh dấu tranh này, em nói thế nào?	1.0
 ef72781f7644	Cô ấy là thợ may.	1.0
 ef8df959a24c	Tôi biết đọc	1.0
+f00d6e4d460d	Chú hề làm ảo thuật với con vẹt mỏ khoằm.	1.0
 f02c1395dc7c	Phải, mẹ đang rửa rau Không phải, mẹ đang nấu cơm	1.0
 f0429362a5d3	Con gấu đang đọc sách	1.0
 f083de3e185c	Không, trong phòng khách không có tủ lạnh	1.0
@@ -1081,6 +1095,7 @@ f12c0eec3df7	Bút chỉ màu vàng có dai không?	0.71
 f12e3ae644eb	bà đưa bé Lân đi nhà trẻ.	1.0
 f17842b7815c	Hôm nay trời nắng	1.0
 f17f03958c35	có hai hình tròn	1.0
+f1a65c82611a	Cháu đi thẳng đường này, đi qua cầu	1.0
 f2637556a7b5	Cái bàn này thế nào?	1.0
 f27f3d0b6a42	Buổi tối, mẹ của Nam làm gì?	1.0
 f2816cc6f42b	Chê!	0.0
@@ -1094,21 +1109,25 @@ f3f5c0762a80	Kính	0.0
 f3fc9461ae35	Có, tự thích mua	0.5
 f4297c64667a	Đây là con gà	1.0
 f43ac5b431e8	Tử đi hôn kia	0.5
+f52ac7422ef1	Chú hề tóc xoanh tít, mặc áo loe loẹt	0.78
 f53721e2aacc	Chị Tâm rất chăm chỉ.	1.0
 f5635c5fcee4	Quả bóng ở đâu?	1.0
 f5d06b5f2bac	Zù đà	0.0
 f5e773bd6586	Về quê	1.0
+f5e983cae101	Đây là đèn giao thông.	1.0
 f6379bedaaf8	Yến đến lúc	0.67
 f63fa7e253af	Bạn hoa, rất dễ thương!	1.0
 f6646e55eb5c	Tôi thích mặc ảo màu cam	0.83
 f67395a1b57a	Bây giờ là 11 giờ 30 phút.	1.0
 f740e96a5489	Bà đang quét dọn. Hai cháu quét giúp bà được không?	1.0
+f78457492af9	siêu thị cách nhà khoảng 300m.	0.88
 f79a7d962d40	Mẹ gà hỏi con	1.0
 f7b76665d39f	Chú hê	0.5
 f7d9e6073052	Bây giờ ở Tokyo bao nhiêu độ?	1.0
 f86ee2b517b5	Con chó ở dưới bàn	1.0
 f904960fd34a	Mẹ tử rất hiền	0.75
 f950af692288	Này bạn chim ơi!	1.0
+f96e2eaa749e	Số 1. Đây là gì?	1.0
 f981aea15dfe	Ân ngoại	0.5
 fa1711320325	Cầm	0.0
 fa19e9e9f7d1	Còn mấy hình tam giác	0.8
@@ -1132,6 +1151,7 @@ fdab71ce808a	Nó đùa.	0.5
 fdc76dd1435c	Mẹ cho bé ra bờ hồ	1.0
 fe05a23a7c3f	Nha!	0.0
 fe3a7a6ee9b2	Chính bay trên trời	0.75
+fe8abc758251	Chú nhuèn cười và huýt sáo rất vui.	0.88
 ff20a20a0c85	Mai thích mặc phẩy màu hồng hoặc màu điểm	0.67
 ff347a5ee3ef	Phải. Đây là cây mít.	1.0
 ff7404c4f161	Một đêm, mưa to, đường phố ngập xác	0.88

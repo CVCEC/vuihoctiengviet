@@ -39,3 +39,24 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Người ấy đang đi xe máy.  |  Người ấy đang đi xe máy
 1.00  Hai mẹ con ấy đang đi bộ.  |  hai mẹ con ấy đang đi bộ.
 0.91  Huyền thích xem phim hoạt hình, còn Xuân thích xem xiếc.  |  Huyền thích xem phim hoạt hình, con Xuân thích xem xiếc.
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.00  thoăn thoắt  |  THOÀN THOÁT
+1.00  Chú hề làm ảo thuật với con vẹt mỏ khoằm.  |  Chú hề làm ảo thuật với con vẹt mỏ khoằm.
+1.00  Cháu đi thẳng đường này, đi qua cầu.  |  Cháu đi thẳng đường này, đi qua cầu
+0.78  Chú hề tóc xoăn tít, mặc áo loè loẹt.  |  Chú hề tóc xoanh tít, mặc áo loe loẹt
+1.00  Đây là đèn giao thông.  |  Đây là đèn giao thông.
+0.88  Siêu thị cách nhà khoảng 300 mét.  |  siêu thị cách nhà khoảng 300m.
+1.00  Số 1: Đây là gì?  |  Số 1. Đây là gì?
+0.88  Chú nhoẻn cười và huýt sáo rất vui.  |  Chú nhuèn cười và huýt sáo rất vui.
+1.00  Mời bạn uống nước chanh!  |  Mời bạn uống nước chanh!
+0.94  Sau một tháng, chú leo lên mỏm đá, nhảy vọt lên, nhưng lại ngã oạch xuống đất.  |  Sau một tháng, chú leo lên mỏm đá, nhảy vọt lên nhưng lại ngã hoạch xuống đất.
+0.50  ngã huỵch  |  Ngã hụt
+1.00  Leo là người nước nào?  |  Leo là người nước nào?
+1.00  Vì sao bạn thích sữa?  |  Vì sao bạn thích sữa?
+1.00  Cảm ơn bạn, tôi rất thích nước dừa.  |  Cảm ơn bạn. Tôi rất thích nước dừa.
+0.94  Nhờ được học lớp nhảy dù, khoảng một tuần, hà mã đã bay được lên bầu trời.  |  Nhờ được học lớp nhảy du, khoảng một tuần, Hà Mã đã bay được lên bầu trời.
+1.00  Vì sữa rất ngon.  |  Vì sữa rất ngon
+1.00  Emma là người nước nào?  |  Emma là người nước nào?
+1.00  Bạn ấy là người Đức.  |  Bạn ấy là người Đức
+1.00  Mời bạn ăn ớt!  |  Mời bạn ăn ớt
+1.00  Tôi là người Đức.  |  Tôi là người Đức
