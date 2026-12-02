@@ -18,3 +18,16 @@
 0.80  Gió làm việc tốt gì?  |  Rõ làm việc tốt gì?
 0.33  u + ê → ?  |  U cộng E bằng
 1.00  Siêu thị cách đây bao xa?  |  siêu thị cách đây bao xa?
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+Lô 20 câu có đoạn cắt hỏng (a) Thỏ: đoạn quá ngắn) – chia đôi để đọc lại
+Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.75  Chó con ngoạm xương.  |  Chó con, ngọt xương
+1.00  Trường cách đây bao xa?  |  Trường cách đây bao xa?
+1.00  Em thích trượt tuyết.  |  Em thích trượt tuyết
+1.00  Leo không thích uống gì?  |  Leo không thích uống gì
+1.00  Victor có thích ăn phở không?  |  Victor có thích ăn phở không?
+1.00  Mẹ khuấy bột làm bánh.  |  Mẹ khuấy bột làm bánh
+1.00  Misa thích ăn gì / uống gì?  |  Misa thích ăn gì, uống gì
+0.67  o + a → ?  |  O cục A bằng
+0.88  Nhà sách cách đây khoảng 500 mét.  |  Nhà sách cách đây khoảng 500m
+0.00  a) Thỏ  |  TÀ

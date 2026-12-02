@@ -268,6 +268,7 @@ ma	nghe	diem
 319ced22edfa	Nhà của ngái nhó nhỏ	0.6
 31da18a06940	Cái, vầy	0.5
 31e703a8fcb7	Bạn bị tiêu chảy, phải không?	1.0
+32862458ec75	Chó con, ngọt xương	0.75
 32c7734ba9c0	Ngoa	0.0
 32f35337205e	Từ Hà Nội đến Lào Cai, đi tàu hỏa mất bao lâu?	1.0
 33160c856907	Huế cách Đà Nẵng khoảng 100 km	0.78
@@ -289,10 +290,12 @@ ma	nghe	diem
 37d9f979371d	Anh trai em rất vui vẻ	1.0
 381f8f657911	Hộp sữa	1.0
 382d98a1e242	Đây là con hồ	0.75
+383c6a298ba0	Trường cách đây bao xa?	1.0
 38d7d3ce0023	Chúng ta lên tầng 2 đi!	1.0
 38f1bed0611b	Cảnh hưởng này thế nào?	0.6
 390027410758	TÀ	0.0
 39038095bf6a	con voi này tớ	0.75
+39289a358e77	Em thích trượt tuyết	1.0
 39751b048708	Khoa đi chơi nhiều, nhưng cảm thấy rất khỏe.	1.0
 399ddb2f4f2f	Bảo tàng cách đây khoảng 200m.	0.88
 39a1dfad093f	Bạn có thích thời tiết mùa này không?	1.0
@@ -302,6 +305,7 @@ ma	nghe	diem
 3ad8a055345d	Ngày mai trời có ẩm không?	0.83
 3af7bcd3fab4	Bạn đừng đi chậm quá!	1.0
 3af980eda2b9	Dũng đang quét giọn	0.75
+3b43fe894ffa	Leo không thích uống gì	1.0
 3b479fd31d83	Còn túi cây giúp bố được không?	0.71
 3b633efd9694	Bạn Nam đánh dấu tranh này, em nói thế nào?	1.0
 3b87cf0f26d3	Trong phòng khách có một bộ bàn ghế, một cái TV và một bức tranh	0.9
@@ -328,6 +332,7 @@ ma	nghe	diem
 3fe16a8a5ff6	Đàm	0.0
 3fe6c134b8d1	tở ăn sáng lúc 6 giờ 30 phút.	0.89
 3fee1f65097a	Ô Tô	1.0
+4043bdec76d5	Victor có thích ăn phở không?	1.0
 40451f61bdac	Đúng, bạn ấy là học sinh	1.0
 40cd199287bc	Con gấu đang làm gì?	1.0
 410c86f4712b	Dạ, con và em quyết dọn được ạ.	0.88
@@ -347,6 +352,7 @@ ma	nghe	diem
 43afc1b90a29	Chú nghĩ, mình nặng quá!	1.0
 43ddbb1783c5	Tôi là người Pháp	1.0
 4404a17a0f62	Tàu thủy nhanh hơn thuyền	1.0
+44153580c653	Mẹ khuấy bột làm bánh	1.0
 4485ea32625a	Phải Đây là quả cam	1.0
 44a12f07b0dc	mũ có nơ	1.0
 44a537d9061a	Đây là hai mẹ con.	1.0
@@ -388,6 +394,8 @@ ma	nghe	diem
 4b7ff2f0584a	Trường ngôi sao ở đâu?	1.0
 4b9f28383221	Món ăn này dở!	1.0
 4bad8ad473a1	Bà em thế nào?	1.0
+4cd526f11c1f	Misa thích ăn gì, uống gì	1.0
+4d07cf3305f6	O cục A bằng	0.67
 4d6dc9a17fee	Đúng, tỡ thích leo núi Không, tỡ không thích leo núi	0.82
 4db93ff26b03	Không, bà ấy không phải là thợ may.	1.0
 4e21e31859e4	Em đừng mở cửa sổ.	1.0
@@ -399,10 +407,12 @@ ma	nghe	diem
 4f56e84e97a3	Có mấy cái bàn	1.0
 4f6b8dc68c63	Phòng ngủ ở tầng 2	1.0
 4fa809b064b4	nhà cách trường khoảng 900m.	0.86
+4fbf26814da0	Nhà sách cách đây khoảng 500m	0.88
 4ffa7954d465	Chím chích	0.5
 50404ee55899	Bạn thích tấm biển chứ?	0.8
 50562c724ea1	Bố cho gà vịt ăn	1.0
 5063be812e45	Đây là xe đạp	1.0
+50659a8ef638	TÀ	0.0
 50c9a5667343	Hôm nay là thứ 3	1.0
 516b4c9c67c8	Lọ hoa ở trên cái bàn	1.0
 519f2f18afa3	Con mèo đang hát	1.0
