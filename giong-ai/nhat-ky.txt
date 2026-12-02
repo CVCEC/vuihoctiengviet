@@ -144,3 +144,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Anh ấy thích uống cà phê sữa đá.  |  Anh ấy thích uống cà phê sữa đá.
 1.00  Em chưa quét nhà.  |  Em chưa quét nhà
 1.00  Xin lỗi, cho tôi hỏi bệnh viện ở đâu ạ?  |  Xin lỗi, cho tôi hỏi bệnh viện ở đâu ạ?
+1.00  Ở miền Nam, mùa mưa thường từ tháng năm đến tháng mười một.  |  Ở miền Nam, mùa mưa thường từ tháng 5 đến tháng 11.
+1.00  Anh ấy thích uống cà phê.  |  Anh ấy thích uống cà phê
+1.00  giặt quần áo  |  giặt quần áo
+1.00  40.000 đồng  |  40.000 đồng
+0.88  Sau khi ăn tối, chị ấy rửa bát.  |  Sau khi ăn tối, chị ấy sửa bát.
+1.00  Bây giờ trời đang mưa.  |  Bây giờ, trời đang mưa.
+1.00  đau bụng  |  đau bụng.
+1.00  Chị đã đi khám chưa?  |  Chị đã đi khám chưa?
+1.00  Vé tàu ở trong ví của tôi.  |  Vé tàu ở trong ví của tôi.
+1.00  dưới gối  |  dưới gối.
+1.00  Anh đã giặt quần áo chưa? – Anh chưa giặt. Tối nay anh giặt.  |  Anh đã giặt quần áo chưa? Anh chưa giặt. Tối nay anh giặt.
+1.00  Tôi thích bơi hơn chạy, vì bơi mát hơn.  |  Tôi thích bơi hơn chạy, vì bơi mát hơn.
+0.91  Xin lỗi, cho tôi hỏi phố Hàng Mã ở đâu ạ?  |  Xin lỗi, cho tôi hỏi phố Hằng Mã ở đâu ạ?
+1.00  đọc sách  |  Đọc sách
+1.00  Khi trong nhà có người ốm, người Việt hay nấu cháo hành.  |  khi trong nhà có người ốm, người Việt hay nấu cháo hành.
+0.50  thứ năm  |  Thử 5
+0.86  Bãi gửi xe ở dưới tầng hầm.  |  bãi hủy xe ở dưới tầng hầm.
+1.00  Mình nói được điều mình thích và không thích, kèm lý do ngắn.  |  Mình nói được điều mình thích và không thích, kèm lý do ngắn.
+1.00  Mình hỏi và trả lời được việc gì đã làm xong, việc gì chưa làm.  |  Mình hỏi và trả lời được việc gì đã làm xong, việc gì chưa làm.
+1.00  Tiệc sinh nhật ở nhà hàng Hoa Sen, trên tầng hai.  |  tiệc sinh nhật ở nhà hàng Hoa Sen, trên tầng 2.
