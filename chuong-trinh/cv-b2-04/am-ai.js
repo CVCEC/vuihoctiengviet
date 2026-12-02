@@ -1,5 +1,8 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm qua tôi đã gọi cho chị Mai.":"../../am-ai/08885b72bc8d.mp3",
+"Kore|7 giờ tối":"../../am-ai/2bd52a62955a.mp3",
+"Kore|8 giờ tối":"../../am-ai/24ee726783ce.mp3",
+"Kore|ngày 5 tháng 3":"../../am-ai/2902b3ac0e21.mp3",
 "Kore|Chị có rảnh không? – Xin lỗi, bây giờ chị đang họp. Lát nữa chị gọi lại nhé.":"../../am-ai/1807e1b6700c.mp3",
 "Kore|Tối mai chúng ta sẽ ăn tối ở quán quen nhé.":"../../am-ai/05205fec4b71.mp3",
 "Kore|Vào mùng một và ngày rằm âm lịch, nhiều nhà thắp hương.":"../../am-ai/17d7d6f2e0bc.mp3",

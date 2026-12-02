@@ -124,3 +124,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.75  không ăn đồ lạnh  |  không ăn đủ lạnh
 0.85  Cam bốn mươi nghìn, quýt cũng bốn mươi nghìn. Cam đắt bằng quýt.  |  cam 40.000, quýt cũng 40.000, cam đắt bằng quýt
 0.86  Mình muốn mời bạn đi ăn tối.  |  Mình muốn mời bạn đi ăn túi
+1.00  8 giờ tối  |  8 giờ tối
+1.00  đi làm  |  đi làm
+1.00  Anh đã phơi quần áo chưa?  |  Anh đã phơi quần áo chưa?
+1.00  phơi quần áo  |  phơi quần áo
+1.00  Mùa đông, Hà Nội lạnh hơn Thành phố Hồ Chí Minh.  |  Mùa đông, Hà Nội lạnh hơn thành phố Hồ Chí Minh.
+1.00  Em bị ho ba ngày rồi.  |  Em bị ho 3 ngày rồi
+1.00  Em lau nhà rồi ạ.  |  Em lau nhà rồi ạ!
+1.00  ngày 5 tháng 3  |  Ngày 5, tháng 3
+1.00  Miền Bắc nói “bát phở”, miền Nam nói “tô phở”.  |  miền Bắc nói bát phở, miền Nam nói tô phở
+1.00  Chúc mừng năm mới! An khang thịnh vượng!  |  Chúc mừng năm mới! An Khang Thịnh Vượng
+1.00  Chiều nay trời sẽ mưa.  |  Chiều nay trời sẽ mưa.
+1.00  Mưa rào hay đến vào buổi chiều, rồi tạnh rất nhanh.  |  Mưa rào hay đến vào buổi chiều rồi tạnh rất nhanh.
+0.00  xem ti vi  |  Same TV
+1.00  7 giờ tối  |  7 giờ tối
+1.00  Họ ngồi ghế nhựa thấp bên vỉa hè, trò chuyện với bạn bè.  |  Họ ngồi ghế nhựa thấp bên vỉa hè, trò chuyện với bạn bè.
+1.00  Tôi muốn ăn phở.  |  Tôi muốn ăn phở
+1.00  Tôi uống cà phê trước khi đi làm.  |  Tôi uống cà phê trước khi đi làm
+1.00  Anh ấy thích uống cà phê sữa đá.  |  Anh ấy thích uống cà phê sữa đá.
+1.00  Em chưa quét nhà.  |  Em chưa quét nhà
+1.00  Xin lỗi, cho tôi hỏi bệnh viện ở đâu ạ?  |  Xin lỗi, cho tôi hỏi bệnh viện ở đâu ạ?
