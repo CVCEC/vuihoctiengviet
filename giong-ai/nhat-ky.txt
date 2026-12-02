@@ -63,3 +63,24 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.33  2) mời vào ngay.  |  10 vòng ngay
 0.73  Yuto không thích uống gì?  |  Yêu tô không thích uống gì
 0.92  Bạn đi thẳng đến ngã tư, rẽ phải, trường ở bên trái.  |  Bạn đi thẳng đến ngã tư, rẽ phải, chuồng ở bên trái
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Bạn cho tôi hỏi, bưu điện ở đâu?  |  Bạn cho tôi hỏi, Bưu Điện ở đâu?
+0.80  u + y → ?  |  u cầu y
+0.95  Từ nhà đến trường, đi bộ mất bao lâu?  |  Bằng Từ nhà đến trường Đi bộ mất bao lâu
+0.00  o + e → ?  |  Ơ Gô Ê
+0.60  Emma thích ăn gì?  |  bằng em ma thích ăn gì
+0.50  Gió đẩy buồm thuyền.  |  gió đầy bồm thuyền.
+1.00  Từ siêu thị đến nhà, đi ô tô mất 20 phút.  |  Từ siêu thị đến nhà. Đi ô tô mất 20 phút.
+1.00  Bạn đi thẳng qua ngã tư, siêu thị ở bên trái.  |  Bạn đi thẳng qua ngã tư, siêu thị ở bên trái.
+1.00  Bạn cho tôi hỏi, công viên ở đâu?  |  Bạn cho tôi hỏi, công viên ở đâu?
+1.00  Bạn cho tôi hỏi, nhà sách ở đâu?  |  Bạn cho tôi hỏi Nhà sách ở đâu?
+1.00  Từ Hà Nội đến Tokyo, đi máy bay mất 5 tiếng.  |  từ Hà Nội đến Tokyo. Đi máy bay mất 5 tiếng.
+1.00  Cháu bị làm sao?  |  Cháu bị làm sao?
+0.50  Con vẹt mỏ khoằm.  |  Con vẹt mò quầm
+1.00  Victor là người Pháp.  |  Victor là người Pháp
+0.33  3) đòi xem tai.  |  Đổi xem tay
+0.86  Không, Lý Long không thích ăn kem.  |  Không, lỷ Long không thích ăn kem
+0.86  Trường cách đây khoảng 600 mét.  |  trường cách đây khoảng 600m.
+1.00  Cháu nên làm gì? – Cháu không nên làm gì?  |  Cháu nên làm gì? Cháu không nên làm gì?
+1.00  Từ nhà đến công ty, đi xe máy mất bao lâu?  |  Từ nhà đến công ty, đi xe máy mất bao lâu?
+1.00  Từ siêu thị đến nhà, đi ô tô mất bao lâu?  |  Từ siêu thị đến nhà, đi ô tô mất bao lâu?

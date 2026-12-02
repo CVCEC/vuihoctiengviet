@@ -1027,10 +1027,12 @@ b62aa891ab34	Số 5. Đây là gì?	1.0
 b658160e8b05	Không! Ông ấy không phải là kỹ sư.	0.88
 b664266567c2	Mời bạn ăn kem!	1.0
 b6a4a6f2ea78	Đây là ô tô	1.0
+b6b656d15573	Bạn cho tôi hỏi, Bưu Điện ở đâu?	1.0
 b6c55bff2ba2	Chút tuyệt.	0.0
 b6d97a51e28a	xe buýt và ô tô con xe nào nhỏ hơn	1.0
 b7e07b63157f	Cái bàn này thấp	1.0
 b7e106a145b7	Chào chào tí mạc!	0.25
+b82c16541433	u cầu y	0.8
 b8e78c6b576f	6. Nhờ một bác chỉnh đường đến thư viện	0.89
 b93a408db7ee	chị ấy bị đau bụng	1.0
 b96317ba6858	NẠI	0.0
@@ -1052,6 +1054,7 @@ bb59cc29096e	3. Giờ nghỉ, em rủ bạn lên tầng 2.	1.0
 bb5c930d386d	Con mèo đang ngủ	1.0
 bb60daf8e34e	Cảm ơn bạn nhưng tôi không thích ớt	1.0
 bbb030b1152e	vườn mít	1.0
+bc09e22d0e5f	Bằng Từ nhà đến trường Đi bộ mất bao lâu	0.95
 bc2bda9d7913	chi	0.0
 bc59ca01db3d	Buổi tối, mẹ của Nam thường xem TV, ít khi đi xem hát, không bao giờ đi chợ	0.92
 bc68b3dfbefa	Cái bàn này dài!	1.0
@@ -1077,9 +1080,11 @@ c0f49ad34bb7	Bạn đừng ăn nhiều kẹo quá!	1.0
 c1541c460b34	Go!	0.0
 c15540325eb9	Cái bàn	1.0
 c161c6ac353f	Buổi tối, bố của Nam làm gì?	1.0
+c17df15e6dda	Ơ Gô Ê	0.0
 c1a85801422f	NAME RUN	0.0
 c1efb79b2caa	Ba huyền làm nghề gì?	0.8
 c2698b281707	cua đá	1.0
+c2b826462fec	bằng em ma thích ăn gì	0.6
 c2d9469bd4b0	Chích	1.0
 c306a234152a	Bạn sống ở đâu?	1.0
 c30dabb4221e		0.0
@@ -1103,6 +1108,7 @@ c6c8f63a500b	Tôi thích đội mũ màu đỏ	1.0
 c6d0c317cd6a	Con thỏ này to, phải không?	1.0
 c6df7f97f14b	Cái ghế này nặng, phải không?	1.0
 c73138c23b3b	ngỡ, cõ, cò	0.0
+c7f199655630	gió đầy bồm thuyền.	0.5
 c83702e452b5	Trong phòng ăn có một bộ bàn ăn và một cái tủ lạnh	1.0
 c893ac4a26cb	Anh ấy bị đau răng	1.0
 c8f8a4b6942b	Có hai cài gửi	0.5
@@ -1117,11 +1123,15 @@ caf265a14c3a	siêu thị cách nhà bao xa?	1.0
 cb057aeea5dc	Cô ơi! Cô dạy em hát tiếng Việt với ạ!	1.0
 cb2dd4e97bc7	Thế rồi hai bạn cùng đi chơi.	1.0
 cb3429299810	Chị May đi du lịch bằng máy bay	0.88
+cb47c795d3ed	Từ siêu thị đến nhà. Đi ô tô mất 20 phút.	1.0
 cba8b0c76169	Nghỉ hè, Nga ở nhà ba	0.83
+cba9034da09f	Bạn đi thẳng qua ngã tư, siêu thị ở bên trái.	1.0
 cbb28a11956a	Đây là tôi	1.0
 cc8190c3b1ec	Nhà cậu có mỹ phòng	0.8
 cce8a6bfffaf	Cây dừa có mấy quả	1.0
 cd180e352fb1	con chuột	1.0
+cd83097e745f	Bạn cho tôi hỏi, công viên ở đâu?	1.0
+cdbf7c0f8bb7	Bạn cho tôi hỏi Nhà sách ở đâu?	1.0
 cdf96d9a1966	Chị ấy làm việc ở đâu?	1.0
 ce7f4814310f	Có, tôi biết vẽ	1.0
 cea7462a5902	Nón là	0.5
@@ -1143,6 +1153,7 @@ d19eb1bf11da		0.0
 d1ce1c4e322c	Không, tớ đi vũng tàu vào mùa hè, gió biển mát lắm.	1.0
 d1d202752786	2. Giờ nghỉ, em rủ bạn ra sân chơi	1.0
 d22e8ee07c52	Victor là người nước nào?	1.0
+d2533087e47b	từ Hà Nội đến Tokyo. Đi máy bay mất 5 tiếng.	1.0
 d27e25b65bce	Còn lượt	0.0
 d2927f33876e	Con gà đang chạy	1.0
 d2a24d5cb701	cửa hàng ở bên cạnh bệnh viện.	1.0
@@ -1153,9 +1164,11 @@ d346de20174c	Kia là con mèo	1.0
 d36fb94e7781	Bé nô đùa	1.0
 d37e70a5e614	Vượt lên	1.0
 d3a7cf96fa0f	Bạn em chưa biết bơi	1.0
+d3adfe6ad1b1	Cháu bị làm sao?	1.0
 d3c3b3371f85	Tái	0.0
 d3ef61ed89a2	Cậu có thích mua không?	0.8
 d414ecca4f1c	thuộc mẻ	0.0
+d4c11a536591	Con vẹt mò quầm	0.5
 d4cb01fb7a65	Chú Minh đi làm bằng gì?	1.0
 d4de7cb6ec9a	Lọ hoa ở đâu?	1.0
 d52628c9e3d9	Không phải, đây là quả táo	1.0
@@ -1178,6 +1191,7 @@ d885cc1e50c1	Không, bút chỉ màu vàng ngắn	0.83
 d8a96fe83d05	Cái ghĩ ở sau bàn	0.8
 d8ad62407b5e	sua	0.0
 d90262cff195	Đúng, cô ấy là cảnh sát	1.0
+d90da10f88ec	Victor là người Pháp	1.0
 d919f7a23e78	Bây giờ là 6 giờ	1.0
 d9d9fee9767a	hầu, gõ, gã, to	0.25
 da402aa98e25	Thấy mèo, họ nguy nguy bỏ đi	0.71
@@ -1216,6 +1230,7 @@ e1a0bdce7881	Phòng khách ở tầng 1	1.0
 e1a5ae8b8374	trong phòng ăn có tủ bếp phải không?	1.0
 e1b2405f38d4	Món ăn này thế nào?	1.0
 e1fa56e8703e	Huyền thích xem phim hoạt hình, con Xuân thích xem xiếc.	0.91
+e26c6c88a5be	Đổi xem tay	0.33
 e2a74b045e65	Cháu nên nghỉ ngơi	1.0
 e2aa7d1d85eb	Đây là mẹ của Nam.	1.0
 e2f3267534ff	Êng	0.0
@@ -1225,9 +1240,11 @@ e3606957285c	U Gà Bé Bé	0.5
 e3d87248f90d	Cái loa	1.0
 e3ee71509855	Em nói thế nào?	1.0
 e45f5cb4ac04	Tớ rửa mặt lúc 6 giờ 15 phút.	1.0
+e4bd14a2585a	Không, lỷ Long không thích ăn kem	0.86
 e56560f2c869	xe điện, xe tét, canh nhanh Bẩn quá!	0.62
 e56a6a19824b	Không Tựu ít khi đi bơi	0.83
 e59f9136042a	2. Không trêu con vật	1.0
+e5cb32c0d7be	trường cách đây khoảng 600m.	0.86
 e60e4b921d42	Bạn có thích chạy không?	1.0
 e612ccdb63a8	Tôi thích mặc quần màu tím	1.0
 e64d78d8153c	Nhà Yến có bà và bố mẹ.	1.0
@@ -1239,9 +1256,12 @@ e782827f30b3	Ông ấy có phải là kỹ sư không?	0.88
 e79becc02849	Bạn đã đi chỗ chưa?	0.8
 e7adede1c4ed	Ha	0.0
 e7e842a38fc8	Em đừng chạy qua đường	1.0
+e7ebbe8046ea	Cháu nên làm gì? Cháu không nên làm gì?	1.0
 e7fb71d424fe	Em, đừng, vứt, rác, ra, đường	1.0
 e808a156639b	Còn bố mẹ bạn thích làm gì?	1.0
+e83d0b5081c7	Từ nhà đến công ty, đi xe máy mất bao lâu?	1.0
 e854c6c2b81c	Sáu giờ, Yến giúp mẹ sắp bắt đũa	0.88
+e85d26dd6760	Từ siêu thị đến nhà, đi ô tô mất bao lâu?	1.0
 e8683b82b6b8	Bạn thích đi chùa chứ?	1.0
 e88060b61be2	Có hai hình tam giác	1.0
 e92c1a734ce9	Chim trả lời.	1.0
