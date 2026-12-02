@@ -3,6 +3,7 @@ ma	nghe	diem
 002f31923668	Hai mẹ con này đang làm gì?	1.0
 003b022d9872	Con không giúp bố được ạ Con không biết tưới cây	1.0
 00403d317984	Bây giờ là 2 giờ 50 phút.	1.0
+007d7b4dbb92	Bạn cho tôi hỏi, trường ở đâu?	1.0
 00be21c66e0c	MÈ, LÝ, BỒ	0.0
 00c335d4c04c	Tàu thủy hay thuyền nặng hơn	1.0
 00d5551bc6e4	cây na, cổ, mỷ, quả	0.6
@@ -18,6 +19,7 @@ ma	nghe	diem
 02ff407d7355	Chú Thanh rất thân thiện.	1.0
 03416708d6f1	Bao giờ bạn đi?	1.0
 03a6aa3f7ce0	Sau một tháng, chú leo lên mỏm đá, nhảy vọt lên nhưng lại ngã hoạch xuống đất.	0.94
+03b7a38dfe8e	Mì xà thích uống sữa và ăn bánh mì	0.82
 03c79bb87832	Mùi tối	0.5
 03f76683c0c0	Ngã hụt	0.5
 044cdea3ac33	Xe đạp rẻ hơn ô tô	1.0
@@ -48,21 +50,28 @@ ma	nghe	diem
 0960a209e710	Bủi túi Nam thường học bài Ít khi vẽ Không bao giờ đá bóng	0.86
 096755469f3e	Tớ bị tiêu chảy Cậu cần uống thuốc	1.0
 09a980ce8e55	Qua ớt	0.5
+09ef3eda9581	Cháu bị đau dăng	0.75
+09f51099d241	cháu bị hát.	0.67
 09f95cb5d0ae	Thì mà sáng súng, đường phú đã hết sắc.	0.56
 0a2c7f2a7171	Tớ bị đau bụng Cậu cần khám bệnh	1.0
 0a394ff2f3a9	Mùa xuân	1.0
 0a74a26df9f7	Hình vuông mưu zi	0.5
 0a9b4d4890f2	Cháu xem TV được không?	0.73
 0ac9e65fe35e	Mẹ đang làm gì?	1.0
+0acbc16f42f2	Bạn đi thẳng đến ngã 3, rẽ trái, công viên ở bên trái.	1.0
+0af5b3c3035a	Có! Victor thích anh phở	0.8
 0b4c13f5b5f8	Bạn Hùng khá thân thiệt	0.8
 0b7b8c740baf	Dì Lê đưa bé Ly đi bộ	1.0
+0b8f5b058b4f	Cháu nên đo nhiệt độ. Cháu không nên đi chơi.	1.0
 0bba37a6fc7b	Ngô	1.0
 0bcd32f0f32d	Số 2. Đây là gì?	1.0
+0c22e8fd4932	Đòi xem gạc	1.0
 0c2a7c22cb27	Hả?	0.0
 0c2fffd88e96	Leo là người nước nào?	1.0
 0c65803409b8	Bạn Nam đã đi xem phim	1.0
 0d47aa6c6084	Quả chứng	0.5
 0d754922bbab	Bạn Dũng đã đi sân vận động.	1.0
+0dd6fc68c6aa	Cháu nên uống thuốc. Cháu không nên ăn nhiều.	1.0
 0e6e9968a1e7	xe đạp	1.0
 0e963c388110	Đây là gì của em?	0.8
 0ea0f0e919e3	Qua	0.0
@@ -74,6 +83,7 @@ ma	nghe	diem
 0ff478a35225	Hôm nay là ngày 19.	1.0
 0ffdd49069f6	Công viên cách đây bao xa à?	0.86
 100a24fbec6d	Cả đội rất vui mừng	1.0
+1087a4778d5a	Từ nào có vận hoa?	0.6
 1097687d06b3	Mẹ đăng nũ cơm	0.5
 10a22e04947f	Trốn thoát	1.0
 10b78bf920b9	Có, tử hay vẽ	0.75
@@ -92,6 +102,7 @@ ma	nghe	diem
 12f2d0828712	Cây dừa này cao, phải không?	1.0
 1302321750f3	Đây là anh họ của Nam	1.0
 1318f4221267	Bạn ấy có phải là học sinh không?	1.0
+1331c5f4d74b	Từ nào có vần uy?	1.0
 136ae0ebab53	Từ thành phố Hồ Chí Minh đến Côn Đảo, đi tàu thủy mất bao lâu?	1.0
 13e189bf9172	Dứa đỏ	0.5
 13e6e8d3e8b9	Bạn sẽ đi chuyển lãm à!	0.83
@@ -138,6 +149,7 @@ ma	nghe	diem
 1a4e9f5ea180	Mấy giờ bạn ăn tối?	1.0
 1a859622ee29	Tớ thường đi du lịch cùng gia đình, con cậu.	0.9
 1b11dafa89b3	có bao nhiêu hình vuông?	1.0
+1b253deb9e6a	Mì xa là người Nga	0.67
 1b3398cc14b4	Phủ có nhà thờ to, có ô tô.	0.88
 1b500c4daf44	Chú ơi!	0.0
 1b8047f22010	Bạn ấy đang ăn tối.	1.0
@@ -158,6 +170,7 @@ ma	nghe	diem
 1e3b1f4127a7	Cháu bị đau đầu	1.0
 1e8de607f64f	Chú	1.0
 1eb2a04fff38	Tôi là người Đức	1.0
+1edd69b2a841	Bạn cho tôi hỏi siêu thị ở đâu?	1.0
 1ee09d01aa18	Hình này là hình chữ nhật.	1.0
 1f0327324399	Bác ơi, bác chỉ cho cháu đường đến thư viện với ạ.	1.0
 1f2d7e7b57a4	Đây là quả bười, phải không?	0.83
@@ -183,6 +196,7 @@ ma	nghe	diem
 23f89b356cb2	Nhà cách công viên khoảng 500m	0.88
 2489892a6452	Kia là con khì.	0.75
 25c8428a9895	Chú ấy làm việc ở đâu?	1.0
+25e2bfef9483	Rõ làm việc tốt gì?	0.8
 26106a699db2	Đây là ông nội của Nam.	1.0
 26253ffa5a9b	con cơm mì	0.0
 2653c5cf446a	Chuông	1.0
@@ -236,6 +250,7 @@ ma	nghe	diem
 2fcc420c7a82	Buổi tối, bố của Nam thường đọc sách, ít khi đi xem hát, không bao giờ đi bơi	1.0
 2fce15aa8840	Bạn đi công viên bao giờ?	1.0
 2fe0e10391d4	bưu điện cách đây khoảng 400m.	0.88
+3002f22f9660	U cộng E bằng	0.33
 301f94d12ef1	Nhà sách cách đây bao xa ạ?	1.0
 304a342dceac	Tớ bị ốm Cậu cần nghỉ ngơi	1.0
 308eb3faf0cf	Em chào chị.	1.0
@@ -248,6 +263,7 @@ ma	nghe	diem
 31040db369cf	Vũng Tàu đẹp chứ!	1.0
 310a44275cfd	Bạn ấy bị ho	1.0
 3117c8f7a386	các con vật tìm chỗ tránh mưa.	1.0
+317f361fc54c	siêu thị cách đây bao xa?	1.0
 31899ba7c533	Chiêng	1.0
 319ced22edfa	Nhà của ngái nhó nhỏ	0.6
 31da18a06940	Cái, vầy	0.5
@@ -1258,6 +1274,7 @@ f6379bedaaf8	Yến đến lúc	0.67
 f63fa7e253af	Bạn hoa, rất dễ thương!	1.0
 f6646e55eb5c	Tôi thích mặc ảo màu cam	0.83
 f67395a1b57a	Bây giờ là 11 giờ 30 phút.	1.0
+f740709964aa	Chọn hội thoại đúng với hình.	1.0
 f740e96a5489	Bà đang quét dọn. Hai cháu quét giúp bà được không?	1.0
 f78457492af9	siêu thị cách nhà khoảng 300m.	0.88
 f79a7d962d40	Mẹ gà hỏi con	1.0
@@ -1270,10 +1287,12 @@ f96e2eaa749e	Số 1. Đây là gì?	1.0
 f981aea15dfe	Ân ngoại	0.5
 fa1711320325	Cầm	0.0
 fa19e9e9f7d1	Còn mấy hình tam giác	0.8
+fa2bea91d623	Vì tôi bị đau răng	1.0
 fa2c08f5a7d7	Mỡ	0.0
 fa4ef1e6cdfa	Bạn thích mặc váy màu gì?	1.0
 faf070f8b718	xích lô	1.0
 fb0430515ea9	Đây là mẹ của em	1.0
+fb06530d1aac	Vì sao bạn cần uống thuốc?	1.0
 fc26232236c8	Con không giúp mẹ được ạ, con không biết nấu cơm	1.0
 fc392797dd76	thỏ nâu gãi đầu, vì con chưa biết đếm ạ.	0.95
 fc4b89ccf628	mũ mù vàng hay mũ mù xanh đắt hơn.	0.78
@@ -1282,6 +1301,7 @@ fc7c3fd8baa3	Phải, đây là quả chuối	1.0
 fcaa14e2034f	Có mấy hình tròn	1.0
 fcc6a1eeef11	Ngày mai có gió nhẹ không?	1.0
 fccac4f843d0	Không! Các chú ấy không phải là thợ xây.	1.0
+fcd49c21c481	đuôi ngoe ngụy	0.67
 fd2627992d0e	trong phòng khách có TV phải không?	0.67
 fd263d9ad629	có, tử hay đi xe	0.8
 fd455edd04e6	Các chú ấy làm nghề gì?	1.0
