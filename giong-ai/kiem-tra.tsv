@@ -6,11 +6,16 @@ ma	nghe	diem
 007d7b4dbb92	Bạn cho tôi hỏi, trường ở đâu?	1.0
 00be21c66e0c	MÈ, LÝ, BỒ	0.0
 00c335d4c04c	Tàu thủy hay thuyền nặng hơn	1.0
+00cf999a9a88	hiệu thuốc ở trong chợ.	1.0
 00d5551bc6e4	cây na, cổ, mỷ, quả	0.6
+00f5d69f9f62	Đau đầu	1.0
+011eebf44cf7	uống nước ẩm	0.67
 013423fa7f4a	Phải, cây dừa này cao	1.0
+015938dbf8cb	Bố chưa đổ giác	0.75
 016beaf96d5d	Có, bạn ấy học giỏi	1.0
 019d61c001b7	Mời bạn uống nước chanh!	1.0
 01eefa5cc8cb	Đây là bác tôi	1.0
+0207b411adb5	Càm 40 nghìn một cân	0.83
 02b85836afb0	Có, quyền vở màu trắng to	0.83
 02bdf6388f53	trong phòng làm việc có tủ quần áo, phải không?	1.0
 02c343f93380	Bạn Liên đã đi công viên	1.0
@@ -24,9 +29,11 @@ ma	nghe	diem
 03f76683c0c0	Ngã hụt	0.5
 044cdea3ac33	Xe đạp rẻ hơn ô tô	1.0
 046d8fbbd72b	Ai hiền nhất	1.0
+04a4b39afb50	Mẹ cần mua cá?	1.0
 04b5a3167914	Anh của bạn đã cầu giỏi không?	0.86
 04d48c270a06	xuống đây mà chơi	1.0
 04d692fd9aaa	4. Bạn ấy đang làm gì?	1.0
+05205fec4b71	Tối mai chúng ta sẽ ăn tối ở quán quen nhé!	1.0
 052d2ebd54d6	Đây là con mèo	1.0
 0542025ef7c8	Con mẹ bạn	0.67
 0580ebb42211	dòng sông.	1.0
@@ -42,11 +49,16 @@ ma	nghe	diem
 078157c89380	Sũ 6. Đây là gì?	0.8
 07893783a4c4	Cà phê	1.0
 07e21ba94f15	Bóng cục	0.0
+0800d6c78988	Hẹn gặp nhau vào mùng 2 Tết nhé!	1.0
 0820651af318	Bạn Ha thế nào?	0.75
+0847fdb840ad	Tôi chưa khỏi ho, nên hôm nay vẫn nghỉ làm.	1.0
 0856d72d4a27	Đây là chị họ của tớ.	1.0
 087759336691	Bạn thích mặc quần mù gì?	0.83
 08825b311251	Được ạ, con cho mèo ăn được	1.0
+08885b72bc8d	Hôm qua, tôi đã gọi cho chị Mai.	1.0
 08f53767f25d	Bạn ấy đang làm gì?	1.0
+094189662f43	Sáng mai mình đi đá cầu nhé!	1.0
+0943712df4d4	Chị cần nghỉ ngơi và uống nhiều nước.	1.0
 0960a209e710	Bủi túi Nam thường học bài Ít khi vẽ Không bao giờ đá bóng	0.86
 096755469f3e	Tớ bị tiêu chảy Cậu cần uống thuốc	1.0
 09a980ce8e55	Qua ớt	0.5
@@ -59,8 +71,10 @@ ma	nghe	diem
 0a9b4d4890f2	Cháu xem TV được không?	0.73
 0ac9e65fe35e	Mẹ đang làm gì?	1.0
 0acbc16f42f2	Bạn đi thẳng đến ngã 3, rẽ trái, công viên ở bên trái.	1.0
+0acf99942a10	đi thẳng, rồi rẽ trái	1.0
 0af5b3c3035a	Có! Victor thích anh phở	0.8
 0b4c13f5b5f8	Bạn Hùng khá thân thiệt	0.8
+0b6e0c1327dc	dọn dương	0.5
 0b7b8c740baf	Dì Lê đưa bé Ly đi bộ	1.0
 0b8f5b058b4f	Cháu nên đo nhiệt độ. Cháu không nên đi chơi.	1.0
 0bba37a6fc7b	Ngô	1.0
@@ -69,6 +83,7 @@ ma	nghe	diem
 0c2a7c22cb27	Hả?	0.0
 0c2fffd88e96	Leo là người nước nào?	1.0
 0c65803409b8	Bạn Nam đã đi xem phim	1.0
+0c786bdf431d	Ngày mai trời sẽ nắng	1.0
 0d47aa6c6084	Quả chứng	0.5
 0d754922bbab	Bạn Dũng đã đi sân vận động.	1.0
 0dd6fc68c6aa	Cháu nên uống thuốc. Cháu không nên ăn nhiều.	1.0
@@ -1311,6 +1326,7 @@ f17842b7815c	Hôm nay trời nắng	1.0
 f17f03958c35	có hai hình tròn	1.0
 f1a65c82611a	Cháu đi thẳng đường này, đi qua cầu	1.0
 f1b060f2e4a2	Không, tôi bị sốt	1.0
+f1f5ec2208d1	công viên cách đây khoảng 400m.	0.88
 f2637556a7b5	Cái bàn này thế nào?	1.0
 f27f3d0b6a42	Buổi tối, mẹ của Nam làm gì?	1.0
 f2816cc6f42b	Chê!	0.0
@@ -1324,11 +1340,13 @@ f3f5c0762a80	Kính	0.0
 f3fc9461ae35	Có, tự thích mua	0.5
 f4297c64667a	Đây là con gà	1.0
 f43ac5b431e8	Tử đi hôn kia	0.5
+f4b4d188e9c3	Cháu nên nghỉ ngơi Cháu không nên xem tivi	0.84
 f52ac7422ef1	Chú hề tóc xoanh tít, mặc áo loe loẹt	0.78
 f53721e2aacc	Chị Tâm rất chăm chỉ.	1.0
 f5635c5fcee4	Quả bóng ở đâu?	1.0
 f5d06b5f2bac	Zù đà	0.0
 f5e773bd6586	Về quê	1.0
+f5e871a48bdc	Từ nhà đến trường, đi bộ mất 15 phút.	1.0
 f5e983cae101	Đây là đèn giao thông.	1.0
 f6379bedaaf8	Yến đến lúc	0.67
 f63fa7e253af	Bạn hoa, rất dễ thương!	1.0
@@ -1343,6 +1361,7 @@ f7d9e6073052	Bây giờ ở Tokyo bao nhiêu độ?	1.0
 f86ee2b517b5	Con chó ở dưới bàn	1.0
 f904960fd34a	Mẹ tử rất hiền	0.75
 f950af692288	Này bạn chim ơi!	1.0
+f958135a3fbb	Sao?	0.0
 f96e2eaa749e	Số 1. Đây là gì?	1.0
 f981aea15dfe	Ân ngoại	0.5
 fa1711320325	Cầm	0.0
@@ -1371,6 +1390,7 @@ fdc76dd1435c	Mẹ cho bé ra bờ hồ	1.0
 fe05a23a7c3f	Nha!	0.0
 fe3a7a6ee9b2	Chính bay trên trời	0.75
 fe8abc758251	Chú nhuèn cười và huýt sáo rất vui.	0.88
+fecffd90a5ad	Từ nhà đến công viên, đi xe đạp mất 12 phút	1.0
 fee2ceae9a8e	Mời bạn ăn bánh mì!	1.0
 ff20a20a0c85	Mai thích mặc phẩy màu hồng hoặc màu điểm	0.67
 ff347a5ee3ef	Phải. Đây là cây mít.	1.0

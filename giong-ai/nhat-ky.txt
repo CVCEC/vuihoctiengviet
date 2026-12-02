@@ -84,3 +84,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Cháu nên làm gì? – Cháu không nên làm gì?  |  Cháu nên làm gì? Cháu không nên làm gì?
 1.00  Từ nhà đến công ty, đi xe máy mất bao lâu?  |  Từ nhà đến công ty, đi xe máy mất bao lâu?
 1.00  Từ siêu thị đến nhà, đi ô tô mất bao lâu?  |  Từ siêu thị đến nhà, đi ô tô mất bao lâu?
+0.88  Công viên cách đây khoảng 400 mét.  |  công viên cách đây khoảng 400m.
+0.84  Cháu nên nghỉ ngơi. Cháu không nên xem ti vi.  |  Cháu nên nghỉ ngơi Cháu không nên xem tivi
+1.00  Từ nhà đến trường, đi bộ mất 15 phút.  |  Từ nhà đến trường, đi bộ mất 15 phút.
+0.00  c) Gió  |  Sao?
+1.00  Từ nhà đến công viên, đi xe đạp mất 12 phút.  |  Từ nhà đến công viên, đi xe đạp mất 12 phút
+1.00  Hiệu thuốc ở trong chợ.  |  hiệu thuốc ở trong chợ.
+1.00  đau đầu  |  Đau đầu
+0.67  uống nước ấm  |  uống nước ẩm
+0.75  Bố chưa đổ rác.  |  Bố chưa đổ giác
+0.83  Cam bốn mươi nghìn một cân.  |  Càm 40 nghìn một cân
+1.00  Mẹ cần mua cá.  |  Mẹ cần mua cá?
+1.00  Tối mai chúng ta sẽ ăn tối ở quán quen nhé.  |  Tối mai chúng ta sẽ ăn tối ở quán quen nhé!
+1.00  Hẹn gặp nhau vào mùng hai Tết nhé!  |  Hẹn gặp nhau vào mùng 2 Tết nhé!
+1.00  Tôi chưa khỏi ho, nên hôm nay vẫn nghỉ làm.  |  Tôi chưa khỏi ho, nên hôm nay vẫn nghỉ làm.
+1.00  Hôm qua tôi đã gọi cho chị Mai.  |  Hôm qua, tôi đã gọi cho chị Mai.
+1.00  Sáng mai mình đi đá cầu nhé!  |  Sáng mai mình đi đá cầu nhé!
+1.00  Chị cần nghỉ ngơi và uống nhiều nước.  |  Chị cần nghỉ ngơi và uống nhiều nước.
+1.00  đi thẳng rồi rẽ trái  |  đi thẳng, rồi rẽ trái
+0.50  dọn giường  |  dọn dương
+1.00  Ngày mai trời sẽ nắng.  |  Ngày mai trời sẽ nắng
