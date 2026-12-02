@@ -31,3 +31,14 @@ Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.67  o + a → ?  |  O cục A bằng
 0.88  Nhà sách cách đây khoảng 500 mét.  |  Nhà sách cách đây khoảng 500m
 0.00  a) Thỏ  |  TÀ
+Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.83  Leo không thích uống nước dừa.  |  Lèo không thích uống nước dừa
+0.73  Yuto không thích uống sữa.  |  Du tô không thích uống sữa
+0.91  Cháu nên ăn cháo nóng. Cháu không nên uống nước lạnh.  |  Cháu nên ăn cháu nóng, cháu không nên uống nước lạnh
+1.00  Công viên cách đây bao xa?  |  Công viên cách đây bao xa?
+1.00  Cháu nên làm gì?  |  Cháu nên làm gì?
+1.00  Lý Long là người Trung Quốc.  |  Lý Long là người Trung Quốc
+0.85  Từ nhà đến công viên, đi xe đạp mất bao lâu?  |  Từ nhà đến công viên, đi xe đạp mất bao lâu? Cháu bị càm lạnh
+1.00  Cháu bị cảm lạnh.  |  Cháu bị cảm lạnh
+1.00  Emma là người Đức.  |  Emma là người Đức
+1.00  Bạn đi thẳng đến ngã ba, rẽ phải, nhà sách ở bên phải.  |  Bạn đi thẳng đến ngã 3, rẽ phải, nhà sách ở bên phải
