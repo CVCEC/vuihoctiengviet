@@ -104,3 +104,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  đi thẳng rồi rẽ trái  |  đi thẳng, rồi rẽ trái
 0.50  dọn giường  |  dọn dương
 1.00  Ngày mai trời sẽ nắng.  |  Ngày mai trời sẽ nắng
+1.00  Chúc bạn tuổi mới thật vui!  |  Chúc bạn tuổi mới thật vui!
+0.96  Người ta hay gọi nơi này là “36 phố phường”.  |  Người ta hay gọi nơi này là Ba Sáu Phố Phường.
+1.00  Tôi bị đau đầu từ hôm qua.  |  Tôi bị đau đầu từ hôm qua
+1.00  Nho bảy mươi nghìn một cân, xoài ba mươi nghìn. Xoài rẻ hơn nho.  |  Nho 70 nghìn một cân, xoài 30 nghìn, xoài rẻ hơn nho.
+0.00  trên tủ  |  chén đủ
+1.00  Sầu riêng đắt nhất trong các loại quả ở sạp này.  |  sầu riêng đắt nhất trong các loại quả ở sạp này.
+1.00  Nhà hàng ở trên tầng ba.  |  Nhà hàng ở trên tầng 3
+0.90  Chị Lan không thích chạy bộ, chị thích tập yoga.  |  Chị Lan không thích chạy bộ, chỉ thích tập yoga.
+0.00  đá bóng  |  Đã bỏng
+0.83  Vào mùng một và ngày rằm âm lịch, nhiều nhà thắp hương.  |  vào mùng 1 và ngày dằm âm lịch, nhiều nhà thấp hương.
+0.94  Chị có rảnh không? – Xin lỗi, bây giờ chị đang họp. Lát nữa chị gọi lại nhé.  |  Chị có rảnh không? Xin lỗi, bây giờ chị đang học. Lát nữa chị gọi lại nhé.
+1.00  Mẹ cần mua rau.  |  Mẹ cần mua rau
+1.00  sinh nhật  |  sinh nhật
+0.00  dứa  |  Rồi
+1.00  Tôi muốn gọi một bát phở bò.  |  Tôi muốn gọi một bát phở bò
+1.00  Bạn ơi, mình đã đến quán rồi. Bạn đang ở đâu?  |  Bạn ơi! Mình đã đến quán rồi! Bạn đang ở đâu?
+1.00  nhiều mây  |  Nhiều mây
+0.75  không ăn đồ lạnh  |  không ăn đủ lạnh
+0.85  Cam bốn mươi nghìn, quýt cũng bốn mươi nghìn. Cam đắt bằng quýt.  |  cam 40.000, quýt cũng 40.000, cam đắt bằng quýt
+0.86  Mình muốn mời bạn đi ăn tối.  |  Mình muốn mời bạn đi ăn túi
