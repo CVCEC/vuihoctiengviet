@@ -621,6 +621,7 @@ ma	nghe	diem
 73b7d5133f26	Tuần sau, cả nhà tớ sẽ đi cắm trại.	1.0
 73b9dbe2a3dc	Cây mít có 3 quà	0.8
 73bb2a4c9f66	quyển sách màu đỏ có nặng không?	1.0
+73bfcd0e3548	Từ nhà đến công ty, đi xe máy mất 45 phút	1.0
 73c091479e90	Bao giờ bạn đi xem triển lãm?	1.0
 74205ad29919	Mẹ em rất đẹp	1.0
 74324b3046d0	Chị Hà đang rửa rau	1.0
@@ -630,6 +631,7 @@ ma	nghe	diem
 7559dc9e378f	Bảy giờ kém 5 phút, bố mẹ rắt xe đi làm.	0.91
 756956b4af73	cháu chào dụng ạ	0.75
 756efde0c2a1	Bạn Mai đã đi siêu thị.	1.0
+7579f2af02c4	Còn hoảng chạy nhanh	0.5
 758b3104e25d	Hẹ này tớ sẽ đi biển.	0.83
 759f57daf184	Hóa	0.0
 75a8845a02d6	Cậu có hay vẽ không?	1.0
@@ -642,6 +644,7 @@ ma	nghe	diem
 76b15cf20de4	Mẹo loài hoài nghĩ kế?	0.4
 76e58a42c520	Ruông	0.0
 76fbcc8d78ab	Nước chanh	1.0
+771e63f8e2a9	Nhà sách cách đây bao xa?	1.0
 7755e22964b3	bạn bị đau răng, phải không?	1.0
 77751de0bb21	Anh của bạn hát hay không?	1.0
 77d1536aeff8	Đây là ai?	1.0
@@ -664,10 +667,12 @@ ma	nghe	diem
 7b4ec0930027	Cô mua cả mũ?	1.0
 7b68b8818d03	Bây giờ là 5 giờ 30 phút	1.0
 7b6de64155b2	Chào chào bác ạ!	0.75
+7bc2ffabc4cf	Bù điện cách đây bao xa?	0.83
 7bf3c77526d4	Tôi thích đi tết màu nâu	0.83
 7bf5f337b257	Nỉ he, cậu thương làm gì?	0.5
 7bf7b17c4dc9	Không phải cái bàn này ngắn.	1.0
 7c4a2b0dfbb3	Không, bạn ấy bơi không nhanh	1.0
+7c70fc9585e8	Emma thích ăn bánh mì và kem.	1.0
 7c98456f99c5	Bác cho cháu hỏi, công viên ở đâu ạ?	1.0
 7cb9342b326b	Cửa hàng ở đâu?	1.0
 7cf51cad0b6a	tử bị ốm	0.67
@@ -693,6 +698,7 @@ ma	nghe	diem
 80a3a5a8851c	nhà sách cách đây khoảng 300m.	0.88
 80b2cb2bd178	Mẹ em thế nào?	1.0
 80b7b8913e3c	Hương và Sơm đi học bằng xe buýt	0.88
+80e05033000f	Kyoto là người Nhật Bản	0.8
 811d43608915	Vì sao bạn thích kem?	1.0
 81826a219a43	Tỡ SỐNG Ở TOKYO	0.75
 81ed4bc38f39	Bạn ấy là người Mỹ	1.0
@@ -744,6 +750,7 @@ ma	nghe	diem
 87c1746354a6	Đếm nhanh	1.0
 8813c26a35f7	Có mấy quyền vỡ	0.5
 8815fbbf3e52	Bố đi giặt quần áo Con và em quét dọn giúp bố được không?	1.0
+881ae23db98d	Bạn đi thẳng qua cầu, bưu điện ở bên phải.	1.0
 88c9829ffe18	Người bán hàng ở trong cửa hàng	1.0
 88d2e5e5c9ca	Bây giờ, 15 độ	1.0
 88d5f04e5038	Đây là cô tôi	1.0
@@ -756,6 +763,7 @@ ma	nghe	diem
 897fac6ca0b1	thẳng này là thẳng tảm	0.4
 89bf1d3d9c7c	không dẫm lên cỏ	0.75
 8a0b6c8f4068	Tuần sau, tớ sẽ đi xem phim	1.0
+8a20602b4e19	LỨI LÔNG CÓ THẾC ANH KEM KHÔNG?	0.43
 8a4d4cdfe320	có mấy hình vuông.	1.0
 8a635a797f7c	Cô ấy là giáo viên.	1.0
 8a7ba398c7b2	Cây giữa này thấp	0.75
@@ -785,6 +793,7 @@ ma	nghe	diem
 8da79e3302ca	trường ngôi sao ở trên đường Thanh Niên.	1.0
 8e0a0e7fc92e	Anh	1.0
 8e23111bf4cf	Phải, con thò, gõ hái đai	0.33
+8e3b4b4fc811	Leo là người Mỹ	1.0
 8e8887d27ccb	Vì sao bạn cần nghỉ ngơi?	1.0
 8ea67af5fbc0	Bờ hồ có che, nứa, có cả khế, su su	0.9
 8ed2fdfe3e0d		0.0
@@ -803,6 +812,7 @@ ma	nghe	diem
 909ef4bbf0b4	Cả nhà sẽ đi ô tô vì quê vũ ở xa	1.0
 90a848e802a2	Có! Bạn ấy vẽ đẹp!	1.0
 90c5e4be1af6	Vì tôi bị ho	1.0
+90c64867f4bb	Cháu nên uống thuốc, cháu không nên nói nhiều.	1.0
 90df5938402d	Bạn ấy là người Pháp	1.0
 9174b7e91ff4	Cậu có hay hát không?	1.0
 91d95579461c	Chị đang rửa bát. Em lau bát giúp chị được không?	1.0
@@ -844,6 +854,7 @@ ma	nghe	diem
 97424502eb27	Đây là hai bạn học sinh. Đây là đèn giao thông.	1.0
 974a7f5fea7d	Bệnh nhân, cháu uống nước lạnh được không?	1.0
 9752ac46dcbc	Đêm khuya	1.0
+975489bd7ed7	NẠI	0.0
 975be74ec208	Hương và Sơm đi học bằng gì?	0.86
 97bab69635bb	Hôm nay trời khá ấm, 25 độ	1.0
 97e007f1c8f4	Hai cái ghế màu gì?	1.0
@@ -855,6 +866,7 @@ ma	nghe	diem
 99adf5ebf028	6. Không vứt rác ra đường	1.0
 99cb9b42004f	Cậu cần nghỉ ngơi.	1.0
 9a223004323a	hình tròn, màu dí.	0.75
+9ac00b09ba14	Từ nào có vận OE?	0.8
 9ac586de100a	Số số	0.0
 9b283a0eafdd	Món ăn này ngọt!	1.0
 9b3dd1cc13c0	Ai...	0.0
@@ -868,6 +880,7 @@ ma	nghe	diem
 9c79a04972f8	Bạn Liên đánh dấu tranh này, em nói thế nào?	1.0
 9ca87d4940a6	Hình tam rác, màu gì?	0.8
 9cb783d58900	có 5 hình tam giác	1.0
+9cf2489b95ea	Từ nào có vận úi?	0.6
 9d4b3d7c7896	Mấy giờ bạn đánh răng?	1.0
 9d5b6aea8607	Đây là mẹ tôi	1.0
 9d7df1980a5c	Cảy khuyến này nhé!	0.25
@@ -877,6 +890,7 @@ ma	nghe	diem
 9dfef1a9a698	huy hí hóa y vệ	0.44
 9e098c73fe09	Hẻ phố có phờ, có cả cà phê.	0.75
 9e591878139f	Liên đang rửa cúc chén.	0.8
+9e62a88941b8	Cháu nên chữa răng. Cháu không nên ăn nhiều.	1.0
 9e7e925e6c6d	Bạn ấy bị làm sao?	1.0
 9e97c768a16d	Đây là quả táo, phải không?	1.0
 9efaa3949726	dầu luyện	0.5
@@ -919,7 +933,9 @@ a55dcaa61736	bạn Tú vui vẻ nhất	1.0
 a56365589016	Các chị ấy đang vẽ	1.0
 a62d1c51b1cd	Mẹ bảo Nhổ sáu củ, con yêu nhé	1.0
 a68e4030aec9	vì tôi bị cảm lạnh.	1.0
+a6a442675065	Cháu không nên làm gì.	1.0
 a70e9cd7b51c	bà nội	1.0
+a70efb3ad4f2	Cháu bị sút	0.67
 a74bb00baf93	có 8 hình chữ nhật	1.0
 a756871bae42	Cháu đi thẳng đường này, đến ngã 3, rẽ trái.	1.0
 a756e8a54abd	Không phải, đây là cây dứa	1.0
@@ -934,6 +950,7 @@ a8d2a479887d	Còn voi này thế nào?	0.8
 a8d6d389810e	Có, tôi biết đọc	1.0
 a8df083954e2	Tủ màu xanh hay tủ màu nâu nặng hơn	1.0
 a8ef680dfdaa	Bệnh viện ở đâu?	1.0
+a90d4b53045e	bưu điện cách đây khoảng 700m.	0.88
 a93584ab0236	Bệnh nhân, cháu bị ho	1.0
 a99261973471	Em ơi! Em dậy đi!	1.0
 a9a3aa3b46a0	Số 3. Đây là gì?	1.0
@@ -977,11 +994,13 @@ b02070ee1adc	Nhà tử có 6 phòng Phòng khách, phòng bếp, 2 phòng ngủ 
 b0358c1574f9	Tớ đánh răng lúc 6 giờ 10 phút.	1.0
 b03cc91cf46c	hoạt hình	1.0
 b07e183cc074	Tôi là người Mỹ	1.0
+b0e84eb40a12	10 vòng ngay	0.33
 b109534f24f7	Đây là em	1.0
 b1929b76bd68	có, tựu rất thích không, tựu không thích	0.75
 b1edcaa1c0f6	Đây là gì tôi?	0.75
 b1feaca4ecd6	Em gái em thế nào?	1.0
 b1fff50b020b	Hai bạn này đang làm gì?	1.0
+b212040d3194	Yêu tô không thích uống gì	0.73
 b219869d33a8	Ảo thuật	1.0
 b22730b39559	Ông ấy là bác sĩ	1.0
 b2bc336b920a	Nghĩ?	1.0
@@ -1000,6 +1019,7 @@ b51ec9d10677	Được ạ, con giặt quần áo được.	1.0
 b54efaa83334	Anh ấy làm nghề gì?	1.0
 b56c04d59dc5	Đây là chị họ của Nam.	1.0
 b576a76299f3	Chim bay trên trời	1.0
+b5b6cd7c42c7	Bạn đi thẳng đến ngã tư, rẽ phải, chuồng ở bên trái	0.92
 b5d728b3167e	không phải con hổ có bốn chân	1.0
 b5df0a8f06a6	Cẩm Bơi	0.5
 b612110ed4de	Tôi thích đội mũ màu trắng.	1.0

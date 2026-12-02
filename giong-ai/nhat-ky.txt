@@ -42,3 +42,24 @@ Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Cháu bị cảm lạnh.  |  Cháu bị cảm lạnh
 1.00  Emma là người Đức.  |  Emma là người Đức
 1.00  Bạn đi thẳng đến ngã ba, rẽ phải, nhà sách ở bên phải.  |  Bạn đi thẳng đến ngã 3, rẽ phải, nhà sách ở bên phải
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+1.00  Từ nhà đến công ty, đi xe máy mất 45 phút.  |  Từ nhà đến công ty, đi xe máy mất 45 phút
+0.50  Con hoẵng chạy nhanh.  |  Còn hoảng chạy nhanh
+1.00  Nhà sách cách đây bao xa?  |  Nhà sách cách đây bao xa?
+0.83  Bưu điện cách đây bao xa?  |  Bù điện cách đây bao xa?
+1.00  Emma thích ăn bánh mì và kem.  |  Emma thích ăn bánh mì và kem.
+0.80  Yuto là người Nhật Bản.  |  Kyoto là người Nhật Bản
+1.00  Bạn đi thẳng qua cầu, bưu điện ở bên phải.  |  Bạn đi thẳng qua cầu, bưu điện ở bên phải.
+0.43  Lý Long có thích ăn kem không?  |  LỨI LÔNG CÓ THẾC ANH KEM KHÔNG?
+1.00  Leo là người Mỹ.  |  Leo là người Mỹ
+1.00  Cháu nên uống thuốc. Cháu không nên nói nhiều.  |  Cháu nên uống thuốc, cháu không nên nói nhiều.
+0.00  b) Nai  |  NẠI
+0.80  Từ nào có vần oe?  |  Từ nào có vận OE?
+0.60  Từ nào có vần uê?  |  Từ nào có vận úi?
+1.00  Cháu nên chữa răng. Cháu không nên ăn nhiều.  |  Cháu nên chữa răng. Cháu không nên ăn nhiều.
+1.00  Cháu không nên làm gì?  |  Cháu không nên làm gì.
+0.67  Cháu bị sốt.  |  Cháu bị sút
+0.88  Bưu điện cách đây khoảng 700 mét.  |  bưu điện cách đây khoảng 700m.
+0.33  2) mời vào ngay.  |  10 vòng ngay
+0.73  Yuto không thích uống gì?  |  Yêu tô không thích uống gì
+0.92  Bạn đi thẳng đến ngã tư, rẽ phải, trường ở bên trái.  |  Bạn đi thẳng đến ngã tư, rẽ phải, chuồng ở bên trái
