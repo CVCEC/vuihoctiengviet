@@ -3,5 +3,6 @@ var AM_AI = {"Kore|Mình nói được điều mình thích và không thích, k
 "Kore|đọc sách":"../../am-ai/4a7e09e25743.mp3",
 "Kore|đá bóng":"../../am-ai/152d197fd87f.mp3",
 "Kore|Chị Lan không thích chạy bộ, chị thích tập yoga.":"../../am-ai/14d3711cbb0c.mp3",
+"Kore|hát karaoke":"../../am-ai/557f86eba452.mp3",
 "Kore|Tôi thích bơi hơn chạy, vì bơi mát hơn.":"../../am-ai/45810efc48ac.mp3",
 "Kore|Sáng mai mình đi đá cầu nhé!":"../../am-ai/094189662f43.mp3"};
