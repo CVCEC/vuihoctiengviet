@@ -515,9 +515,11 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 Ngữ pháp vui Bậc 5: thành ngữ trong câu · bị động trang trọng · văn viết và văn nói · tuy nhiên/do đó/mặt khác · xưng hô trong thư và email · nhấn mạnh (chính, đến cả).
 
+**Đã làm đủ 10 bài** (Đợt G, 03-12-2026; nối nhau bằng nút "Bài tiếp", cv-b5-10 về trang chủ). Nhiệm vụ xen kẽ: bài lẻ **Viết**, bài chẵn **Nói**; hướng dẫn trong bài chỉ bằng tiếng Việt, tiếng Anh ở nhãn nút và phản hồi.
+
 Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dưới đây ghi rõ nhãn bậc để đọc thêm.
 
-### cv-b5-01 · Email trang trọng / Formal emails — `cong-viec`
+### cv-b5-01 · Email trang trọng / Formal emails — `cong-viec` · **đã làm** (`chuong-trinh/cv-b5-01/`)
 - Mình làm được: Mình viết được email trang trọng đúng cách xưng hô. (B5 · Viết 2)
 - Nghe: nghe tin nhắn thoại công việc, ghi việc cần làm.
 - Nói: gọi điện cho văn phòng, xưng hô đúng vai.
@@ -526,8 +528,9 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: **xưng hô trong thư và email** (Kính gửi…, Trân trọng…).
 - Bưu thiếp: Thư tay ngày xưa – "Kính thư".
 - nguphap: đọc thêm Bài 12 "Đại từ và cách xưng hô" (nhãn Bậc 2), Bài 37 "Cùng một ý, nói với ai?" (nhãn Bậc 3).
+- Đợt G: nghe tin nhắn thoại của thư ký báo dời lịch họp; nhiệm vụ **Viết**: email trang trọng xác nhận lịch họp gửi bà giám đốc (Kính gửi…, Trân trọng…).
 
-### cv-b5-02 · Phỏng vấn xin việc / Job interviews — `cong-viec`
+### cv-b5-02 · Phỏng vấn xin việc / Job interviews — `cong-viec` · **đã làm** (`chuong-trinh/cv-b5-02/`)
 - Mình làm được: Mình trình bày rõ về bản thân, có dẫn chứng. (B5 · Nói 3, B5 · Nói 2)
 - Nghe: nghe buổi phỏng vấn mẫu, nhận ra câu hỏi mở.
 - Nói: trả lời phỏng vấn, nhấn mạnh điểm mạnh.
@@ -536,8 +539,9 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: **nhấn mạnh** (chính, đến cả).
 - Bưu thiếp: Làng nghề – "Chính bàn tay người thợ làm nên tiếng tăm".
 - nguphap: đọc thêm Bài 15 "Tiểu từ, trợ từ và tình thái từ" (nhãn Bậc 3).
+- Đợt G: nghe buổi phỏng vấn ứng viên điều phối tour; nhiệm vụ **Nói**: trả lời phỏng vấn, nhấn mạnh bằng “chính”, “đến cả… cũng”.
 
-### cv-b5-03 · Họp bàn: đồng ý và phản bác / Meetings: agreeing and disagreeing — `cong-viec`
+### cv-b5-03 · Họp bàn: đồng ý và phản bác / Meetings: agreeing and disagreeing — `cong-viec` · **đã làm** (`chuong-trinh/cv-b5-03/`)
 - Mình làm được: Mình đồng ý, phản bác lịch sự và lập luận nhiều chiều. (B5 · Nói 2, B5 · Nghe 1)
 - Nghe: nghe cuộc họp, nhận ra ý không nói thẳng.
 - Nói: đóng vai họp bàn, đưa ý kiến trái chiều lịch sự.
@@ -546,8 +550,9 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: **tuy nhiên / do đó / mặt khác**.
 - Bưu thiếp: Đình làng – nơi dân làng họp bàn việc chung.
 - nguphap: đọc thêm Bài 27 "Câu trong văn bản" (nhãn Bậc 4).
+- Đợt G: nghe cuộc họp nhóm tiếp thị chọn cách quảng bá; nhiệm vụ **Viết**: đoạn tóm tắt cuộc họp dùng tuy nhiên / do đó / mặt khác.
 
-### cv-b5-04 · Những mốc lịch sử Việt Nam / Milestones in Vietnamese history — `lich-su`
+### cv-b5-04 · Những mốc lịch sử Việt Nam / Milestones in Vietnamese history — `lich-su` · **đã làm** (`chuong-trinh/cv-b5-04/`)
 - Mình làm được: Mình đọc hiểu văn bản dài và tóm tắt được. (B5 · Đọc 1)
 - Nghe: nghe bài giới thiệu lịch sử, xếp mốc thời gian.
 - Nói: thuyết minh ngắn về một mốc lịch sử.
@@ -556,8 +561,9 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: **bị động trang trọng** (được xây dựng vào…, do… khởi công).
 - Bưu thiếp: Đền Hùng – Giỗ Tổ mùng 10 tháng Ba.
 - nguphap: đọc thêm Bài 23 "Các kiểu vị ngữ và câu bị động" (nhãn Bậc 3).
+- Đợt G: nghe bài giới thiệu Văn Miếu – Quốc Tử Giám (1070, bia tiến sĩ); nhiệm vụ **Nói**: thuyết minh một mốc lịch sử bằng câu bị động.
 
-### cv-b5-05 · Di sản văn hoá / Cultural heritage — `lich-su`
+### cv-b5-05 · Di sản văn hoá / Cultural heritage — `lich-su` · **đã làm** (`chuong-trinh/cv-b5-05/`)
 - Mình làm được: Mình viết được bài thuyết minh rõ ràng, đúng văn phong. (B5 · Viết 1, B5 · Viết 2)
 - Nghe: nghe hướng dẫn viên, chọn thông tin chính.
 - Nói: giới thiệu một di sản như hướng dẫn viên.
@@ -566,8 +572,9 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: ôn **bị động trang trọng** và **văn viết**.
 - Bưu thiếp: Phố cổ Hội An – đèn lồng, chùa Cầu.
 - nguphap: đọc thêm Bài 6 "Từ vay mượn và dạng ghép" (nhãn Bậc 4).
+- Đợt G: nghe hướng dẫn viên ở phố cổ Hội An; nhiệm vụ **Viết**: bài thuyết minh 3 đoạn về một di sản.
 
-### cv-b5-06 · Đọc truyện ngắn Việt Nam / Reading Vietnamese short stories — `van-hoc`
+### cv-b5-06 · Đọc truyện ngắn Việt Nam / Reading Vietnamese short stories — `van-hoc` · **đã làm** (`chuong-trinh/cv-b5-06/`)
 - Mình làm được: Mình đọc hiểu tác phẩm văn học và nhận ra hàm ý. (B5 · Đọc 1, B5 · Đọc 2)
 - Nghe: nghe đọc trích đoạn, nhận ra giọng kể và lời thoại.
 - Nói: bàn về nhân vật, chi tiết, hàm ý.
@@ -576,8 +583,9 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: **văn viết và văn nói**.
 - Bưu thiếp: Sách và tủ sách gia đình – "Nét chữ nết người".
 - nguphap: đọc thêm Bài 24 "Câu đơn đặc biệt và câu rút gọn" (nhãn Bậc 4).
+- Đợt G: trích ngắn Thạch Lam "Hai đứa trẻ", Nam Cao "Lão Hạc" (đã hết hạn bản quyền, có ghi nguồn); nghe truyện CVCEC viết "Chiếc áo len"; nhiệm vụ **Nói**: bàn về chi tiết, hàm ý.
 
-### cv-b5-07 · Thơ lục bát / Lục bát poetry — `van-hoc`
+### cv-b5-07 · Thơ lục bát / Lục bát poetry — `van-hoc` · **đã làm** (`chuong-trinh/cv-b5-07/`)
 - Mình làm được: Mình nhận ra phong cách, cảm xúc của người viết trong thơ. (B5 · Đọc 2)
 - Nghe: nghe ngâm thơ, nhận ra nhịp 6 – 8.
 - Nói: đọc diễn cảm, bình một hình ảnh.
@@ -586,8 +594,9 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: ôn **văn viết và văn nói**, **nhấn mạnh**.
 - Bưu thiếp: Ngâm thơ – giọng ngâm ngày Tết, ngày hội.
 - nguphap: đọc thêm Bài 4 "Từ láy và sắc thái biểu đạt" (nhãn Bậc 3).
+- Đợt G: ca dao, hai câu mở đầu Truyện Kiều, hai câu "Thề non nước" (Tản Đà) và hai cặp lục bát CVCEC viết; nghe bài giới thiệu luật lục bát; nhiệm vụ **Viết**: sáng tác cặp lục bát và giải thích vần, hình ảnh.
 
-### cv-b5-08 · Thành ngữ trong văn chương và báo chí / Idioms in literature and the press — `van-hoc`
+### cv-b5-08 · Thành ngữ trong văn chương và báo chí / Idioms in literature and the press — `van-hoc` · **đã làm** (`chuong-trinh/cv-b5-08/`)
 - Mình làm được: Mình hiểu và dùng được thành ngữ đúng văn cảnh. (B5 · Đọc 2, B5 · Nói 1)
 - Nghe: nghe bình luận có thành ngữ, chọn nghĩa.
 - Nói: dùng thành ngữ trong lời bình luận.
@@ -596,8 +605,9 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: **thành ngữ trong câu** (vị trí, kết hợp từ).
 - Bưu thiếp: "Nước chảy đá mòn".
 - nguphap: chưa có bài liên quan.
+- Đợt G: nghe lời bình luận về làng gốm khôi phục nghề (7 thành ngữ); nhiệm vụ **Nói**: bình luận trên đài, dùng ít nhất hai thành ngữ.
 
-### cv-b5-09 · Báo cáo và bài luận / Reports and essays — `cong-viec`
+### cv-b5-09 · Báo cáo và bài luận / Reports and essays — `cong-viec` · **đã làm** (`chuong-trinh/cv-b5-09/`)
 - Mình làm được: Mình viết bài rõ ràng, chặt chẽ về chủ đề phức tạp. (B5 · Viết 1)
 - Nghe: nghe bài trình bày số liệu, ghi chú.
 - Nói: trình bày một báo cáo ngắn.
@@ -606,8 +616,9 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: ôn **tuy nhiên / do đó / mặt khác** và **văn viết**.
 - Bưu thiếp: Thư viện Quốc gia – "Học, học nữa, học mãi".
 - nguphap: đọc thêm Bài 27 "Câu trong văn bản", Bài 30 "Tách vế và câu ghép nhiều bậc" (nhãn Bậc 4).
+- Đợt G: nghe trình bày số liệu khảo sát (giả định) của câu lạc bộ đọc sách; nhiệm vụ **Viết**: bài luận "Học trực tuyến: lợi ích và hạn chế" có mở – thân – kết.
 
-### cv-b5-10 · Bàn luận một vấn đề / Discussing an issue — `lich-su` · ôn tập Bậc 5
+### cv-b5-10 · Bàn luận một vấn đề / Discussing an issue — `lich-su` · ôn tập Bậc 5 · **đã làm** (`chuong-trinh/cv-b5-10/`)
 - Mình làm được: Mình dùng tiếng Việt linh hoạt để bàn luận, có dẫn chứng. (B5 · Nói 2, B5 · Nói 3)
 - Nghe: nghe chương trình bàn tròn, tóm tắt các ý.
 - Nói: bàn luận theo nhóm về giữ gìn tiếng Việt ở nước ngoài.
@@ -616,6 +627,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Ngữ pháp vui: ôn tổng hợp 6 điểm Bậc 5.
 - Bưu thiếp: "Nhập gia tùy tục".
 - nguphap: đọc thêm Bài 36 "Người nghe còn hiểu thêm gì?" (nhãn Bậc 4).
+- Đợt G: nghe chương trình bàn tròn về giữ gìn và lan toả tiếng Việt ở nước ngoài; nhiệm vụ **Nói**: phát biểu ở toạ đàm, dùng ít nhất ba điểm ngữ pháp Bậc 5; nút cuối "Hoàn thành Bậc 5 · Về trang chủ" (tham chiếu Khung năng lực, không phải chứng chỉ).
 
 ---
 
