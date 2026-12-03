@@ -26,39 +26,39 @@
     ]) },
     { bac: 3, vi: 'Bậc 3 · Trung cấp', en: 'Level 3 · Intermediate', bai: B(3, [
       { ma: 'tc-b01', chuDiem: 'le-tet', vi: 'Tết ở nhà em', en: 'Tết at home', href: 'trung-cap/bai-01/', mau: true, nguon: 'tc' },
-      { chuDiem: 'le-tet', vi: 'Trung thu và Rằm tháng Giêng', en: 'Mid-Autumn and the first full moon' },
-      { chuDiem: 'truyen-ke', vi: 'Kể lại một truyện cổ tích', en: 'Retelling a folk tale' },
-      { chuDiem: 'que-huong', vi: 'Chuyến về quê', en: 'A trip to the countryside' },
-      { chuDiem: 'que-huong', vi: 'Đi lại ở Việt Nam', en: 'Travelling around Vietnam' },
-      { chuDiem: 'dao-duc', vi: 'Đến chơi nhà người Việt', en: 'Visiting a Vietnamese home' },
-      { chuDiem: 'ca-dao-tuc-ngu', vi: 'Ca dao, tục ngữ về gia đình', en: 'Folk verses and proverbs about family' },
-      { chuDiem: 'ca-dao-tuc-ngu', vi: 'Thành ngữ trong đời sống', en: 'Idioms in everyday life' },
-      { chuDiem: 'dao-duc', vi: 'Theo bạn thì sao?', en: 'What do you think?' },
-      { chuDiem: 'tho-ca', vi: 'Đọc thơ, viết thư', en: 'Reading poems, writing letters' }
+      { chuDiem: 'le-tet', vi: 'Trung thu và Rằm tháng Giêng', en: 'Mid-Autumn and the first full moon', href: 'chuong-trinh/cv-b3-02/' },
+      { chuDiem: 'truyen-ke', vi: 'Kể lại một truyện cổ tích', en: 'Retelling a folk tale', href: 'chuong-trinh/cv-b3-03/' },
+      { chuDiem: 'que-huong', vi: 'Chuyến về quê', en: 'A trip to the countryside', href: 'chuong-trinh/cv-b3-04/' },
+      { chuDiem: 'que-huong', vi: 'Đi lại ở Việt Nam', en: 'Travelling around Vietnam', href: 'chuong-trinh/cv-b3-05/' },
+      { chuDiem: 'dao-duc', vi: 'Đến chơi nhà người Việt', en: 'Visiting a Vietnamese home', href: 'chuong-trinh/cv-b3-06/' },
+      { chuDiem: 'ca-dao-tuc-ngu', vi: 'Ca dao, tục ngữ về gia đình', en: 'Folk verses and proverbs about family', href: 'chuong-trinh/cv-b3-07/' },
+      { chuDiem: 'ca-dao-tuc-ngu', vi: 'Thành ngữ trong đời sống', en: 'Idioms in everyday life', href: 'chuong-trinh/cv-b3-08/' },
+      { chuDiem: 'dao-duc', vi: 'Theo bạn thì sao?', en: 'What do you think?', href: 'chuong-trinh/cv-b3-09/' },
+      { chuDiem: 'tho-ca', vi: 'Đọc thơ, viết thư', en: 'Reading poems, writing letters', href: 'chuong-trinh/cv-b3-10/' }
     ]) },
     { bac: 4, vi: 'Bậc 4 · Trung cấp', en: 'Level 4 · Intermediate', bai: B(4, [
-      { chuDiem: 'xa-hoi', vi: 'Môi trường quanh ta', en: 'Our environment' },
-      { chuDiem: 'xa-hoi', vi: 'Công nghệ và mạng xã hội', en: 'Technology and social media' },
-      { chuDiem: 'xa-hoi', vi: 'Sống giữa hai nền văn hoá', en: 'Living between two cultures' },
-      { chuDiem: 'lap-luan', vi: 'Chọn cái nào?', en: 'Which one to choose?' },
-      { chuDiem: 'xa-hoi', vi: 'Bản tin ngắn', en: 'Short news reports' },
-      { chuDiem: 'lap-luan', vi: 'Thuyết trình ngắn', en: 'A short presentation' },
-      { chuDiem: 'xa-hoi', vi: 'Phố phường và làng quê', en: 'Town and village life' },
-      { chuDiem: 'xa-hoi', vi: 'Từ Hán-Việt quanh ta', en: 'Sino-Vietnamese words around us' },
-      { chuDiem: 'lap-luan', vi: 'Viết bài nêu quan điểm', en: 'Writing an opinion piece' },
-      { chuDiem: 'lap-luan', vi: 'Tranh luận lịch sự', en: 'Polite debate' }
+      { chuDiem: 'xa-hoi', vi: 'Môi trường quanh ta', en: 'Our environment', href: 'chuong-trinh/cv-b4-01/' },
+      { chuDiem: 'xa-hoi', vi: 'Công nghệ và mạng xã hội', en: 'Technology and social media', href: 'chuong-trinh/cv-b4-02/' },
+      { chuDiem: 'xa-hoi', vi: 'Sống giữa hai nền văn hoá', en: 'Living between two cultures', href: 'chuong-trinh/cv-b4-03/' },
+      { chuDiem: 'lap-luan', vi: 'Chọn cái nào?', en: 'Which one to choose?', href: 'chuong-trinh/cv-b4-04/' },
+      { chuDiem: 'xa-hoi', vi: 'Bản tin ngắn', en: 'Short news reports', href: 'chuong-trinh/cv-b4-05/' },
+      { chuDiem: 'lap-luan', vi: 'Thuyết trình ngắn', en: 'A short presentation', href: 'chuong-trinh/cv-b4-06/' },
+      { chuDiem: 'xa-hoi', vi: 'Phố phường và làng quê', en: 'Town and village life', href: 'chuong-trinh/cv-b4-07/' },
+      { chuDiem: 'xa-hoi', vi: 'Từ Hán-Việt quanh ta', en: 'Sino-Vietnamese words around us', href: 'chuong-trinh/cv-b4-08/' },
+      { chuDiem: 'lap-luan', vi: 'Viết bài nêu quan điểm', en: 'Writing an opinion piece', href: 'chuong-trinh/cv-b4-09/' },
+      { chuDiem: 'lap-luan', vi: 'Tranh luận lịch sự', en: 'Polite debate', href: 'chuong-trinh/cv-b4-10/' }
     ]) },
     { bac: 5, vi: 'Bậc 5 · Cao cấp', en: 'Level 5 · Advanced', bai: B(5, [
-      { chuDiem: 'cong-viec', vi: 'Email trang trọng', en: 'Formal emails' },
-      { chuDiem: 'cong-viec', vi: 'Phỏng vấn xin việc', en: 'Job interviews' },
-      { chuDiem: 'cong-viec', vi: 'Họp bàn: đồng ý và phản bác', en: 'Meetings: agreeing and disagreeing' },
-      { chuDiem: 'lich-su', vi: 'Những mốc lịch sử Việt Nam', en: 'Milestones in Vietnamese history' },
-      { chuDiem: 'lich-su', vi: 'Di sản văn hoá', en: 'Cultural heritage' },
-      { chuDiem: 'van-hoc', vi: 'Đọc truyện ngắn Việt Nam', en: 'Reading Vietnamese short stories' },
-      { chuDiem: 'van-hoc', vi: 'Thơ lục bát', en: 'Lục bát poetry' },
-      { chuDiem: 'van-hoc', vi: 'Thành ngữ trong văn chương và báo chí', en: 'Idioms in literature and the press' },
-      { chuDiem: 'cong-viec', vi: 'Báo cáo và bài luận', en: 'Reports and essays' },
-      { chuDiem: 'lich-su', vi: 'Bàn luận một vấn đề', en: 'Discussing an issue' }
+      { chuDiem: 'cong-viec', vi: 'Email trang trọng', en: 'Formal emails', href: 'chuong-trinh/cv-b5-01/' },
+      { chuDiem: 'cong-viec', vi: 'Phỏng vấn xin việc', en: 'Job interviews', href: 'chuong-trinh/cv-b5-02/' },
+      { chuDiem: 'cong-viec', vi: 'Họp bàn: đồng ý và phản bác', en: 'Meetings: agreeing and disagreeing', href: 'chuong-trinh/cv-b5-03/' },
+      { chuDiem: 'lich-su', vi: 'Những mốc lịch sử Việt Nam', en: 'Milestones in Vietnamese history', href: 'chuong-trinh/cv-b5-04/' },
+      { chuDiem: 'lich-su', vi: 'Di sản văn hoá', en: 'Cultural heritage', href: 'chuong-trinh/cv-b5-05/' },
+      { chuDiem: 'van-hoc', vi: 'Đọc truyện ngắn Việt Nam', en: 'Reading Vietnamese short stories', href: 'chuong-trinh/cv-b5-06/' },
+      { chuDiem: 'van-hoc', vi: 'Thơ lục bát', en: 'Lục bát poetry', href: 'chuong-trinh/cv-b5-07/' },
+      { chuDiem: 'van-hoc', vi: 'Thành ngữ trong văn chương và báo chí', en: 'Idioms in literature and the press', href: 'chuong-trinh/cv-b5-08/' },
+      { chuDiem: 'cong-viec', vi: 'Báo cáo và bài luận', en: 'Reports and essays', href: 'chuong-trinh/cv-b5-09/' },
+      { chuDiem: 'lich-su', vi: 'Bàn luận một vấn đề', en: 'Discussing an issue', href: 'chuong-trinh/cv-b5-10/' }
     ]) }
   ];
 
@@ -152,7 +152,7 @@
     { bac: 5, diem: [
       { ma: 'np-b5-thanh-ngu', vi: 'Thành ngữ trong câu', bai: 'cv-b5-08' },
       { ma: 'np-b5-bi-dong', vi: 'Bị động trang trọng (được xây dựng vào…, do… khởi công)', bai: 'cv-b5-04' },
-      { ma: 'np-b5-van-viet', vi: 'Văn viết và văn nói' },
+      { ma: 'np-b5-van-viet', vi: 'Văn viết và văn nói', bai: 'cv-b5-06' },
       { ma: 'np-b5-tu-noi', vi: 'tuy nhiên / do đó / mặt khác', bai: 'cv-b5-03' },
       { ma: 'np-b5-xung-ho-thu', vi: 'Xưng hô trong thư và email', bai: 'cv-b5-01' },
       { ma: 'np-b5-nhan-manh', vi: 'Nhấn mạnh (chính, đến cả)', bai: 'cv-b5-02' }

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 /* Kiểm tra dữ liệu bài Chương trình CVCEC (chuong-trinh/cv-bX-NN/data.js) – Đợt C (bình duyệt N5, 01-12-2026).
    node tools/kiem-cv.js            → kiểm mọi bài cv-b0-… đến cv-b5-…, tuyến Đọc – viết dv-…, và bài xếp bậc
-   Đợt D (03-12-2026): độ dài đoạn nghe theo bậc (Bậc 0: 80–140 tiếng, Bậc 1: 100–180, dv: 100–200, Bậc 2 trở lên: 120–200);
+   Đợt D (03-12-2026): độ dài đoạn nghe theo bậc (Bậc 0: 80–140 tiếng, Bậc 1: 100–180, dv: 100–200, Bậc 2: 120–200; Đợt G: Bậc 3: 180–260, Bậc 4: 220–320, Bậc 5: 260–380);
    điền từ có cungDung / '∅' / ghiChu hợp lệ; câu điền "đã"/"sẽ" có từ chỉ thời gian phải chấp nhận cả bỏ trống;
-   bài nutEn (Bậc 0–1 người lớn, dv) phải có nghĩa tiếng Anh ở mọi lượt, dich cho đoạn nghe, chonEn, mauEn;
+   bài nutEn (Bậc 0–1 người lớn, dv, Bậc 2; không áp cho Bậc 3–5) phải có nghĩa tiếng Anh ở mọi lượt, dich cho đoạn nghe, chonEn, mauEn;
    cách bỏ dấu kiểu mới (hoà, khoẻ, thuỷ) – dòng ghi chú cuối "// kiểu cũ" được phép nêu kiểu cũ (dv-03: kiểu cũ vẫn gặp, không sai);
    IPA (CVCEC 03-12-2026) chỉ cho tên chữ cái quốc tế khi đánh vần tên nước ngoài, chỉ ở phần giải thích, không trong câu đọc to;
    cân bằng Nói/Viết chỉ tính bài cv-b… (tuyến dv luôn là Viết); bài xếp bậc: dữ liệu hợp lệ và 4 hồ sơ trả lời ra đúng gợi ý.
@@ -21,7 +21,7 @@ let tongLoi = 0; const dem = { noi: 0, viet: 0 };
 const DAU_CU = /(^|[^qQ])([òóỏõọ][ae]|[ùúủũụ]y)(?![\p{L}])/u;
 // Từ chỉ thời gian làm "đã" / "sẽ" có thể bỏ
 const TU_TG = /(hôm qua|hôm kia|tuần trước|tháng trước|năm ngoái|năm trước|ngày mai|tuần sau|tháng sau|năm sau|sáng mai|tối mai|chiều mai|\brồi\b)/i;
-const KHOANG_NGHE = bac => bac === 0 ? [80, 140] : bac === 1 ? [100, 180] : bac === 'dv' ? [100, 200] : [120, 200];
+const KHOANG_NGHE = bac => bac === 0 ? [80, 140] : bac === 1 ? [100, 180] : bac === 'dv' ? [100, 200] : bac === 2 ? [120, 200] : bac === 3 ? [180, 260] : bac === 4 ? [220, 320] : bac === 5 ? [260, 380] : [120, 200];
 const song = (o, P, L) => { if (!o || typeof o !== 'object' || !String(o.vi || '').trim() || !String(o.en || '').trim()) L(P + ': thiếu chữ vi/en'); };
 for (const b of fs.readdirSync(dir).sort()) {
   if (!/^(cv-b[0-5]-\d\d|dv-\d\d)$/.test(b)) continue;
@@ -30,7 +30,7 @@ for (const b of fs.readdirSync(dir).sort()) {
   if (src !== src.normalize('NFC')) L('tệp chưa chuẩn NFC');
   delete require.cache[require.resolve(f)];
   const D = require(f);
-  const coEn = !!D.nutEn;
+  const coEn = !!D.nutEn && !(D.bac >= 3); // Bậc 3–5: tiếng Anh giảm dần, nút EN chỉ dịch hướng dẫn, gợi ý, từ khó (Đợt G)
   src.split('\n').forEach((dong, i) => { const m = dong.match(DAU_CU); if (m && !/^\s*(\/\/|\/\*|\*)/.test(dong) && !/\btu: \[/.test(dong) && !/\/\/ kiểu cũ/.test(dong)) L('dòng ' + (i + 1) + ': bỏ dấu kiểu cũ "' + m[2] + '" (dùng kiểu mới: hoà, khoẻ, thuỷ)'); });
   if (D.ma !== b) L('ma "' + D.ma + '" khác tên thư mục');
   if (!/^Tôi /.test(D.mucTieu.chu)) L('câu mục tiêu chưa xưng "Tôi": ' + D.mucTieu.chu);
@@ -90,7 +90,7 @@ for (const b of fs.readdirSync(dir).sort()) {
     dn.hoi.forEach((h, i) => {
       if (!(h.dung >= 0 && h.dung < h.chon.length)) L('câu hỏi nghe ' + (i + 1) + ': đáp án ngoài lựa chọn');
       if (new Set(h.chon).size !== h.chon.length) L('câu hỏi nghe ' + (i + 1) + ': lựa chọn trùng');
-      if (!h.hoi || !h.en) L('câu hỏi nghe ' + (i + 1) + ': thiếu hoi/en');
+      if (!h.hoi || (!h.en && !(D.bac >= 4))) L('câu hỏi nghe ' + (i + 1) + ': thiếu hoi/en'); // Bậc 4–5: câu hỏi nghe không bắt buộc tiếng Anh (Đợt G)
       if (h.goiY) { if (h.goiY.length !== h.chon.length) L('câu hỏi nghe ' + (i + 1) + ': goiY khác số lựa chọn'); h.goiY.forEach(g => g && song(g, 'câu hỏi nghe ' + (i + 1) + ' goiY', L)); }
       if (h.ghiChu) song(h.ghiChu, 'câu hỏi nghe ' + (i + 1) + ' ghiChu', L);
     });
