@@ -409,7 +409,10 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 
 Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối câu mà/cơ/đấy/thôi/kia · càng…càng · không những…mà còn · từ láy · nói gián tiếp (bảo, nói rằng) · liên kết đoạn (trước hết, ngoài ra, cuối cùng).
 
+**Bậc 4 đã làm đủ 10 bài** (Đợt G, 03-12-2026; theo khuôn Bậc 2, nối nhau bằng nút "Bài tiếp", cv-b4-10 nối sang cv-b5-01). Mỗi bài 3 trò × 6 lượt, một đoạn nghe 220–320 tiếng có 4 câu hỏi, một nhiệm vụ Nói (ghi âm trên máy, tự đánh giá) hoặc Viết (máy chỉ chấm hình thức, có bài viết mẫu). Tiếng Anh giảm: nút EN chỉ cho hướng dẫn, gợi ý và từ khó. Nhiệm vụ theo tên bài trong khung thay vì xen kẽ cứng: **Nói** ở bài 01, 03, 05, 06, 08; **Viết** ở bài 02, 04, 07, 09, 10 (vẫn 5 Nói, 5 Viết).
+
 ### cv-b4-01 · Môi trường quanh ta / Our environment — `xa-hoi`
+- **Đã làm** (`chuong-trinh/cv-b4-01/`, Đợt G 03-12-2026): Nói (nói về thay đổi nơi mình sống, tự ghi âm trên máy, tự đánh giá). Nghe: bản tin phát thanh về buổi dọn rác bãi biển miền Trung. Trò: càng… càng (ôn vì… nên).
 - Mình làm được: Mình hiểu bài nói về môi trường và nêu được nguyên nhân – hệ quả. (B4 · Nghe 1, B4 · Đọc 1)
 - Nghe: nghe phóng sự ngắn về rác nhựa, ghi ý chính.
 - Nói: nói về thay đổi ở nơi mình sống.
@@ -420,6 +423,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 - nguphap: Bài 25 "Mở rộng nòng cốt câu" (nhãn Bậc 4).
 
 ### cv-b4-02 · Công nghệ và mạng xã hội / Technology and social media — `xa-hoi`
+- **Đã làm** (`chuong-trinh/cv-b4-02/`, Đợt G 03-12-2026): Viết đoạn 8–12 câu nêu lợi và hại của mạng xã hội. Nghe: phỏng vấn trên đài, chị Mai hài lòng, anh Dũng lo lắng. Bưu thiếp: Chữ Quốc ngữ.
 - Mình làm được: Mình đọc bài báo và nêu được lợi, hại của một vấn đề. (B4 · Đọc 1, B4 · Viết 2)
 - Nghe: nghe cuộc phỏng vấn, nhận ra thái độ người nói.
 - Nói: trao đổi về thói quen dùng điện thoại.
@@ -430,6 +434,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 - nguphap: Bài 30 "Tách vế và câu ghép nhiều bậc" (nhãn Bậc 4).
 
 ### cv-b4-03 · Sống giữa hai nền văn hoá / Living between two cultures — `xa-hoi`
+- **Đã làm** (`chuong-trinh/cv-b4-03/`, Đợt G 03-12-2026): Nói (kể chuyện sống giữa hai nền văn hoá – viết cho mọi người sống giữa hai nền văn hoá, không mặc định gốc Việt). Nghe: Sophie (người Pháp ở Hà Nội) và Tuấn (người Việt ở Canada). Trò: mà / cơ / đấy / thôi / kia. Bưu thiếp: Áo dài.
 - Mình làm được: Mình trò chuyện tự nhiên và nhận ra thái độ của người nói. (B4 · Nói 1, B4 · Nghe 2)
 - Nghe: nghe hội thoại tự nhiên, đoán thái độ qua từ cuối câu.
 - Nói: kể trải nghiệm sống ở hai nền văn hoá.
@@ -440,6 +445,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 - nguphap: Bài 36 "Người nghe còn hiểu thêm gì?" (nhãn Bậc 4); đọc thêm Bài 15 "Tiểu từ, trợ từ và tình thái từ" (nhãn Bậc 3).
 
 ### cv-b4-04 · Chọn cái nào? / Which one to choose? — `lap-luan`
+- **Đã làm** (`chuong-trinh/cv-b4-04/`, Đợt G 03-12-2026): Viết đoạn 8–12 câu so sánh hai lựa chọn, nêu ưu – nhược điểm. Nghe: Kevin và Linh bàn thuê căn hộ ở trung tâm hay nhà ở ngoại thành. Bưu thiếp: Xe máy.
 - Mình làm được: Mình so sánh và nêu ưu, nhược điểm của các lựa chọn. (B4 · Nói 3, B4 · Viết 2)
 - Nghe: nghe hai người bàn chọn nơi ở, ghi ưu – nhược.
 - Nói: thuyết phục bạn chọn một phương án.
@@ -450,6 +456,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 - nguphap: Bài 24 "Câu đơn đặc biệt và câu rút gọn" (nhãn Bậc 4).
 
 ### cv-b4-05 · Bản tin ngắn / Short news reports — `xa-hoi`
+- **Đã làm** (`chuong-trinh/cv-b4-05/`, Đợt G 03-12-2026): Nói (kể lại bản tin bằng lời gián tiếp). Nghe: bản tin phát thanh buổi sáng (tên phố, nhân vật giả). Trò: bảo / nói rằng / cho biết / hỏi. Bưu thiếp: Loa phường.
 - Mình làm được: Mình hiểu bản tin và kể lại lời người khác. (B4 · Nghe 1, B4 · Nói 1)
 - Nghe: nghe bản tin, chọn ý đúng.
 - Nói: kể lại bản tin bằng lời gián tiếp.
@@ -460,6 +467,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 - nguphap: Bài 35 "Câu nói trực tiếp điều gì?" (nhãn Bậc 4).
 
 ### cv-b4-06 · Thuyết trình ngắn / A short presentation — `lap-luan`
+- **Đã làm** (`chuong-trinh/cv-b4-06/`, Đợt G 03-12-2026): Nói (thuyết trình 2 phút có mở – thân – kết; đổi chỗ với cv-b4-09 vì tên bài là "Thuyết trình ngắn"). Nghe: bài thuyết trình của Anna về chợ nổi Cái Răng, cây bẹo. Bưu thiếp: Hội Lim – quan họ.
 - Mình làm được: Mình thuyết trình ngắn và trả lời câu hỏi. (B4 · Nói 2)
 - Nghe: nghe một bài thuyết trình mẫu, đánh dấu từ nối.
 - Nói: thuyết trình 2 phút có mở – thân – kết.
@@ -470,6 +478,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 - nguphap: Bài 27 "Câu trong văn bản" (nhãn Bậc 4).
 
 ### cv-b4-07 · Phố phường và làng quê / Town and village life — `xa-hoi`
+- **Đã làm** (`chuong-trinh/cv-b4-07/`, Đợt G 03-12-2026): Viết đoạn tả cảnh 8–12 câu, máy kiểm có từ láy ánh sáng, âm thanh, cảnh người, mùi/cảm xúc. Nghe: bác Hưng kể phiên chợ quê ngày xưa. Bưu thiếp: Gánh hàng rong.
 - Mình làm được: Mình miêu tả được cảnh vật, âm thanh sống động. (B4 · Viết 1, B4 · Đọc 1)
 - Nghe: nghe đoạn tả phố chợ, chọn từ láy nghe được.
 - Nói: tả nơi mình sống bằng từ láy.
@@ -480,6 +489,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 - nguphap: Bài 5 "Ranh giới từ và sự biến đổi nghĩa" (nhãn Bậc 4); đọc thêm Bài 4 "Từ láy và sắc thái biểu đạt" (nhãn Bậc 3).
 
 ### cv-b4-08 · Từ Hán-Việt quanh ta / Sino-Vietnamese words around us — `xa-hoi`
+- **Đã làm** (`chuong-trinh/cv-b4-08/`, Đợt G 03-12-2026): Nói (kể lại lời hướng dẫn viên bằng lời gián tiếp; theo khung "Nói: kể lại lời người khác"). Nghe: hướng dẫn viên ở Bảo tàng Dân tộc học Việt Nam. Trò: chọn từ Hán-Việt / thuần Việt hợp văn cảnh, yếu tố gia / quốc / hải / sơn. Bưu thiếp: Câu đối Tết.
 - Mình làm được: Mình hiểu từ Hán-Việt thường gặp và hàm ý đơn giản. (B4 · Đọc 2)
 - Nghe: nghe câu có từ Hán-Việt, chọn nghĩa.
 - Nói: kể lại lời người khác dùng từ Hán-Việt.
@@ -490,6 +500,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 - nguphap: Bài 6 "Từ vay mượn và dạng ghép", Bài 16 "Thực từ, hư từ và chuyển di từ loại" (nhãn Bậc 4).
 
 ### cv-b4-09 · Viết bài nêu quan điểm / Writing an opinion piece — `lap-luan`
+- **Đã làm** (`chuong-trinh/cv-b4-09/`, Đợt G 03-12-2026): Viết bài 3 đoạn nêu quan điểm, 9–14 câu (luận điểm – dẫn chứng – phản bác – kết luận). Nghe: Hùng và Emma tranh luận học trực tuyến hay học ở lớp. Bưu thiếp: Văn Miếu – Quốc Tử Giám.
 - Mình làm được: Mình viết được bài rõ ràng, chi tiết, giải thích quan điểm. (B4 · Viết 1)
 - Nghe: nghe tranh luận ngắn, ghi luận điểm.
 - Nói: trình bày quan điểm có dẫn chứng.
@@ -500,6 +511,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 - nguphap: Bài 21 "Phân tích câu thành cụm từ" (nhãn Bậc 4).
 
 ### cv-b4-10 · Tranh luận lịch sự / Polite debate — `lap-luan` · ôn tập Bậc 4
+- **Đã làm** (`chuong-trinh/cv-b4-10/`, Đợt G 03-12-2026): Viết đoạn 8–12 câu tổng kết hai ý kiến. Nghe: họp tổ dân phố về khu đất trống (tên giả). Trò: ôn 6 điểm Bậc 4, đồng ý / phản đối lịch sự. Bưu thiếp: ca dao "Một cây làm chẳng nên non". Nút "Bài tiếp" nối sang cv-b5-01.
 - Mình làm được: Mình trao đổi trôi chảy, đồng ý hoặc phản đối lịch sự. (B4 · Nói 1, B4 · Nói 3)
 - Nghe: nghe cuộc tranh luận, nhận ra thái độ qua từ cuối câu.
 - Nói: tranh luận theo cặp về một chủ đề quen.
