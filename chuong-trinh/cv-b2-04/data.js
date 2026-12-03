@@ -64,35 +64,39 @@ const BAI_HOC = {
     { ma: 'dien-tu', loai: 'dien-tu', soTay: 'dien-tu', mang: 'ngu-phap',
       lenh: { vi: 'Chọn từ đúng.', en: 'Choose the right word.' },
       luot: [
-        { truoc: 'Hôm qua tôi', sau: 'gặp anh Nam ở quán cà phê.', chon: ['đã', 'đang', 'sẽ'], dung: 0,
+        { truoc: 'Hôm qua tôi', sau: 'gặp anh Nam ở quán cà phê.', chon: ['đã', 'đang', 'sẽ', '∅'], dung: 0, cungDung: [3],
+          ghiChu: { vi: 'Khi đã có từ chỉ thời gian, “đã” thường có thể bỏ.', en: 'When the sentence already has a time word, “đã” can usually be left out.' },
           goiY: [ null,
-            { vi: '“Hôm qua” là quá khứ: dùng “đã”.', en: '“Hôm qua” (yesterday) is the past: use “đã”.' },
-            { vi: '“Hôm qua” là quá khứ: dùng “đã”.', en: '“Hôm qua” (yesterday) is the past: use “đã”.' }
+            { vi: '“Hôm qua” là quá khứ: dùng “đã” hoặc bỏ trống.', en: '“Hôm qua” (yesterday) is the past: use “đã” or no word.' },
+            { vi: '“Hôm qua” là quá khứ: dùng “đã” hoặc bỏ trống.', en: '“Hôm qua” (yesterday) is the past: use “đã” or no word.' }, null
           ] },
         { truoc: '– Chị có rảnh không? – Xin lỗi, bây giờ chị', sau: 'họp. Lát nữa chị gọi lại nhé.', chon: ['sẽ', 'đã', 'đang'], dung: 2,
           goiY: [
             { vi: '“Bây giờ”: việc đang diễn ra.', en: '“Bây giờ” (now): it is happening.' },
             { vi: '“Bây giờ”: việc đang diễn ra.', en: '“Bây giờ” (now): it is happening.' }, null
           ] },
-        { truoc: 'Chủ nhật tuần sau, chúng tôi', sau: 'đi Hội An.', chon: ['đang', 'sẽ', 'đã'], dung: 1,
+        { truoc: 'Chủ nhật tuần sau, chúng tôi', sau: 'đi Hội An.', chon: ['đang', 'sẽ', 'đã', '∅'], dung: 1, cungDung: [3],
+          ghiChu: { vi: 'Khi đã có từ chỉ thời gian, “sẽ” thường có thể bỏ.', en: 'When the sentence already has a time word, “sẽ” can usually be left out.' },
           goiY: [
-            { vi: '“Tuần sau” là tương lai: dùng “sẽ”.', en: '“Tuần sau” (next week) is the future: use “sẽ”.' }, null,
-            { vi: '“Tuần sau” là tương lai: dùng “sẽ”.', en: '“Tuần sau” (next week) is the future: use “sẽ”.' }
+            { vi: '“Tuần sau” là tương lai: dùng “sẽ” hoặc bỏ trống.', en: '“Tuần sau” (next week) is the future: use “sẽ” or no word.' }, null,
+            { vi: '“Tuần sau” là tương lai: dùng “sẽ” hoặc bỏ trống.', en: '“Tuần sau” (next week) is the future: use “sẽ” or no word.' }, null
           ] },
-        { truoc: 'Tuần trước chúng tôi', sau: 'đi Đà Lạt ba ngày.', chon: ['sẽ', 'đã', 'đang'], dung: 1,
+        { truoc: 'Tuần trước chúng tôi', sau: 'đi Đà Lạt ba ngày.', chon: ['sẽ', 'đã', 'đang', '∅'], dung: 1, cungDung: [3],
+          ghiChu: { vi: 'Khi đã có từ chỉ thời gian, “đã” thường có thể bỏ.', en: 'When the sentence already has a time word, “đã” can usually be left out.' },
           goiY: [
-            { vi: '“Tuần trước” là quá khứ: dùng “đã”.', en: '“Tuần trước” (last week) is the past: use “đã”.' }, null,
-            { vi: '“Tuần trước” là quá khứ: dùng “đã”.', en: '“Tuần trước” (last week) is the past: use “đã”.' }
+            { vi: '“Tuần trước” là quá khứ: dùng “đã” hoặc bỏ trống.', en: '“Tuần trước” (last week) is the past: use “đã” or no word.' }, null,
+            { vi: '“Tuần trước” là quá khứ: dùng “đã” hoặc bỏ trống.', en: '“Tuần trước” (last week) is the past: use “đã” or no word.' }, null
           ] },
         { truoc: 'Đừng gọi anh ấy bây giờ, anh ấy', sau: 'lái xe.', chon: ['đang', 'sẽ', 'đã'], dung: 0,
           goiY: [ null,
             { vi: '“Bây giờ”: việc đang diễn ra.', en: '“Bây giờ” (now): it is happening.' },
             { vi: '“Bây giờ”: việc đang diễn ra.', en: '“Bây giờ” (now): it is happening.' }
           ] },
-        { truoc: 'Ngày mai tôi', sau: 'gửi lịch họp cho chị qua email.', chon: ['đã', 'đang', 'sẽ'], dung: 2,
+        { truoc: 'Ngày mai tôi', sau: 'gửi lịch họp cho chị qua email.', chon: ['đã', 'đang', 'sẽ', '∅'], dung: 2, cungDung: [3],
+          ghiChu: { vi: 'Khi đã có từ chỉ thời gian, “sẽ” thường có thể bỏ.', en: 'When the sentence already has a time word, “sẽ” can usually be left out.' },
           goiY: [
-            { vi: '“Ngày mai” là tương lai: dùng “sẽ”.', en: '“Ngày mai” (tomorrow) is the future: use “sẽ”.' },
-            { vi: '“Ngày mai” là tương lai: dùng “sẽ”.', en: '“Ngày mai” (tomorrow) is the future: use “sẽ”.' }, null
+            { vi: '“Ngày mai” là tương lai: dùng “sẽ” hoặc bỏ trống.', en: '“Ngày mai” (tomorrow) is the future: use “sẽ” or no word.' },
+            { vi: '“Ngày mai” là tương lai: dùng “sẽ” hoặc bỏ trống.', en: '“Ngày mai” (tomorrow) is the future: use “sẽ” or no word.' }, null, null
           ] },
         { truoc: '– Em đến chưa? – Em', sau: 'trên đường, mười phút nữa em tới.', chon: ['sẽ', 'đang', 'đã'], dung: 1,
           goiY: [

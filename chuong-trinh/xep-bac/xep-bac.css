@@ -1,0 +1,19 @@
+/* Bài xếp bậc (Đợt D, 03-12-2026) – dùng khuôn tc.css + cv.css; màu chỉ từ biến --ttv-* */
+.xb-gt { font-size: 1.05rem; margin: 0 0 10px; }
+.xb-lan-truoc { margin: 10px 0; padding: 8px 12px; border-radius: 14px; background: var(--ttv-nen); }
+.xb-tien { height: 10px; border-radius: 999px; background: var(--ttv-nen); border: 2px solid var(--ttv-vien); overflow: hidden; margin: 0 0 8px; }
+.xb-tien-thanh { display: block; height: 100%; background: var(--ttv-chu); }
+.xb-so { margin: 0 0 4px; color: var(--ttv-chu-phu); font-weight: 800; font-size: .95rem; }
+.xb-cau { margin: 8px 0 12px; }
+.xb-chon { margin: 0 0 12px; }
+.xb-chua-biet { margin-top: 4px; color: var(--ttv-chu-phu); }
+.xb-goi-y { font-family: var(--ttv-phong-tieu-de); font-size: 1.4rem; font-weight: 800; margin: 0 0 6px; }
+.xb-lien-ket { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+.xb-lien-ket .tc-nut.chinh { margin: 0; }
+.xb-a { display: inline-flex; align-items: center; text-decoration: none; text-align: left; }
+.xb-hoac { flex-basis: 100%; margin: 4px 0 0; font-weight: 800; color: var(--ttv-chu-phu); }
+.xb-chi-goi-y { font-weight: 800; margin: 8px 0; }
+.xb-kn { margin: 0 0 12px; padding-left: 22px; }
+.xb-hang { display: flex; flex-wrap: wrap; gap: 8px; }
+.xb-hang .tc-nut { margin: 0; }
+.xb-bat-dau { margin-top: 12px; }

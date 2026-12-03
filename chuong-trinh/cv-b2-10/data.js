@@ -1,6 +1,6 @@
 /* Chương trình CVCEC · Bậc 2 · Bài 10 (cv-b2-10) – ôn tập Bậc 2, theo khung CVCEC duyệt 30-11-2026.
    Chủ điểm: thoi-gian (tin nhắn và thiệp chúc mừng). Ngữ pháp vui: ôn tổng hợp 6 điểm Bậc 2
-   (đã/đang/sẽ, chưa/rồi, so sánh, muốn/thích/cần, ở/trong/trên/dưới, trước khi/sau khi).
+   (đã/đang/sẽ, chưa/rồi, so sánh, ở/trong/trên/dưới, trước khi/sau khi, loại từ mở rộng – xếp lại 03-12-2026; muốn/thích/cần nay ở Bậc 1).
    Mọi câu, ví dụ, trò chơi do CVCEC tự soạn (không chép sách). Bộ máy: chuong-trinh/cv.js (khuôn bài mẫu cv-b2-01).
    Chữ { vi, en }: lời hướng dẫn, giải thích (đổi theo VI/EN). Chữ thường: câu chữ bài học, luôn tiếng Việt.
    Bài tiếp: Bậc 3 · Bài 1 "Tết ở nhà em" (trung-cap/bai-01, mã tc-b01). */
@@ -28,10 +28,11 @@ const BAI_HOC = {
     { ma: 'dien-tu', loai: 'dien-tu', soTay: 'dien-tu', mang: 'ngu-phap',
       lenh: { vi: 'Chọn từ đúng.', en: 'Choose the right word.' },
       luot: [
-        { truoc: 'Bạn ơi, mình', sau: 'đến quán rồi. Bạn đang ở đâu?', chon: ['sẽ', 'đã', 'đang'], dung: 1,
+        { truoc: 'Bạn ơi, mình', sau: 'đến quán rồi. Bạn đang ở đâu?', chon: ['sẽ', 'đã', 'đang', '∅'], dung: 1, cungDung: [3],
+          ghiChu: { vi: 'Câu đã có “rồi” nên “đã” thường có thể bỏ.', en: 'The sentence already has “rồi”, so “đã” can usually be left out.' },
           goiY: [
-            { vi: '“rồi” cho biết việc đã xong: dùng “đã”.', en: '“rồi” shows it is done: use “đã”.' }, null,
-            { vi: '“rồi” cho biết việc đã xong: dùng “đã”.', en: '“rồi” shows it is done: use “đã”.' }
+            { vi: '“rồi” cho biết việc đã xong: dùng “đã” hoặc bỏ trống.', en: '“rồi” shows it is done: use “đã” or no word.' }, null,
+            { vi: '“rồi” cho biết việc đã xong: dùng “đã” hoặc bỏ trống.', en: '“rồi” shows it is done: use “đã” or no word.' }, null
           ] },
         { truoc: 'Tiệc sinh nhật ở nhà hàng Hoa Sen,', sau: 'tầng hai.', chon: ['trên', 'dưới', 'trong'], dung: 0,
           goiY: [ null,

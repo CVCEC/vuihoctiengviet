@@ -4,6 +4,7 @@ ma	giong	chu	bai
 003b022d9872	Kore	Con không giúp bố được ạ. Con không biết tưới cây.	quyen-2/bai-04
 00403d317984	Kore	Bây giờ là 2 giờ 50 phút.	quyen-2/bai-11
 007d7b4dbb92	Kore	Bạn cho tôi hỏi, trường ở đâu?	quyen-2/bai-20
+00a60c8bdf60	Kore	A lô, chị Hoa đây.	chuong-trinh/cv-b1-01
 00a635b015a2	Kore	Ông tôi thích ăn chè đậu xanh.	chuong-trinh/cv-b2-01
 00be21c66e0c	Kore	Mẹ đi bộ.	quyen-2/bai-10
 00c335d4c04c	Kore	Tàu thuỷ hay thuyền nặng hơn?	quyen-1/bai-19
@@ -11,6 +12,7 @@ ma	giong	chu	bai
 00d5551bc6e4	Kore	Cây na có mấy quả?	quyen-1/bai-10
 00ef2c30f1d5	Kore	Em chưa lau nhà, em mới dọn giường thôi.	chuong-trinh/cv-b2-07
 00f5d69f9f62	Kore	đau đầu	chuong-trinh/cv-b2-08
+00fa9e67d184	Kore	à	chuong-trinh/cv-b0-01
 011eebf44cf7	Kore	uống nước ấm	chuong-trinh/cv-b2-08
 013423fa7f4a	Kore	Phải. Cây dừa này cao.	quyen-1/bai-13
 015938dbf8cb	Kore	Bố chưa đổ rác.	chuong-trinh/cv-b2-07
@@ -26,6 +28,7 @@ ma	giong	chu	bai
 02f5313005b9	Kore	Con hổ có 2 chân, phải không?	quyen-1/bai-10
 02f5372188f2	Kore	Cháu chào mợ ạ.	quyen-1/bai-02
 02ff407d7355	Kore	Chú Thanh rất thân thiện.	quyen-2/bai-02
+032bbe851359	Kore	Nếu ngày mai trời đẹp thì chúng tôi sẽ đi cắm trại.	chuong-trinh/xep-bac
 03416708d6f1	Kore	Bao giờ bạn đi?	quyen-2/bai-09
 03a6aa3f7ce0	Kore	Sau một tháng, chú leo lên mỏm đá, nhảy vọt lên, nhưng lại ngã oạch xuống đất.	quyen-2/bai-18
 03b7a38dfe8e	Kore	Misa thích uống sữa và ăn bánh mì.	quyen-2/bai-20
@@ -38,7 +41,7 @@ ma	giong	chu	bai
 04d48c270a06	Kore	Xuống đây mà chơi!	quyen-2/bai-14
 04d692fd9aaa	Kore	4. Bạn ấy đang làm gì?	quyen-2/bai-15
 05205fec4b71	Kore	Tối mai chúng ta sẽ ăn tối ở quán quen nhé.	chuong-trinh/cv-b2-04
-052d2ebd54d6	Kore	Đây là con mèo.	quyen-1/bai-06,quyen-1/bai-09
+052d2ebd54d6	Kore	Đây là con mèo.	quyen-1/bai-06,quyen-1/bai-09,chuong-trinh/xep-bac
 0542025ef7c8	Kore	Còn mẹ bạn?	quyen-2/bai-05
 0580ebb42211	Kore	dòng sông	quyen-2/bai-12
 05dbf636b44a	Kore	Bạn này đang làm gì?	quyen-2/bai-17
@@ -72,12 +75,15 @@ ma	giong	chu	bai
 0943712df4d4	Kore	Chị cần nghỉ ngơi và uống nhiều nước.	chuong-trinh/cv-b2-08
 0960a209e710	Kore	Buổi tối, Nam thường học bài / ít khi vẽ / không bao giờ đá bóng.	quyen-2/bai-15
 096755469f3e	Kore	Tớ bị tiêu chảy. – Cậu cần uống thuốc.	quyen-2/bai-19
+0968b80af149	Kore	Bà nghe mẹ con nói con đang tập viết chữ Việt.	chuong-trinh/dv-01
 09a980ce8e55	Kore	quả ớt	quyen-2/bai-11
 09b21ed0508d	Kore	Chưa, tôi chưa đổ rác.	chuong-trinh/cv-b2-07
 09b274358aa3	Kore	nước mía	chuong-trinh/cv-b2-01
+09e871cb67e6	Kore	Anh có muốn mua cái này không?	chuong-trinh/cv-b1-01
 09ef3eda9581	Kore	Cháu bị đau răng.	quyen-2/bai-20
 09f51099d241	Kore	Cháu bị ho.	quyen-2/bai-20
 09f95cb5d0ae	Kore	Thế mà sáng sớm, đường phố đã hết rác.	quyen-2/bai-12
+0a15781c6ef2	Kore	Bây giờ là bảy giờ sáng.	chuong-trinh/xep-bac
 0a2c7f2a7171	Kore	Tớ bị đau bụng. – Cậu cần khám bệnh.	quyen-2/bai-19
 0a394ff2f3a9	Kore	mùa xuân	quyen-2/bai-17
 0a74a26df9f7	Kore	a) Hình vuông màu gì?	quyen-1/bai-15
@@ -86,6 +92,7 @@ ma	giong	chu	bai
 0acbc16f42f2	Kore	Bạn đi thẳng đến ngã ba, rẽ trái, công viên ở bên trái.	quyen-2/bai-20
 0acf99942a10	Kore	đi thẳng rồi rẽ trái	chuong-trinh/cv-b2-06
 0af5b3c3035a	Kore	Có, Victor thích ăn phở.	quyen-2/bai-20
+0b1a38001912	Kore	Chiều nay chúng mình đi chợ nhé! – Ừ, đi thôi.	chuong-trinh/cv-b1-01
 0b4c13f5b5f8	Kore	Bạn Hùng khá thân thiện.	quyen-2/bai-05
 0b6e0c1327dc	Kore	dọn giường	chuong-trinh/cv-b2-07
 0b7b8c740baf	Kore	Dì Lê đưa bé Ly đi bộ.	quyen-2/bai-05
@@ -98,6 +105,7 @@ ma	giong	chu	bai
 0c2fffd88e96	Kore	Leo là người nước nào?	quyen-2/bai-18,quyen-2/bai-20
 0c65803409b8	Kore	Bạn Nam đã đi xem phim.	quyen-2/bai-08
 0c786bdf431d	Kore	Ngày mai trời sẽ nắng.	chuong-trinh/cv-b2-05
+0ca0f0400be1	Kore	Con cảm ơn bà ạ.	chuong-trinh/dv-01
 0cc2ae7d08d6	Kore	Tôi đi ngủ lúc mười một giờ.	chuong-trinh/cv-b2-03
 0d32800f3a17	Kore	Ổi cũng hai mươi nghìn, giá bằng chuối.	chuong-trinh/cv-b2-02
 0d47aa6c6084	Kore	quả trứng	quyen-2/bai-12
@@ -106,6 +114,7 @@ ma	giong	chu	bai
 0da605dd643a	Kore	Thuốc ho màu vàng, ngày uống ba lần, sáng, trưa, tối, mỗi lần một viên, sau khi ăn.	chuong-trinh/cv-b2-08
 0db5c1a60065	Kore	Chúc bạn tuổi mới thật vui!	chuong-trinh/cv-b2-10
 0dd6fc68c6aa	Kore	Cháu nên uống thuốc. Cháu không nên ăn nhiều.	quyen-2/bai-20
+0debec6e8039	Kore	Tôi rất thích ăn xoài. Ngày nào tôi cũng ăn.	chuong-trinh/cv-b1-01
 0defc3cdfd7e	Kore	Bạn đã nhận được thiệp mời mình gửi qua email chưa?	chuong-trinh/cv-b2-10
 0df839628842	Kore	Người ta hay gọi nơi này là “36 phố phường”.	chuong-trinh/cv-b2-06
 0e503906625f	Kore	Tôi bị đau đầu từ hôm qua.	chuong-trinh/cv-b2-08
@@ -133,6 +142,7 @@ ma	giong	chu	bai
 10c790c89c57	Kore	Sầu riêng đắt nhất trong các loại quả ở sạp này.	chuong-trinh/cv-b2-02
 10e5ecb4f7ee	Kore	Bà ấy có phải là thợ may không?	quyen-1/bai-16
 10fd2e4096df	Kore	Vì sao bạn thích sữa?	quyen-2/bai-18
+110bf0f517a4	Kore	Tôi muốn mua hai quả cam.	chuong-trinh/cv-b1-01
 111453874d81	Kore	Đây là em họ của em.	quyen-2/bai-05
 111c252c0cde	Kore	Tôi thích đội mũ màu vàng.	quyen-1/bai-20
 115559669f95	Kore	Hấp! Hấp!	quyen-2/bai-15
@@ -153,6 +163,7 @@ ma	giong	chu	bai
 1331c5f4d74b	Kore	Từ nào có vần uy?	quyen-2/bai-20
 133956cbdc30	Kore	Sầu riêng là đắt nhất, một trăm hai mươi nghìn một ký.	chuong-trinh/cv-b2-02
 136ae0ebab53	Kore	Từ Thành phố Hồ Chí Minh đến Côn Đảo, đi tàu thuỷ mất bao lâu?	quyen-2/bai-16
+13c68c034285	Kore	một con vịt	chuong-trinh/cv-b1-01
 13ce5bd0a15e	Kore	Tôi cũng thích chơi thể thao.	chuong-trinh/cv-b2-09
 13e189bf9172	Kore	dưa đỏ	quyen-2/bai-04
 13e6e8d3e8b9	Kore	Bạn sẽ đi triển lãm à?	quyen-2/bai-09
@@ -171,6 +182,7 @@ ma	giong	chu	bai
 152d197fd87f	Kore	đá bóng	chuong-trinh/cv-b2-09
 155beb119b90	Kore	Bạn thích cắm trại chứ?	quyen-2/bai-07
 157986bead89	Kore	Đây là cây gì?	quyen-1/bai-07
+158126ce2686	Kore	ba cái đĩa	chuong-trinh/cv-b1-01
 159afc3b9784	Kore	Tuần này mát hơn tuần trước.	chuong-trinh/cv-b2-05
 15aae83310a6	Kore	Cây cam có 8 quả.	quyen-1/bai-10
 15e1db1408a7	Kore	Bạn sẽ đi Cà Mau à?	quyen-2/bai-09
@@ -180,14 +192,18 @@ ma	giong	chu	bai
 16d9d369aad2	Kore	Bạn sẽ đi nhà hát à?	quyen-2/bai-09
 16f0c094aa5b	Kore	tách trà	quyen-2/bai-13
 17009479cafb	Kore	Có 1 hình tròn.	quyen-1/bai-12
+1710e086ea91	Kore	một cái ô	chuong-trinh/cv-b1-01
 178a2840e8bd	Kore	Vì sữa rất ngon.	quyen-2/bai-18
+178c359a4103	Kore	Tôi chào hỏi lễ phép và nói được tên của tôi.	chuong-trinh/cv-b0-01
 17964993ff38	Kore	Bác cho cháu hỏi, bảo tàng ở đâu ạ?	quyen-2/bai-17
 17a1d35ced7a	Kore	Em xem ti vi ạ.	quyen-1/bai-03
 17c6c12ba29b	Kore	ghe	quyen-2/bai-07
 17d7d6f2e0bc	Kore	Vào mùng một và ngày rằm âm lịch, nhiều nhà thắp hương.	chuong-trinh/cv-b2-04
 17e0c38acf91	Kore	Em gái tớ rất dễ thương.	quyen-2/bai-05
+17e9efa17e28	Kore	Tôi muốn mua ba quả xoài.	chuong-trinh/cv-b1-01
 17fd44411605	Kore	Thứ Hai tớ sẽ đi xem triển lãm.	quyen-2/bai-10
 1807e1b6700c	Kore	Chị có rảnh không? – Xin lỗi, bây giờ chị đang họp. Lát nữa chị gọi lại nhé.	chuong-trinh/cv-b2-04
+18266100f91a	Kore	bốn quả trứng	chuong-trinh/cv-b1-01
 1827daa0cfeb	Kore	Chị ơi, hai bó rau muống bao nhiêu tiền?	chuong-trinh/cv-b2-02
 18337db7b52d	Kore	Cho em nửa cân thịt bò.	chuong-trinh/cv-b2-02
 183e588f50ef	Kore	Vì sao bạn cần chữa răng?	quyen-2/bai-19
@@ -195,6 +211,7 @@ ma	giong	chu	bai
 1883b2a1419a	Kore	Quần áo khô rồi đấy, con cất vào tủ đi.	chuong-trinh/cv-b2-07
 18a4549d9d2d	Kore	nhà mới	chuong-trinh/cv-b2-10
 18a6799147ee	Kore	Nam thích mặc áo màu trắng, quần xanh.	quyen-1/bai-18
+18acba98e106	Kore	Chị Sara không phải là người Mỹ.	chuong-trinh/cv-b0-01
 18b97f9fb81d	Kore	Đi thêm khoảng một trăm mét, cháu sẽ thấy một cái chợ ở bên trái.	chuong-trinh/cv-b2-06
 18d19bd39901	Kore	Còn em Hà?	quyen-2/bai-02
 18eb38e32183	Kore	Trong phòng bếp có gì?	quyen-2/bai-03,quyen-2/bai-05
@@ -220,10 +237,11 @@ ma	giong	chu	bai
 1b8047f22010	Kore	Bạn ấy đang ăn tối.	quyen-2/bai-11
 1b944470da66	Kore	sinh nhật	chuong-trinh/cv-b2-10
 1c1fabfeff08	Kore	dứa	chuong-trinh/cv-b2-02
-1c4574d1d0c5	Kore	khoẻ	quyen-2/bai-16,quyen-2/bai-20
+1c4574d1d0c5	Kore	khoẻ	quyen-2/bai-16,quyen-2/bai-20,chuong-trinh/cv-b0-01
 1c59551503fc	Kore	Đây là xe buýt.	quyen-2/bai-17
 1c7decab7d4a	Kore	Làm gì đó?	quyen-1/bai-03
 1c9fd4ead7de	Kore	bầy sói	quyen-2/bai-14
+1ca556a283e2	Kore	Chị ấy không thích uống cà phê.	chuong-trinh/xep-bac
 1ccae2c8512e	Kore	Bạn ấy là người Đức.	quyen-2/bai-18
 1cce1357ae18	Kore	giã	quyen-2/bai-07
 1cee31c997a7	Kore	Bạn đã đi Đà Lạt chưa?	quyen-2/bai-08
@@ -246,6 +264,7 @@ ma	giong	chu	bai
 1f2d7e7b57a4	Kore	Đây là quả bưởi, phải không?	quyen-1/bai-10
 1f3460cf1501	Kore	nhiều mây	chuong-trinh/cv-b2-05
 1f4adc1cfa33	Kore	không ăn đồ lạnh	chuong-trinh/cv-b2-08
+1f5d7a615ff3	Kore	Một tin nhắn ngắn bằng chữ Việt làm ông bà rất vui.	chuong-trinh/dv-01
 1fdbc2acdbfa	Kore	Ô tô đắt hơn xe đạp.	quyen-1/bai-20
 1fe87b03db95	Kore	Không. Cô ấy không phải là học sinh.	quyen-1/bai-16
 1ffc8005e71b	Kore	Vì kem rất ngọt.	quyen-2/bai-18
@@ -254,10 +273,12 @@ ma	giong	chu	bai
 20b7bf9da666	Kore	Cam bốn mươi nghìn, quýt cũng bốn mươi nghìn. Cam đắt bằng quýt.	chuong-trinh/cv-b2-02
 20cfeb8f3d8e	Kore	phở	quyen-2/bai-08,chuong-trinh/cv-b2-01
 20eb577c57f9	Kore	Bạn sẽ đi Sa Pa à?	quyen-2/bai-09
+2109d192c4d3	Kore	Bé Na thích ăn chuối, em mua cho bé năm quả chuối nhé.	chuong-trinh/cv-b1-01
 2126d06debbc	Kore	Mình muốn mời bạn đi ăn tối.	chuong-trinh/cv-b2-10
 21426d72f53c	Kore	Đây là cái gì?	quyen-1/bai-13
 21bf92866b12	Leda	Từ nhà tớ đến trường, đi xe đạp mất 15 phút.	quyen-2/bai-16
 21eb21d9b147	Kore	Có. Ngày mai trời cũng ấm, 26 độ. / Không. Ngày mai trời lạnh, 18 độ.	quyen-2/bai-06
+2204c7f7ec28	Kore	hai quả táo	chuong-trinh/cv-b1-01
 2227a69cb94f	Kore	Bạn biết làm gì?	quyen-1/bai-15
 2249a4d88919	Kore	Con nấu cơm giúp bố được không?	quyen-2/bai-04
 225610829a5f	Kore	ƯƠNG	quyen-2/bai-12
@@ -268,9 +289,14 @@ ma	giong	chu	bai
 2386e2931d4e	Kore	Từ Huế đến Đà Nẵng, đi ô tô mất khoảng 3 tiếng.	quyen-2/bai-16
 2388547164e3	Kore	Vì sao bạn không thích bánh mì?	quyen-2/bai-18
 239ac9c1278a	Kore	Xe máy và xe đạp, xe nào chậm hơn?	quyen-1/bai-20
+239ddfb438ac	Kore	Anh Tom là người Úc.	chuong-trinh/cv-b0-01
+23c6b120f63b	Kore	Ở chợ, người ta mua hoa quả theo cân hoặc theo quả.	chuong-trinh/cv-b1-01
 23f89b356cb2	Kore	Nhà cách công viên khoảng 500 mét.	quyen-2/bai-17
+243a38cc6af2	Kore	Trời nóng, mình đi ăn kem nhé!	chuong-trinh/dv-01
 2489892a6452	Kore	Kia là con khỉ.	quyen-1/bai-10
+24b767978c21	Kore	một chiếc áo mưa	chuong-trinh/cv-b1-01
 24ee726783ce	Kore	8 giờ tối	chuong-trinh/cv-b2-04
+250837f031c5	Kore	Cô Kim ở nhà bên cạnh mới cho bà một hộp kẹo dừa.	chuong-trinh/dv-01
 256b44caf30f	Kore	đi làm	chuong-trinh/cv-b2-03
 258220d02b06	Kore	Anh đã phơi quần áo chưa?	chuong-trinh/cv-b2-07
 25c8428a9895	Kore	Chú ấy làm việc ở đâu?	quyen-2/bai-01
@@ -278,6 +304,7 @@ ma	giong	chu	bai
 25e2bfef9483	Kore	Gió làm việc tốt gì?	quyen-2/bai-20
 25e3d333a9cf	Kore	Con nhớ đổ rác trước bảy giờ, vì xe rác đến lúc bảy giờ.	chuong-trinh/cv-b2-07
 26106a699db2	Kore	Đây là ông nội của Nam.	quyen-2/bai-01
+2617d98370bc	Kore	một con cá	chuong-trinh/cv-b1-01
 26253ffa5a9b	Kore	Còn cô My?	quyen-2/bai-02
 2653c5cf446a	Kore	chuông	quyen-2/bai-12
 26606d533cf9	Kore	quyển truyện	quyen-2/bai-17
@@ -289,19 +316,23 @@ ma	giong	chu	bai
 273577e92723	Kore	Mùa đông, Hà Nội lạnh hơn Thành phố Hồ Chí Minh.	chuong-trinh/cv-b2-05
 27579af1c4eb	Kore	Em Linh thế nào?	quyen-2/bai-02
 27c955260d73	Kore	Anh cần gì nữa không ạ? – Cho tôi thêm một đĩa rau sống.	chuong-trinh/cv-b2-01
+27e2d3211f16	Kore	Bà vui lắm.	chuong-trinh/dv-01
 27f927583e38	Kore	Bác cho cháu hỏi, bưu điện ở đâu ạ?	quyen-2/bai-17
 282297ce664a	Kore	Em bị ho ba ngày rồi.	chuong-trinh/cv-b2-08
 28498cfb2a6b	Kore	đom đóm	quyen-2/bai-10
 28a94ef5007e	Kore	Sau khi tắm, tôi ăn sáng với vợ và con gái.	chuong-trinh/cv-b2-03
 28f7aa9cb541	Kore	Em lau nhà rồi ạ.	chuong-trinh/cv-b2-07
 2902b3ac0e21	Kore	ngày 5 tháng 3	chuong-trinh/cv-b2-04
+2904a849671d	Kore	Người Việt chào theo tuổi và quan hệ: chào bác, chào anh, chào chị, chào em.	chuong-trinh/cv-b0-01
 29456ed6fb62	Kore	Thành phố Hồ Chí Minh cách Côn Đảo bao xa?	quyen-2/bai-17
 296607194a84	Kore	Miền Bắc nói “bát phở”, miền Nam nói “tô phở”.	chuong-trinh/cv-b2-01
 296b053c008e	Kore	Chúc mừng năm mới! An khang thịnh vượng!	chuong-trinh/cv-b2-10
 29ba1fab41bc	Kore	Bạn ấy đang học bài.	quyen-2/bai-15
+29f3044f68ab	Kore	Tôi nói được tôi muốn mua gì, mua mấy cái, và nhờ người khác mua giúp.	chuong-trinh/cv-b1-01
 2a0e49495b27	Kore	Bố đi chợ rồi, bố đã mua thịt và rau.	chuong-trinh/cv-b2-07
 2a1aed007a26	Kore	Nếu có gì thay đổi, bạn gọi lại cho mình nhé.	chuong-trinh/cv-b2-01
 2a2e0063b19b	Kore	Số 8: Đây là ai?	quyen-2/bai-17
+2a2f094aa49b	Kore	Cháu cảm ơn ông ạ.	chuong-trinh/cv-b0-01
 2a3318f50c9c	Kore	Chú Minh đi làm bằng xe máy.	quyen-2/bai-16
 2a44ce4f9d61	Kore	Bác ấy làm việc ở đâu?	quyen-2/bai-01
 2a46ef90e3fa	Kore	Bao giờ bạn đi xem phim?	quyen-2/bai-10
@@ -315,6 +346,7 @@ ma	giong	chu	bai
 2b2240aa40cc	Kore	Bệnh nhân: Cháu bị đau răng.	quyen-2/bai-19
 2b6edabef7fa	Kore	Xe máy thì để ở dưới tầng hầm, vào bằng cửa sau.	chuong-trinh/cv-b2-06
 2b93c3934ffc	Kore	Hình này là hình tròn.	quyen-1/bai-12
+2ba50e5e5728	Kore	Cho tôi một chai nước nhé.	chuong-trinh/cv-b1-01
 2bb6313a3d14	Kore	xem ti vi	chuong-trinh/cv-b2-03
 2bd52a62955a	Kore	7 giờ tối	chuong-trinh/cv-b2-04
 2beab4c2f105	Kore	Được ạ. Con nhặt rau được.	quyen-2/bai-04
@@ -323,6 +355,7 @@ ma	giong	chu	bai
 2c286864facb	Kore	Vì nước dừa rất ngọt.	quyen-2/bai-18
 2c3b8561ac5e	Kore	trong siêu thị	chuong-trinh/cv-b2-06
 2c5ef27d5bb3	Kore	Đây là cây na, phải không?	quyen-1/bai-07
+2c6c98ff5504	Kore	Chị muốn mua hai quả xoài, em chọn xoài chín nhé.	chuong-trinh/cv-b1-01
 2c70ca943f63	Kore	Không, trong phòng bếp không có bàn ăn. Bàn ăn ở trong phòng ăn.	quyen-2/bai-03
 2c718c645886	Kore	Em Hoàng đang viết.	quyen-1/bai-11
 2cb31e7c53a3	Kore	Có 3 hình chữ nhật.	quyen-1/bai-12
@@ -340,9 +373,11 @@ ma	giong	chu	bai
 2e4b6c7c2b73	Kore	Em họ em thế nào?	quyen-2/bai-02
 2e6ef5278b58	Kore	Bác tớ là bác sĩ.	quyen-2/bai-01
 2eae40d83a5b	Kore	KHÔNG NÓI TO	quyen-2/bai-13
-2edff3853b7e	Kore	Cháu chào bà ạ.	quyen-1/bai-02
+2ecc5857a771	Kore	Bà nấu canh chua cá, món con thích nhất đó.	chuong-trinh/dv-01
+2edff3853b7e	Kore	Cháu chào bà ạ.	quyen-1/bai-02,chuong-trinh/cv-b0-01
 2ee4ac1aa7a8	Kore	Đây là bác của tớ.	quyen-2/bai-01
 2ef9f460ce7b	Kore	Phòng bếp ở tầng 1.	quyen-2/bai-05
+2f06663af429	Kore	năm quả trứng	chuong-trinh/cv-b1-01
 2f10639da893	Kore	Tớ tập thể dục lúc 6 giờ 20 phút.	quyen-2/bai-11
 2f1a10c98450	Kore	Hôm nay chợ đông, em mua sớm thì hàng còn tươi.	chuong-trinh/cv-b2-02
 2f1c0dfd7252	Kore	Không. Cái bàn nhỏ thấp.	quyen-1/bai-15
@@ -371,12 +406,15 @@ ma	giong	chu	bai
 310a44275cfd	Kore	Bạn ấy bị ho.	quyen-2/bai-19
 3117c8f7a386	Kore	Các con vật tìm chỗ tránh mưa.	quyen-2/bai-13
 31274e31710c	Kore	Em chưa quét nhà.	chuong-trinh/cv-b2-07
+316bbc6dfdf6	Kore	Cái áo này bao nhiêu tiền?	chuong-trinh/cv-b1-01
 317f361fc54c	Kore	Siêu thị cách đây bao xa?	quyen-2/bai-20
 31899ba7c533	Kore	CHIÊNG	quyen-2/bai-12
 319ced22edfa	Kore	Nhà của nghé nho nhỏ.	quyen-2/bai-07
 31da18a06940	Kore	cái váy	quyen-2/bai-14
 31e703a8fcb7	Kore	Bạn bị tiêu chảy, phải không?	quyen-2/bai-19
+3201f2fa0ae8	Kore	Chị cần sáu quả trứng và một chai sữa.	chuong-trinh/cv-b1-01
 3220eea1e6bd	Kore	Xin lỗi, cho tôi hỏi bệnh viện ở đâu ạ?	chuong-trinh/cv-b2-06
+32465d1e57d9	Kore	ba quả cam	chuong-trinh/cv-b1-01
 325f4dc86aaf	Kore	Mình muốn mời cả nhà đến dự sinh nhật.	chuong-trinh/cv-b2-10
 32862458ec75	Kore	Chó con ngoạm xương.	quyen-2/bai-20
 32c7734ba9c0	Kore	ngoạm	quyen-2/bai-17
@@ -385,6 +423,7 @@ ma	giong	chu	bai
 33152db791bf	Kore	Xoài cát bốn mươi lăm nghìn một ký, ngọt lắm.	chuong-trinh/cv-b2-02
 33160c856907	Kore	Huế cách Đà Nẵng khoảng 100 ki lô mét.	quyen-2/bai-17
 3328111f0633	Kore	Phòng bếp ở đâu?	quyen-2/bai-05
+33338a569ee4	Kore	Mẹ tôi muốn mua một con gà.	chuong-trinh/cv-b1-01
 335090cf7ab2	Kore	đồng muối	quyen-2/bai-14
 335639192b1d	Kore	Bạn hãy đi chậm hơn!	quyen-2/bai-15
 3390b0303d9a	Kore	Cái đèn ở trên cái bàn.	quyen-1/bai-17
@@ -393,11 +432,13 @@ ma	giong	chu	bai
 34c2558e3251	Kore	Con cho mèo ăn giúp mẹ được không?	quyen-2/bai-04
 3515f9aed276	Kore	Ở miền Nam, mùa mưa thường từ tháng năm đến tháng mười một.	chuong-trinh/cv-b2-05
 352a48396809	Kore	Tôi biết múa.	quyen-1/bai-15
+355ad8bfabd1	Kore	chi	chuong-trinh/cv-b0-01
 356726cb5cd1	Kore	Chị sẽ đợi em lúc ba giờ chiều ở quán cà phê Hoa Sữa, trên tầng hai, gần Hồ Gươm.	chuong-trinh/cv-b2-04
 356c8e4bb935	Kore	Cái bàn này dài, phải không?	quyen-1/bai-13
 3594ef83ccb6	Kore	Mình muốn ăn một bát phở bò, không hành.	chuong-trinh/cv-b2-01
 35c7e331a64d	Kore	Được ạ. Con quét dọn được.	quyen-2/bai-04
 35ea4dcfd925	Kore	Đúng, tôi bị đau răng.	quyen-2/bai-19
+361c99bbf204	Kore	Cho tôi năm quả trứng nhé.	chuong-trinh/cv-b1-01
 362231ec3e15	Kore	Anh ấy thích uống cà phê.	chuong-trinh/cv-b2-01
 362ccb9685ff	Kore	Đây là quả cam, phải không?	quyen-1/bai-10
 3677dc6e08d9	Kore	Nhà bà có gà, có cả nghé.	quyen-2/bai-07
@@ -408,6 +449,7 @@ ma	giong	chu	bai
 370e34d63afc	Kore	vịnh Hạ Long	quyen-2/bai-13
 37672283265b	Kore	Chị muốn hẹn em gặp nhau để bàn thêm.	chuong-trinh/cv-b2-04
 378a72d95a92	Kore	giặt quần áo	chuong-trinh/cv-b2-07
+379589adbc6d	Kore	Con ơi, bà đây.	chuong-trinh/dv-01
 37ca94a2abeb	Kore	40.000 đồng	chuong-trinh/cv-b2-02
 37d9f979371d	Kore	Anh trai em rất vui vẻ.	quyen-2/bai-02
 381f8f657911	Kore	hộp sữa	quyen-2/bai-10
@@ -416,6 +458,7 @@ ma	giong	chu	bai
 388c9a722675	Kore	Sau khi ăn tối, chị ấy rửa bát.	chuong-trinh/cv-b2-03
 38d7d3ce0023	Kore	Chúng ta lên tầng 2 đi!	quyen-2/bai-12
 38d83bad4e23	Kore	Sau khi tan học, em đi học bơi.	chuong-trinh/cv-b2-03
+38e9adf453d4	Kore	Anh ấy rất thích bóng đá. Tuần sau anh ấy đi xem trận chung kết.	chuong-trinh/cv-b2-09
 38f1bed0611b	Kore	Cái ghế này thế nào?	quyen-1/bai-13
 390027410758	Kore	thỏ	quyen-2/bai-08
 39038095bf6a	Kore	Con voi này to.	quyen-1/bai-13
@@ -428,14 +471,17 @@ ma	giong	chu	bai
 3a54a517a542	Kore	ĂNG	quyen-2/bai-12
 3a5d6f71917a	Kore	Minh ơi, mẹ đây.	chuong-trinh/cv-b2-07
 3a6b1ac4821f	Kore	súp lơ	quyen-2/bai-10
+3a7098ba7f35	Kore	ba cái cốc	chuong-trinh/cv-b1-01
 3a8ff1892f3c	Kore	đau bụng	chuong-trinh/cv-b2-08
 3acbdd11c509	Kore	Mấy giờ bạn ăn trưa?	quyen-2/bai-11
 3ad8a055345d	Kore	Ngày mai trời có ấm không?	quyen-2/bai-06
 3af7bcd3fab4	Kore	Bạn đừng đi chậm quá!	quyen-2/bai-15
 3af980eda2b9	Kore	Dũng đang quét dọn.	quyen-2/bai-04
+3b41d5684425	Kore	Cho tôi hai quả cam nhé.	chuong-trinh/cv-b1-01
 3b43fe894ffa	Kore	Leo không thích uống gì?	quyen-2/bai-20
 3b46d3caeb74	Kore	Tôi giặt quần áo rồi, nhưng chưa phơi.	chuong-trinh/cv-b2-07
 3b479fd31d83	Kore	Con tưới cây giúp bố được không?	quyen-2/bai-04
+3b546179ab63	Kore	Nhiều gia đình Việt ở nước ngoài gọi điện, nhắn tin cho ông bà mỗi tuần.	chuong-trinh/dv-01
 3b633efd9694	Kore	Bạn Nam đánh dấu tranh này. Em nói thế nào?	quyen-2/bai-08
 3b84bebc58e6	Kore	Một ký nho giá chín mươi nghìn.	chuong-trinh/cv-b2-02
 3b87cf0f26d3	Kore	Trong phòng khách có 1 bộ bàn ghế, 1 cái ti vi và 1 bức tranh.	quyen-2/bai-03
@@ -481,6 +527,7 @@ ma	giong	chu	bai
 410cc7fec822	Kore	chỗ ngoặt	quyen-2/bai-17
 41233610460a	Kore	học bơi	chuong-trinh/cv-b2-03
 4152f3071858	Kore	Không, tôi bị đau đầu.	quyen-2/bai-19
+415f8815b956	Kore	Chào chị ạ.	chuong-trinh/cv-b0-01
 41936af84d54	Kore	Phải. Đây là cây khế.	quyen-1/bai-07
 41fd2c1db766	Kore	90.000 đồng	chuong-trinh/cv-b2-02
 422de6dccf08	Kore	4. Mượn bút màu của bạn.	quyen-2/bai-12
@@ -493,6 +540,7 @@ ma	giong	chu	bai
 42b9c9b43e8c	Kore	đoạt giải	quyen-2/bai-17
 431c3fda9648	Kore	họp tổ	quyen-2/bai-10
 4339b9efa5d5	Kore	Anh đã giặt quần áo chưa? – Anh chưa giặt. Tối nay anh giặt.	chuong-trinh/cv-b2-07
+434202a96997	Kore	Anh đi thẳng, đến ngã tư thì rẽ trái.	chuong-trinh/xep-bac
 436901043fc8	Kore	Tôi không thích xem bóng đá.	chuong-trinh/cv-b2-09
 436c1c073360	Kore	ANG	quyen-2/bai-12
 43afc1b90a29	Kore	Chú nghĩ: “Mình nặng quá!”.	quyen-2/bai-18
@@ -531,6 +579,7 @@ ma	giong	chu	bai
 48dc5fd64639	Kore	Nếu em không đến được thì nhắn cho chị trước tối thứ năm.	chuong-trinh/cv-b2-04
 48ddf7a2d487	Kore	Có 6 hình tam giác.	quyen-1/bai-12,quyen-1/bai-15
 49287ae000f5	Kore	Trạm xe buýt ở dưới chân cầu.	chuong-trinh/cv-b2-06
+4947d60f5755	Kore	Chủ nhật tuần sau, chúng tôi đi Hội An.	chuong-trinh/cv-b2-04
 49616bae7250	Kore	Cháu chào cô ạ.	quyen-1/bai-02
 496802b088c6	Kore	Em gái em rất xinh.	quyen-2/bai-02
 4974403e6b9b	Kore	Chú em thế nào?	quyen-2/bai-02
@@ -551,16 +600,20 @@ ma	giong	chu	bai
 4b9f28383221	Kore	Món ăn này dở.	quyen-2/bai-18
 4bad8ad473a1	Kore	Bà em thế nào?	quyen-2/bai-02
 4bf3cd579212	Kore	Khi trong nhà có người ốm, người Việt hay nấu cháo hành.	chuong-trinh/cv-b2-08
+4c2890850e65	Kore	Cảm ơn em nhiều!	chuong-trinh/cv-b1-01
 4cd526f11c1f	Kore	Misa thích ăn gì / uống gì?	quyen-2/bai-20
 4d07cf3305f6	Kore	o + a → ?	quyen-2/bai-20
 4d6dc9a17fee	Kore	Đúng. Tớ thích leo núi. / Không. Tớ không thích leo núi.	quyen-2/bai-07
 4d78d646a746	Kore	Tuần trước chúng tôi đã đi Đà Lạt ba ngày.	chuong-trinh/cv-b2-04
+4d991f32b1f3	Kore	Ngày mai tôi gửi lịch họp cho chị qua email.	chuong-trinh/cv-b2-04
 4db93ff26b03	Kore	Không. Bà ấy không phải là thợ may.	quyen-1/bai-16
 4e21e31859e4	Kore	Em đừng mở cửa sổ!	quyen-2/bai-13
 4e45e8b9a3d5	Kore	Chị ấy làm việc ở trường.	quyen-2/bai-01
 4e5b3350becd	Kore	thứ năm	chuong-trinh/cv-b2-04
+4e5c6e6efe40	Kore	Quê ngoại ở Cần Thơ.	chuong-trinh/dv-01
 4e886749dc2e	Kore	Ô tô và xe đạp, xe nào đắt hơn?	quyen-1/bai-20
 4e89e9f82838	Kore	màn tuyn	quyen-2/bai-17
+4eaa05711c06	Kore	Ông kể chuyện cho con nghe nhé.	chuong-trinh/dv-01
 4f18c6702dd5	Kore	trên ghế	chuong-trinh/cv-b2-06
 4f3e8be9bbbe	Kore	Cho tôi hỏi, quầy đổi tiền ở tầng mấy ạ? – Ở tầng một, gần cửa ra.	chuong-trinh/cv-b2-06
 4f494e7a9ae1	Kore	Đây là bố tôi.	quyen-1/bai-01,quyen-1/bai-05
@@ -577,12 +630,15 @@ ma	giong	chu	bai
 5063be812e45	Kore	Đây là xe đạp.	quyen-2/bai-17
 50659a8ef638	Kore	a) Thỏ	quyen-2/bai-20
 50c9a5667343	Kore	Hôm nay là thứ Ba.	quyen-1/bai-14
+50d0e1d4109e	Kore	Bà cho con kẹo.	chuong-trinh/dv-01
 516b4c9c67c8	Kore	Lọ hoa ở trên cái bàn.	quyen-1/bai-17
 519f2f18afa3	Kore	Con mèo đang hát.	quyen-1/bai-11
 51c741abbe7a	Kore	Vì sao bạn thích bún chả?	quyen-2/bai-18
 51eff72fcbbb	Kore	Độ ẩm cao, trời oi bức.	chuong-trinh/cv-b2-05
 521deddd2e10	Kore	Mỗi ngày uống thuốc hai lần, sáng và tối.	chuong-trinh/cv-b2-08
+521e4970b150	Kore	Đây là anh Tom.	chuong-trinh/cv-b0-01
 5222abf70ffb	Kore	Đây là con gì?	quyen-1/bai-09
+5223bb23138d	Kore	Tôi là giáo viên tiếng Việt.	chuong-trinh/cv-b0-01
 522f89edac9a	Kore	Mấy giờ bạn đi ngủ?	quyen-2/bai-11
 523eae748e77	Kore	Từ Thành phố Hồ Chí Minh đến Côn Đảo, đi tàu thuỷ mất khoảng 6 tiếng.	quyen-2/bai-16
 526604351a03	Kore	Không phải. Con khỉ có 2 tai.	quyen-1/bai-08,quyen-1/bai-10
@@ -593,22 +649,27 @@ ma	giong	chu	bai
 52f26f11ddeb	Kore	Nó về khi tất cả đã ngon giấc.	quyen-2/bai-12
 530c606a2736	Kore	Cá bơi dưới suối	quyen-2/bai-14
 532b2f8170b3	Kore	Huyền và Xuân là hai chị em.	quyen-2/bai-17
+5338ba2ff34b	Kore	chì	chuong-trinh/cv-b0-01
 533a54a2d1bd	Kore	b) – Cậu có hay đi bơi không? (Em trả lời: Không)	quyen-2/bai-14
 5398d217b940	Kore	Cái đèn ở đâu?	quyen-1/bai-17
 53cf5fed3b47	Kore	Từ nào đúng với hình?	quyen-2/bai-07
+53e9cea2bcda	Kore	Chị ấy có một con mèo rất đẹp.	chuong-trinh/cv-b1-01
 542003c9751b	Kore	Tiệc sinh nhật ở nhà hàng Hoa Sen, trên tầng hai.	chuong-trinh/cv-b2-10
 5457a191cbcc	Kore	sáng và tối	chuong-trinh/cv-b2-08
 549cfd2ea3b3	Kore	hai cân cam	chuong-trinh/cv-b2-02
+54b393ac6884	Kore	Hôm qua tôi gặp anh Nam ở quán cà phê.	chuong-trinh/cv-b2-04
 54e933dbded8	Kore	Nếu cháu đi xe buýt thì xuống ở bến trước cửa chợ.	chuong-trinh/cv-b2-06
-54f3db3dd855	Kore	kem	quyen-2/bai-18,chuong-trinh/cv-b2-01
+54f3db3dd855	Kore	kem	quyen-2/bai-18,chuong-trinh/cv-b2-01,chuong-trinh/dv-01
 550bee2c366a	Kore	Mẹ ơi, mẹ cho con đi công viên nhé!	quyen-2/bai-12
 551f00fcedc1	Kore	Cho tôi một ly cà phê sữa đá.	chuong-trinh/cv-b2-03
 552eb41bbb66	Kore	Chim không biết bơi	quyen-2/bai-14
 55573933a3d2	Kore	Không. Anh (Chị) tớ bơi chậm.	quyen-2/bai-14
 5562d00233ff	Kore	Anh uống thuốc chưa?	chuong-trinh/cv-b2-08
 557f86eba452	Kore	hát karaoke	chuong-trinh/cv-b2-09
+55c85b6f96eb	Kore	kể chuyện	chuong-trinh/dv-01
 55fab1781461	Kore	Bạn Dũng đánh dấu tranh này. Em nói thế nào?	quyen-2/bai-08
 5606dced813b	Kore	trong bệnh viện	chuong-trinh/cv-b2-06
+5625daa26f5f	Kore	Con nhớ bà lắm.	chuong-trinh/dv-01
 56325a5ee7c4	Kore	Con cua có 10 chân.	quyen-1/bai-08
 5640bae1c517	Kore	Sau khi tan làm, chị ấy đi chợ.	chuong-trinh/cv-b2-03
 56444085db2d	Kore	Bây giờ là 9 giờ rưỡi.	quyen-2/bai-11
@@ -620,13 +681,17 @@ ma	giong	chu	bai
 56c5c36dcc49	Kore	Tôi thích đi bộ hơn đi xe đạp, vì đi bộ chậm và thư thả hơn.	chuong-trinh/cv-b2-09
 56d9195e47c3	Kore	Trước khi ăn, người nhỏ tuổi mời người lớn.	chuong-trinh/cv-b2-07
 56ecbe913d07	Kore	Tôi thích quàng khăn màu xanh.	quyen-1/bai-20
+576ac9bfbeb1	Kore	Còn đây là bà Lan.	chuong-trinh/cv-b0-01
 57c6a87318c9	Kore	Anh ấy đọc truyện cho con trước khi con ngủ.	chuong-trinh/cv-b2-03
 57c911d240b9	Kore	Chúc mừng bạn tốt nghiệp! Chúc bạn sớm tìm được việc tốt.	chuong-trinh/cv-b2-10
 57e75ec8d74b	Kore	buồm	quyen-2/bai-10
+57ebed4d4ca6	Kore	la	chuong-trinh/cv-b0-01
 57ece8d90c2d	Kore	tàu thuỷ	quyen-2/bai-16,quyen-2/bai-20
+5803ec97bfbe	Kore	Xin chào các bạn.	chuong-trinh/cv-b0-01
 58660502052e	Kore	Cháu đi thẳng đường này, qua ngã tư.	quyen-2/bai-17
 586f5ef0a877	Kore	Em hát ạ.	quyen-1/bai-03
 58a647c1fc33	Kore	Nho thì đắt hơn, tám mươi nghìn một ký.	chuong-trinh/cv-b2-02
+58e2fc4a29c3	Kore	Miền Bắc nói “quả cam”, miền Nam nói “trái cam”.	chuong-trinh/cv-b1-01
 58f638a6a5f1	Kore	ông nội	quyen-1/bai-02
 58f66b76ffad	Kore	Đây là xe máy.	quyen-2/bai-17
 58f8e43f7512	Kore	quạ khoang	quyen-2/bai-18
@@ -678,6 +743,7 @@ ma	giong	chu	bai
 5d04e75f8ba7	Kore	Em ăn cơm ạ.	quyen-1/bai-03
 5d15f288a022	Kore	tròn xoe	quyen-2/bai-16
 5d1b1b38d537	Kore	Chị tớ là giáo viên.	quyen-2/bai-01
+5d470255ee88	Kore	cà	chuong-trinh/dv-01
 5d581903ff59	Kore	c) Em muốn cô giáo nhắc lại một từ.	quyen-2/bai-15
 5d63e34940d1	Kore	xe buýt	quyen-2/bai-16,quyen-2/bai-17
 5d67139d642f	Kore	Tôi thích mặc váy màu hồng.	quyen-1/bai-20
@@ -686,9 +752,11 @@ ma	giong	chu	bai
 5dafe2e68254	Kore	Bây giờ là giờ nghỉ trưa, mười lăm phút nữa bưu điện mới mở cửa.	chuong-trinh/cv-b2-06
 5e038e602b35	Kore	1. Không mở cửa sổ.	quyen-2/bai-13
 5e442471d6c9	Kore	Tuần sau tớ sẽ nghỉ Tết.	quyen-2/bai-10
+5e53b6121a6b	Kore	Anh Nam cần một cái bàn chải đánh răng mới.	chuong-trinh/cv-b1-01
 5e54d6de1231	Kore	Xin lỗi, nhà vệ sinh ở đâu ạ? – Ở cuối hành lang, bên trái.	chuong-trinh/cv-b2-06
 5e56f64b88ef	Kore	Bạn có biết viết không?	quyen-1/bai-15
 5e83ace06dbc	Kore	Tôi bị sốt từ tối qua.	chuong-trinh/cv-b2-08
+5e863c59564a	Kore	quế	chuong-trinh/dv-01
 5e9d70a97026	Kore	Đây là cây mít, phải không?	quyen-1/bai-07
 5ebb3bf20f56	Kore	Đây là bố của em.	quyen-2/bai-05
 5ec562f2bc5a	Kore	Chị cần nghỉ ngơi ở nhà hai, ba ngày và uống nhiều nước ấm.	chuong-trinh/cv-b2-08
@@ -700,6 +768,7 @@ ma	giong	chu	bai
 5f66420f5fb8	Kore	Không phải. Cây cam có 10 quả.	quyen-1/bai-08
 5f673bcea947	Kore	Cháu nên uống thuốc.	quyen-2/bai-19,quyen-2/bai-20
 5f6d487176fa	Kore	lực sĩ	quyen-2/bai-12
+5f703ecea678	Kore	Chị ấy là người Canada.	chuong-trinh/cv-b0-01
 5f7a7c4205c9	Kore	Cháu nên ăn cháo nóng. Cháu không nên uống nước lạnh.	quyen-2/bai-20
 5f93d21e6a64	Kore	ngủ	chuong-trinh/cv-b2-03
 5f98c721c722	Kore	Tôi tan làm lúc năm giờ chiều.	chuong-trinh/cv-b2-03
@@ -711,6 +780,7 @@ ma	giong	chu	bai
 5feac0e12d6e	Kore	Em vẽ con mèo đang nằm xoài trên chiếc ghế xoay.	quyen-2/bai-19
 6017d2df67ea	Kore	Chim có biết bơi	quyen-2/bai-14
 606005116ccc	Kore	chim hót	quyen-2/bai-11
+607aee7c3ad9	Kore	Chị ấy cần mua một cái ô.	chuong-trinh/cv-b1-01
 6081de8366ae	Kore	Mưa thường kéo dài khoảng một tiếng rồi tạnh.	chuong-trinh/cv-b2-05
 60a4553ad77a	Kore	Cái bàn này cao, phải không?	quyen-1/bai-13
 60ae1a68b367	Kore	Công viên cách đây bao xa?	quyen-2/bai-20
@@ -736,6 +806,7 @@ ma	giong	chu	bai
 62ed782db04c	Kore	Phòng khách ở đâu?	quyen-2/bai-05
 63125b4ceb2a	Kore	Anh ấy bị làm sao?	quyen-2/bai-19
 6324be59dc97	Kore	Con khỉ đang làm gì?	quyen-1/bai-10
+633944c092d8	Kore	Hôm nay ở quê trời mát lắm.	chuong-trinh/dv-01
 6381326eaba4	Kore	Ô tô con hay xe buýt nhanh hơn?	quyen-1/bai-19
 638d09b8f3d6	Kore	Bạn thích đi bảo tàng chứ?	quyen-2/bai-07
 63b12025984f	Kore	Tôi biết hát.	quyen-1/bai-15
@@ -760,6 +831,7 @@ ma	giong	chu	bai
 6611ca4c5876	Kore	ÊNH	quyen-2/bai-13
 66352b20c1dc	Kore	Bạn ấy vẽ có đẹp không? (Em trả lời: Có)	quyen-2/bai-15
 6641c2fc733e	Kore	phích nước	quyen-2/bai-13
+6645b8b39999	Kore	Rất vui được gặp các bạn.	chuong-trinh/cv-b0-01
 6667c253403c	Kore	Quả bóng ở dưới cái bàn.	quyen-1/bai-17
 66762dc2cd4c	Kore	Cháu nên chữa răng.	quyen-2/bai-19
 667b1974c39d	Kore	Từ nhà đến công viên, đi xe đạp mất bao lâu?	quyen-2/bai-20
@@ -808,6 +880,7 @@ ma	giong	chu	bai
 6b28a76e6150	Kore	Tôi đọc báo sau khi ăn sáng.	chuong-trinh/cv-b2-03
 6b40f453c7a8	Kore	c) Có bao nhiêu hình chữ nhật?	quyen-1/bai-15
 6b4e22a68d7c	Kore	Bạn đi thẳng đến ngã ba, rẽ phải, nhà sách ở bên phải.	quyen-2/bai-20
+6b529207414c	Kore	bán	chuong-trinh/cv-b0-01
 6b59f5b0bdb1	Kore	Có. Tôi thích bơi.	quyen-1/bai-15
 6b788951dc3a	Kore	Con mèo có bốn chân.	quyen-1/bai-09
 6ba2673fae03	Kore	Có 3 hình tam giác.	quyen-1/bai-12
@@ -841,11 +914,13 @@ ma	giong	chu	bai
 6ed558c889b9	Kore	Tớ ăn tối lúc 7 giờ kém 15 phút.	quyen-2/bai-11
 6efe1581fb70	Kore	3. Bạn ấy đang làm gì?	quyen-2/bai-15
 6f02f3ee3049	Kore	Tôi hẹn được ngày giờ và nói việc đã làm, đang làm, sẽ làm.	chuong-trinh/cv-b2-04
+6f030c90fcca	Kore	quà	chuong-trinh/dv-01
 6f37f46b6767	Kore	Chủ nhật tuần sau, chúng tôi sẽ đi Hội An.	chuong-trinh/cv-b2-04
 6f4a4b626d43	Kore	bàn tính	quyen-2/bai-13
 6f5d3a558846	Kore	mỏ khoằm	quyen-2/bai-17
 6f95a34478b6	Kore	Bạn bị cảm lạnh, phải không?	quyen-2/bai-19
 6f9a3ed9c65c	Kore	Đây là dượng của em.	quyen-2/bai-05
+6fc14e7d470b	Kore	khoé	chuong-trinh/cv-b0-01
 6fc3e3adb0fb	Kore	Buổi tối, Nam làm gì?	quyen-2/bai-15
 6fcae7ea89f4	Kore	Chúc mừng nhà mới! Chúc anh chị nhiều niềm vui ở tổ ấm mới.	chuong-trinh/cv-b2-10
 6ff230f07ef5	Kore	Bạn có biết đọc không?	quyen-1/bai-15
@@ -861,9 +936,13 @@ ma	giong	chu	bai
 71aa2cabad42	Kore	Thứ bảy này chúng ta sẽ đi xem phim.	chuong-trinh/cv-b2-04
 720233ac7bce	Kore	hành tây	chuong-trinh/cv-b2-02
 721f1d345df9	Kore	Em đi học ạ.	quyen-1/bai-03
+726a7f606471	Kore	khoe	chuong-trinh/cv-b0-01
 72dd5ad31230	Kore	Không. Tớ không hay hát.	quyen-2/bai-14
+72eaaab938b0	Kore	Thêm “ạ” ở cuối câu là lễ phép với người lớn tuổi hơn.	chuong-trinh/cv-b0-01
 72f53ee116cd	Kore	giã giò	quyen-2/bai-07
 7303339ad695	Kore	Tàu thuỷ hay thuyền nhanh hơn?	quyen-1/bai-19
+7341930f61fd	Kore	Tôi gọi được món, hỏi và trả lời được về điều tôi muốn, thích, cần.	chuong-trinh/cv-b2-01
+735562af17e2	Kore	co	chuong-trinh/dv-01
 73b7d5133f26	Kore	Tuần sau, cả nhà tớ sẽ đi cắm trại.	quyen-2/bai-09
 73b9dbe2a3dc	Kore	Cây mít có 3 quả.	quyen-1/bai-10
 73bb2a4c9f66	Kore	Quyển sách màu đỏ có nặng không?	quyen-1/bai-15
@@ -892,11 +971,12 @@ ma	giong	chu	bai
 762207d30f4c	Kore	Có. Tôi biết viết.	quyen-1/bai-15
 763b66ede5c8	Kore	Chị Mai thích chụp ảnh khi đi du lịch.	chuong-trinh/cv-b2-09
 763fb1f6e1a1	Kore	Xin lỗi, cho tôi hỏi bưu điện ở đâu ạ?	chuong-trinh/cv-b2-06
-768cb132f57f	Kore	anh	quyen-1/bai-02
+768cb132f57f	Kore	anh	quyen-1/bai-02,chuong-trinh/cv-b0-01
 76978f05e01a	Kore	Nam học ở Trường Ngôi Sao.	quyen-1/bai-17
 76b15cf20de4	Kore	Mèo loay hoay nghĩ kế.	quyen-2/bai-19
 76e58a42c520	Kore	GƯƠNG	quyen-2/bai-12
 76fbcc8d78ab	Kore	nước chanh	quyen-2/bai-18
+7700d1758f7d	Kore	Siêu thị ở gần nhà mình, bên cạnh ngân hàng.	chuong-trinh/cv-b1-01
 771e63f8e2a9	Kore	Nhà sách cách đây bao xa?	quyen-2/bai-20
 7755e22964b3	Kore	Bạn bị đau răng, phải không?	quyen-2/bai-19
 77751de0bb21	Kore	a) – Anh (Chị) của bạn hát hay không? (Em trả lời: Có)	quyen-2/bai-14
@@ -922,6 +1002,8 @@ ma	giong	chu	bai
 7a149acbd2bc	Kore	sáng và trưa	chuong-trinh/cv-b2-08
 7a170f03bd3f	Kore	Ngày kia tớ sẽ đi.	quyen-2/bai-09
 7a253c78d868	Kore	Bạn đã được làm bánh Trung thu bao giờ chưa?	quyen-2/bai-10
+7a433e5ae6a6	Kore	kéo	chuong-trinh/dv-01
+7a77436c3bd4	Kore	Hôm qua trời mưa to nên tôi ở nhà.	chuong-trinh/xep-bac
 7aad06e81375	Kore	Chị ấy bị làm sao?	quyen-2/bai-19
 7ac35d3c1b68	Kore	Bà em rất hiền.	quyen-2/bai-02
 7acc23f97693	Kore	cau	quyen-2/bai-15
@@ -931,6 +1013,7 @@ ma	giong	chu	bai
 7b4ec0930027	Kore	Cô mua cả mũ.	quyen-2/bai-04
 7b68b8818d03	Kore	Bây giờ là 5 giờ 30 phút.	quyen-2/bai-11,quyen-2/bai-15
 7b6de64155b2	Kore	Cháu chào bác ạ.	quyen-1/bai-02
+7b9522506e26	Kore	Tôi tên là Anna. Tôi là người Canada.	chuong-trinh/cv-b0-01
 7ba11819ca2a	Kore	Tết	chuong-trinh/cv-b2-10
 7bc2ffabc4cf	Kore	Bưu điện cách đây bao xa?	quyen-2/bai-20
 7bf3c77526d4	Kore	Tôi thích đi tất màu nâu.	quyen-1/bai-20
@@ -944,6 +1027,7 @@ ma	giong	chu	bai
 7c9a366c55de	Kore	Bác sĩ nói: ông cần uống nhiều nước.	chuong-trinh/cv-b2-01
 7cb9342b326b	Kore	Cửa hàng ở đâu?	quyen-1/bai-20
 7cf51cad0b6a	Kore	Tớ bị ốm (bệnh).	quyen-2/bai-19
+7d1e101fa51b	Kore	Tuần trước chúng tôi đi Đà Lạt ba ngày.	chuong-trinh/cv-b2-04
 7d22f7334b27	Kore	Đây là gì?	quyen-1/bai-07
 7d36be425f04	Kore	quả	quyen-2/bai-08
 7d50daf76974	Kore	Trước khi đi làm, tôi uống cà phê và đọc tin tức.	chuong-trinh/cv-b2-03
@@ -963,11 +1047,14 @@ ma	giong	chu	bai
 7f3f6d6feb8a	Kore	Hôm nay mẹ họp nên về muộn hơn mọi ngày.	chuong-trinh/cv-b2-07
 7f6e14cd8951	Kore	Bạn có thích hát không?	quyen-1/bai-15
 7f79e9e199a0	Kore	Chúc hai bạn trăm năm hạnh phúc!	chuong-trinh/cv-b2-10
+7f7f03e584da	Kore	ban	chuong-trinh/cv-b0-01
 7fac5432e919	Kore	Anh ấy tập thể dục sau khi thức dậy.	chuong-trinh/cv-b2-03
 7fc646ca7c9b	Kore	Bà đi ngủ lúc chín giờ. Nhớ gọi điện cho bà trước khi bà đi ngủ nhé!	chuong-trinh/cv-b2-10
 7fcaeabd6b9d	Kore	Tôi thích mặc áo màu vàng.	quyen-1/bai-20
 7fd4d0e4f377	Kore	cái tủ	quyen-1/bai-13
+7fedac2ac8c7	Kore	Rất vui được gặp chị.	chuong-trinh/cv-b0-01
 7ff8be2a42e1	Kore	Bạn ấy học có giỏi không? (Em trả lời: Có)	quyen-2/bai-15
+801fc3d5878d	Kore	Chị ơi, tôi muốn mua một chiếc áo dài màu đỏ.	chuong-trinh/cv-b1-01
 805266ff6406	Kore	Bạn ấy đang dậy.	quyen-2/bai-11
 80849567a2fc	Kore	nhổ	quyen-2/bai-06
 8086f81a3484	Kore	Bây giờ chị ấy đang họp với khách.	chuong-trinh/cv-b2-04
@@ -994,6 +1081,7 @@ ma	giong	chu	bai
 827f6413d0c1	Kore	Mời bạn uống sữa!	quyen-2/bai-18
 82803cbb759e	Kore	Nam học ở đâu?	quyen-1/bai-17
 828687896ea4	Kore	Mời bố mẹ ăn cơm.	chuong-trinh/cv-b2-07
+8296877b4290	Kore	Anh tên là gì? – Tôi tên là Minh.	chuong-trinh/cv-b0-01
 82a83415360e	Kore	Đây là cậu của em.	quyen-2/bai-05
 82bb6f6ac70b	Kore	Tháng sau, tớ sẽ nghỉ hè.	quyen-2/bai-09
 82f58a075c4d	Kore	Chìa khoá ở trong túi.	chuong-trinh/cv-b2-06
@@ -1026,6 +1114,7 @@ ma	giong	chu	bai
 85909c333508	Kore	Bạn ấy đang đánh răng.	quyen-2/bai-11
 85933cd8ff1d	Kore	loè loẹt	quyen-2/bai-17
 85d80821490b	Kore	KÍNH	quyen-2/bai-13
+86376a3e9f6b	Kore	Anh cần mua mấy quyển sách?	chuong-trinh/cv-b1-01
 863cac363b72	Kore	Em không thích chơi điện tử.	chuong-trinh/cv-b2-09
 8692a6f0edcc	Kore	Chúc mừng sinh nhật! Chúc bạn tuổi mới khoẻ hơn, vui hơn.	chuong-trinh/cv-b2-10
 869d475cf836	Kore	hộp	quyen-2/bai-10
@@ -1086,7 +1175,10 @@ ma	giong	chu	bai
 8c14182e534a	Kore	Phải. Đây là cây cam.	quyen-1/bai-07
 8c2e7b765a9e	Kore	Con giặt quần áo giúp bố được không?	quyen-2/bai-04
 8c3253ff7cb9	Kore	Hàng này có tươi hơn hàng kia không?	chuong-trinh/cv-b2-02
+8c3c6c61b760	Kore	cháo	chuong-trinh/cv-b0-01
+8c4a04b5aaab	Kore	hai cái cốc	chuong-trinh/cv-b1-01
 8c4d9cb085b0	Kore	gốc đa	quyen-2/bai-12
+8c575de1d8c9	Kore	ánh	chuong-trinh/cv-b0-01
 8c5b70527b2c	Kore	Chị ơi, xoài bao nhiêu tiền một ký?	chuong-trinh/cv-b2-02
 8c646d710f37	Kore	chơi cờ tướng	chuong-trinh/cv-b2-09
 8cae37838a53	Kore	Thành phố Hồ Chí Minh cách Côn Đảo khoảng 230 ki lô mét.	quyen-2/bai-17
@@ -1104,7 +1196,9 @@ ma	giong	chu	bai
 8e23111bf4cf	Kore	Phải. Con thỏ có 2 tai.	quyen-1/bai-10
 8e3b4b4fc811	Kore	Leo là người Mỹ.	quyen-2/bai-20
 8e748543eb54	Kore	đạp xe	chuong-trinh/cv-b2-09
+8e80c0257b1f	Kore	Chị nhờ em mua mấy thứ nhé.	chuong-trinh/cv-b1-01
 8e8887d27ccb	Kore	Vì sao bạn cần nghỉ ngơi?	quyen-2/bai-19
+8e8cbefbf777	Kore	a	chuong-trinh/cv-b0-01
 8ea67af5fbc0	Kore	Bờ hồ có tre, nứa, có cả khế, su su.	quyen-2/bai-09
 8ed2fdfe3e0d	Kore	tóc xoăn	quyen-2/bai-17
 8ed5fe761595	Kore	bác	quyen-2/bai-15
@@ -1121,6 +1215,7 @@ ma	giong	chu	bai
 9014007efeba	Kore	Củ cà rốt nằm sâu dưới đất, nhưng nhổ không khó.	quyen-2/bai-15
 902d516f196e	Kore	Cuộc họp đổi sang thứ tư tuần sau.	chuong-trinh/cv-b2-04
 903b148e5b30	Kore	khoác ba lô	quyen-2/bai-18
+907f9ebcc0da	Kore	quê	chuong-trinh/dv-01
 909d4d34c4f6	Kore	Bây giờ là 7 giờ 15 phút.	quyen-2/bai-11
 909ef4bbf0b4	Kore	Cả nhà sẽ đi ô tô vì quê Vũ ở xa.	quyen-2/bai-09
 90a848e802a2	Kore	Có. Bạn ấy vẽ đẹp.	quyen-2/bai-15
@@ -1139,6 +1234,7 @@ ma	giong	chu	bai
 923645654f44	Kore	Có mấy bông hoa?	quyen-1/bai-08
 925338a2e6ee	Kore	Thưa cô, cô nhắc lại từ này giúp em với ạ!	quyen-2/bai-15
 927345d66e10	Kore	Huế cách Đà Nẵng bao xa?	quyen-2/bai-17
+92785a02ea34	Kore	Ông hay kể chuyện ngày xưa.	chuong-trinh/dv-01
 927ef7759707	Kore	Siêu thị cách đây khoảng 1 ki lô mét.	quyen-2/bai-17,quyen-2/bai-20
 92828e418b4e	Kore	cà rốt	chuong-trinh/cv-b2-02
 92b7824c8bbd	Kore	Bơ hôm nay hết rồi em, mai mới có.	chuong-trinh/cv-b2-02
@@ -1171,9 +1267,11 @@ ma	giong	chu	bai
 961bd86e9735	Kore	Chiều nay trời sẽ mưa, nhớ mang áo mưa nhé!	chuong-trinh/cv-b2-05
 96280f286688	Kore	Không phải. Con thỏ này nhỏ.	quyen-1/bai-13
 962b75654586	Kore	rẽ trái rồi đi thẳng	chuong-trinh/cv-b2-06
+963abf55501a	Kore	lá	chuong-trinh/cv-b0-01
 966181fb3cea	Kore	Bố em thế nào?	quyen-2/bai-02
 96eff79f7c66	Kore	Con nấu cơm trước, mẹ về sẽ nấu thức ăn.	chuong-trinh/cv-b2-07
 971a8e68ac10	Kore	Ngủ rồi	quyen-2/bai-15
+971cbd01ac79	Kore	Cháu thích ăn canh chua cá.	chuong-trinh/dv-01
 9730211b657d	Kore	Vì sao bạn không thích ớt?	quyen-2/bai-18
 97405c76c543	Kore	Phải. Đây là quả dứa.	quyen-1/bai-10
 97424502eb27	Kore	Đây là hai bạn học sinh. / Đây là đèn giao thông.	quyen-2/bai-17
@@ -1183,6 +1281,7 @@ ma	giong	chu	bai
 975757dcd1f8	Kore	Thuốc này cần uống sau khi ăn, không uống lúc đói.	chuong-trinh/cv-b2-08
 975be74ec208	Kore	Hương và Sơn đi học bằng gì?	quyen-2/bai-16
 9762c0156b94	Kore	Tối nay tôi muốn đi ăn lẩu với bạn bè. Bạn đi cùng không?	chuong-trinh/cv-b2-01
+97ac588a9151	Kore	Chào cô ạ! Con là bạn của Lan.	chuong-trinh/dv-01
 97bab69635bb	Kore	Hôm nay, trời khá ấm, 25 độ.	quyen-2/bai-06
 97e007f1c8f4	Kore	Hai cái ghế màu gì?	quyen-1/bai-15
 97fae83668b4	Kore	7 giờ sáng	chuong-trinh/cv-b2-04
@@ -1191,6 +1290,7 @@ ma	giong	chu	bai
 989980952fd0	Kore	trường học	chuong-trinh/cv-b2-04
 989bb214fdc6	Kore	Năm sau, tớ sẽ lên lớp 2.	quyen-2/bai-09
 98b452a4984c	Kore	Cháu đi sang đường, rẽ trái.	quyen-2/bai-17
+98d78e5acd2b	Kore	Tôi viết được những câu tôi đã biết nói, đúng c, k, q.	chuong-trinh/dv-01
 98dc9aea9985	Kore	Cháu chào cậu ạ.	quyen-1/bai-02
 990b901fd387	Kore	Chị đã xem hai chỗ rồi, nhưng chưa chọn được.	chuong-trinh/cv-b2-04
 99462a3d6abd	Kore	Cho tôi một bát phở bò tái.	chuong-trinh/cv-b2-01
@@ -1199,6 +1299,7 @@ ma	giong	chu	bai
 99ba2a168e3b	Kore	thứ bảy	chuong-trinh/cv-b2-04
 99cb9b42004f	Kore	Cậu cần nghỉ ngơi.	quyen-2/bai-19
 9a223004323a	Kore	Hình tròn màu gì?	quyen-1/bai-12
+9a81319b0b75	Kore	Hè này cả nhà về quê thăm ông bà.	chuong-trinh/dv-01
 9ab4822b2897	Kore	Thiệp mời ghi: tiệc cưới tổ chức ở nhà hàng Sen Vàng, sáu giờ tối chủ nhật.	chuong-trinh/cv-b2-10
 9ac00b09ba14	Kore	Từ nào có vần oe?	quyen-2/bai-20
 9ac586de100a	Kore	su su	quyen-2/bai-09
@@ -1215,9 +1316,12 @@ ma	giong	chu	bai
 9c088b90c2ff	Kore	Cháu muốn gửi lời chúc Tết đến ông bà sớm, vì Tết này cháu không về được.	chuong-trinh/cv-b2-10
 9c08b5c65a32	Kore	Chúc mừng anh chị có em bé! Chúc bé ngoan, mau lớn.	chuong-trinh/cv-b2-10
 9c0c2bd4af48	Kore	Tiếp đó, cả nhà ăn cơm.	quyen-2/bai-11
+9c3d689501f0	Kore	Bà để dành cho con.	chuong-trinh/dv-01
 9c4cbae9a557	Kore	Bố bạn thế nào?	quyen-2/bai-05
 9c79a04972f8	Kore	Bạn Liên đánh dấu tranh này. Em nói thế nào?	quyen-2/bai-08
+9c8d9467a68b	Kore	ạ	chuong-trinh/cv-b0-01
 9ca87d4940a6	Kore	Hình tam giác màu gì?	quyen-1/bai-12
+9cb2e5085f8c	Kore	chào	chuong-trinh/cv-b0-01
 9cb783d58900	Kore	Có 5 hình tam giác.	quyen-1/bai-12
 9cf2489b95ea	Kore	Từ nào có vần uê?	quyen-2/bai-20
 9d1b9b9b0031	Kore	19.000 đồng	chuong-trinh/cv-b2-02
@@ -1230,8 +1334,11 @@ ma	giong	chu	bai
 9d99752cb652	Kore	Đây là ba tôi.	quyen-1/bai-01
 9da469e88a6c	Kore	Bây giờ anh ấy đang ăn trưa.	chuong-trinh/cv-b2-04
 9da655686ad6	Kore	đi thẳng rồi rẽ phải	chuong-trinh/cv-b2-06
+9de11aee8290	Kore	Em chào chị ạ.	chuong-trinh/cv-b0-01
 9dfef1a9a698	Kore	Huy hí hoáy vẽ.	quyen-2/bai-19
+9e0668c49bb3	Kore	Bà có khoẻ không ạ?	chuong-trinh/dv-01
 9e098c73fe09	Kore	Hè phố có phở, có cả cà phê.	quyen-2/bai-08
+9e2e197c144e	Kore	Hè này con về quê thăm bà.	chuong-trinh/dv-01
 9e394d8f6897	Kore	Đến ngã tư thứ ba, có một ngân hàng lớn ở góc đường, cháu rẽ phải.	chuong-trinh/cv-b2-06
 9e591878139f	Kore	Liên đang rửa cốc chén.	quyen-2/bai-04
 9e62a88941b8	Kore	Cháu nên chữa răng. Cháu không nên ăn nhiều.	quyen-2/bai-20
@@ -1241,6 +1348,7 @@ ma	giong	chu	bai
 9efaa3949726	Kore	dầu luyn	quyen-2/bai-17
 9f21b4f02773	Kore	Vì sao bạn cần đo nhiệt độ?	quyen-2/bai-19
 9f6cf7bb8835	Kore	Gà có ngô.	quyen-2/bai-07
+9fa914153e64	Kore	kẹo	chuong-trinh/dv-01
 9fbcde909b4f	Kore	Anh Minh thích đá cầu hơn đá bóng.	chuong-trinh/cv-b2-09
 a027f1b52c33	Kore	Bạn ấy đang đi xe đạp.	quyen-2/bai-17
 a02edbdc6563	Kore	Bạn đã được múa sạp bao giờ chưa?	quyen-2/bai-10
@@ -1250,6 +1358,7 @@ a0c40c72fdff	Kore	khuya khoắt	quyen-2/bai-17
 a0fdef0ab71d	Kore	Chú ấy làm việc ở công trường.	quyen-2/bai-01
 a1013960eba5	Kore	Chợ nổi Cái Răng ở Cần Thơ họp trên sông từ sáng sớm.	chuong-trinh/cv-b2-02
 a12eb9d4b492	Kore	rau muống	chuong-trinh/cv-b2-02
+a12ffe9757ce	Kore	Trời mưa to quá, tôi cần mua một cái ô.	chuong-trinh/cv-b1-01
 a15d17558333	Kore	DÂY	quyen-2/bai-14
 a160eca464bf	Kore	Cháu không nên xem ti vi.	quyen-2/bai-19
 a1ab80df92a5	Kore	Không lo, chim ơi!	quyen-2/bai-14
@@ -1266,12 +1375,15 @@ a2cea2b67660	Kore	Bạn thích đi tất màu gì?	quyen-1/bai-20
 a2cf0cfc51eb	Kore	Có hai quyển vở.	quyen-1/bai-15
 a2d32128ce51	Kore	Quầy thuốc ở trong siêu thị, tầng một.	chuong-trinh/cv-b2-06
 a2d4c3cf0093	Kore	Huế	quyen-2/bai-16,quyen-2/bai-20
+a337e946f107	Kore	Tôi là bác sĩ.	chuong-trinh/xep-bac
 a342f4a099c1	Kore	khoanh bánh	quyen-2/bai-18
+a36c0edb18fe	Kore	Tôi cần ba cái cốc.	chuong-trinh/cv-b1-01
 a375c9785824	Kore	Con gà đang làm gì?	quyen-1/bai-10
 a38df45cf8cb	Kore	Quầy gửi thư ở trong toà nhà, tầng một.	chuong-trinh/cv-b2-06
 a39590b79879	Kore	Chị phơi quần áo rồi ạ.	chuong-trinh/cv-b2-07
 a3c18f797b78	Kore	2. Gọi em dậy.	quyen-2/bai-12
 a3c261e9e6fc	Kore	chó	quyen-2/bai-06
+a3c4ff0b26f5	Kore	Cảm ơn các bạn.	chuong-trinh/cv-b0-01
 a3e3f5292ef8	Kore	Tôi kể được một ngày của tôi theo thứ tự.	chuong-trinh/cv-b2-03
 a40c0978276a	Kore	gươm	quyen-2/bai-10
 a4103d281bce	Kore	Thuốc hạ sốt màu trắng, chị chỉ uống khi sốt trên ba mươi tám độ rưỡi.	chuong-trinh/cv-b2-08
@@ -1291,6 +1403,8 @@ a55dcaa61736	Kore	Bạn Tú vui vẻ nhất.	quyen-2/bai-05
 a56365589016	Kore	Các chị ấy đang vẽ.	quyen-1/bai-11
 a58b1e6e5e2a	Kore	leo núi	chuong-trinh/cv-b2-09
 a62d1c51b1cd	Kore	Mẹ bảo: “Nhổ sáu củ, con yêu nhé!”.	quyen-2/bai-15
+a635c82116f8	Kore	Chị ấy cần hai quyển vở.	chuong-trinh/cv-b1-01
+a66301c4b33b	Kore	Em mua xong thì gọi chị nhé.	chuong-trinh/cv-b1-01
 a68e4030aec9	Kore	Vì tôi bị cảm lạnh.	quyen-2/bai-19
 a6a442675065	Kore	Cháu không nên làm gì?	quyen-2/bai-20
 a70619e20d75	Kore	Ở Toronto bây giờ đang có tuyết, trời lạnh lắm.	chuong-trinh/cv-b2-05
@@ -1307,10 +1421,12 @@ a7b6bdfd892b	Kore	máy bay	quyen-2/bai-16
 a7bf92932593	Kore	Trong các môn thể thao, tôi thích bơi nhất vì mùa hè bơi rất mát.	chuong-trinh/cv-b2-09
 a7ec05ce50d7	Kore	Chị ơi, xoài này có ngọt bằng xoài hôm qua không? – Ngọt hơn em ạ!	chuong-trinh/cv-b2-02
 a7f52d709242	Kore	Tiệc bắt đầu lúc sáu giờ rưỡi tối, ở nhà hàng Sen Vàng, trên tầng ba.	chuong-trinh/cv-b2-10
+a84e8f5d79d6	Kore	Sáng nay ông đi chợ mua được một con cá to.	chuong-trinh/dv-01
 a860f3e00bbf	Kore	Tôi thích mặc áo màu xanh.	quyen-1/bai-20
 a875ae95e146	Kore	nứt nẻ	quyen-2/bai-11
 a877edb043c6	Kore	Tôi luôn rửa tay trước khi ăn cơm.	chuong-trinh/cv-b2-03
 a8841d9fd25d	Kore	Em đừng hái hoa!	quyen-2/bai-13
+a8bde0c36ad3	Kore	Hôm qua trời mưa cả ngày, đường rất ướt.	chuong-trinh/cv-b2-05
 a8d2a479887d	Kore	Con voi này thế nào?	quyen-1/bai-13
 a8d6d389810e	Kore	Có (Không). Tôi biết (không biết) đọc.	quyen-1/bai-15
 a8df083954e2	Kore	Tủ màu xanh hay tủ màu nâu nặng hơn?	quyen-1/bai-19
@@ -1321,12 +1437,14 @@ a99261973471	Kore	Em ơi, em dậy đi!	quyen-2/bai-12
 a99a4f264fc1	Kore	chạy bộ	chuong-trinh/cv-b2-03,chuong-trinh/cv-b2-09
 a99e951549d0	Kore	Sáng nay mẹ giặt quần áo rồi, nhưng chưa phơi, con phơi giúp mẹ nhé.	chuong-trinh/cv-b2-07
 a9a3aa3b46a0	Kore	Số 3: Đây là gì?	quyen-2/bai-17
+a9bb3800b036	Kore	Tôi tên là Minh.	chuong-trinh/cv-b0-01
 a9bf8e7c9a6d	Kore	Tôi hiểu bản tin thời tiết ngắn và nói về thời tiết nơi tôi sống.	chuong-trinh/cv-b2-05
 a9c9b5877b9c	Kore	Xe buýt và ô tô con, xe nào to hơn?	quyen-1/bai-20
 a9d5f8f78414	Kore	Đồng hồ ở đâu?	quyen-1/bai-17
 a9d7609af5bc	Kore	Chị ơi, cho em hai cân cam.	chuong-trinh/cv-b2-02
 aa6e7475026d	Kore	Trong phòng làm việc có gì?	quyen-2/bai-03
 aa797281e961	Kore	tay	quyen-2/bai-15
+aaad41d46734	Kore	Chị ấy cần một quyển vở.	chuong-trinh/cv-b1-01
 aabf48009f26	Kore	Đây là cây khế, phải không?	quyen-1/bai-07
 aac95743ea3b	Kore	Chim chích nấp trên cành chanh.	quyen-2/bai-13
 aad5c9cdf44b	Kore	vườn	quyen-2/bai-11
@@ -1335,10 +1453,13 @@ aaec8af78621	Kore	IÊNG	quyen-2/bai-12
 aaed775cae2c	Kore	Ở đó có hồ Ba Bể.	quyen-2/bai-09
 ab9cd161686a	Kore	Rồi. Năm kia tớ đã được gói bánh chưng rồi. / Chưa. Tớ chưa bao giờ được gói bánh chưng.	quyen-2/bai-10
 aba2583b49de	Kore	Mẹ chỉ cho bé: Giữa hồ có Tháp Rùa.	quyen-2/bai-10
+aba628eae126	Kore	Tôi muốn mua hai quả táo.	chuong-trinh/xep-bac
 abcaba06f514	Kore	Trong phòng khách có một bộ sô pha, một cái ti vi và một bức tranh.	quyen-2/bai-05
+ac3676a95d11	Kore	năm quả chuối	chuong-trinh/cv-b1-01
 ac3f150d0138	Kore	Tôi cần mua bánh mì cho cả nhà.	chuong-trinh/cv-b2-01
 ac5f31fd34e8	Kore	Có 1 hình chữ nhật.	quyen-1/bai-12
 ac7bce9a0ffb	Kore	Món ăn này ngon.	quyen-2/bai-18
+ac837ec2facb	Kore	Rất vui được gặp anh.	chuong-trinh/cv-b0-01
 ace78b6ce189	Kore	Không, tôi bị ho.	quyen-2/bai-19
 acfbf6ca0028	Kore	sửa quạt	chuong-trinh/cv-b2-07
 ad02fd2f826c	Kore	Anh Minh không thích phở, anh ấy thích ăn cơm tấm sườn.	chuong-trinh/cv-b2-01
@@ -1385,9 +1506,12 @@ b219869d33a8	Kore	ảo thuật	quyen-2/bai-17
 b2255414febf	Kore	Mẹ ơi, con chưa nấu cơm. Con đang học bài.	chuong-trinh/cv-b2-07
 b22730b39559	Kore	Ông ấy là bác sĩ.	quyen-1/bai-16
 b246732a0a2e	Kore	Tôi bị đau họng.	chuong-trinh/cv-b2-08
+b2468fb1386e	Kore	Anh tên là gì?	chuong-trinh/cv-b0-01
+b28f18650de4	Kore	Bà nhớ con lắm.	chuong-trinh/dv-01
 b2bc336b920a	Kore	nghĩ	quyen-2/bai-07
 b2c16124f683	Kore	Nghỉ hè, cả nhà Vũ về quê.	quyen-2/bai-09
 b2c7e0dd0d34	Kore	Tủ màu xanh hay tủ màu nâu cao hơn?	quyen-1/bai-19
+b2cad5834b18	Kore	Chị không cần mua gạo, nhà mình còn nhiều.	chuong-trinh/cv-b1-01
 b2e299ff439c	Kore	Đây là con voi.	quyen-1/bai-06
 b2ff0e55f82f	Kore	kênh	quyen-2/bai-13
 b2ffe8b9c918	Kore	Các bạn ấy thích chơi bóng chuyền sau giờ học.	chuong-trinh/cv-b2-09
@@ -1424,6 +1548,7 @@ b6b656d15573	Kore	Bạn cho tôi hỏi, bưu điện ở đâu?	quyen-2/bai-20
 b6c55bff2ba2	Kore	trượt tuyết	quyen-2/bai-17,chuong-trinh/cv-b2-09
 b6d97a51e28a	Kore	Xe buýt và ô tô con, xe nào nhỏ hơn?	quyen-1/bai-20
 b71d9dd72114	Kore	Anh cần nằm nghỉ hai ngày.	chuong-trinh/cv-b2-08
+b73573f51663	Kore	À, chị cũng muốn mua một quyển sổ nhỏ.	chuong-trinh/cv-b1-01
 b74a998fa14e	Kore	lê	chuong-trinh/cv-b2-02
 b74b15bed9d3	Kore	bánh bao	chuong-trinh/cv-b2-01
 b7674daf5951	Kore	Mùa hè ở Sài Gòn nóng hơn ở Đà Lạt.	chuong-trinh/cv-b2-05
@@ -1450,6 +1575,7 @@ ba2943cc2dd6	Kore	Người Việt dùng cả lịch dương và lịch âm.	chuo
 ba559a14be1d	Kore	tàu hoả	quyen-2/bai-16
 ba8f32ff92d3	Kore	Bà của Nga đã già.	quyen-2/bai-07
 baa960971b55	Kore	Ta cùng đi chơi	quyen-2/bai-14
+bab0ec5b6483	Kore	Ba.	chuong-trinh/xep-bac
 bab6fd79da8f	Kore	Nếu chưa nhận được thì nhắn mình, mình gửi lại.	chuong-trinh/cv-b2-10
 bac47a4d2987	Kore	Bố tôi thích câu cá hơn chơi cờ.	chuong-trinh/cv-b2-09
 bac90e5822fd	Kore	Vào đội, mèo khám phá ra một vụ trộm lớn.	quyen-2/bai-19
@@ -1457,16 +1583,19 @@ bae80f9e149d	Kore	b) Hình tròn màu gì?	quyen-1/bai-15
 bb0303992a6c	Kore	UÔI	quyen-2/bai-14
 bb0fce610d09	Kore	c) Hình chữ nhật màu gì?	quyen-1/bai-15
 bb2628c8c627	Kore	Cô ấy có phải là cảnh sát không?	quyen-1/bai-16
+bb38b1f53632	Kore	một con gà	chuong-trinh/cv-b1-01
 bb59cc29096e	Kore	3. Giờ nghỉ, em rủ bạn lên tầng 2.	quyen-2/bai-12
 bb5c930d386d	Kore	Con mèo đang ngủ.	quyen-1/bai-10
 bb60daf8e34e	Kore	Cảm ơn bạn, nhưng tôi không thích ớt.	quyen-2/bai-18
 bb7aed266229	Kore	Nhiệt độ cao nhất ba mươi lăm độ.	chuong-trinh/cv-b2-05
 bbb030b1152e	Kore	vườn mít	quyen-2/bai-11
 bbea210bb3b9	Kore	Ngày mai trời nắng, ba mươi hai độ.	chuong-trinh/cv-b2-05
+bbeb1e270b2d	Kore	Tuy trời rất lạnh nhưng anh ấy vẫn đi bơi.	chuong-trinh/xep-bac
 bc09e22d0e5f	Kore	Từ nhà đến trường, đi bộ mất bao lâu?	quyen-2/bai-20
+bc16fa2d4415	Kore	là	chuong-trinh/cv-b0-01
 bc177c2fb764	Kore	chụp ảnh	chuong-trinh/cv-b2-09
 bc2251e7036f	Kore	Bác sĩ dặn: chị nên uống nhiều nước ấm.	chuong-trinh/cv-b2-08
-bc2bda9d7913	Kore	chị	quyen-1/bai-02
+bc2bda9d7913	Kore	chị	quyen-1/bai-02,chuong-trinh/cv-b0-01
 bc59ca01db3d	Kore	Buổi tối, mẹ của Nam thường xem ti vi / ít khi đi xem hát / không bao giờ đi chợ.	quyen-2/bai-15
 bc68b3dfbefa	Kore	Cái bàn này dài.	quyen-1/bai-13
 bce0f7a41ad3	Kore	Trong phòng ngủ có 1 cái giường, 1 cái ghế và 1 cái tủ quần áo.	quyen-2/bai-03
@@ -1481,12 +1610,16 @@ be3b10af4ac0	Kore	Trong phòng khách có tủ lạnh, phải không?	quyen-2/ba
 be4775e17bab	Kore	Con rửa bát chưa?	chuong-trinh/cv-b2-07
 be4a49bb0c3d	Kore	Không phải. Đây là cây bưởi.	quyen-1/bai-07
 be50f9f53279	Kore	Vì tôi bị sốt.	quyen-2/bai-19
+be7171069a56	Kore	Cháu cảm ơn bác ạ.	chuong-trinh/cv-b0-01
 be83859384ec	Kore	Bạn thích mặc áo màu gì?	quyen-1/bai-20
 be8c962f70ae	Kore	Em đã cho cá ăn chưa? – Em chưa cho ăn. Em quên mất!	chuong-trinh/cv-b2-07
 beacc60162fd	Kore	Không phải. Đây là quả mít.	quyen-1/bai-10
 bed42c77b534	Kore	Người này đang làm gì?	quyen-2/bai-17
 bf2a7f28fc6b	Kore	Cháu không nên nói nhiều.	quyen-2/bai-19
 bf31721e08ef	Kore	Hình chữ nhật màu nâu.	quyen-1/bai-15
+bf437f6c8243	Kore	một quyển vở	chuong-trinh/cv-b1-01
+bf758297bff7	Kore	Con chào bà ạ.	chuong-trinh/dv-01
+bfdf051d185f	Kore	con cá	chuong-trinh/cv-b1-01
 bfe9c23a1fe7	Kore	Ở sạp này, xoài rẻ nhất.	chuong-trinh/cv-b2-02
 c028cf03cc31	Kore	ông	quyen-1/bai-02
 c030523f7ebe	Kore	bún chả	quyen-2/bai-18
@@ -1499,6 +1632,7 @@ c15540325eb9	Kore	cái bàn	quyen-1/bai-13
 c158275f0669	Kore	bão	chuong-trinh/cv-b2-05
 c161c6ac353f	Kore	Buổi tối, bố của Nam làm gì?	quyen-2/bai-15
 c17df15e6dda	Kore	o + e → ?	quyen-2/bai-20
+c1933d3f8031	Kore	Tôi tên là Mai.	chuong-trinh/cv-b0-01
 c1a85801422f	Kore	nem rán	quyen-2/bai-18
 c1efb79b2caa	Kore	Bà Huyền làm nghề gì?	quyen-1/bai-16
 c205c6977dde	Kore	5 giờ sáng	chuong-trinh/cv-b2-04
@@ -1508,6 +1642,7 @@ c2698b281707	Kore	cua đá	quyen-2/bai-03
 c2793ae000c1	Kore	Chúng ta sẽ gặp nhau ở cổng công viên.	chuong-trinh/cv-b2-04
 c2b826462fec	Kore	Emma thích ăn gì?	quyen-2/bai-20
 c2d9469bd4b0	Kore	chích	quyen-2/bai-13
+c2e155834ba7	Kore	Anh ấy là kỹ sư.	chuong-trinh/cv-b0-01
 c306a234152a	Puck	Bạn sống ở đâu?	quyen-2/bai-06
 c30dabb4221e	Kore	thẻ	quyen-2/bai-08
 c312c8804887	Kore	Quyển sách ở trên cái bàn.	quyen-1/bai-17
@@ -1543,8 +1678,10 @@ c6c8f63a500b	Kore	Tôi thích đội mũ màu đỏ.	quyen-1/bai-20
 c6d0c317cd6a	Kore	Con thỏ này to, phải không?	quyen-1/bai-13
 c6df7f97f14b	Kore	Cái ghế này nặng, phải không?	quyen-1/bai-13
 c73138c23b3b	Kore	Nghé có cỏ.	quyen-2/bai-07
+c7d678d0e617	Kore	Tôi tên là Anna.	chuong-trinh/cv-b0-01
 c7f199655630	Kore	Gió đẩy buồm thuyền.	quyen-2/bai-20
 c83702e452b5	Kore	Trong phòng ăn có 1 bộ bàn ăn và 1 cái tủ lạnh.	quyen-2/bai-03
+c8669c74c65e	Kore	Tôi là người Việt Nam.	chuong-trinh/cv-b0-01
 c893ac4a26cb	Kore	Anh ấy bị đau răng.	quyen-2/bai-19
 c8f8a4b6942b	Kore	Có hai cái ghế.	quyen-1/bai-15
 c930304eee2c	Leda	Có. Tớ đã đi Vũng Tàu.	quyen-2/bai-07
@@ -1572,6 +1709,7 @@ cd46edccc76f	Kore	vẽ tranh	chuong-trinh/cv-b2-09
 cd812cdd7ad4	Kore	tắm	chuong-trinh/cv-b2-03
 cd83097e745f	Kore	Bạn cho tôi hỏi, công viên ở đâu?	quyen-2/bai-20
 cd99620a0fc6	Kore	Con bị đau bụng từ hôm qua.	chuong-trinh/cv-b2-08
+cda0725d294a	Kore	Tôi là người Canada.	chuong-trinh/cv-b0-01
 cdbf7c0f8bb7	Kore	Bạn cho tôi hỏi, nhà sách ở đâu?	quyen-2/bai-20
 cdf96d9a1966	Kore	Chị ấy làm việc ở đâu?	quyen-2/bai-01
 ce249ff68cf0	Kore	Bây giờ trời đang nắng.	chuong-trinh/cv-b2-05
@@ -1580,10 +1718,11 @@ ce7f4814310f	Kore	Có. Tôi biết vẽ.	quyen-1/bai-15
 ce9a64fac19f	Kore	thức dậy	chuong-trinh/cv-b2-03
 cea7462a5902	Kore	nón lá	quyen-2/bai-11
 ced600a26cc2	Kore	gửi thư	quyen-2/bai-14
-ced9ee0b7369	Kore	cá	chuong-trinh/cv-b2-01
+ced9ee0b7369	Kore	cá	chuong-trinh/cv-b2-01,chuong-trinh/dv-01
 cef0994de107	Kore	a) – Cậu có hay đi xe không? (Em trả lời: Có)	quyen-2/bai-14
 cf09f5bc5ad9	Kore	Đây là em họ của Nam.	quyen-2/bai-01
 cf6cbb7a6067	Kore	Có. Bạn ấy đá bóng giỏi.	quyen-2/bai-15
+cf81a046fd9a	Kore	Viết sai cũng không sao, bà đọc được hết.	chuong-trinh/dv-01
 cf98499e328a	Kore	Bệnh nhân: Cháu nói nhiều được không?	quyen-2/bai-19
 cfa914a080fe	Puck	Bạn đi Vũng Tàu vào mùa đông à?	quyen-2/bai-07
 cfb2bb04d640	Kore	ngựa	quyen-2/bai-07
@@ -1592,6 +1731,7 @@ d02472bc73aa	Kore	Bạn ấy đang tập thể dục.	quyen-2/bai-11
 d0c1e5558324	Kore	Hôm nay là thứ Năm.	quyen-1/bai-14
 d0c294bae4b9	Kore	Chị Tâm thế nào?	quyen-2/bai-02
 d0d3e014603b	Kore	Hôm qua tôi đã gặp anh Nam ở quán cà phê.	chuong-trinh/cv-b2-04
+d0f03feb2539	Kore	Mẹ nấu canh chua cá.	chuong-trinh/dv-01
 d112cc200722	Kore	Bạn Liên thế nào?	quyen-2/bai-02
 d1144781e17b	Kore	Chị ấy thích nấu ăn cho cả nhà.	chuong-trinh/cv-b2-09
 d13b806f7894	Kore	bơi lội	quyen-2/bai-14
@@ -1616,6 +1756,7 @@ d346de20174c	Kore	Kia là con mèo.	quyen-1/bai-10
 d34b59cd6b3c	Kore	Nếu cháu muốn gửi hàng to thì lên trên tầng hai.	chuong-trinh/cv-b2-06
 d34c7772715b	Kore	Em đến chưa? – Em đang trên đường, mười phút nữa em tới.	chuong-trinh/cv-b2-04
 d36fb94e7781	Kore	Bé nô đùa.	quyen-2/bai-05
+d377aa7c9a1d	Kore	Dự báo thời tiết: ngày mai Hà Nội có mưa rào.	chuong-trinh/cv-b2-05
 d37e70a5e614	Kore	vượt lên	quyen-2/bai-11
 d3a7cf96fa0f	Kore	a) Bạn em chưa biết bơi.	quyen-2/bai-15
 d3adfe6ad1b1	Kore	Cháu bị làm sao?	quyen-2/bai-20
@@ -1623,14 +1764,17 @@ d3c3b3371f85	Kore	TAI	quyen-2/bai-14
 d3ef61ed89a2	Kore	Cậu có thích múa không?	quyen-1/bai-11
 d414ecca4f1c	Kore	thuở bé	quyen-2/bai-16
 d44349c8b579	Kore	tập yoga	chuong-trinh/cv-b2-09
+d4916bda3272	Kore	Bà Lan bảy mươi tuổi.	chuong-trinh/cv-b0-01
 d4b6e5d29e0b	Kore	Hôm qua con lau nhà rồi, nên hôm nay không cần lau nữa.	chuong-trinh/cv-b2-07
 d4c11a536591	Kore	Con vẹt mỏ khoằm.	quyen-2/bai-20
 d4cb01fb7a65	Kore	Chú Minh đi làm bằng gì?	quyen-2/bai-16
 d4d757e91abc	Kore	Bạn đã đổ rác chưa?	chuong-trinh/cv-b2-07
 d4de7cb6ec9a	Kore	Lọ hoa ở đâu?	quyen-1/bai-17
+d4e2cf3463a7	Kore	Tôi muốn mua một chiếc áo mưa.	chuong-trinh/cv-b1-01
 d52628c9e3d9	Kore	Không phải. Đây là quả táo.	quyen-1/bai-10
 d565fe319ed9	Kore	Một lát sau, thỏ nâu đã nhổ được rất nhiều cà rốt.	quyen-2/bai-15
 d5963f826243	Kore	Anh ấy thích uống trà đá.	chuong-trinh/cv-b2-01
+d59dbae2fd57	Kore	Chào bạn! Bạn khoẻ không?	chuong-trinh/cv-b0-01
 d5a21dd6a3d0	Kore	Bác ấy làm việc ở bệnh viện.	quyen-2/bai-01
 d5ae51978b9c	Kore	Chị nói thế nào?	quyen-2/bai-05
 d607456d667b	Kore	Mẹ tôi cần mua một bó rau muống.	chuong-trinh/cv-b2-01
@@ -1653,9 +1797,11 @@ d77dcd647e62	Kore	voi	quyen-2/bai-15
 d7bd724bb3f8	Kore	Người ấy đang đi xe máy.	quyen-2/bai-17
 d815269b50f5	Kore	Hôm nay là ngày 1.	quyen-1/bai-14
 d8318e96fa94	Kore	Bạn đi khi nào?	quyen-2/bai-08
+d84ca2a4191c	Kore	Con kể cho bà nghe ở trường có gì vui.	chuong-trinh/dv-01
 d861a74beb93	Kore	sương mù	chuong-trinh/cv-b2-05
 d86fa6892e78	Kore	Chị Liên đang hát.	quyen-1/bai-11
 d8791e76258e	Kore	mứt	quyen-2/bai-11
+d87d2255bddc	Kore	Bà cho con kẹo dừa.	chuong-trinh/dv-01
 d885cc1e50c1	Kore	Không. Bút chì màu vàng ngắn.	quyen-1/bai-15
 d88ea6cf4e08	Kore	đau lưng	chuong-trinh/cv-b2-08
 d8a5a6e7c168	Kore	Bọn trẻ thích ăn kem.	chuong-trinh/cv-b2-01
@@ -1668,10 +1814,12 @@ d90da10f88ec	Kore	Victor là người Pháp.	quyen-2/bai-20
 d91877a679ea	Kore	Chị cảm ơn em. Hẹn gặp em!	chuong-trinh/cv-b2-04
 d919f7a23e78	Kore	Bây giờ là 6 giờ.	quyen-2/bai-11
 d946a306ecce	Kore	Em quét nhà rồi, nhưng chưa rửa bát.	chuong-trinh/cv-b2-07
+d94e7183dd18	Kore	Em đang ở siêu thị à?	chuong-trinh/cv-b1-01
 d987e933e311	Kore	Bà bán ba loại gạo. Gạo tám là loại thơm nhất trong ba loại.	chuong-trinh/cv-b2-02
 d99d8f486ac3	Kore	Chị ấy trang điểm trước khi ra khỏi nhà.	chuong-trinh/cv-b2-03
 d9d9fee9767a	Kore	Hồ có cá to.	quyen-2/bai-09
 d9ebfc5ad14e	Kore	Con rửa rồi ạ.	chuong-trinh/cv-b2-07
+da30f66b3a31	Kore	Mình đi siêu thị nhé!	chuong-trinh/cv-b1-01
 da402aa98e25	Kore	Thấy mèo, họ nguây nguẩy bỏ đi.	quyen-2/bai-19
 da43f3283e75	Kore	Anh chưa đổ rác, nhưng tưới cây rồi.	chuong-trinh/cv-b2-07
 da62766f29e1	Kore	câu cá	chuong-trinh/cv-b2-09
@@ -1683,9 +1831,12 @@ db0392089fde	Kore	Chị đã đi khám chưa? – Chị đi khám rồi em ạ. 
 db65f70c0144	Kore	xoài	chuong-trinh/cv-b2-02
 dbc05c21f45c	Kore	Trong phòng làm việc có 1 cái bàn, 1 cái máy tính và 1 cái ghế.	quyen-2/bai-03
 dbe279201af6	Kore	Món ăn này cay.	quyen-2/bai-18
+dc28e8699728	Kore	Em chào anh ạ.	chuong-trinh/cv-b0-01
 dc48d5c2eac0	Kore	Mười một giờ tôi đi ngủ. Tôi đọc sách nửa tiếng trước khi đi ngủ.	chuong-trinh/cv-b2-03
+dc85554cdd72	Kore	con mèo	chuong-trinh/cv-b1-01
 dc89c27b76f4	Kore	Hôm nay, trời mát, 22 độ.	quyen-2/bai-06
 dc945415cb52	Kore	Quyển vở màu trắng có to không?	quyen-1/bai-15
+dcce2952770c	Kore	Tất cả khoảng hai trăm nghìn đồng.	chuong-trinh/cv-b1-01
 dce1f40d5fdf	Kore	mũ đỏ	quyen-2/bai-04
 dd017780504e	Kore	Anh Nam tắt đèn trước khi ra khỏi phòng.	chuong-trinh/cv-b2-03
 dd050a2ecb7d	Kore	CẤM VẬT NUÔI	quyen-2/bai-13
@@ -1699,6 +1850,7 @@ dd7ad79135ae	Kore	Yuto là người nước nào?	quyen-2/bai-18,quyen-2/bai-20
 ddbfd9a5cb71	Kore	thứ sáu	chuong-trinh/cv-b2-04
 ddd0af9928d0	Kore	Bạn nhận được quà chưa?	chuong-trinh/cv-b2-10
 de0052cf65d2	Kore	Kiến nép bên gốc nấm.	quyen-2/bai-13
+de12301c5e0f	Kore	một chiếc xe đạp	chuong-trinh/cv-b1-01
 de1ecf4c3341	Kore	Con nấu cơm rồi, mẹ ạ.	chuong-trinh/cv-b2-07
 de41cef0e31f	Kore	Bạn ấy bơi có nhanh không? (Em trả lời: Không)	quyen-2/bai-15
 de449d320a61	Kore	Cái bàn nhỏ có cao không?	quyen-1/bai-15
@@ -1706,6 +1858,7 @@ de78362188e1	Kore	Anh trai tớ rất thân thiện.	quyen-2/bai-05
 de7dd923bbf2	Kore	Trưa nay cả nhóm làm việc muộn, nên mình nhờ bạn mua đồ ăn trưa nhé.	chuong-trinh/cv-b2-01
 dec5adaf8520	Kore	Bạn nhớ lấy hoá đơn nhé, chiều nay mình gửi tiền lại cho bạn.	chuong-trinh/cv-b2-01
 dec6d682a865	Kore	Anh ấy bị đau lưng vì ngồi nhiều.	chuong-trinh/cv-b2-08
+df2d08a6501c	Kore	bạn	chuong-trinh/cv-b0-01
 df51c0a4dee3	Kore	Chị Mây đi du lịch bằng gì?	quyen-2/bai-16
 df80c43d9c42	Kore	Cảm ơn bạn, tôi rất thích sữa.	quyen-2/bai-18
 dfd2a579606f	Kore	Bạn ấy (Anh ấy / Chị ấy) bị đau bụng.	quyen-2/bai-19
@@ -1714,6 +1867,7 @@ e02c43291a11	Kore	nhị	quyen-2/bai-06
 e03cf83bee4a	Kore	Tủ màu xanh cao hơn tủ màu nâu.	quyen-1/bai-19
 e042fcd0781a	Kore	Ô tô màu vàng hay ô tô màu đỏ rẻ hơn?	quyen-1/bai-19
 e067573f161b	Kore	bông súng	quyen-2/bai-12
+e083193229c2	Kore	Con viết cho bà một tin nhắn ngắn nhé.	chuong-trinh/dv-01
 e092b90c2c4e	Kore	Từ nhà đến trường, đi xe đạp mất bao lâu?	quyen-2/bai-16
 e0b6c20b8921	Kore	Hai mẹ con ấy đang đi bộ.	quyen-2/bai-17
 e0ed33692787	Kore	đám cưới	chuong-trinh/cv-b2-10
@@ -1782,6 +1936,7 @@ e93f2841ded0	Kore	SÔNG	quyen-2/bai-12
 e94decee94cf	Kore	sấm chớp	quyen-2/bai-10
 e9abe025a7f4	Kore	Bạn Hùng thế nào?	quyen-2/bai-05
 e9c07b4c48e3	Kore	Hôm nay trời ấm bằng hôm qua, đều hai mươi lăm độ.	chuong-trinh/cv-b2-05
+e9c5fd86abc2	Kore	chao	chuong-trinh/cv-b0-01
 e9d7285e942a	Kore	Mời bạn ăn bún chả!	quyen-2/bai-18
 e9edd010a8db	Kore	Hẹn gặp bạn tối thứ bảy nhé!	chuong-trinh/cv-b2-10
 e9f4b6e68a75	Kore	25 độ	chuong-trinh/cv-b2-05
@@ -1804,10 +1959,14 @@ ecf251a0d384	Kore	Kính chào quý vị, sau đây là bản tin thời tiết n
 ed32a0f94977	Kore	Em chơi ạ.	quyen-1/bai-03
 ed42c3d81ad6	Kore	Huế có sông Hương rất đẹp.	quyen-2/bai-16
 ed4de5057efa	Kore	Sau khi ăn tối, tôi đi dạo với con chó của tôi.	chuong-trinh/cv-b2-03
+ed4f3bd4f6b7	Kore	Con thích ăn kem.	chuong-trinh/dv-01
 ed9375b56b6f	Kore	Tớ ăn trưa lúc 11 giờ 30 phút.	quyen-2/bai-11
 edaa2f4d1232	Kore	dòng kênh	quyen-2/bai-13
 edb9b6b0d8a0	Kore	Cô My rất hiền.	quyen-2/bai-02
 edecd070ebf1	Kore	Có 6 bông hoa.	quyen-1/bai-08
+ee163756afcd	Kore	Anh ấy thích con mèo này.	chuong-trinh/cv-b1-01
+ee2247b08994	Kore	Bạn ơi, mình đến quán rồi. Bạn đang ở đâu?	chuong-trinh/cv-b2-10
+ee3760c10462	Kore	Các bạn nói: Cháu chào bà ạ!	chuong-trinh/cv-b0-01
 eebcb907da76	Kore	MÁY	quyen-2/bai-14
 eec1809d9a69	Kore	Tôi là người Trung Quốc.	quyen-2/bai-18
 eed175eda7fd	Kore	lau nhà	chuong-trinh/cv-b2-07
@@ -1824,6 +1983,7 @@ ef9d025502e3	Kore	Cháu không nên ăn nhiều.	quyen-2/bai-19,quyen-2/bai-20
 efa6dbbc4fe5	Kore	Tôi là người Nga.	quyen-2/bai-18
 efc696c2d41d	Kore	Tôi không thích xem ti vi lắm, vì tôi thấy hơi chán.	chuong-trinh/cv-b2-09
 f00d6e4d460d	Kore	Chú hề làm ảo thuật với con vẹt mỏ khoằm.	quyen-2/bai-17
+f013d9de48a8	Kore	Con cảm ơn bà vì món quà ạ.	chuong-trinh/dv-01
 f02c1395dc7c	Kore	Phải. Mẹ đang rửa rau. / Không phải. Mẹ đang nấu cơm.	quyen-2/bai-04
 f0429362a5d3	Kore	Con gấu đang đọc sách.	quyen-1/bai-11
 f083de3e185c	Kore	Không, trong phòng khách không có tủ lạnh.	quyen-2/bai-03
@@ -1852,6 +2012,7 @@ f3391af3776c	Kore	Sầu riêng đắt nhất chợ.	chuong-trinh/cv-b2-02
 f33b88a678cd	Kore	Bây giờ là 3 giờ.	quyen-2/bai-15
 f34fa2abda75	Kore	Ngủ rồi đấy ạ.	quyen-2/bai-15
 f3b6f8398c97	Kore	nước cam	chuong-trinh/cv-b2-01
+f3cb2bc110e7	Kore	một cái bút	chuong-trinh/cv-b1-01
 f3d7ea5c0264	Kore	Con mèo có mấy tai?	quyen-1/bai-09
 f3f5c0762a80	Kore	KỊCH	quyen-2/bai-13
 f3fc9461ae35	Kore	Có (Không). Tớ thích (không thích) múa.	quyen-1/bai-11
@@ -1863,6 +2024,8 @@ f4b4d188e9c3	Kore	Cháu nên nghỉ ngơi. Cháu không nên xem ti vi.	quyen-2/
 f4e66d0a92d5	Kore	thứ ba	chuong-trinh/cv-b2-04
 f52ac7422ef1	Kore	Chú hề tóc xoăn tít, mặc áo loè loẹt.	quyen-2/bai-17
 f53721e2aacc	Kore	Chị Tâm rất chăm chỉ.	quyen-2/bai-02
+f542e11298af	Kore	ảnh	chuong-trinh/cv-b0-01
+f5572b1c8983	Kore	Hè này con về quê với bà nhé!	chuong-trinh/dv-01
 f5635c5fcee4	Kore	Quả bóng ở đâu?	quyen-1/bai-17
 f5d06b5f2bac	Kore	dù đỏ	quyen-2/bai-03
 f5e773bd6586	Kore	về quê	quyen-2/bai-09
@@ -1872,17 +2035,19 @@ f6379bedaaf8	Kore	Yến đến lớp.	quyen-2/bai-11
 f63fa7e253af	Kore	Bạn Hoa rất dễ thương.	quyen-2/bai-05
 f6646e55eb5c	Kore	Tôi thích mặc áo màu cam.	quyen-1/bai-20
 f67395a1b57a	Kore	Bây giờ là 11 giờ 30 phút.	quyen-2/bai-11
-f6d517a1c3e2	Kore	Tôi gọi được món và nói được điều tôi muốn, thích, cần.	chuong-trinh/cv-b2-01
 f740709964aa	Kore	Chọn hội thoại đúng với hình:	quyen-2/bai-19
 f740e96a5489	Kore	Bà đang quét dọn. Hai cháu quét giúp bà được không?	quyen-2/bai-05
 f771b53b7062	Kore	hắt hơi	chuong-trinh/cv-b2-08
 f78457492af9	Kore	Siêu thị cách nhà khoảng 300 mét.	quyen-2/bai-17
 f79a7d962d40	Kore	Mẹ gà hỏi con:	quyen-2/bai-15
 f7b76665d39f	Kore	chú hề	quyen-2/bai-06
-f7cf4ba86753	Kore	hai quả cam	chuong-trinh/cv-b2-02
+f7baf0180178	Kore	Tôi thích con mèo này.	chuong-trinh/cv-b1-01
+f7cf4ba86753	Kore	hai quả cam	chuong-trinh/cv-b1-01,chuong-trinh/cv-b2-02
+f7d69a942369	Kore	con chó	chuong-trinh/cv-b1-01
 f7d9e6073052	Puck	Bây giờ ở Tokyo bao nhiêu độ?	quyen-2/bai-06
 f80122b0c685	Kore	Mùa đông ở đây lạnh hơn Hà Nội nhiều.	chuong-trinh/cv-b2-05
 f82cc14806ff	Kore	Buổi trưa tôi ăn cơm ở gần công ty, sau đó nghỉ khoảng hai mươi phút.	chuong-trinh/cv-b2-03
+f83f0cdd38d3	Kore	Chúng ta học tiếng Việt cùng nhau.	chuong-trinh/cv-b0-01
 f86ee2b517b5	Kore	Con chó ở dưới bàn.	quyen-1/bai-20
 f904960fd34a	Kore	Mẹ tớ rất hiền.	quyen-2/bai-05
 f950af692288	Kore	Này bạn chim ơi!	quyen-2/bai-14
@@ -1901,6 +2066,7 @@ fb0430515ea9	Kore	Đây là mẹ của em.	quyen-2/bai-05
 fb06530d1aac	Kore	Vì sao bạn cần uống thuốc?	quyen-2/bai-19
 fb50b2fbbb8f	Kore	Trời mưa, chúng tôi đứng dưới mái hiên cho khỏi ướt.	chuong-trinh/cv-b2-06
 fbd83bfeb1b2	Kore	trong hộp	chuong-trinh/cv-b2-06
+fbd938f4e485	Kore	ba quyển sách	chuong-trinh/cv-b1-01
 fbf87229dbc8	Kore	Trước khi về nhà, tôi thường ghé chợ mua rau và hoa quả.	chuong-trinh/cv-b2-03
 fbffa150d73b	Kore	Chào chị, cho tôi xem thực đơn.	chuong-trinh/cv-b2-01
 fc26232236c8	Kore	Con không giúp mẹ được ạ. Con không biết nấu cơm.	quyen-2/bai-04
@@ -1923,6 +2089,7 @@ fd99efbd5d6a	Kore	Xin chào mọi người, tôi tên là Daniel, tôi đến t�
 fdab71ce808a	Kore	nô đùa	quyen-2/bai-04
 fdb300171b73	Kore	Bạn tôi không thích hành, chị cho bạn ấy một bát phở gà không hành nhé.	chuong-trinh/cv-b2-01
 fdc76dd1435c	Kore	Mẹ cho bé ra Bờ Hồ.	quyen-2/bai-10
+fdfb4e3ee48c	Kore	Đây là chị Sara.	chuong-trinh/cv-b0-01
 fe05a23a7c3f	Kore	nhà	quyen-2/bai-06
 fe3a7a6ee9b2	Kore	Chim bay trên trời	quyen-2/bai-14
 fe3f88d07886	Kore	Chị đi chợ rồi, nhưng chưa nấu cơm.	chuong-trinh/cv-b2-07
@@ -1931,6 +2098,7 @@ fe8abc758251	Kore	Chú nhoẻn cười và huýt sáo rất vui.	quyen-2/bai-17
 fe930b7f99c0	Kore	Sạp này đông nhất chợ.	chuong-trinh/cv-b2-02
 fe93bb2f0e3e	Kore	ăn kem	chuong-trinh/cv-b2-08
 fecffd90a5ad	Kore	Từ nhà đến công viên, đi xe đạp mất 12 phút.	quyen-2/bai-20
+feda3e8f822c	Kore	cô	chuong-trinh/dv-01
 fee2ceae9a8e	Kore	Mời bạn ăn bánh mì!	quyen-2/bai-18
 ff121e7a819a	Kore	Cuối tuần này, miền Bắc sẽ đón một đợt không khí lạnh, trời rét hơn.	chuong-trinh/cv-b2-05
 ff20a20a0c85	Kore	Lan thích mặc váy màu hồng hoặc màu tím.	quyen-1/bai-18

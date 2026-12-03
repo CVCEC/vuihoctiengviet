@@ -34,15 +34,17 @@ for (const b of dsBai) {
     cau.get(k).bai.add(b.ten);
   });
 }
-// Chương trình CVCEC (Bậc 2–5): chuong-trinh/cv-bX-NN/data.js – mọi câu do CV.cauCanDoc liệt kê, giọng Kore
+// Chương trình CVCEC (Bậc 0–5 cho người lớn, tuyến Đọc – viết dv-NN): chuong-trinh/<mã>/data.js – mọi câu do CV.cauCanDoc liệt kê, giọng Kore
+// Bài xếp bậc chuong-trinh/xep-bac/data.js: câu nghe do XB.cauCanDoc liệt kê (Đợt D, 03-12-2026)
 const CV = require(path.join(ROOT, 'chuong-trinh/cv.js'));
+const XB = require(path.join(ROOT, 'chuong-trinh/xep-bac/xep-bac.js'));
 const dsCV = [];
 const dCV = path.join(ROOT, 'chuong-trinh');
 if (fs.existsSync(dCV)) for (const b of fs.readdirSync(dCV).sort()) {
   const f = path.join(dCV, b, 'data.js');
-  if (!/^cv-b\d-\d\d$/.test(b) || !fs.existsSync(f)) continue;
+  if (!/^(cv-b\d-\d\d|dv-\d\d|xep-bac)$/.test(b) || !fs.existsSync(f)) continue;
   delete require.cache[require.resolve(f)];
-  const D = require(f), ds = CV.cauCanDoc(D);
+  const D = require(f), ds = b === 'xep-bac' ? XB.cauCanDoc(D) : CV.cauCanDoc(D);
   dsCV.push({ thuMuc: path.join(dCV, b), ten: 'chuong-trinh/' + b, D, ds });
   ds.forEach(chu => {
     const k = G.khoa(CV.GIONG, chu);
@@ -115,7 +117,7 @@ for (const b of dsCV) {
   });
   fs.writeFileSync(path.join(b.thuMuc, 'am-ai.js'), '/* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */\nvar AM_AI = ' + JSON.stringify(map, null, 0).replace(/","/g, '",\n"') + ';\n');
   tong += ds.length;
-  if (ds.length) nhom.push({ ten: b.ten, tieuDe: 'Chương trình CVCEC – ' + b.D.ma + ': ' + b.D.ten, ds });
+  if (ds.length) nhom.push({ ten: b.ten, tieuDe: 'Chương trình CVCEC – ' + b.D.ma + ': ' + (b.D.ten || 'Bài xếp bậc'), ds });
 }
 
 // Trang nghe thử

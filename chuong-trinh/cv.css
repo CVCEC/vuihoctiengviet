@@ -163,3 +163,15 @@
 .cv-kq-ket { margin: 8px 0 0; font-weight: 800; }
 .cv-bai-mau .cv-cau { margin: 0 0 4px; font-weight: 700; }
 .cv-kn-chu { font-weight: 700; color: var(--ttv-chu-phu); font-size: .8rem; }
+
+/* Đợt D (03-12-2026): nút EN của bài Bậc 0–1 cho người lớn và tuyến Đọc – viết; tình huống trước câu điền; "không cần từ" */
+.cv-nut-en { justify-self: start; min-width: 56px; padding: 0 14px; }
+.cv-nut-en[aria-pressed="true"] { border-color: var(--ttv-chu); color: var(--ttv-chu); background: var(--ttv-goc-nhat); }
+.cv-dich-luot { margin: -6px 0 12px; }
+.cv-dich-nho { font-size: .88rem; font-weight: 700; margin-top: 2px; }
+.cv-boi-canh { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font-weight: 700; color: var(--ttv-chu-phu); }
+.cv-boi-bieu { font-size: 2.2rem; line-height: 1; }
+.cv-khong-tu { font-size: 1rem; font-style: italic; }
+.cv-cho-trong.bo-trong { min-width: 2.5em; }
+.cv-chon.bon { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 600px) { .cv-chon.bon { grid-template-columns: 1fr; } }

@@ -30,11 +30,27 @@
        loai "viet": { tinhHuong, y, kieu: 'cau' | 'danh-sach', soCau: [ít nhất, nhiều nhất], canDung: [{ ten:{vi,en}, tu:[…] }], mau }.
          Máy chấm hình thức trên máy (số câu/dòng, từ cần dùng, so chữ đã chuẩn hoá NFC); bài viết không lưu, không gửi.
          hoatDong "viet".
-     Ngưỡng 80% tính trên các lượt trò chơi và câu hỏi đoạn nghe (đo khách quan); nhiệm vụ nói/viết hiện riêng ở bước 5. */
+     Ngưỡng 80% tính trên các lượt trò chơi và câu hỏi đoạn nghe (đo khách quan); nhiệm vụ nói/viết hiện riêng ở bước 5.
+   Đợt D (CVCEC duyệt theo bình duyệt chuyên môn, 03-12-2026) – thêm trường TUỲ CHỌN, bài Bậc 2 cũ không phải sửa:
+     – dien-tu: cungDung: [chỉ số] = các lựa chọn cũng đúng (ví dụ có hay không có "đã" khi câu đã có từ chỉ thời gian);
+       lựa chọn '∅' = "không cần từ" (hiện chữ UI.khongTu, câu đọc không có từ); ghiChu {vi,en} hiện sau khi đúng;
+       bieu + boiCanh {vi,en}: tranh và lời tả tình huống (ai nói với ai) đặt trước câu, không đọc thành tiếng.
+     – en trên mỗi lượt (chon-tranh, dien-tu, xep-cau): nghĩa tiếng Anh của câu, hiện sau khi làm xong lượt;
+       doanNghe.dich [câu tiếng Anh] song song với cau; câu hỏi nghe có chonEn; nhiệm vụ nói có mauEn.
+     – BAI_HOC.nutEn = true (bài Bậc 0–1 cho người lớn, tuyến Đọc – viết): ở tiếng Việt có nút "EN" bật/tắt nghĩa tiếng Anh
+       (ở English luôn hiện). Trạng thái nút chỉ nằm trong bộ nhớ trang (không localStorage).
+     – chon-tranh: tranh có doc: false (chữ viết sai cố ý, ví dụ "ká") thì không đưa vào danh sách câu cần đọc.
+     – xep-cau: gợi ý tra theo 'vaiĐúng>vaiChạm', rồi '>vaiChạm' (ví dụ '>nhe': "nhé" đứng cuối câu).
+     – mau.noi: dấu nối giữa các ô công thức (mặc định "+"); tiep.nhan {vi,en}: chữ trên nút "Bài tiếp". */
 (function (root) {
   'use strict';
   const GIONG = 'Kore';
   const sach = t => String(t).normalize('NFC').replace(/^\s*[–—-]\s*/, '').replace(/\s+/g, ' ').trim();
+  const KHONG_TU = '∅';
+  // Các lựa chọn được tính là đúng ở một lượt điền từ (dung + cungDung)
+  const dungDs = l => [l.dung].concat(l.cungDung || []);
+  // Câu đầy đủ khi điền lựa chọn k ('∅' = bỏ trống); không để khoảng trắng trước dấu câu
+  const dienCau = (l, k) => sach([l.truoc, l.chon[k] === KHONG_TU ? '' : l.chon[k], l.sau].join(' ')).replace(/\s+([.,!?…;:])/g, '$1');
 
   // Mọi câu tiếng Việt trang có thể đọc thành tiếng (dùng cho tools/thieu_tieng.js – danh sách giọng AI của kho)
   function cauCanDoc(D) {
@@ -43,9 +59,9 @@
     them(D.mucTieu.chu);
     D.mau.cau.forEach(c => them(c.chu));
     D.troChoi.forEach(tc => tc.luot.forEach(l => {
-      if (tc.loai === 'chon-tranh') { them(l.chu); l.tranh.forEach(t => them(t.ten)); }
+      if (tc.loai === 'chon-tranh') { them(l.chu); l.tranh.forEach(t => { if (t.doc !== false) them(t.ten); }); }
       else if (tc.loai === 'xep-cau') them(l.manh.map(m => m[0]).join(' '));
-      else if (tc.loai === 'dien-tu') them(l.truoc + ' ' + l.chon[l.dung] + ' ' + l.sau);
+      else if (tc.loai === 'dien-tu') dungDs(l).forEach(k => them(dienCau(l, k)));
     }));
     if (D.doanNghe) D.doanNghe.cau.forEach(them);
     if (D.nhiemVu && D.nhiemVu.loai === 'noi') D.nhiemVu.mau.forEach(them);
@@ -80,12 +96,15 @@
     const diem = tieuChi.filter(x => x.dat).length;
     return { tieuChi, so, diem, toi: tieuChi.length, dat: diem === tieuChi.length };
   }
-  if (typeof module !== 'undefined' && module.exports) { module.exports = { cauCanDoc, GIONG, sach, chamViet, demTieng }; return; }
+  if (typeof module !== 'undefined' && module.exports) { module.exports = { cauCanDoc, GIONG, sach, chamViet, demTieng, dungDs, dienCau, KHONG_TU }; return; }
 
   const doc = root.document;
   const nfc = s => String(s == null ? '' : s).normalize('NFC');
   const nn = () => { try { if (root.VHNN) return VHNN.nn(); if (root.TTV && TTV.ngonNgu) return TTV.ngonNgu() === 'en' ? 'en' : 'vi'; } catch (e) {} return 'vi'; };
   const tx = o => (o && typeof o === 'object') ? (nn() === 'en' ? o.en : o.vi) : o;
+  // Nghĩa tiếng Anh của câu bài học: luôn hiện ở English; ở tiếng Việt chỉ hiện khi bài có nút EN và người học bật
+  let moEn = false;
+  const enHien = () => nn() === 'en' || moEn;
   // phần tử chữ hướng dẫn: { vi, en } → chữ theo ngôn ngữ, gắn lang để bộ song ngữ không dịch lại
   function $(tag, cls, chu) {
     const e = doc.createElement(tag); if (cls) e.className = cls;
@@ -149,7 +168,10 @@
     datHT: { vi: 'Đạt hình thức. So với bài mẫu nhé!', en: 'Form OK. Compare with the model!' },
     chuaHT: { vi: 'Chưa đạt: sửa dòng có ✗ rồi kiểm tra lại.', en: 'Not yet: fix the ✗ lines and check again.' },
     vietTiep: { vi: 'Tiếp →', en: 'Next →' },
-    tuDG: { vi: 'tự đánh giá', en: 'self-check' }, ht: { vi: 'hình thức', en: 'form' }
+    tuDG: { vi: 'tự đánh giá', en: 'self-check' }, ht: { vi: 'hình thức', en: 'form' },
+    // Đợt D
+    khongTu: { vi: '(không cần từ)', en: '(no word needed)' },
+    nutEn: { vi: 'EN', en: 'EN' }, nutEnNhan: { vi: 'Hiện nghĩa tiếng Anh', en: 'Show English meaning' }
   };
   const KY_NANG = { nghe: { vi: 'Nghe', en: 'Listening', bieu: '🎧' }, noi: { vi: 'Nói', en: 'Speaking', bieu: '🗣️' }, doc: { vi: 'Đọc', en: 'Reading', bieu: '📖' }, viet: { vi: 'Viết', en: 'Writing', bieu: '✍️' } };
   // trò nào đo kỹ năng nào (để vẽ tiến độ kỹ năng ở bước 5). Xếp câu từ mảnh có sẵn là đọc hiểu trật tự câu, không phải viết.
@@ -198,7 +220,13 @@
     const dau = $('header', 'cv-dau');
     const nhan = $('p', 'tc-bac', B.nhan); dau.append(nhan);
     const h = VI('h1', 'cv-ten', B.ten); dau.append(h);
-    if (nn() === 'en') dau.append($('p', 'cv-ten-en', { vi: B.tenEn, en: B.tenEn }));
+    if (enHien()) dau.append($('p', 'cv-ten-en', { vi: B.tenEn, en: B.tenEn }));
+    if (B.nutEn && nn() !== 'en') {
+      const en = $('button', 'tc-en cv-nut-en', UI.nutEn); en.type = 'button'; en.dataset.k = 'nut-en';
+      en.setAttribute('aria-pressed', String(moEn)); en.setAttribute('aria-label', tx(UI.nutEnNhan)); en.lang = 'en';
+      en.addEventListener('click', () => { moEn = !moEn; ve(); });
+      dau.append(en);
+    }
     const ds = $('ol', 'cv-buoc'); ds.setAttribute('aria-label', tx(UI.buoc) + ' ' + S.buoc + '/5'); ds.lang = nn();
     for (let i = 1; i <= 5; i++) { const li = $('li', i < S.buoc ? 'xong' : i === S.buoc ? 'dang' : ''); li.textContent = i; if (i === S.buoc) li.setAttribute('aria-current', 'step'); ds.append(li); }
     dau.append(ds);
@@ -210,6 +238,9 @@
     app.append(the);
     return { the, tt };
   }
+  // Dòng nghĩa tiếng Anh của câu bài học (lang="en")
+  function dichEn(en, cls) { const p = $('p', 'cv-dich' + (cls ? ' ' + cls : ''), { vi: en, en }); p.lang = 'en'; return p; }
+  function dichSauLuot(the, l, st) { if (st.xong && l.en && enHien()) the.append(dichEn(l.en, 'cv-dich-luot')); }
   function nutChinh(chu, fn, cls) {
     const b = $('button', 'tc-nut chinh ' + (cls || ''), chu); b.type = 'button';
     b.addEventListener('click', fn); return b;
@@ -250,7 +281,7 @@
     o.append(nutLoa(B.mucTieu.chu, true));
     const c = $('div', 'cv-muc-tieu-chu');
     c.append($('p', 'cv-nho', UI.mucTieu), VI('p', 'cv-cau-lon', B.mucTieu.chu));
-    if (nn() === 'en') c.append($('p', 'cv-dich', { vi: B.mucTieu.en, en: B.mucTieu.en }));
+    if (enHien()) c.append(dichEn(B.mucTieu.en));
     o.append(c); the.append(o);
     const kn = $('ul', 'cv-ky-nang');
     kyNangDo().forEach(k => { const li = $('li', '', { vi: KY_NANG[k].bieu + ' ' + KY_NANG[k].vi, en: KY_NANG[k].bieu + ' ' + KY_NANG[k].en }); kn.append(li); });
@@ -270,7 +301,7 @@
     hd.classList.add('chay');
     const ct = $('div', 'cv-cong-thuc');
     B.mau.congThuc.forEach((p, i) => {
-      if (i) ct.append($('span', 'cv-cong', { vi: '+', en: '+' }));
+      if (i) ct.append($('span', 'cv-cong', { vi: B.mau.noi || '+', en: B.mau.noi || '+' }));
       ct.append(typeof p.chu === 'string' ? VI('span', 'cv-o' + (p.nhan ? ' nhan' : ''), p.chu) : $('span', 'cv-o', p.chu));
     });
     the.append(ct, lai);
@@ -278,7 +309,7 @@
     B.mau.cau.forEach(c => {
       const li = $('li'); li.append(nutLoa(c.chu));
       const d = $('div'); d.append(VI('p', 'cv-cau', c.chu));
-      if (nn() === 'en') d.append($('p', 'cv-dich', { vi: c.en, en: c.en }));
+      if (enHien()) d.append(dichEn(c.en));
       li.append(d); ul.append(li);
     });
     the.append(ul);
@@ -290,7 +321,7 @@
         tm.append(VI('b', '', t.chu), doc.createTextNode(' ('), $('span', '', t.nhan), doc.createTextNode(')'));
       });
       const en = B.mau.tuMoi.map(t => t.en).filter(Boolean)[0];
-      if (nn() === 'en' && en) tm.append(doc.createTextNode(' = '), $('span', '', { vi: en, en }));
+      if (enHien() && en) tm.append(doc.createTextNode(' = '), $('span', '', { vi: en, en }));
       the.append(tm);
     }
     the.append(nutChinh(UI.choi, () => { S.tro = 0; S.luot = 0; S.batDauTro = Date.now(); sang(3); }));
@@ -340,6 +371,7 @@
     const hang = $('div', 'cv-nghe-hang'); hang.append(nghe);
     if (st.xong) hang.append(VI('p', 'cv-cau-lon', l.chu));
     the.append(hang);
+    dichSauLuot(the, l, st);
     const g = $('div', 'cv-tranh');
     l.tranh.forEach((t, k) => {
       const b = $('button', 'cv-o-tranh'); b.type = 'button';
@@ -363,6 +395,7 @@
     if (!st.da.length) dich.classList.add('trong');
     the.append(dich);
     if (st.xong) { const h = $('div', 'cv-nghe-hang'); h.append(nutLoa(l.manh.map(m => m[0]).join(' '))); the.append(h); }
+    dichSauLuot(the, l, st);
     const nguon = $('div', 'cv-nguon');
     (l.tron || l.manh.map((m, k) => k)).forEach(k => {
       if (st.da.includes(k)) return;
@@ -375,7 +408,7 @@
           else { st.ph = null; ve(); }
         } else {
           const e = l.manh[can][1], t = l.manh[k][1];
-          const khoa = tc.goiY[e + '>' + t] ? e + '>' + t : e === 'chu' ? 'chu' : (e === 'phu' || t === 'phu') ? 'phu' : 'khac';
+          const khoa = tc.goiY[e + '>' + t] ? e + '>' + t : tc.goiY['>' + t] ? '>' + t : e === 'chu' ? 'chu' : (e === 'phu' || t === 'phu') ? 'phu' : 'khac';
           ghiLuot(tc, l, false, 'trat-tu');
           saiLuot(tc.goiY[khoa]);
         }
@@ -386,20 +419,33 @@
   }
 
   function veDienTu(tc, l, st, the) {
+    const dsDung = dungDs(l);
+    if (l.bieu || l.boiCanh) {
+      const bc = $('p', 'cv-boi-canh');
+      if (l.bieu) { const b = $('span', 'cv-boi-bieu'); b.textContent = l.bieu; b.setAttribute('aria-hidden', 'true'); bc.append(b); }
+      if (l.boiCanh) bc.append($('span', '', l.boiCanh));
+      the.append(bc);
+    }
+    const k0 = st.xong ? (st.chonK != null ? st.chonK : l.dung) : null;
     const p = $('p', 'cv-cau-dien'); p.lang = 'vi';
+    const sau = nfc(l.sau), dinh = /^[.,!?…;:]/.test(sau) ? '' : ' ';
     p.append(doc.createTextNode(nfc(l.truoc) + ' '));
-    const o = $('span', 'cv-cho-trong' + (st.xong ? ' dien' : '')); o.textContent = st.xong ? l.chon[l.dung] : '……'; p.append(o);
-    p.append(doc.createTextNode(' ' + nfc(l.sau)));
+    const o = $('span', 'cv-cho-trong' + (st.xong ? ' dien' : ''));
+    if (st.xong && l.chon[k0] === KHONG_TU) { o.textContent = '—'; o.classList.add('bo-trong'); o.setAttribute('aria-label', tx(UI.khongTu)); }
+    else o.textContent = st.xong ? l.chon[k0] : '……';
+    p.append(o);
+    p.append(doc.createTextNode(dinh + sau));
     the.append(p);
-    if (st.xong) { const h = $('div', 'cv-nghe-hang'); h.append(nutLoa(l.truoc + ' ' + l.chon[l.dung] + ' ' + l.sau)); the.append(h); }
-    const g = $('div', 'cv-chon');
+    if (st.xong) { const h = $('div', 'cv-nghe-hang'); h.append(nutLoa(dienCau(l, k0))); the.append(h); }
+    dichSauLuot(the, l, st);
+    const g = $('div', 'cv-chon' + (l.chon.length === 4 ? ' bon' : ''));
     l.chon.forEach((c, k) => {
-      const b = VI('button', 'tc-nut cv-o-chu', c); b.type = 'button';
+      const b = c === KHONG_TU ? $('button', 'tc-nut cv-o-chu cv-khong-tu', UI.khongTu) : VI('button', 'tc-nut cv-o-chu', c); b.type = 'button';
       if (st.sai.includes(k)) { b.classList.add('sai'); b.disabled = true; }
-      if (st.xong) { b.disabled = true; if (k === l.dung) b.classList.add('dung'); }
+      if (st.xong) { b.disabled = true; if (k === k0) b.classList.add('dung'); }
       b.addEventListener('click', () => {
         if (b.disabled) return;
-        if (k === l.dung) { ghiLuot(tc, l, true); phat(l.truoc + ' ' + c + ' ' + l.sau); xongLuot(); }
+        if (dsDung.includes(k)) { ghiLuot(tc, l, true); st.chonK = k; phat(dienCau(l, k)); xongLuot(null, l.ghiChu || null); }
         else { ghiLuot(tc, l, false, 'nghia'); st.sai.push(k); saiLuot((l.goiY || [])[k] || null); }
       });
       g.append(b);
@@ -455,18 +501,19 @@
     if (hien) {
       const loi = $('div', 'cv-loi-nghe'); loi.append($('p', 'cv-nho', UI.loi));
       const ol = $('ol'); ol.lang = 'vi';
-      dn.cau.forEach(c => ol.append(VI('li', '', c)));
+      dn.cau.forEach((c, i) => { const li = VI('li', '', c); if (dn.dich && dn.dich[i] && enHien()) li.append(dichEn(dn.dich[i])); ol.append(li); });
       loi.append(ol); hop.append(loi);
     }
     the.append(hop);
     // câu hỏi hiện tại
     const hoi = $('div', 'cv-hoi-nghe');
     hoi.append(VI('p', 'cv-cau-hoi', l.hoi));
-    if (nn() === 'en' && l.en) hoi.append($('p', 'cv-dich', { vi: l.en, en: l.en }));
+    if (enHien() && l.en) hoi.append(dichEn(l.en));
     the.append(hoi);
     const g = $('div', 'cv-chon cv-chon-nghe');
     l.chon.forEach((c, k) => {
       const b = VI('button', 'tc-nut cv-o-chu', c); b.type = 'button';
+      if (l.chonEn && l.chonEn[k] && enHien()) { const d = $('span', 'cv-dich cv-dich-nho', { vi: l.chonEn[k], en: l.chonEn[k] }); d.lang = 'en'; b.append(d); }
       if (st.sai.includes(k)) { b.classList.add('sai'); b.disabled = true; }
       if (st.xong) { b.disabled = true; if (k === l.dung) b.classList.add('dung'); }
       b.addEventListener('click', () => {
@@ -536,7 +583,11 @@
     nm.addEventListener('click', () => { if (ghi) return; ngheCaBai(nv.mau, nm, UI.ngheMau); });
     hang.append(nm); mau.append(hang);
     const ul = $('ul', 'cv-mau');
-    nv.mau.forEach(c => { const li = $('li'); li.append(nutLoa(c), VI('p', 'cv-cau', c)); ul.append(li); });
+    nv.mau.forEach((c, i) => {
+      const li = $('li'); li.append(nutLoa(c));
+      const d = $('div'); d.append(VI('p', 'cv-cau', c)); if (nv.mauEn && nv.mauEn[i] && enHien()) d.append(dichEn(nv.mauEn[i]));
+      li.append(d); ul.append(li);
+    });
     mau.append(ul); the.append(mau);
     // ghi âm
     const ga = $('div', 'cv-ghi-am');
@@ -674,7 +725,7 @@
       const p = $('p', 'cv-buu-dong' + (x.noi ? ' noi' : ''));
       if (x.noi) p.append(nutLoa(x.chu));
       p.append(VI('span', '', x.noi ? '“' + x.chu + '”' : x.chu));
-      if (nn() === 'en') p.append($('span', 'cv-dich', { vi: x.en, en: x.en }));
+      if (enHien()) { const d = $('span', 'cv-dich', { vi: x.en, en: x.en }); d.lang = 'en'; p.append(d); }
       nd.append(p);
     });
     bt.append(tem, nd); the.append(bt);
@@ -688,7 +739,7 @@
     const mt = $('div', 'cv-muc-tieu nho');
     mt.append(nutLoa(B.mucTieu.chu));
     const c = $('div'); c.append($('p', 'cv-nho', UI.mucTieu), VI('p', 'cv-cau', B.mucTieu.chu));
-    if (nn() === 'en') c.append($('p', 'cv-dich', { vi: B.mucTieu.en, en: B.mucTieu.en }));
+    if (enHien()) c.append(dichEn(B.mucTieu.en));
     mt.append(c); the.append(mt);
     const kn = $('ul', 'cv-tien-ky-nang');
     // Chỉ kỹ năng có trò đo thật; cộng mọi trò của cùng kỹ năng (Nghe = chọn tranh + đoạn nghe; Đọc = điền từ + xếp câu;
@@ -710,7 +761,7 @@
     const hang = $('div', 'cv-hang-nut');
     const onLai = () => { dungGhi(true); boBanGhi(); S = moi(); sang(2); };
     if (dat) {
-      const a = $('a', 'tc-nut chinh cv-a', UI.baiTiep); a.href = B.tiep.href; hang.append(a);
+      const a = $('a', 'tc-nut chinh cv-a', B.tiep.nhan || UI.baiTiep); a.href = B.tiep.href; hang.append(a);
       const b = $('button', 'tc-nut cv-nut-phu', UI.onLai); b.type = 'button'; b.addEventListener('click', onLai); hang.append(b);
     } else {
       hang.append(nutChinh(UI.onLai, onLai));

@@ -120,10 +120,11 @@ const BAI_HOC = {
             { vi: '“Bị mỏi mắt”: lý do không thích.', en: '“Tired eyes”: a reason for not liking it.' }, null,
             { vi: '“Cần” không đi trước “thích”.', en: '“Cần” doesn’t go before “thích”.' }
           ] },
-        { truoc: 'Anh ấy rất thích bóng đá. Tuần sau anh ấy', sau: 'đi xem trận chung kết.', chon: ['đã', 'sẽ', 'đang'], dung: 1,
+        { truoc: 'Anh ấy rất thích bóng đá. Tuần sau anh ấy', sau: 'đi xem trận chung kết.', chon: ['đã', 'sẽ', 'đang', '∅'], dung: 1, cungDung: [3],
+          ghiChu: { vi: 'Khi đã có từ chỉ thời gian, “sẽ” thường có thể bỏ.', en: 'When the sentence already has a time word, “sẽ” can usually be left out.' },
           goiY: [
-            { vi: '“Tuần sau” là tương lai: dùng “sẽ”.', en: '“Tuần sau” (next week) is the future: use “sẽ”.' }, null,
-            { vi: '“Tuần sau” là tương lai: dùng “sẽ”.', en: '“Tuần sau” (next week) is the future: use “sẽ”.' }
+            { vi: '“Tuần sau” là tương lai: dùng “sẽ” hoặc bỏ trống.', en: '“Tuần sau” (next week) is the future: use “sẽ” or no word.' }, null,
+            { vi: '“Tuần sau” là tương lai: dùng “sẽ” hoặc bỏ trống.', en: '“Tuần sau” (next week) is the future: use “sẽ” or no word.' }, null
           ] }
       ] }
   ],

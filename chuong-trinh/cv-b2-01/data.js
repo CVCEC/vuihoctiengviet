@@ -1,5 +1,9 @@
-/* Chương trình CVCEC · Bậc 2 · Bài 1 (cv-b2-01) – BÀI MẪU, chờ CVCEC duyệt (30-11-2026).
-   Chủ điểm: mon-an (Món ăn, đi chợ, gọi món). Ngữ pháp vui: muốn / thích / cần + động từ.
+/* Chương trình CVCEC · Bậc 2 · Bài 1 (cv-b2-01) – bài mẫu CVCEC duyệt 30-11-2026.
+   Chủ điểm: mon-an (Món ăn, đi chợ, gọi món).
+   Ngữ pháp vui (xếp lại 03-12-2026, bình duyệt chuyên môn): ÔN VÀ MỞ RỘNG "muốn / thích / cần + động từ" – điểm này nay học
+   ở Bậc 1 (np-b1-muon-thich-can, mức A1). Bài Bậc 2 mở rộng: kết hợp với tân ngữ có số lượng và đơn vị (một bát phở bò,
+   hai cân xoài), phủ định (không thích ăn cay), câu hỏi (có … không? · muốn … gì?). Nội dung các lượt chơi giữ nguyên
+   (quy tắc "không đổi nội dung bài khi sắp xếp lại"); chỉ sửa mô tả, nhãn điểm ngữ pháp và câu mục tiêu.
    Mọi câu, ví dụ, trò chơi do CVCEC tự soạn (không chép sách). Thứ tự kiến thức tham chiếu:
    Binh Ngo, Vietnamese: An Essential Grammar (Routledge, 2020); Tri C. Tran, Essential Vietnamese Grammar (Tuttle).
    Vòng học 5 bước (chuong-trinh/cv.js): Nghe câu mục tiêu → Xem mẫu → Chơi (3 trò × 7 lượt) → Đoạn nghe → Nhiệm vụ nói/viết → Sao và bưu thiếp → Bài tiếp / Ôn lại.
@@ -10,7 +14,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 1', en: 'CVCEC Programme · Level 2 · Lesson 1' },
   ten: 'Tôi muốn gọi món', tenEn: 'I’d like to order',
   // 1. Nghe câu mục tiêu
-  mucTieu: { chu: 'Tôi gọi được món và nói được điều tôi muốn, thích, cần.', en: 'I can order food and say what I want, like and need.' },
+  mucTieu: { chu: 'Tôi gọi được món, hỏi và trả lời được về điều tôi muốn, thích, cần.', en: 'I can order food, and ask and answer about what I want, like and need.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   // 2. Xem mẫu: hình động 2 giây ghép câu, rồi công thức và 3 câu mẫu
   mau: {
@@ -160,7 +164,7 @@ const BAI_HOC = {
       { vi: 'Nói bạn mình thích hoặc không thích gì.', en: 'Say what your friend likes or doesn’t like.' },
       { vi: 'Gọi đồ uống và hỏi giá.', en: 'Order drinks and ask the price.' }
     ],
-    cauTruc: { vi: 'muốn / thích / cần + động từ', en: 'muốn / thích / cần + verb' },
+    cauTruc: { vi: '(không) muốn / thích / cần + động từ + món · có … không?', en: '(không) muốn / thích / cần + verb + item · có … không?' },
     mau: [
       'Chào chị, cho tôi xem thực đơn.',
       'Tôi muốn ăn một bát phở bò tái.',

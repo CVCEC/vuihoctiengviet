@@ -25,10 +25,11 @@ const BAI_HOC = {
     { ma: 'dien-tu', loai: 'dien-tu', soTay: 'dien-tu', mang: 'ngu-phap',
       lenh: { vi: 'Chọn từ đúng.', en: 'Choose the right word.' },
       luot: [
-        { truoc: 'Dự báo thời tiết: ngày mai Hà Nội', sau: 'có mưa rào.', chon: ['đã', 'sẽ', 'đang'], dung: 1,
+        { truoc: 'Dự báo thời tiết: ngày mai Hà Nội', sau: 'có mưa rào.', chon: ['đã', 'sẽ', 'đang', '∅'], dung: 1, cungDung: [3],
+          ghiChu: { vi: 'Khi đã có từ chỉ thời gian, “sẽ” thường có thể bỏ.', en: 'When the sentence already has a time word, “sẽ” can usually be left out.' },
           goiY: [
-            { vi: '“Ngày mai”: dùng “sẽ”.', en: '“Ngày mai” (tomorrow): use “sẽ”.' }, null,
-            { vi: '“Ngày mai”: dùng “sẽ”.', en: '“Ngày mai” (tomorrow): use “sẽ”.' }
+            { vi: '“Ngày mai”: dùng “sẽ” hoặc bỏ trống.', en: '“Ngày mai” (tomorrow): use “sẽ” or no word.' }, null,
+            { vi: '“Ngày mai”: dùng “sẽ” hoặc bỏ trống.', en: '“Ngày mai” (tomorrow): use “sẽ” or no word.' }, null
           ] },
         { truoc: 'Mùa đông, Hà Nội lạnh', sau: 'Huế.', chon: ['hơn', 'nhất', 'bằng'], dung: 0,
           goiY: [ null,
@@ -40,10 +41,11 @@ const BAI_HOC = {
             { vi: '“Bây giờ”: việc đang xảy ra.', en: '“Bây giờ” (now): it is happening.' }, null,
             { vi: '“Bây giờ”: việc đang xảy ra.', en: '“Bây giờ” (now): it is happening.' }
           ] },
-        { truoc: 'Hôm qua trời', sau: 'mưa cả ngày, đường rất ướt.', chon: ['sẽ', 'đang', 'đã'], dung: 2,
+        { truoc: 'Hôm qua trời', sau: 'mưa cả ngày, đường rất ướt.', chon: ['sẽ', 'đang', 'đã', '∅'], dung: 2, cungDung: [3],
+          ghiChu: { vi: 'Khi đã có từ chỉ thời gian, “đã” thường có thể bỏ.', en: 'When the sentence already has a time word, “đã” can usually be left out.' },
           goiY: [
-            { vi: '“Hôm qua” là quá khứ: dùng “đã”.', en: '“Hôm qua” (yesterday) is the past: use “đã”.' },
-            { vi: '“Hôm qua” là quá khứ: dùng “đã”.', en: '“Hôm qua” (yesterday) is the past: use “đã”.' }, null
+            { vi: '“Hôm qua” là quá khứ: dùng “đã” hoặc bỏ trống.', en: '“Hôm qua” (yesterday) is the past: use “đã” or no word.' },
+            { vi: '“Hôm qua” là quá khứ: dùng “đã” hoặc bỏ trống.', en: '“Hôm qua” (yesterday) is the past: use “đã” or no word.' }, null, null
           ] },
         { truoc: 'Đà Lạt mát', sau: 'Thành phố Hồ Chí Minh.', chon: ['nhất', 'hơn', 'bằng'], dung: 1,
           goiY: [

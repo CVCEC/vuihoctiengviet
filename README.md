@@ -57,3 +57,15 @@ Ghi kết quả học: làm xong một bài tập (nhận sao), `assets/js/engin
 - Bộ máy vòng học 5 bước: `chuong-trinh/cv.js`, `chuong-trinh/cv.css` (dựa trên `trung-cap/tc.css`). Bài mẫu: `chuong-trinh/cv-b2-01/` (`data.js` + `am-ai.js`). Bậc 2 đã đủ 10 bài `chuong-trinh/cv-b2-01` … `cv-b2-10` (cùng khuôn trang, chỉ khác `data.js`; nút "Bài tiếp" ở `tiep.href`). Bài "Tết ở nhà em" (`trung-cap/bai-01`, mã `tc-b01`) xếp vào Bậc 3 của chương trình, giữ mã và đường dẫn.
 - Giọng đọc: câu của bài cv nằm trong `giong-ai/can-doc.tsv` (`node tools/thieu_tieng.js`), tệp gắn bằng `--gan` vào `chuong-trinh/<bài>/am-ai.js`; câu chưa có tệp thì `TTV.phat` tạm đọc bằng giọng máy.
 - Các khối giới thiệu dài của trang chủ (Tổng quan, Bạn đồng hành, Hướng dẫn cha mẹ & thầy cô) đã chuyển sang Sổ tay học tập của cổng (`https://vietclass.cvcec.org/guide-book/#goc-vuihoc`, nút "Sổ tay hướng dẫn / Guide book").
+
+## Đợt D (03-12-2026): Bậc 0–1 cho người lớn, tuyến Đọc – viết, bài xếp bậc
+CVCEC duyệt các điểm sửa theo bình duyệt chuyên môn. Chi tiết: `CHUONG-TRINH-CVCEC.md`, mục "Đợt D".
+- **Ngữ pháp vui xếp lại** theo thứ tự học tự nhiên (6 điểm mỗi bậc, Bậc 0–5): ạ, à về Bậc 0; nhé/đi/đừng và muốn/thích/cần về Bậc 1; loại từ (Bậc 1 cơ bản, Bậc 2 mở rộng, Bậc 3 ôn); nhỉ/chứ/ư ở Bậc 3; sắc thái tinh tế ở Bậc 4. Dữ liệu: `CV_NGU_PHAP_VUI` trong `chuong-trinh/muc-luc.js`. `cv-b2-01` giữ nguyên lượt chơi, nay là bài "ôn và mở rộng" muốn/thích/cần.
+- **Lượt "đã / sẽ"** của cv-b2-04, 05, 09, 10: câu có từ chỉ thời gian chấp nhận cả có và không có "đã"/"sẽ" (lựa chọn "(không cần từ)", trường `cungDung`, ghi chú song ngữ `ghiChu`).
+- **Bài mẫu, chờ CVCEC duyệt** (trang chủ, phần Chương trình CVCEC):
+  - `chuong-trinh/cv-b0-01/` "Xin chào, tôi là…" và `chuong-trinh/cv-b1-01/` "Tôi muốn mua…" – nhóm "Bậc 0–1 cho người lớn (bài mẫu)". Quyển 1–2 vẫn giữ, là lựa chọn khác cho Bậc 0–1.
+  - `chuong-trinh/dv-01/` "Từ tiếng nói đến chữ viết" – tuyến "Đọc – viết cho người đã nói được" (từ 13 tuổi).
+  - Bộ máy chung `chuong-trinh/cv.js`; trường mới tuỳ chọn: `nutEn` (nút EN bật nghĩa tiếng Anh), `en` mỗi lượt, `doanNghe.dich`, `chonEn`, `mauEn`, `cungDung`, `ghiChu`, `bieu`/`boiCanh`, `doc: false`, `mau.noi`, `tiep.nhan`.
+- **Bài xếp bậc** `chuong-trinh/xep-bac/` (nút "Làm bài xếp bậc" / "Placement check" dưới ô chọn quyển): 18 câu, 5–8 phút, Bậc 0 → Bậc 3; gợi ý Bậc 0 / 1 / 2 / 3 hoặc tuyến Đọc – viết (nghe tốt, đọc yếu). Chấm: `XB.cham` trong `xep-bac.js`.
+- **Khoá lưu mới (một khoá duy nhất):** `vuihoc:xep-bac` = `b0` | `b1` | `b2` | `b3` | `dv` – bậc gợi ý gần nhất của bài xếp bậc, chỉ trên máy này, để trang nhắc lại lần sau. Câu trả lời không được lưu hay gửi đi; bài xếp bậc không gọi `TTV.ghiKetQua`. Các bài cv-…, dv-… vẫn không tạo khoá nào.
+- Kiểm tra: `node tools/kiem-cv.js` (mọi bài cv-b0…b5, dv, và bài xếp bậc với 5 hồ sơ trả lời). Câu cần đọc: `node tools/thieu_tieng.js` (nay gồm dv-NN và câu nghe của bài xếp bậc).
