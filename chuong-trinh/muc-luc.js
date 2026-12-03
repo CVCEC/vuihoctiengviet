@@ -49,16 +49,16 @@
       { chuDiem: 'lap-luan', vi: 'Tranh luận lịch sự', en: 'Polite debate' }
     ]) },
     { bac: 5, vi: 'Bậc 5 · Cao cấp', en: 'Level 5 · Advanced', bai: B(5, [
-      { chuDiem: 'cong-viec', vi: 'Email trang trọng', en: 'Formal emails' },
-      { chuDiem: 'cong-viec', vi: 'Phỏng vấn xin việc', en: 'Job interviews' },
-      { chuDiem: 'cong-viec', vi: 'Họp bàn: đồng ý và phản bác', en: 'Meetings: agreeing and disagreeing' },
-      { chuDiem: 'lich-su', vi: 'Những mốc lịch sử Việt Nam', en: 'Milestones in Vietnamese history' },
-      { chuDiem: 'lich-su', vi: 'Di sản văn hoá', en: 'Cultural heritage' },
-      { chuDiem: 'van-hoc', vi: 'Đọc truyện ngắn Việt Nam', en: 'Reading Vietnamese short stories' },
-      { chuDiem: 'van-hoc', vi: 'Thơ lục bát', en: 'Lục bát poetry' },
-      { chuDiem: 'van-hoc', vi: 'Thành ngữ trong văn chương và báo chí', en: 'Idioms in literature and the press' },
-      { chuDiem: 'cong-viec', vi: 'Báo cáo và bài luận', en: 'Reports and essays' },
-      { chuDiem: 'lich-su', vi: 'Bàn luận một vấn đề', en: 'Discussing an issue' }
+      { chuDiem: 'cong-viec', vi: 'Email trang trọng', en: 'Formal emails', href: 'chuong-trinh/cv-b5-01/' },
+      { chuDiem: 'cong-viec', vi: 'Phỏng vấn xin việc', en: 'Job interviews', href: 'chuong-trinh/cv-b5-02/' },
+      { chuDiem: 'cong-viec', vi: 'Họp bàn: đồng ý và phản bác', en: 'Meetings: agreeing and disagreeing', href: 'chuong-trinh/cv-b5-03/' },
+      { chuDiem: 'lich-su', vi: 'Những mốc lịch sử Việt Nam', en: 'Milestones in Vietnamese history', href: 'chuong-trinh/cv-b5-04/' },
+      { chuDiem: 'lich-su', vi: 'Di sản văn hoá', en: 'Cultural heritage', href: 'chuong-trinh/cv-b5-05/' },
+      { chuDiem: 'van-hoc', vi: 'Đọc truyện ngắn Việt Nam', en: 'Reading Vietnamese short stories', href: 'chuong-trinh/cv-b5-06/' },
+      { chuDiem: 'van-hoc', vi: 'Thơ lục bát', en: 'Lục bát poetry', href: 'chuong-trinh/cv-b5-07/' },
+      { chuDiem: 'van-hoc', vi: 'Thành ngữ trong văn chương và báo chí', en: 'Idioms in literature and the press', href: 'chuong-trinh/cv-b5-08/' },
+      { chuDiem: 'cong-viec', vi: 'Báo cáo và bài luận', en: 'Reports and essays', href: 'chuong-trinh/cv-b5-09/' },
+      { chuDiem: 'lich-su', vi: 'Bàn luận một vấn đề', en: 'Discussing an issue', href: 'chuong-trinh/cv-b5-10/' }
     ]) }
   ];
 
@@ -152,7 +152,7 @@
     { bac: 5, diem: [
       { ma: 'np-b5-thanh-ngu', vi: 'Thành ngữ trong câu', bai: 'cv-b5-08' },
       { ma: 'np-b5-bi-dong', vi: 'Bị động trang trọng (được xây dựng vào…, do… khởi công)', bai: 'cv-b5-04' },
-      { ma: 'np-b5-van-viet', vi: 'Văn viết và văn nói' },
+      { ma: 'np-b5-van-viet', vi: 'Văn viết và văn nói', bai: 'cv-b5-06' },
       { ma: 'np-b5-tu-noi', vi: 'tuy nhiên / do đó / mặt khác', bai: 'cv-b5-03' },
       { ma: 'np-b5-xung-ho-thu', vi: 'Xưng hô trong thư và email', bai: 'cv-b5-01' },
       { ma: 'np-b5-nhan-manh', vi: 'Nhấn mạnh (chính, đến cả)', bai: 'cv-b5-02' }
