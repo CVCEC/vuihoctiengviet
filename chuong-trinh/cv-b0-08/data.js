@@ -1,6 +1,8 @@
 /* Chương trình CVCEC · Bậc 0 cho người lớn · Bài 8 (cv-b0-08) – Đợt E, theo khuôn bài mẫu cv-b0-01 (CVCEC duyệt 03-12-2026).
    Chủ điểm: thong-tin (Đánh vần tên, địa chỉ email). Ngữ pháp vui Bậc 0: ôn là (Tên tôi là… / Email là…).
-   Đánh vần theo âm (lờ, a, nờ – Lan); @ đọc "a còng", dấu chấm đọc "chấm", _ đọc "gạch dưới", .vn đọc "chấm vê nờ".
+   Tên Việt đánh vần theo âm (lờ, a, nờ – Lan); tên nước ngoài đánh vần bằng tên chữ cái quốc tế (A, N, N, A – Anna; T, O, M – Tom),
+   đọc bằng giọng tiếng Anh, phiên âm IPA của tên chữ cái chỉ ở phần giải thích (Ghi nhớ, ghi chú sau khi đúng, nghĩa tiếng Anh)
+   – theo CVCEC 03-12-2026. @ đọc "a còng", dấu chấm đọc "chấm", _ đọc "gạch dưới", .vn đọc "chấm vê nờ".
    DỮ LIỆU GIẢ: mọi email dùng tên miền ví dụ @vidu.vn, số điện thoại đầu 012 (nay không dùng); bài không thu thông tin thật,
    bài viết chỉ chấm hình thức trên máy, không lưu, không gửi. Chữ viết email trong lựa chọn có doc: false (không đọc thành tiếng).
    Song ngữ đầy đủ (nutEn). Mọi câu do CVCEC tự soạn; tên người, tên trung tâm là tên giả. Nhiệm vụ: Viết. */
@@ -20,7 +22,7 @@ const BAI_HOC = {
       { chu: 'vidu chấm vê nờ' }
     ],
     cau: [
-      { chu: 'Tên tôi là Anna: a, nờ, nờ, a.', en: 'My name is Anna: A, N, N, A.' },
+      { chu: 'Tên tôi là Anna: A, N, N, A.', en: 'My name is Anna: A /eɪ/, N /ɛn/, N /ɛn/, A /eɪ/.' },
       { chu: 'Email là anna a còng vidu chấm vê nờ.', en: 'My email is anna@vidu.vn.' },
       { chu: 'Anh đánh vần giúp tôi ạ.', en: 'Could you spell it for me, please?' }
     ],
@@ -29,7 +31,11 @@ const BAI_HOC = {
       { chu: 'chấm', nhan: { vi: 'dấu chấm (.)', en: 'dot (.)' } },
       { chu: 'gạch dưới', nhan: { vi: 'dấu _', en: 'underscore (_)' } },
       { chu: 'đánh vần', nhan: { vi: 'đọc từng chữ cái', en: 'to spell' } }
-    ]
+    ],
+    ghiNho: {
+      vi: 'Tên Việt đánh vần theo âm: lờ, a, nờ – Lan. Tên nước ngoài đánh vần bằng tên chữ cái quốc tế (như tiếng Anh): A /eɪ/, B /biː/, E /iː/, M /ɛm/, N /ɛn/, O /oʊ/, R /ɑːr/, S /ɛs/, T /tiː/. Chữ không có trong bảng chữ cái tiếng Việt: F /ɛf/, J /dʒeɪ/, W /ˈdʌbəl.juː/, Z /zɛd/ (Canada, Anh; Mỹ: /ziː/).',
+      en: 'Vietnamese names are spelled by sound: lờ, a, nờ – Lan. Foreign names are spelled with international (English) letter names: A /eɪ/, B /biː/, E /iː/, M /ɛm/, N /ɛn/, O /oʊ/, R /ɑːr/, S /ɛs/, T /tiː/. Letters not in the Vietnamese alphabet: F /ɛf/, J /dʒeɪ/, W /ˈdʌbəl.juː/, Z /zɛd/ (Canada, UK; US: /ziː/).'
+    }
   },
   troChoi: [
     // Trò 1: nghe đánh vần / đọc email – chọn cách viết đúng
@@ -41,9 +47,10 @@ const BAI_HOC = {
           { bieu: '🔤', ten: 'Nan', doc: false, loi: 'chu', goiY: { vi: 'Nghe lại chữ đầu: “lờ”, không phải “nờ”.', en: 'Listen again to the first letter: “lờ” (L), not “nờ” (N).' } },
           { bieu: '🔤', ten: 'Lam', doc: false, loi: 'chu', goiY: { vi: 'Nghe lại chữ cuối: “nờ”, không phải “mờ”.', en: 'Listen again to the last letter: “nờ” (N), not “mờ” (M).' } }
         ] },
-        { chu: 'Tom: tờ, o, mờ.', tu: 'Tom', dung: 2, en: 'Tom: T, O, M.', tranh: [
-          { bieu: '🔤', ten: 'Tôm', doc: false, loi: 'chu', goiY: { vi: 'Nghe lại: “o” mở miệng to hơn “ô”.', en: 'Listen again: “o” is more open than “ô”.' } },
-          { bieu: '🔤', ten: 'Ton', doc: false, loi: 'chu', goiY: { vi: 'Nghe lại chữ cuối: “mờ”, không phải “nờ”.', en: 'Listen again to the last letter: “mờ” (M), not “nờ” (N).' } },
+        { chu: 'Tom: T, O, M.', tu: 'Tom', dung: 2, en: 'Tom: T /tiː/, O /oʊ/, M /ɛm/.',
+          ghiChu: { vi: 'Tên nước ngoài đánh vần bằng tên chữ cái quốc tế: T /tiː/, O /oʊ/, M /ɛm/.', en: 'Foreign names use international letter names: T /tiː/, O /oʊ/, M /ɛm/.' }, tranh: [
+          { bieu: '🔤', ten: 'Tim', doc: false, loi: 'chu', goiY: { vi: 'Nghe lại chữ giữa: O /oʊ/, không phải I /aɪ/.', en: 'Listen again to the middle letter: O /oʊ/, not I /aɪ/.' } },
+          { bieu: '🔤', ten: 'Ton', doc: false, loi: 'chu', goiY: { vi: 'Nghe lại chữ cuối: M /ɛm/, không phải N /ɛn/.', en: 'Listen again to the last letter: M /ɛm/, not N /ɛn/.' } },
           { bieu: '🔤', ten: 'Tom', doc: false }
         ] },
         { chu: 'Hà: hờ, a, ha, huyền, Hà.', tu: 'Hà', dung: 1, en: 'Hà: H, A – ha, huyền tone – Hà.', tranh: [
@@ -99,7 +106,7 @@ const BAI_HOC = {
             { vi: '“chấm” là dấu (.). Dấu _ đọc là “gạch dưới”.', en: '“chấm” is (.). The _ sign is “gạch dưới”.' },
             { vi: '“a còng” là @. Dấu _ đọc là “gạch dưới”.', en: '“a còng” is @. The _ sign is “gạch dưới”.' }, null
           ] },
-        { truoc: 'Tên tôi', sau: 'Ben: bờ, e, nờ.', chon: ['là', 'ạ', 'à'], dung: 0, en: 'My name is Ben: B, E, N.',
+        { truoc: 'Tên tôi', sau: 'Ben: B, E, N.', chon: ['là', 'ạ', 'à'], dung: 0, en: 'My name is Ben: B /biː/, E /iː/, N /ɛn/.',
           goiY: [ null,
             { vi: '“ạ” đứng cuối câu. Ở đây cần “là”: Tên tôi là…', en: '“ạ” goes at the end. Here we need “là”: Tên tôi là…' },
             { vi: '“à” dùng để hỏi lại. Ở đây cần “là”.', en: '“à” is for checking. Here we need “là”.' }
@@ -145,7 +152,7 @@ const BAI_HOC = {
       'Đây là trung tâm tiếng Việt Hoa Sen.',
       'Tôi là Thảo.',
       'Tôi đọc lại tên và email ạ.',
-      'Tên: Sara, sờ, a, rờ, a.',
+      'Tên: Sara, S, A, R, A.',
       'Email: sara chấm kim a còng vidu chấm vê nờ.',
       'Tôi nhắc lại email: sara chấm kim a còng vidu chấm vê nờ.',
       'Số điện thoại: không một hai, ba ba ba, bốn bốn năm năm.',
@@ -159,7 +166,7 @@ const BAI_HOC = {
       'This is the Hoa Sen Vietnamese Centre.',
       'I am Thảo.',
       'I’ll read back your name and email.',
-      'Name: Sara, S, A, R, A.',
+      'Name: Sara, S /ɛs/, A /eɪ/, R /ɑːr/, A /eɪ/.',
       'Email: sara.kim@vidu.vn.',
       'I’ll repeat the email: sara.kim@vidu.vn.',
       'Phone number: 012 333 4455.',
@@ -169,7 +176,12 @@ const BAI_HOC = {
       'Thank you.'
     ],
     hoi: [
-      { hoi: 'Tên chị ấy viết thế nào?', en: 'How is her name spelled?', chon: ['Sarah', 'Sara', 'Sala'], chonEn: ['Sarah', 'Sara', 'Sala'], dung: 1 },
+      { hoi: 'Tên chị ấy viết thế nào?', en: 'How is her name spelled?', chon: ['Sarah', 'Sara', 'Sala'], chonEn: ['Sarah', 'Sara', 'Sala'], dung: 1,
+        goiY: [
+          { vi: 'Nghe lại: S, A, R, A – không có H /eɪtʃ/ ở cuối.', en: 'Listen again: S, A, R, A – no H /eɪtʃ/ at the end.' }, null,
+          { vi: 'Nghe lại chữ thứ ba: R /ɑːr/, không phải L /ɛl/.', en: 'Listen again to the third letter: R /ɑːr/, not L /ɛl/.' }
+        ],
+        ghiChu: { vi: 'Tên nước ngoài đánh vần bằng tên chữ cái quốc tế: S /ɛs/, A /eɪ/, R /ɑːr/, A /eɪ/.', en: 'Foreign names use international letter names: S /ɛs/, A /eɪ/, R /ɑːr/, A /eɪ/.' } },
       { hoi: 'Email của chị Sara là gì?', en: 'What is Sara’s email?', chon: ['sarakim@vidu.vn', 'sara_kim@vidu.vn', 'sara.kim@vidu.vn'], chonEn: ['sarakim@vidu.vn', 'sara_kim@vidu.vn', 'sara.kim@vidu.vn'], dung: 2 },
       { hoi: 'Lớp học bắt đầu khi nào?', en: 'When does the class start?', chon: ['Thứ Hai, sáu giờ tối', 'Thứ Ba, sáu giờ sáng', 'Chủ nhật, hai giờ chiều'], chonEn: ['Monday, 6 p.m.', 'Tuesday, 6 a.m.', 'Sunday, 2 p.m.'], dung: 0 },
       { hoi: 'Ai gọi điện cho chị Sara?', en: 'Who called Sara?', chon: ['Cô giáo', 'Thảo, nhân viên trung tâm', 'Bạn của Sara'], chonEn: ['The teacher', 'Thảo, a centre staff member', 'Sara’s friend'], dung: 1 }
@@ -181,7 +193,7 @@ const BAI_HOC = {
     tinhHuong: { vi: 'Bạn mới vào lớp tiếng Việt. Viết 3–5 dòng gửi cô giáo: chào, tên, đánh vần tên, email. Dùng email giả có đuôi @vidu.vn, không viết email thật.', en: 'You have just joined a Vietnamese class. Write 3–5 lines to the teacher: a greeting, your name, its spelling and an email. Use a made-up email ending in @vidu.vn, not your real one.' },
     y: [
       { vi: 'Chào cô lễ phép, có “ạ”.', en: 'Greet the teacher politely, with “ạ”.' },
-      { vi: 'Tên và đánh vần tên theo âm.', en: 'Your name, spelled by sound.' },
+      { vi: 'Tên và đánh vần tên: tên Việt theo âm (lờ, a, nờ…); tên nước ngoài theo tên chữ cái quốc tế (A, N, N, A…).', en: 'Your name and its spelling: a Vietnamese name by sound (lờ, a, nờ…); a foreign name with international letter names (A /eɪ/, N /ɛn/, N /ɛn/, A /eɪ/…).' },
       { vi: 'Email (giả): Email là …@vidu.vn.', en: 'An email (made-up): Email là …@vidu.vn.' }
     ],
     canDung: [
@@ -190,7 +202,7 @@ const BAI_HOC = {
       { ten: { vi: 'ạ', en: 'ạ (polite word)' }, tu: ['ạ'] }
     ],
     goiYO: 'Em chào cô ạ.',
-    mau: 'Em chào cô ạ.\nEm tên là Anna.\nAnna: a, nờ, nờ, a.\nEmail là anna@vidu.vn.'
+    mau: 'Em chào cô ạ.\nEm tên là Anna.\nAnna: A, N, N, A.\nEmail là anna@vidu.vn.'
   },
   // 4. Quà văn hoá
   qua: {

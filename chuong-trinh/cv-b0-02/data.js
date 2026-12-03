@@ -1,7 +1,9 @@
 /* Chương trình CVCEC · Bậc 0 cho người lớn · Bài 2 (cv-b0-02) – Đợt E, theo khuôn bài mẫu cv-b0-01 (CVCEC duyệt 03-12-2026).
    Chủ điểm: chu-cai (Sáu thanh và bảng chữ cái). Ngữ pháp vui Bậc 0: ôn ạ (Dạ, em tên là… ạ).
-   Bậc 0 làm quen chữ và thanh: trò 1 nghe – chọn tiếng đúng (dấu thanh hiện trên chữ "a" làm tranh); đánh vần tên theo âm
-   (lờ, a, nờ – Lan; hờ, a, ha, huyền – Hà). Cách đọc đưa bằng nút loa và lời tả giọng; không IPA, không ghi cách đọc dưới chữ.
+   Bậc 0 làm quen chữ và thanh: trò 1 nghe – chọn tiếng đúng (dấu thanh hiện trên chữ "a" làm tranh); đánh vần tên Việt theo âm
+   (lờ, a, nờ – Lan; hờ, a, ha, huyền – Hà). Tên nước ngoài đánh vần bằng tên chữ cái quốc tế (T, O, M – Tom), đọc bằng giọng
+   tiếng Anh; phiên âm IPA của tên chữ cái chỉ nằm ở phần giải thích (Ghi nhớ, ghi chú sau khi đúng, nghĩa tiếng Anh)
+   – theo CVCEC 03-12-2026. Ngoài tên chữ cái quốc tế: không IPA; cách đọc đưa bằng nút loa và lời tả giọng; không ghi cách đọc dưới chữ.
    Song ngữ đầy đủ (nutEn). Mọi câu, ví dụ, trò chơi do CVCEC tự soạn. Nhiệm vụ: Viết. Bộ máy: chuong-trinh/cv.js. */
 const BAI_HOC = {
   ma: 'cv-b0-02', bac: 0, so: 2, chuDiem: 'chu-cai', tuyen: 'nguoi-lon', nutEn: true,
@@ -30,7 +32,11 @@ const BAI_HOC = {
       { chu: 'mả', nhan: { vi: 'thanh hỏi: giọng xuống rồi lên', en: 'hỏi: the voice dips, then rises' } },
       { chu: 'mã', nhan: { vi: 'thanh ngã: giọng lên, gãy ở giữa', en: 'ngã: the voice rises with a break in the middle' } },
       { chu: 'mạ', nhan: { vi: 'thanh nặng: giọng thấp, ngắn, nặng', en: 'nặng: short, low and heavy' } }
-    ]
+    ],
+    ghiNho: {
+      vi: 'Tên Việt đánh vần theo âm: lờ, a, nờ – Lan. Tên nước ngoài đánh vần bằng tên chữ cái quốc tế (như tiếng Anh): T /tiː/, O /oʊ/, M /ɛm/ – Tom.',
+      en: 'Vietnamese names are spelled by sound: lờ, a, nờ – Lan. Foreign names are spelled with international (English) letter names: T /tiː/, O /oʊ/, M /ɛm/ – Tom.'
+    }
   },
   troChoi: [
     // Trò 1: nghe – chọn tiếng đúng (sáu thanh qua từ thường gặp). Tranh = dấu thanh trên chữ "a".
@@ -95,6 +101,13 @@ const BAI_HOC = {
             { vi: '“nờ” là chữ đầu. Chữ cuối của “Nam” là m.', en: '“nờ” is the first letter. “Nam” ends in m.' }, null,
             { vi: '“ngờ” là ng. Chữ cuối của “Nam” là m.', en: '“ngờ” is ng. “Nam” ends in m.' }
           ] },
+        { boiCanh: { vi: 'Đánh vần tên nước ngoài “Tom”.', en: 'Spell the foreign name “Tom”.' },
+          truoc: 'Tom: T, O,', sau: ', Tom.', chon: ['M', 'N', 'W'], dung: 0, en: 'Tom: T, O, M – Tom.',
+          ghiChu: { vi: 'Tên nước ngoài: đánh vần bằng tên chữ cái quốc tế. T /tiː/, O /oʊ/, M /ɛm/.', en: 'Foreign names use international letter names: T /tiː/, O /oʊ/, M /ɛm/.' },
+          goiY: [ null,
+            { vi: 'N /ɛn/ là chữ n. Chữ cuối của “Tom” là M /ɛm/.', en: 'N /ɛn/ is the letter n. “Tom” ends in M /ɛm/.' },
+            { vi: 'W /ˈdʌbəl.juː/ là chữ w. Chữ cuối của “Tom” là M /ɛm/.', en: 'W /ˈdʌbəl.juː/ is the letter w. “Tom” ends in M /ɛm/.' }
+          ] },
         { boiCanh: { vi: 'Đánh vần tên “Hà”. Dấu thanh đọc sau cùng.', en: 'Spell the name “Hà”. The tone mark comes last.' },
           truoc: 'Hà: hờ, a, ha,', sau: ', Hà.', chon: ['sắc', 'huyền', 'nặng'], dung: 1, en: 'Hà: H, A – ha, huyền tone – Hà.',
           goiY: [
@@ -155,7 +168,8 @@ const BAI_HOC = {
       'Thanh nặng: mạ. Giọng thấp và nặng.',
       'Bây giờ chúng ta đánh vần tên.',
       'Tên cô là Hà: hờ, a, ha, huyền, Hà.',
-      'Anh Tom đánh vần: tờ, o, mờ, Tom.',
+      'Tên nước ngoài thì đánh vần như tiếng Anh.',
+      'Anh Tom đánh vần: T, O, M, Tom.',
       'Chị Lan đánh vần: lờ, a, nờ, Lan.',
       'Các bạn giỏi lắm!'
     ],
@@ -170,6 +184,7 @@ const BAI_HOC = {
       'Nặng tone: mạ. The voice is low and heavy.',
       'Now let’s spell our names.',
       'My name is Hà: H, A – ha, huyền – Hà.',
+      'Foreign names are spelled with the English letter names.',
       'Tom spells: T, O, M – Tom.',
       'Lan spells: L, A, N – Lan.',
       'Well done, everyone!'
@@ -177,7 +192,12 @@ const BAI_HOC = {
     hoi: [
       { hoi: 'Thanh nào có giọng đi lên?', en: 'Which tone rises?', chon: ['Thanh huyền', 'Thanh sắc', 'Thanh nặng'], chonEn: ['Huyền', 'Sắc', 'Nặng'], dung: 1 },
       { hoi: 'Cô giáo tên là gì?', en: 'What is the teacher’s name?', chon: ['Lan', 'Mai', 'Hà'], chonEn: ['Lan', 'Mai', 'Hà'], dung: 2 },
-      { hoi: 'Anh Tom đánh vần tên thế nào?', en: 'How does Tom spell his name?', chon: ['tờ, o, mờ', 'tờ, ô, mờ', 'tờ, o, nờ'], chonEn: ['T, O, M', 'T, Ô, M', 'T, O, N'], dung: 0 },
+      { hoi: 'Anh Tom đánh vần tên thế nào?', en: 'How does Tom spell his name?', chon: ['T, O, M', 'T, O, N', 'D, O, M'], chonEn: ['T, O, M', 'T, O, N', 'D, O, M'], dung: 0,
+        goiY: [ null,
+          { vi: 'Nghe lại chữ cuối: M /ɛm/, không phải N /ɛn/.', en: 'Listen again to the last letter: M /ɛm/, not N /ɛn/.' },
+          { vi: 'Nghe lại chữ đầu: T /tiː/, không phải D /diː/.', en: 'Listen again to the first letter: T /tiː/, not D /diː/.' }
+        ],
+        ghiChu: { vi: 'Tên nước ngoài đánh vần bằng tên chữ cái quốc tế: T /tiː/, O /oʊ/, M /ɛm/.', en: 'Foreign names use international letter names: T /tiː/, O /oʊ/, M /ɛm/.' } },
       { hoi: 'Thanh hỏi nghe thế nào?', en: 'What does the hỏi tone sound like?', chon: ['Giọng đều', 'Giọng xuống rồi lên', 'Giọng thấp và nặng'], chonEn: ['Flat', 'It dips, then rises', 'Low and heavy'], dung: 1 }
     ]
   },
@@ -188,7 +208,7 @@ const BAI_HOC = {
     y: [
       { vi: 'Chào lễ phép, có “ạ”.', en: 'Greet politely, with “ạ”.' },
       { vi: 'Nói tên: Tôi tên là…', en: 'Say your name: Tôi tên là…' },
-      { vi: 'Đánh vần tên theo âm: lờ, a, nờ…', en: 'Spell your name by sound: lờ, a, nờ…' }
+      { vi: 'Đánh vần tên: tên Việt theo âm (lờ, a, nờ…); tên nước ngoài theo tên chữ cái quốc tế (T, O, M…).', en: 'Spell your name: a Vietnamese name by sound (lờ, a, nờ…); a foreign name with international letter names (T /tiː/, O /oʊ/, M /ɛm/…).' }
     ],
     canDung: [
       { ten: { vi: 'là (tên là)', en: 'là (tên là = my name is)' }, tu: ['là'] },

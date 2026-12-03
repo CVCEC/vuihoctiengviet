@@ -41,7 +41,14 @@
        (ở English luôn hiện). Trạng thái nút chỉ nằm trong bộ nhớ trang (không localStorage).
      – chon-tranh: tranh có doc: false (chữ viết sai cố ý, ví dụ "ká") thì không đưa vào danh sách câu cần đọc.
      – xep-cau: gợi ý tra theo 'vaiĐúng>vaiChạm', rồi '>vaiChạm' (ví dụ '>nhe': "nhé" đứng cuối câu).
-     – mau.noi: dấu nối giữa các ô công thức (mặc định "+"); tiep.nhan {vi,en}: chữ trên nút "Bài tiếp". */
+     – mau.noi: dấu nối giữa các ô công thức (mặc định "+"); tiep.nhan {vi,en}: chữ trên nút "Bài tiếp".
+   Đánh vần tên nước ngoài (CVCEC 03-12-2026: theo IPA chuẩn quốc tế) – trường TUỲ CHỌN, bài cũ không phải sửa:
+     – Trong câu đọc to, chuỗi chữ cái hoa cách nhau bằng dấu phẩy (ví dụ "T, O, M") là tên chữ cái quốc tế: phat() tách
+       câu, đọc chuỗi đó bằng giọng máy tiếng Anh (TTV.giong.doc(chu, { ngonNgu: 'en' })), phần tiếng Việt vẫn qua
+       TTV.phat({ tep, chu }). Tên Việt vẫn đánh vần theo âm, chữ thường (lờ, a, nờ) nên không bị tách.
+       cauCanDoc liệt kê từng phần tiếng Việt của câu đó (không liệt kê chuỗi chữ cái tiếng Anh).
+     – ghiChu {vi,en} cũng dùng được ở lượt chon-tranh và câu hỏi đoạn nghe (hiện sau khi đúng), như dien-tu;
+       mau.ghiNho {vi,en}: một dòng "Ghi nhớ" dưới Từ mới (ví dụ phiên âm IPA của tên chữ cái quốc tế). */
 (function (root) {
   'use strict';
   const GIONG = 'Kore';
@@ -49,13 +56,25 @@
   const KHONG_TU = '∅';
   // Các lựa chọn được tính là đúng ở một lượt điền từ (dung + cungDung)
   const dungDs = l => [l.dung].concat(l.cungDung || []);
+  // Chuỗi tên chữ cái quốc tế trong câu tiếng Việt (đánh vần tên nước ngoài): chữ hoa đứng riêng, cách nhau bằng ", "
+  const RE_EN = /(?<![\p{L}])[A-Z](?:, [A-Z])+(?![\p{L}])/gu;
+  // Tách câu thành các phần [{ chu, en }]: en = true là chuỗi chữ cái đọc bằng giọng tiếng Anh
+  function tachEn(t) {
+    t = sach(t); const ds = []; let i = 0, m;
+    RE_EN.lastIndex = 0;
+    while ((m = RE_EN.exec(t))) { if (m.index > i) ds.push({ chu: t.slice(i, m.index), en: false }); ds.push({ chu: m[0], en: true }); i = m.index + m[0].length; }
+    if (!ds.length) return [{ chu: t, en: false }]; // câu không có chuỗi chữ cái quốc tế: giữ nguyên
+    if (i < t.length) ds.push({ chu: t.slice(i), en: false });
+    return ds.map(p => ({ chu: p.en ? p.chu : sach(p.chu.replace(/^[\s,;:]+/, '').replace(/[\s,;:]+$/, '')), en: p.en })).filter(p => p.en || /[\p{L}\d]/u.test(p.chu));
+  }
   // Câu đầy đủ khi điền lựa chọn k ('∅' = bỏ trống); không để khoảng trắng trước dấu câu
   const dienCau = (l, k) => sach([l.truoc, l.chon[k] === KHONG_TU ? '' : l.chon[k], l.sau].join(' ')).replace(/\s+([.,!?…;:])/g, '$1');
 
   // Mọi câu tiếng Việt trang có thể đọc thành tiếng (dùng cho tools/thieu_tieng.js – danh sách giọng AI của kho)
   function cauCanDoc(D) {
     const ds = [];
-    const them = c => { if (c && !ds.includes(sach(c))) ds.push(sach(c)); };
+    const them1 = c => { if (c && /[\p{L}\d]/u.test(c) && !ds.includes(sach(c))) ds.push(sach(c)); };
+    const them = c => { if (c) tachEn(c).forEach(p => { if (!p.en) them1(p.chu); }); };
     them(D.mucTieu.chu);
     D.mau.cau.forEach(c => them(c.chu));
     D.troChoi.forEach(tc => tc.luot.forEach(l => {
@@ -96,7 +115,7 @@
     const diem = tieuChi.filter(x => x.dat).length;
     return { tieuChi, so, diem, toi: tieuChi.length, dat: diem === tieuChi.length };
   }
-  if (typeof module !== 'undefined' && module.exports) { module.exports = { cauCanDoc, GIONG, sach, chamViet, demTieng, dungDs, dienCau, KHONG_TU }; return; }
+  if (typeof module !== 'undefined' && module.exports) { module.exports = { cauCanDoc, GIONG, sach, chamViet, demTieng, dungDs, dienCau, KHONG_TU, tachEn }; return; }
 
   const doc = root.document;
   const nfc = s => String(s == null ? '' : s).normalize('NFC');
@@ -133,6 +152,7 @@
     datNguong: { vi: 'Bạn đã đạt ngưỡng 80%.', en: 'You reached the 80% mark.' },
     chuaNguong: { vi: 'Chưa tới 80%: ôn lại một lần nhé.', en: 'Below 80%: review once more.' },
     tuMoi: { vi: 'Từ mới', en: 'New words' },
+    ghiNho: { vi: 'Ghi nhớ', en: 'Remember' },
     // Đợt C: đoạn nghe
     ngheLenh: { vi: 'Nghe rồi trả lời.', en: 'Listen, then answer.' },
     cau: { vi: 'Câu', en: 'Question' },
@@ -203,9 +223,25 @@
 
   /* ---------- âm thanh ---------- */
   function tepCua(chu) { const m = root.AM_AI; return m ? m[GIONG + '|' + sach(chu)] || null : null; }
+  function phat1(chu) {
+    try { if (root.TTV && TTV.phat) return TTV.phat({ tep: tepCua(chu), chu: sach(chu) }); if (root.TTV && TTV.giong) return TTV.giong.doc(sach(chu)); } catch (e) {}
+  }
+  function phatEn(chu) {
+    try { if (root.TTV && TTV.giong && TTV.giong.doc) return TTV.giong.doc(chu, { ngonNgu: 'en' }); } catch (e) {}
+  }
+  let luotPhat = 0;
   function phat(chu, nut) {
     if (nut) { nut.classList.add('dang'); setTimeout(() => nut.classList.remove('dang'), 1200); }
-    try { if (root.TTV && TTV.phat) return TTV.phat({ tep: tepCua(chu), chu: sach(chu) }); if (root.TTV && TTV.giong) return TTV.giong.doc(sach(chu)); } catch (e) {}
+    const id = ++luotPhat;
+    const phan = tachEn(chu);
+    if (!phan.some(p => p.en)) return phat1(chu);
+    // Câu có đánh vần tên nước ngoài: đọc lần lượt từng phần; lượt phát mới (hoặc bấm dừng) thì thôi
+    return (async () => {
+      for (const p of phan) {
+        if (id !== luotPhat) return;
+        try { await (p.en ? phatEn(p.chu) : phat1(p.chu)); } catch (e) {}
+      }
+    })();
   }
   function nutLoa(chu, lon) {
     const b = $('button', 'tc-loa cv-loa' + (lon ? ' lon' : ''));
@@ -324,6 +360,7 @@
       if (enHien() && en) tm.append(doc.createTextNode(' = '), $('span', '', { vi: en, en }));
       the.append(tm);
     }
+    if (B.mau.ghiNho) { const gn = $('p', 'cv-tu-moi cv-ghi-nho'); gn.append($('span', 'cv-nho', UI.ghiNho), doc.createTextNode(' '), $('span', '', B.mau.ghiNho)); the.append(gn); }
     the.append(nutChinh(UI.choi, () => { S.tro = 0; S.luot = 0; S.batDauTro = Date.now(); sang(3); }));
   }
 
@@ -381,7 +418,7 @@
       if (st.xong) { b.disabled = true; if (k === l.dung) b.classList.add('dung'); }
       b.addEventListener('click', () => {
         if (b.disabled) return;
-        if (k === l.dung) { ghiLuot(tc, l, true); phat(l.chu); xongLuot(); }
+        if (k === l.dung) { ghiLuot(tc, l, true); phat(l.chu); xongLuot(null, l.ghiChu || null); }
         else { ghiLuot(tc, l, false, t.loi || 'nghia'); st.sai.push(k); saiLuot(t.goiY); }
       });
       g.append(b);
@@ -459,7 +496,7 @@
   let phienNghe = 0, dangNghe = false;
   function dungNghe() {
     if (!dangNghe) return;
-    phienNghe++; dangNghe = false;
+    phienNghe++; luotPhat++; dangNghe = false;
     try { if (root.TTV && TTV.giong && TTV.giong.dung) TTV.giong.dung(); } catch (e) {}
   }
   async function ngheCaBai(cau, nut, nhan) {
@@ -519,7 +556,7 @@
       if (st.xong) { b.disabled = true; if (k === l.dung) b.classList.add('dung'); }
       b.addEventListener('click', () => {
         if (b.disabled) return;
-        if (k === l.dung) { ghiLuot(tc, l, true); xongLuot(); }
+        if (k === l.dung) { ghiLuot(tc, l, true); xongLuot(null, l.ghiChu || null); }
         else { ghiLuot(tc, l, false, 'nghia'); st.sai.push(k); saiLuot((l.goiY || [])[k] || UI.ngheLaiGoiY); }
       });
       g.append(b);

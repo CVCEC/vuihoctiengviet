@@ -5,6 +5,7 @@
    điền từ có cungDung / '∅' / ghiChu hợp lệ; câu điền "đã"/"sẽ" có từ chỉ thời gian phải chấp nhận cả bỏ trống;
    bài nutEn (Bậc 0–1 người lớn, dv) phải có nghĩa tiếng Anh ở mọi lượt, dich cho đoạn nghe, chonEn, mauEn;
    cách bỏ dấu kiểu mới (hoà, khoẻ, thuỷ) – dòng ghi chú cuối "// kiểu cũ" được phép nêu kiểu cũ (dv-03: kiểu cũ vẫn gặp, không sai);
+   IPA (CVCEC 03-12-2026) chỉ cho tên chữ cái quốc tế khi đánh vần tên nước ngoài, chỉ ở phần giải thích, không trong câu đọc to;
    cân bằng Nói/Viết chỉ tính bài cv-b… (tuyến dv luôn là Viết); bài xếp bậc: dữ liệu hợp lệ và 4 hồ sơ trả lời ra đúng gợi ý.
    Mỗi bài: mỗi trò 6–8 lượt; đáp án nằm trong lựa chọn; xếp câu có thứ tự trộn hợp lệ; một đoạn nghe 120–200 tiếng
    với 3–4 câu hỏi; đúng một nhiệm vụ Nói hoặc Viết (bài mẫu viết đạt chấm hình thức, bài trống không đạt);
@@ -90,6 +91,8 @@ for (const b of fs.readdirSync(dir).sort()) {
       if (!(h.dung >= 0 && h.dung < h.chon.length)) L('câu hỏi nghe ' + (i + 1) + ': đáp án ngoài lựa chọn');
       if (new Set(h.chon).size !== h.chon.length) L('câu hỏi nghe ' + (i + 1) + ': lựa chọn trùng');
       if (!h.hoi || !h.en) L('câu hỏi nghe ' + (i + 1) + ': thiếu hoi/en');
+      if (h.goiY) { if (h.goiY.length !== h.chon.length) L('câu hỏi nghe ' + (i + 1) + ': goiY khác số lựa chọn'); h.goiY.forEach(g => g && song(g, 'câu hỏi nghe ' + (i + 1) + ' goiY', L)); }
+      if (h.ghiChu) song(h.ghiChu, 'câu hỏi nghe ' + (i + 1) + ' ghiChu', L);
     });
     D._tieng = tieng;
   }
@@ -114,6 +117,11 @@ for (const b of fs.readdirSync(dir).sort()) {
       if (CV.chamViet(nv, '').dat || CV.chamViet(nv, 'Xin chào.').dat) L('bài trống/quá ngắn lại đạt');
     }
   }
+  // IPA (CVCEC 03-12-2026) chỉ dùng cho tên chữ cái quốc tế khi đánh vần tên nước ngoài, và chỉ ở phần giải thích
+  // (en, ghiChu, goiY, mau.ghiNho, nghĩa tiếng Anh) – không bao giờ trong câu đọc to hay chữ đang học.
+  CV.cauCanDoc(D).forEach(c => { if (/[ɛɑɒʊɪəʌʃʒðθŋːˈ]|\/[^\s/]{1,12}\//u.test(c)) L('IPA trong câu đọc to: ' + c); });
+  if (D.mau.ghiNho) song(D.mau.ghiNho, 'mau.ghiNho', L);
+  D.troChoi.forEach(tc => tc.luot.forEach((l, i) => { if (l.ghiChu && tc.loai === 'chon-tranh') song(l.ghiChu, tc.ma + ': lượt ' + (i + 1) + ': ghiChu', L); }));
   const tong = D.troChoi.reduce((a, t) => a + t.luot.length, 0) + (dn ? dn.hoi.length : 0);
   console.log((loi.length ? '❌ ' : '✅ ') + D.ma, '| lượt:', D.troChoi.map(t => t.ma + ' ' + t.luot.length).join(', '), '| nghe:', (D._tieng || '?') + ' tiếng,', dn ? dn.hoi.length : 0, 'câu hỏi | nhiệm vụ:', nv && nv.loai, '| tổng đo 80%:', tong);
   loi.forEach(m => console.log('   –', m));
