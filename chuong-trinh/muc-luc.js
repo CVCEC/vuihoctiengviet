@@ -79,7 +79,20 @@
         { chuDiem: 'lop-hoc', vi: 'Câu dùng trong lớp học', en: 'Classroom phrases', href: 'chuong-trinh/cv-b0-09/' },
         { chuDiem: 'cong-viec', vi: 'Ôn tập: gặp đồng nghiệp mới', en: 'Review: meeting a new colleague', href: 'chuong-trinh/cv-b0-10/' }
       ]),
-      NL(1, [{ chuDiem: 'mua-ban', vi: 'Tôi muốn mua…', en: 'I’d like to buy…', href: 'chuong-trinh/cv-b1-01/' }])
+      NL(1, [
+        { chuDiem: 'mua-ban', vi: 'Tôi muốn mua…', en: 'I’d like to buy…', href: 'chuong-trinh/cv-b1-01/' },
+        { chuDiem: 'gia-dinh', vi: 'Gia đình tôi', en: 'My family', href: 'chuong-trinh/cv-b1-02/' },
+        { chuDiem: 'nha-o', vi: 'Bạn có… không?', en: 'Do you have…?', href: 'chuong-trinh/cv-b1-03/' },
+        { chuDiem: 'di-lai', vi: 'Bao nhiêu tiền? Mấy giờ?', en: 'How much? What time?', href: 'chuong-trinh/cv-b1-04/' },
+        { chuDiem: 'an-uong', vi: 'Ở quán cà phê', en: 'At the café', href: 'chuong-trinh/cv-b1-05/' },
+        { chuDiem: 'hoi-duong', vi: 'Hỏi đường đơn giản', en: 'Asking the way: the basics', href: 'chuong-trinh/cv-b1-06/' },
+        { chuDiem: 'cong-viec', vi: 'Công việc của tôi', en: 'My job', href: 'chuong-trinh/cv-b1-07/' },
+        { chuDiem: 'nha-o', vi: 'Nhà tôi', en: 'My home', href: 'chuong-trinh/cv-b1-08/' },
+        { chuDiem: 'thoi-gian', vi: 'Ngày, tháng, lịch hẹn', en: 'Dates and appointments', href: 'chuong-trinh/cv-b1-09/' },
+        { chuDiem: 'giay-to', vi: 'Điền phiếu đăng ký', en: 'Filling in a form', href: 'chuong-trinh/cv-b1-10/' },
+        { chuDiem: 'ru-moi', vi: 'Rủ đi chơi, mời, đề nghị', en: 'Invitations and suggestions', href: 'chuong-trinh/cv-b1-11/' },
+        { chuDiem: 'on-tap', vi: 'Ôn tập Bậc 1', en: 'Level 1 review', href: 'chuong-trinh/cv-b1-12/' }
+      ])
     ) },
     { nhom: 'doc-viet', vi: 'Đọc – viết cho người đã nói được', en: 'Reading & writing for speakers', bai: DV([
       { chuDiem: 'chu-viet', vi: 'Từ tiếng nói đến chữ viết', en: 'From speaking to writing', href: 'chuong-trinh/dv-01/' }
@@ -96,12 +109,12 @@
       { ma: 'np-b0-a-hoi-lai', vi: 'à – hỏi lại cho chắc (Anh là người Canada à?)', bai: 'cv-b0-07' }
     ] },
     { bac: 1, diem: [
-      { ma: 'np-b1-co-khong', vi: 'có … không? – hỏi có / không' },
+      { ma: 'np-b1-co-khong', vi: 'có … không? – hỏi có / không', bai: 'cv-b1-03' },
       { ma: 'np-b1-muon-thich-can', vi: 'muốn / thích / cần + động từ', bai: 'cv-b1-01' },
       { ma: 'np-b1-loai-tu', vi: 'Loại từ cơ bản: số + cái / con / quả / quyển / chiếc + danh từ', bai: 'cv-b1-01' },
-      { ma: 'np-b1-cua-nay-kia', vi: 'của; này / kia / đó' },
-      { ma: 'np-b1-may-bao-nhieu', vi: 'mấy / bao nhiêu' },
-      { ma: 'np-b1-nhe-di-dung', vi: 'nhé, đi, đừng – rủ, đề nghị, dặn nhẹ', bai: 'cv-b1-01' }
+      { ma: 'np-b1-cua-nay-kia', vi: 'của; này / kia / đó', bai: 'cv-b1-02' },
+      { ma: 'np-b1-may-bao-nhieu', vi: 'mấy / bao nhiêu', bai: 'cv-b1-04' },
+      { ma: 'np-b1-nhe-di-dung', vi: 'nhé, đi, đừng – rủ, đề nghị, dặn nhẹ', bai: 'cv-b1-11' }
     ] },
     { bac: 2, diem: [
       { ma: 'np-b2-da-dang-se', vi: 'đã / đang / sẽ (đã, sẽ có thể bỏ khi có từ chỉ thời gian)', bai: 'cv-b2-04' },

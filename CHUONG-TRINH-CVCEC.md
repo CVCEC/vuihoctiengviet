@@ -132,21 +132,25 @@ Tóm tắt các bài Bậc 0 đã làm (mỗi bài 3 trò × 6–7 lượt, đo�
 | Mã | Chủ điểm | Ngữ pháp vui |
 |---|---|---|
 | cv-b1-01 | **Tôi muốn mua…** – **bài mẫu đã làm** (`chuong-trinh/cv-b1-01/`) | muốn / thích / cần · loại từ cơ bản · nhé |
-| cv-b1-02 | Gia đình tôi | của; này / kia / đó |
-| cv-b1-03 | Bạn có… không? | có … không? |
-| cv-b1-04 | Bao nhiêu tiền? Mấy giờ? | mấy / bao nhiêu |
-| cv-b1-05 | Ở quán cà phê | ôn muốn + loại từ (ly, cốc) |
-| cv-b1-06 | Hỏi đường đơn giản | ôn đâu, đi |
-| cv-b1-07 | Công việc của tôi | ôn thích, có … không? |
-| cv-b1-08 | Nhà tôi | loại từ + này / kia |
-| cv-b1-09 | Ngày, tháng, lịch hẹn | ôn mấy |
-| cv-b1-10 | Điền phiếu đăng ký (dữ liệu giả, không thu thông tin thật) | ôn là, của |
-| cv-b1-11 | Rủ đi chơi, mời, đề nghị | nhé / đi / đừng |
-| cv-b1-12 | Ôn tập Bậc 1 | ôn 6 điểm Bậc 1 |
+| cv-b1-02 | Gia đình tôi – **đã làm** (`chuong-trinh/cv-b1-02/`) | của; này / kia / đó |
+| cv-b1-03 | Bạn có… không? – **đã làm** (`chuong-trinh/cv-b1-03/`) | có … không? |
+| cv-b1-04 | Bao nhiêu tiền? Mấy giờ? – **đã làm** (`chuong-trinh/cv-b1-04/`) | mấy / bao nhiêu |
+| cv-b1-05 | Ở quán cà phê – **đã làm** (`chuong-trinh/cv-b1-05/`) | ôn muốn + loại từ (ly, cốc) |
+| cv-b1-06 | Hỏi đường đơn giản – **đã làm** (`chuong-trinh/cv-b1-06/`) | ôn đâu, đi |
+| cv-b1-07 | Công việc của tôi – **đã làm** (`chuong-trinh/cv-b1-07/`) | ôn thích, có … không? |
+| cv-b1-08 | Nhà tôi – **đã làm** (`chuong-trinh/cv-b1-08/`) | loại từ + này / kia |
+| cv-b1-09 | Ngày, tháng, lịch hẹn – **đã làm** (`chuong-trinh/cv-b1-09/`) | ôn mấy |
+| cv-b1-10 | Điền phiếu đăng ký (dữ liệu giả, không thu thông tin thật) – **đã làm** (`chuong-trinh/cv-b1-10/`) | ôn là, của |
+| cv-b1-11 | Rủ đi chơi, mời, đề nghị – **đã làm** (`chuong-trinh/cv-b1-11/`) | nhé / đi / đừng |
+| cv-b1-12 | Ôn tập Bậc 1 – **đã làm** (`chuong-trinh/cv-b1-12/`) | ôn 6 điểm Bậc 1 |
 
 **Bài mẫu cv-b0-01 "Xin chào, tôi là…"**: trò 1 nghe – chọn tiếng (6 thanh qua các từ chào, anh, chị, ạ, là, bạn, khoẻ); trò 2 điền từ có tranh và lời tả ai nói với ai (bà, anh, chị, ạ…); trò 3 xếp câu chào. Đoạn nghe (khoảng 83 tiếng): cô Mai giới thiệu mọi người ở lớp tiếng Việt – "Đây là anh Tom. Anh Tom là người Úc. Anh ấy là kỹ sư. … Chị Sara không phải là người Mỹ." Nhiệm vụ **Nói**: chào và giới thiệu mình với một đồng nghiệp người Việt (Chào chị ạ. / Tôi tên là… / Tôi là người… / Rất vui được gặp chị.).
 
 **Bài mẫu cv-b1-01 "Tôi muốn mua…"**: trò 1 nghe – chọn tranh (số + loại từ + đồ vật); trò 2 điền loại từ, muốn/thích/cần, nhé; trò 3 xếp câu (số → loại từ → đồ vật; "nhé" cuối câu). Đoạn nghe (khoảng 107 tiếng): tin nhắn thoại của chị Hoa nhờ mua đồ ở siêu thị – "Chị cần sáu quả trứng và một chai sữa. … Bé Na thích ăn chuối, em mua cho bé năm quả chuối nhé." Nhiệm vụ **Viết**: tin nhắn nhờ bạn mua đồ ở chợ (3–5 câu, cần muốn/cần, một loại từ, nhé).
+
+**Đợt E – cv-b1-02 … cv-b1-12 (đã làm 03-12-2026, theo khuôn cv-b1-01)**: mỗi bài 3 trò × 7 lượt (chọn tranh, điền từ, xếp câu), một đoạn nghe 107–131 tiếng với 4 câu hỏi, một nhiệm vụ (bài chẵn **Nói**: ghi âm trên máy, tự đánh giá; bài lẻ **Viết**: máy chấm hình thức, có bài viết mẫu). "Bài tiếp" nối liền từ cv-b1-01 đến cv-b1-12, rồi sang cv-b2-01.
+- 02 Gia đình tôi (của; này/kia/đó) – nghe: anh Minh cho đồng nghiệp xem ảnh gia đình; Nói: giới thiệu ảnh gia đình (có thể tưởng tượng). · 03 Bạn có… không? – nghe: chủ nhà trả lời câu hỏi về phòng cho thuê; Viết: tin nhắn hỏi chủ nhà. · 04 Bao nhiêu tiền? Mấy giờ? – nghe: bến xe trả lời về xe đi Hạ Long; Nói: gọi điện mua vé. · 05 Ở quán cà phê (ly/cốc) – nghe: nhân viên giới thiệu đồ uống; Viết: danh sách gọi đồ. · 06 Hỏi đường – nghe: chị Hà chỉ đường từ ga đến văn phòng; Nói: hỏi đường đến hiệu thuốc.
+- 07 Công việc của tôi – nghe: chị Lan, hướng dẫn viên ở Đà Nẵng; Viết: giới thiệu công việc. · 08 Nhà tôi (loại từ + này/kia) – nghe: chị Mai gọi video giới thiệu căn hộ; Nói: giới thiệu nhà qua gọi video. · 09 Ngày, tháng, lịch hẹn – nghe: phòng khám nha khoa nhắn lịch hẹn; Viết: tin nhắn xin đổi lịch. · 10 Điền phiếu đăng ký – nghe: làm thẻ thư viện (tên, số điện thoại giả); Nói: đóng vai người trên thẻ giả, không có ô nhập, máy không lưu gì. · 11 Rủ đi chơi (nhé/đi/đừng, bài trọng tâm np-b1-nhe-di-dung) – nghe: tin nhắn thoại rủ đi ăn lẩu; Viết: tin nhắn rủ bạn. · 12 Ôn tập Bậc 1 (6 điểm) – nghe: buổi đi chợ sáng Chủ nhật; Nói: hỏi giá, mua, rủ bạn đi ăn.
 
 ### Tuyến "Đọc – viết cho người đã nói được" (dv-NN, bài mẫu CVCEC duyệt 03-12-2026)
 

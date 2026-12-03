@@ -205,6 +205,6 @@ const BAI_HOC = {
       { chu: 'Cho tôi hai quả cam nhé.', en: 'Two oranges, please.', noi: true }
     ]
   },
-  tiep: { href: '../../#cvcec', nhan: { vi: 'Về danh sách bài', en: 'Back to the lesson list' } }
+  tiep: { href: '../cv-b1-02/' }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = BAI_HOC;
