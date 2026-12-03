@@ -303,6 +303,8 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 
 Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · tuy…nhưng · bị/được · mệnh đề với "mà" (kèm ôn loại từ) · nhỉ/chứ/ư (kèm ôn đi/đừng/nhé). (nhé/đi/đừng chuyển về Bậc 1.)
 
+**Đã làm đủ 9 bài cv-b3-02 … cv-b3-10** (Đợt G, 03-12-2026; theo khuôn Bậc 2, nối nhau bằng nút "Bài tiếp"; cv-b3-10 nối sang cv-b4-01). tc-b01 giữ nguyên (bài chưa có nút "Bài tiếp"). Nhiệm vụ: bài chẵn **Nói**, bài lẻ **Viết**, riêng cv-b3-10 là **Viết**. Đoạn nghe 180–200 tiếng (trần 200 của tools/kiem-cv.js).
+
 ### tc-b01 (vị trí cv-b3-01) · Tết ở nhà em / Tết at home — `le-tet` · **bài đã có** (`trung-cap/bai-01`, giữ mã và đường dẫn)
 - Mình làm được: Mình kể lại được một lễ hội theo trình tự. (B3 · Nói 1, B3 · Viết 1)
 - Nghe: nghe hội thoại chuẩn bị Tết (ẩn chữ, nghe trước).
@@ -313,7 +315,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Bưu thiếp: Bánh chưng ngày Tết (gợi ý, thêm khi CVCEC duyệt bài theo vòng 5 bước).
 - nguphap: Bài 1 "Ngữ pháp quanh em" (nhãn Bậc 3).
 
-### cv-b3-02 · Trung thu và Rằm tháng Giêng / Mid-Autumn and the first full moon — `le-tet`
+### cv-b3-02 · Trung thu và Rằm tháng Giêng / Mid-Autumn and the first full moon — `le-tet` · **đã làm** (`chuong-trinh/cv-b3-02/`)
 - Mình làm được: Mình so sánh được hai ngày lễ và kể điều mình thích. (B3 · Đọc 1, B3 · Nói 1)
 - Nghe: nghe kể về đêm Trung thu, chọn chi tiết đúng.
 - Nói: kể về một đồ vật gắn với ngày lễ ("chiếc đèn mà bà làm cho mình").
@@ -322,8 +324,9 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Ngữ pháp vui: **mệnh đề với "mà"** (cái đèn mà tôi thích nhất…); **ôn loại từ** (chiếc đèn, con thuyền, cái bánh – điểm ôn của tuyến loại từ, 03-12-2026).
 - Bưu thiếp: Đèn ông sao – năm cánh, rước đèn đêm rằm tháng Tám.
 - nguphap: Bài 18 "Cụm danh từ" (nhãn Bậc 3).
+- Đợt G: đoạn nghe chị Mai kể Trung thu thời nhỏ (chiếc đèn ông sao bà làm) và Rằm tháng Giêng – Ngày thơ Việt Nam; nhiệm vụ **Nói**: kể về một đồ vật gắn với ngày lễ.
 
-### cv-b3-03 · Kể lại một truyện cổ tích / Retelling a folk tale — `truyen-ke`
+### cv-b3-03 · Kể lại một truyện cổ tích / Retelling a folk tale — `truyen-ke` · **đã làm** (`chuong-trinh/cv-b3-03/`)
 - Mình làm được: Mình kể lại được một truyện ngắn bằng lời của mình. (B3 · Nói 1, B3 · Nghe 1)
 - Nghe: nghe một truyện cổ tích do CVCEC kể lại, xếp tranh theo diễn biến.
 - Nói: kể lại truyện, có nhân vật bị hại và được giúp.
@@ -332,8 +335,9 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Ngữ pháp vui: **bị / được** (bị lừa, được giúp).
 - Bưu thiếp: Tranh Đông Hồ – "Đám cưới chuột", giấy điệp.
 - nguphap: Bài 23 "Các kiểu vị ngữ và câu bị động" (nhãn Bậc 3).
+- Đợt G: đoạn nghe Trâu Con kể lại truyện "Cây khế"; nhiệm vụ **Viết**: tóm tắt một truyện cổ tích 5–8 câu, có bị/được và từ chỉ trình tự.
 
-### cv-b3-04 · Chuyến về quê / A trip to the countryside — `que-huong`
+### cv-b3-04 · Chuyến về quê / A trip to the countryside — `que-huong` · **đã làm** (`chuong-trinh/cv-b3-04/`)
 - Mình làm được: Mình kể được một chuyến đi và giải thích lý do. (B3 · Nói 1, B3 · Nói 2)
 - Nghe: nghe bạn kể chuyến về quê, trả lời "vì sao".
 - Nói: kể chuyến đi đáng nhớ, nói vì sao nhớ.
@@ -342,8 +346,9 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Ngữ pháp vui: **vì… nên…**.
 - Bưu thiếp: Cánh đồng lúa chín – mùa gặt, trâu trên bờ ruộng.
 - nguphap: Bài 14 "Kết từ và quan hệ giữa các ý", Bài 29 "Câu ghép có vế phụ" (nhãn Bậc 3).
+- Đợt G: đoạn nghe anh Minh kể chuyến về quê mẹ ở Đồng Tháp (có ghi chú từ miền Nam); nhiệm vụ **Nói**: kể một chuyến đi đáng nhớ có vì…nên.
 
-### cv-b3-05 · Đi lại ở Việt Nam / Travelling around Vietnam — `que-huong`
+### cv-b3-05 · Đi lại ở Việt Nam / Travelling around Vietnam — `que-huong` · **đã làm** (`chuong-trinh/cv-b3-05/`)
 - Mình làm được: Mình đặt vé, đặt phòng và xử lý tình huống khi đi lại. (B3 · Nói 3, B3 · Nghe 2)
 - Nghe: nghe thông báo ở ga, bến xe, chọn giờ tàu.
 - Nói: đặt vé tàu, đặt phòng qua điện thoại; nêu điều kiện.
@@ -352,8 +357,9 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Ngữ pháp vui: **nếu… thì…**.
 - Bưu thiếp: Tàu Thống Nhất – Bắc Nam hơn 1.700 km.
 - nguphap: Bài 29 "Câu ghép có vế phụ" (nhãn Bậc 3).
+- Đợt G: đoạn nghe thông báo ở ga Hà Nội (tàu SE1, tàu SE19 chậm 40 phút); nhiệm vụ **Viết**: email hỏi phòng khách sạn có nếu…thì.
 
-### cv-b3-06 · Đến chơi nhà người Việt / Visiting a Vietnamese home — `dao-duc`
+### cv-b3-06 · Đến chơi nhà người Việt / Visiting a Vietnamese home — `dao-duc` · **đã làm** (`chuong-trinh/cv-b3-06/`)
 - Mình làm được: Mình chào hỏi, mời, khuyên đúng phép lịch sự khi đến chơi nhà. (B3 · Nói 3, B3 · Nghe 2)
 - Nghe: nghe cuộc thăm nhà, nhận ra lời mời, lời khuyên.
 - Nói: mời, khuyên, nhắc nhẹ: "Bác ngồi đi ạ", "Đừng khách sáo nhé".
@@ -362,8 +368,9 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Ngữ pháp vui: **nhỉ / chứ / ư** – tình thái thường gặp (Nhà bác đẹp quá nhỉ! Bác khoẻ chứ ạ?); ôn **đi / đừng / nhé** đã học ở Bậc 1 (xếp lại 03-12-2026).
 - Bưu thiếp: Mời trà – ấm trà xanh đón khách.
 - nguphap: Bài 15 "Tiểu từ, trợ từ và tình thái từ", Bài 37 "Cùng một ý, nói với ai?" (nhãn Bậc 3).
+- Đợt G: đoạn nghe Anna đến chơi nhà bố mẹ Lan (quà, lời mời, mời người lớn ăn trước); nhiệm vụ **Nói**: đóng vai khách đến chơi nhà.
 
-### cv-b3-07 · Ca dao, tục ngữ về gia đình / Folk verses and proverbs about family — `ca-dao-tuc-ngu`
+### cv-b3-07 · Ca dao, tục ngữ về gia đình / Folk verses and proverbs about family — `ca-dao-tuc-ngu` · **đã làm** (`chuong-trinh/cv-b3-07/`)
 - Mình làm được: Mình hiểu nghĩa thường gặp của ca dao, tục ngữ quen về gia đình. (B3 · Đọc 2)
 - Nghe: nghe đọc ca dao, chọn hình ảnh được nhắc tới.
 - Nói: giải thích một câu tục ngữ bằng lời của mình.
@@ -372,8 +379,9 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Ngữ pháp vui: ôn **vì… nên…** (giải thích nghĩa).
 - Bưu thiếp: "Công cha như núi Thái Sơn…".
 - nguphap: Bài 28 "Câu ghép và các vế ngang hàng" (nhãn Bậc 3).
+- Đợt G: đoạn nghe cô giáo giảng "Công cha như núi Thái Sơn", "Anh em như thể tay chân", "Thuận vợ thuận chồng…", "Bán anh em xa…"; nhiệm vụ **Viết**: đoạn 5–8 câu dùng một câu ca dao, tục ngữ và vì…nên.
 
-### cv-b3-08 · Thành ngữ trong đời sống / Idioms in everyday life — `ca-dao-tuc-ngu`
+### cv-b3-08 · Thành ngữ trong đời sống / Idioms in everyday life — `ca-dao-tuc-ngu` · **đã làm** (`chuong-trinh/cv-b3-08/`)
 - Mình làm được: Mình nhận ra và dùng được vài thành ngữ quen trong câu. (B3 · Đọc 2, B3 · Nói 2)
 - Nghe: nghe đoạn hội thoại có thành ngữ, chọn nghĩa.
 - Nói: kể một tình huống, chèn thành ngữ hợp.
@@ -382,8 +390,9 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Ngữ pháp vui: ôn **mệnh đề với "mà"** (người mà…, việc mà…).
 - Bưu thiếp: "Uống nước nhớ nguồn".
 - nguphap: Bài 19 "Cụm động từ" (nhãn Bậc 3).
+- Đợt G: đoạn nghe hai đồng nghiệp nói chuyện có thành ngữ (thuận buồm xuôi gió, cưỡi ngựa xem hoa, chân ướt chân ráo, đầu voi đuôi chuột, nước đổ đầu vịt); nhiệm vụ **Nói**: kể chuyện có hai thành ngữ và một câu "… mà …".
 
-### cv-b3-09 · Theo bạn thì sao? / What do you think? — `dao-duc`
+### cv-b3-09 · Theo bạn thì sao? / What do you think? — `dao-duc` · **đã làm** (`chuong-trinh/cv-b3-09/`)
 - Mình làm được: Mình nêu được ý kiến và giải thích lý do. (B3 · Nói 2, B3 · Viết 1)
 - Nghe: nghe hai ý kiến trái ngược, chọn lý do của mỗi bên.
 - Nói: nêu ý kiến về một tình huống ứng xử, thừa nhận điểm khác.
@@ -392,8 +401,9 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Ngữ pháp vui: **tuy… nhưng…**.
 - Bưu thiếp: "Tiên học lễ, hậu học văn".
 - nguphap: Bài 28 "Câu ghép và các vế ngang hàng", Bài 14 "Kết từ và quan hệ giữa các ý" (nhãn Bậc 3).
+- Đợt G: đoạn nghe chương trình phát thanh "Theo bạn thì sao?" với hai ý kiến trái ngược về việc luôn nhận lời giúp đồng nghiệp; nhiệm vụ **Viết**: đoạn nêu ý kiến có tuy…nhưng.
 
-### cv-b3-10 · Đọc thơ, viết thư / Reading poems, writing letters — `tho-ca` · ôn tập Bậc 3
+### cv-b3-10 · Đọc thơ, viết thư / Reading poems, writing letters — `tho-ca` · ôn tập Bậc 3 · **đã làm** (`chuong-trinh/cv-b3-10/`)
 - Mình làm được: Mình viết được thư kể lại việc đã xảy ra. (B3 · Viết 2, B3 · Đọc 1)
 - Nghe: nghe đọc một bài thơ ngắn do CVCEC viết, chọn cảm xúc.
 - Nói: đọc diễn cảm, nói cảm nghĩ.
@@ -402,6 +412,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Ngữ pháp vui: ôn tổng hợp 6 điểm Bậc 3 (vì…nên, nếu…thì, tuy…nhưng, bị/được, "mà", nhỉ/chứ/ư).
 - Bưu thiếp: Thể thơ lục bát – câu 6 chữ, câu 8 chữ.
 - nguphap: Bài 22 "Câu và nòng cốt chủ – vị", Bài 34 "Ôn tập qua một cuộc gọi" (nhãn Bậc 3).
+- Đợt G: đoạn nghe Trâu Con đọc bài thơ lục bát "Thư gửi bà" (CVCEC viết) và nói về vần lục bát; nhiệm vụ **Viết** (ngoại lệ của nhịp chẵn Nói, vì mục tiêu bài là viết thư): thư cho ông bà kể việc đã qua; nút "Bài tiếp" sang cv-b4-01.
 
 ---
 
