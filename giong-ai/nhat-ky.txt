@@ -20,3 +20,24 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  nho  |  Nhớ like và subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn
 0.00  trứng  |  chung
 1.00  Anh ấy thích đạp xe hơn đi bộ.  |  Anh ấy thích đạp xe hơn đi bộ
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+1.00  15 độ  |  15 độ
+1.00  Phở là món ăn sáng quen thuộc của người Hà Nội.  |  Phở là món ăn sáng quen thuộc của người Hà Nội.
+1.00  5 độ  |  5 độ
+0.92  Mỗi ghe treo hàng lên “cây bẹo” để khách nhìn từ xa.  |  Mỗi ghe treo hàng lên cây bèo để khách nhìn từ xa.
+0.00  tuyết  |  Do it!
+1.00  nghỉ ngơi  |  Nghỉ ngơi
+0.83  Hôm nay ấm hơn hôm qua.  |  Hôm nay ẩm hơn hôm qua.
+1.00  Mình gặp nhau lúc bảy giờ tối nhé.  |  Mình gặp nhau lúc 7 giờ tối nhé!
+1.00  Anh ấy thích bơi hơn chạy.  |  Anh ấy thích bơi hơn chạy
+0.71  Sau khi ăn tối, tôi đọc sách.  |  Sau khi anh tuổi, tôi đọc sách.
+0.92  Người chơi dùng chân giữ quả cầu bay trên không, không để rơi.  |  Người chơi dùng chân giữ quả cầu bay trên không, không để dôi.
+1.00  Chủ nhật tuần sau, chúng tôi sẽ đi Hội An.  |  Chủ nhật tuần sau, chúng tôi sẽ đi Hội An.
+0.91  Em uống thuốc chưa? – Em uống rồi ạ, sau bữa trưa.  |  Em uống thuốc chưa? Em uống rồi ạ, sau bữa chưa?
+1.00  Thứ bảy này chúng ta sẽ đi xem phim.  |  Thứ 7 này, chúng ta sẽ đi xem phim.
+0.90  Xin lỗi, cho tôi hỏi bưu điện ở đâu ạ?  |  Xin lỗi, cho tôi hỏi bu điện ở đâu ạ?
+1.00  Chúng tôi cần mua hai cân xoài.  |  Chúng tôi cần mua hai cân xoài.
+1.00  tốt nghiệp  |  Tốt nghiệp
+0.00  đi ngủ  |  Lì ngũ
+1.00  Cam đắt bằng quýt.  |  cam đắt bằng quýt
+1.00  nấu cơm  |  nấu cơm

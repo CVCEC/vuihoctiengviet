@@ -7,5 +7,6 @@ var AM_AI = {"Kore|Mình hỏi và trả lời được việc gì đã làm xon
 "Kore|Anh đã giặt quần áo chưa? – Anh chưa giặt. Tối nay anh giặt.":"../../am-ai/4339b9efa5d5.mp3",
 "Kore|giặt quần áo":"../../am-ai/378a72d95a92.mp3",
 "Kore|dọn giường":"../../am-ai/0b6e0c1327dc.mp3",
+"Kore|nấu cơm":"../../am-ai/799301d0576d.mp3",
 "Kore|phơi quần áo":"../../am-ai/270af2bfddc6.mp3",
 "Kore|Trước khi ăn, người nhỏ tuổi mời người lớn.":"../../am-ai/56d9195e47c3.mp3"};

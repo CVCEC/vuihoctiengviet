@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Bãi gửi xe ở dưới tầng hầm.":"../../am-ai/4ffb853329df.mp3",
+var AM_AI = {"Kore|Xin lỗi, cho tôi hỏi bưu điện ở đâu ạ?":"../../am-ai/763fb1f6e1a1.mp3",
+"Kore|Bãi gửi xe ở dưới tầng hầm.":"../../am-ai/4ffb853329df.mp3",
 "Kore|dưới gối":"../../am-ai/4005cfa3b1b0.mp3",
 "Kore|trên tủ":"../../am-ai/0f555f5c2619.mp3",
 "Kore|Nhà hàng ở trên tầng ba.":"../../am-ai/12c318f05006.mp3",
