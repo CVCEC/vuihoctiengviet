@@ -155,10 +155,10 @@ const BAI_HOC = {
       'Thứ Sáu tuần sau, mỗi người gửi kế hoạch chi tiết cho tôi để trình giám đốc.'
     ],
     hoi: [
-      { hoi: 'Anh Minh phản bác ý của chị Lan bằng cách nào?', chon: ['Nói thẳng là ý kiến sai', 'Khen ý tưởng rồi nêu lo ngại về chi phí', 'Im lặng, không nói gì'], dung: 1 },
-      { hoi: 'Câu “liệu khách lớn tuổi có xem không nhỉ?” cho thấy chị Lan…', chon: ['còn băn khoăn về ý quay video', 'rất thích ý quay video', 'muốn bỏ hội chợ'], dung: 0 },
-      { hoi: 'Cuộc họp quyết định điều gì?', chon: ['Chỉ quảng cáo trên mạng', 'Thuê gian hàng lớn ở hội chợ', 'Kết hợp gian hàng nhỏ và video'], dung: 2 },
-      { hoi: 'Ai lên kịch bản video?', chon: ['Chị Lan', 'Chị Hoa', 'Anh Minh'], dung: 1 }
+      { hoi: 'Anh Minh phản bác ý của chị Lan bằng cách nào?', en: "How does Mr Minh argue against Ms Lan's idea?", chon: ['Nói thẳng là ý kiến sai', 'Khen ý tưởng rồi nêu lo ngại về chi phí', 'Im lặng, không nói gì'], dung: 1 },
+      { hoi: 'Câu “liệu khách lớn tuổi có xem không nhỉ?” cho thấy chị Lan…', en: "The question “would older customers even watch it?” shows that Ms Lan…", chon: ['còn băn khoăn về ý quay video', 'rất thích ý quay video', 'muốn bỏ hội chợ'], dung: 0 },
+      { hoi: 'Cuộc họp quyết định điều gì?', en: "What does the meeting decide?", chon: ['Chỉ quảng cáo trên mạng', 'Thuê gian hàng lớn ở hội chợ', 'Kết hợp gian hàng nhỏ và video'], dung: 2 },
+      { hoi: 'Ai lên kịch bản video?', en: "Who writes the video script?", chon: ['Chị Lan', 'Chị Hoa', 'Anh Minh'], dung: 1 }
     ]
   },
   nhiemVu: {

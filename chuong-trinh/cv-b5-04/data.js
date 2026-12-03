@@ -155,10 +155,10 @@ const BAI_HOC = {
       'Bây giờ, mời quý khách đi tiếp vào khu Khuê Văn Các, biểu tượng của Thủ đô Hà Nội.'
     ],
     hoi: [
-      { hoi: 'Văn Miếu được xây dựng vào năm nào?', chon: ['Năm 1070', 'Năm 1076', 'Năm 1484'], dung: 0 },
-      { hoi: 'Quốc Tử Giám được xem là gì?', chon: ['Thư viện lớn nhất', 'Trường đại học đầu tiên của Việt Nam', 'Cung điện của nhà vua'], dung: 1 },
-      { hoi: 'Trên các tấm bia đá có khắc gì?', chon: ['Lời dạy của nhà vua', 'Bản đồ kinh thành', 'Tên những người đỗ tiến sĩ'], dung: 2 },
-      { hoi: 'Du khách được đề nghị điều gì?', chon: ['Không chạm vào bia, không leo lên lưng rùa', 'Không chụp ảnh trong di tích', 'Đi theo nhóm nhỏ'], dung: 0 }
+      { hoi: 'Văn Miếu được xây dựng vào năm nào?', en: "In what year was the Temple of Literature built?", chon: ['Năm 1070', 'Năm 1076', 'Năm 1484'], dung: 0 },
+      { hoi: 'Quốc Tử Giám được xem là gì?', en: "What is the Imperial Academy regarded as?", chon: ['Thư viện lớn nhất', 'Trường đại học đầu tiên của Việt Nam', 'Cung điện của nhà vua'], dung: 1 },
+      { hoi: 'Trên các tấm bia đá có khắc gì?', en: "What is carved on the stone steles?", chon: ['Lời dạy của nhà vua', 'Bản đồ kinh thành', 'Tên những người đỗ tiến sĩ'], dung: 2 },
+      { hoi: 'Du khách được đề nghị điều gì?', en: "What are visitors asked to do?", chon: ['Không chạm vào bia, không leo lên lưng rùa', 'Không chụp ảnh trong di tích', 'Đi theo nhóm nhỏ'], dung: 0 }
     ]
   },
   nhiemVu: {

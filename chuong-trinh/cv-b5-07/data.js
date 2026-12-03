@@ -158,10 +158,10 @@ const BAI_HOC = {
       'Cuối chương trình, mời các bạn tự sáng tác một cặp lục bát về quê hương của mình và gửi về cho chúng tôi.'
     ],
     hoi: [
-      { hoi: 'Câu lục và câu bát có bao nhiêu tiếng?', chon: ['Năm tiếng và bảy tiếng', 'Sáu tiếng và tám tiếng', 'Bảy tiếng và tám tiếng'], dung: 1 },
-      { hoi: 'Tiếng thứ sáu của câu lục vần với tiếng nào?', chon: ['Tiếng thứ sáu của câu bát', 'Tiếng đầu tiên của câu bát', 'Tiếng thứ tư của câu bát'], dung: 0 },
-      { hoi: 'Vì sao ca dao, hát ru dễ thuộc, dễ nhớ?', chon: ['Vì rất ngắn, chỉ có một câu', 'Vì không có vần', 'Vì phần lớn viết bằng thể lục bát có vần, có nhịp'], dung: 2 },
-      { hoi: 'Truyện Kiều của Nguyễn Du dài bao nhiêu câu?', chon: ['1010 câu', '3254 câu', '2026 câu'], dung: 1 }
+      { hoi: 'Câu lục và câu bát có bao nhiêu tiếng?', en: "How many syllables are there in a lục line and in a bát line?", chon: ['Năm tiếng và bảy tiếng', 'Sáu tiếng và tám tiếng', 'Bảy tiếng và tám tiếng'], dung: 1 },
+      { hoi: 'Tiếng thứ sáu của câu lục vần với tiếng nào?', en: "Which syllable does the sixth syllable of the lục line rhyme with?", chon: ['Tiếng thứ sáu của câu bát', 'Tiếng đầu tiên của câu bát', 'Tiếng thứ tư của câu bát'], dung: 0 },
+      { hoi: 'Vì sao ca dao, hát ru dễ thuộc, dễ nhớ?', en: "Why are folk verses and lullabies easy to learn by heart?", chon: ['Vì rất ngắn, chỉ có một câu', 'Vì không có vần', 'Vì phần lớn viết bằng thể lục bát có vần, có nhịp'], dung: 2 },
+      { hoi: 'Truyện Kiều của Nguyễn Du dài bao nhiêu câu?', en: "How many lines long is Nguyễn Du's Tale of Kiều?", chon: ['1010 câu', '3254 câu', '2026 câu'], dung: 1 }
     ]
   },
   nhiemVu: {

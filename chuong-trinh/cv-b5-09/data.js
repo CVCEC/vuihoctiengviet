@@ -146,10 +146,10 @@ const BAI_HOC = {
       'Xin cảm ơn các anh chị đã lắng nghe, tôi rất mong nhận được ý kiến góp ý.'
     ],
     hoi: [
-      { hoi: 'Có bao nhiêu người tham gia khảo sát?', chon: ['Sáu mươi người', 'Hai trăm người', 'Ba trăm người'], dung: 1 },
-      { hoi: 'Bao nhiêu phần trăm người tham gia đọc sách mỗi ngày?', chon: ['15%', '30%', '60%'], dung: 0 },
-      { hoi: 'Hình thức đọc nào đang tăng nhanh ở nhóm người đi làm?', chon: ['Sách giấy', 'Báo in', 'Sách nói'], dung: 2 },
-      { hoi: 'Vì sao câu lạc bộ đề xuất giới thiệu ba cuốn sách mỗi tháng?', chon: ['Vì hội viên không thích sách giấy', 'Vì gần 30% không biết chọn sách phù hợp', 'Vì thư viện sắp đóng cửa'], dung: 1 }
+      { hoi: 'Có bao nhiêu người tham gia khảo sát?', en: "How many people took part in the survey?", chon: ['Sáu mươi người', 'Hai trăm người', 'Ba trăm người'], dung: 1 },
+      { hoi: 'Bao nhiêu phần trăm người tham gia đọc sách mỗi ngày?', en: "What percentage of participants read every day?", chon: ['15%', '30%', '60%'], dung: 0 },
+      { hoi: 'Hình thức đọc nào đang tăng nhanh ở nhóm người đi làm?', en: "Which way of reading is growing fast among working people?", chon: ['Sách giấy', 'Báo in', 'Sách nói'], dung: 2 },
+      { hoi: 'Vì sao câu lạc bộ đề xuất giới thiệu ba cuốn sách mỗi tháng?', en: "Why does the club suggest introducing three books a month?", chon: ['Vì hội viên không thích sách giấy', 'Vì gần 30% không biết chọn sách phù hợp', 'Vì thư viện sắp đóng cửa'], dung: 1 }
     ]
   },
   nhiemVu: {

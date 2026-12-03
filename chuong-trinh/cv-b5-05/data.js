@@ -152,10 +152,10 @@ const BAI_HOC = {
       'Bây giờ, mời quý khách theo tôi đến thăm một ngôi nhà cổ hơn hai trăm năm tuổi.'
     ],
     hoi: [
-      { hoi: 'Vì sao kiến trúc Hội An có sự giao thoa nhiều nền văn hoá?', chon: ['Vì thương nhân nhiều nước từng đến buôn bán, sinh sống', 'Vì Hội An nằm gần biên giới', 'Vì UNESCO cho xây dựng lại'], dung: 0 },
-      { hoi: 'Hội An được UNESCO công nhận là di sản vào năm nào?', chon: ['Năm 1993', 'Năm 1999', 'Năm 2010'], dung: 1 },
-      { hoi: 'Tiền vé tham quan được dùng để làm gì?', chon: ['Xây khách sạn mới', 'Tổ chức lễ hội', 'Trùng tu di tích'], dung: 2 },
-      { hoi: 'Hướng dẫn viên đề nghị du khách điều gì khi vào hội quán, nhà cổ?', chon: ['Đi xe máy cho nhanh', 'Ăn mặc lịch sự', 'Mua đèn lồng'], dung: 1 }
+      { hoi: 'Vì sao kiến trúc Hội An có sự giao thoa nhiều nền văn hoá?', en: "Why does Hội An's architecture blend many cultures?", chon: ['Vì thương nhân nhiều nước từng đến buôn bán, sinh sống', 'Vì Hội An nằm gần biên giới', 'Vì UNESCO cho xây dựng lại'], dung: 0 },
+      { hoi: 'Hội An được UNESCO công nhận là di sản vào năm nào?', en: "In what year did UNESCO recognise Hội An as a heritage site?", chon: ['Năm 1993', 'Năm 1999', 'Năm 2010'], dung: 1 },
+      { hoi: 'Tiền vé tham quan được dùng để làm gì?', en: "What is the ticket money used for?", chon: ['Xây khách sạn mới', 'Tổ chức lễ hội', 'Trùng tu di tích'], dung: 2 },
+      { hoi: 'Hướng dẫn viên đề nghị du khách điều gì khi vào hội quán, nhà cổ?', en: "What does the guide ask visitors to do in the assembly halls and old houses?", chon: ['Đi xe máy cho nhanh', 'Ăn mặc lịch sự', 'Mua đèn lồng'], dung: 1 }
     ]
   },
   nhiemVu: {

@@ -134,7 +134,7 @@
   const CONG = 'https://vietclass.cvcec.org';
   let daTuongTac = false, giuK = null; // giuK: nút vừa bấm có data-k – giữ tiêu điểm ở đó sau khi vẽ lại (bật/tắt, kiểm tra) // người học đã bấm trong bài: từ đó mới chuyển tiêu điểm sau khi vẽ lại
   const UI = {
-    loa: { vi: 'Nghe', en: 'Listen' }, tiep: { vi: 'Tiếp →', en: 'Next →' }, batDau: { vi: 'Bắt đầu →', en: 'Start →' },
+    loa: { vi: 'Nghe', en: 'Listen' }, loaViet: { vi: 'Nghe', en: 'Listen to the Vietnamese sentence' }, tiep: { vi: 'Tiếp →', en: 'Next →' }, batDau: { vi: 'Bắt đầu →', en: 'Start →' },
     dung: { vi: 'Đúng rồi!', en: 'Correct!' }, sai: { vi: 'Thử lại nhé', en: 'Try again' },
     b1: { vi: 'Nghe câu mục tiêu.', en: 'Listen to the goal.' },
     b2: { vi: 'Xem mẫu, nghe và nói theo.', en: 'Watch, listen, say it.' },
@@ -245,7 +245,7 @@
   }
   function nutLoa(chu, lon) {
     const b = $('button', 'tc-loa cv-loa' + (lon ? ' lon' : ''));
-    b.type = 'button'; b.textContent = lon ? '🔊' : '🔊'; b.setAttribute('aria-label', tx(UI.loa) + ': ' + sach(chu)); b.lang = nn();
+    b.type = 'button'; b.textContent = lon ? '🔊' : '🔊'; b.setAttribute('aria-label', nn() === 'en' ? tx(UI.loaViet) : tx(UI.loa) + ': ' + sach(chu)); b.lang = nn(); // EN: nhãn tiếng Anh, không chèn câu Việt
     b.addEventListener('click', () => phat(chu, b));
     return b;
   }

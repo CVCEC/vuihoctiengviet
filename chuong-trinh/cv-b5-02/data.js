@@ -155,10 +155,10 @@ const BAI_HOC = {
       '– Cảm ơn chị. Chúng tôi sẽ liên hệ lại với chị trong vòng một tuần.'
     ],
     hoi: [
-      { hoi: 'Câu nào là câu hỏi mở về kinh nghiệm?', chon: ['Chị là người Canada phải không?', 'Chị hãy kể về một lần chị gặp khó khăn…', 'Chị sống ở Đà Nẵng mấy năm?'], dung: 1 },
-      { hoi: 'Vì sao Emma muốn làm điều phối viên?', chon: ['Vì lương cao hơn', 'Vì chị thích lên kế hoạch hơn là dẫn đoàn', 'Vì chị không thích đi xa'], dung: 1 },
-      { hoi: 'Emma đã làm gì khi đoàn khách bị kẹt ở Hội An?', chon: ['Đổi lịch và tổ chức buổi học làm đèn lồng', 'Đưa khách về Đà Nẵng ngay', 'Huỷ chuyến đi và hoàn tiền'], dung: 0 },
-      { hoi: 'Emma nói chị cần cải thiện điều gì?', chon: ['Nói tiếng Pháp', 'Lên kế hoạch tour', 'Viết email tiếng Việt'], dung: 2 }
+      { hoi: 'Câu nào là câu hỏi mở về kinh nghiệm?', en: "Which one is an open question about experience?", chon: ['Chị là người Canada phải không?', 'Chị hãy kể về một lần chị gặp khó khăn…', 'Chị sống ở Đà Nẵng mấy năm?'], dung: 1 },
+      { hoi: 'Vì sao Emma muốn làm điều phối viên?', en: "Why does Emma want to be a coordinator?", chon: ['Vì lương cao hơn', 'Vì chị thích lên kế hoạch hơn là dẫn đoàn', 'Vì chị không thích đi xa'], dung: 1 },
+      { hoi: 'Emma đã làm gì khi đoàn khách bị kẹt ở Hội An?', en: "What did Emma do when the tour group got stuck in Hội An?", chon: ['Đổi lịch và tổ chức buổi học làm đèn lồng', 'Đưa khách về Đà Nẵng ngay', 'Huỷ chuyến đi và hoàn tiền'], dung: 0 },
+      { hoi: 'Emma nói chị cần cải thiện điều gì?', en: "What does Emma say she needs to improve?", chon: ['Nói tiếng Pháp', 'Lên kế hoạch tour', 'Viết email tiếng Việt'], dung: 2 }
     ]
   },
   nhiemVu: {

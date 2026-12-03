@@ -149,10 +149,10 @@ const BAI_HOC = {
       'Xin cảm ơn ba vị khách mời và cảm ơn quý thính giả đã đồng hành cùng chương trình.'
     ],
     hoi: [
-      { hoi: 'Theo cô Thu, nơi quan trọng nhất để giữ gìn tiếng Việt là đâu?', chon: ['Trường đại học', 'Gia đình', 'Câu lạc bộ thể thao'], dung: 1 },
-      { hoi: 'Anh David nghĩ tiếng Việt dành cho ai?', chon: ['Chỉ người gốc Việt', 'Chỉ người sống ở Việt Nam', 'Bất kỳ ai yêu văn hoá Việt Nam'], dung: 2 },
-      { hoi: 'Vì sao anh David đề xuất các câu lạc bộ trò chuyện?', chon: ['Vì người mới học ngại nói, sợ sai dấu thanh', 'Vì lớp học quá đắt', 'Vì không có sách tiếng Việt'], dung: 0 },
-      { hoi: 'Cả ba khách mời đồng ý điều gì?', chon: ['Chỉ nên học tiếng Việt qua sách vở', 'Nên học tiếng Việt qua niềm vui và văn hoá', 'Trẻ em không cần học tiếng Việt'], dung: 1 }
+      { hoi: 'Theo cô Thu, nơi quan trọng nhất để giữ gìn tiếng Việt là đâu?', en: "According to Ms Thu, where is the most important place to keep Vietnamese alive?", chon: ['Trường đại học', 'Gia đình', 'Câu lạc bộ thể thao'], dung: 1 },
+      { hoi: 'Anh David nghĩ tiếng Việt dành cho ai?', en: "Who does Mr David think Vietnamese is for?", chon: ['Chỉ người gốc Việt', 'Chỉ người sống ở Việt Nam', 'Bất kỳ ai yêu văn hoá Việt Nam'], dung: 2 },
+      { hoi: 'Vì sao anh David đề xuất các câu lạc bộ trò chuyện?', en: "Why does Mr David suggest conversation clubs?", chon: ['Vì người mới học ngại nói, sợ sai dấu thanh', 'Vì lớp học quá đắt', 'Vì không có sách tiếng Việt'], dung: 0 },
+      { hoi: 'Cả ba khách mời đồng ý điều gì?', en: "What do all three guests agree on?", chon: ['Chỉ nên học tiếng Việt qua sách vở', 'Nên học tiếng Việt qua niềm vui và văn hoá', 'Trẻ em không cần học tiếng Việt'], dung: 1 }
     ]
   },
   nhiemVu: {

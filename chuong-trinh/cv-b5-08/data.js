@@ -136,10 +136,10 @@ const BAI_HOC = {
       'Xin cảm ơn quý thính giả đã lắng nghe, hẹn gặp lại trong chương trình tuần sau.'
     ],
     hoi: [
-      { hoi: 'Vì sao nhiều người nghĩ lớp học nghề sẽ “đầu voi đuôi chuột”?', chon: ['Vì lớp học không có kinh phí', 'Vì không có học viên', 'Vì nghệ nhân muốn lên thành phố'], dung: 0 },
-      { hoi: 'Thành ngữ “nước chảy đá mòn” được dùng để nói điều gì?', chon: ['Con sông làm vỡ lò gốm', 'Sự bền bỉ giúp làng có lại hơn ba mươi lò gốm', 'Du khách đến làng ngày càng ít'], dung: 1 },
-      { hoi: 'Câu “quảng cáo một đằng, sản phẩm một nẻo” phản ánh vấn đề gì?', chon: ['Gốm của làng quá đắt', 'Đường vào làng quá xa', 'Hàng kém chất lượng, không đúng lời quảng cáo'], dung: 2 },
-      { hoi: 'Các hộ làm gốm giải quyết vấn đề bằng cách nào?', chon: ['Đóng cửa tất cả các lò', 'Thống nhất một bộ tiêu chuẩn chung', 'Chỉ bán hàng cho du khách nước ngoài'], dung: 1 }
+      { hoi: 'Vì sao nhiều người nghĩ lớp học nghề sẽ “đầu voi đuôi chuột”?', en: "Why do many people think the craft class will “start big and end small”?", chon: ['Vì lớp học không có kinh phí', 'Vì không có học viên', 'Vì nghệ nhân muốn lên thành phố'], dung: 0 },
+      { hoi: 'Thành ngữ “nước chảy đá mòn” được dùng để nói điều gì?', en: "What is the idiom “nước chảy đá mòn” used to say?", chon: ['Con sông làm vỡ lò gốm', 'Sự bền bỉ giúp làng có lại hơn ba mươi lò gốm', 'Du khách đến làng ngày càng ít'], dung: 1 },
+      { hoi: 'Câu “quảng cáo một đằng, sản phẩm một nẻo” phản ánh vấn đề gì?', en: "What problem does “quảng cáo một đằng, sản phẩm một nẻo” point to?", chon: ['Gốm của làng quá đắt', 'Đường vào làng quá xa', 'Hàng kém chất lượng, không đúng lời quảng cáo'], dung: 2 },
+      { hoi: 'Các hộ làm gốm giải quyết vấn đề bằng cách nào?', en: "How do the pottery households solve the problem?", chon: ['Đóng cửa tất cả các lò', 'Thống nhất một bộ tiêu chuẩn chung', 'Chỉ bán hàng cho du khách nước ngoài'], dung: 1 }
     ]
   },
   nhiemVu: {

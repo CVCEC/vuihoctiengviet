@@ -162,10 +162,10 @@ const BAI_HOC = {
       'Cảm ơn anh, chúc anh một ngày làm việc tốt đẹp.'
     ],
     hoi: [
-      { hoi: 'Vì sao cuộc họp phải dời lại?', chon: ['Bà Giám đốc chưa đọc email', 'Bà Giám đốc đi công tác ở Đà Nẵng', 'Phòng họp đang sửa chữa'], dung: 1 },
-      { hoi: 'Cuộc họp mới diễn ra khi nào?', chon: ['Chín giờ sáng thứ Ba tuần sau', 'Năm giờ chiều thứ Sáu', 'Chín giờ sáng thứ Năm tuần này'], dung: 0 },
-      { hoi: 'Daniel cần làm gì trước năm giờ chiều thứ Sáu?', chon: ['Gọi lại cho chị Phương', 'Đến công ty Sen Việt', 'Gửi email xác nhận'], dung: 2 },
-      { hoi: 'Theo chị Phương, Daniel nên kết thư thế nào?', chon: ['“Thân mến” và tên riêng', '“Trân trọng” và họ tên', '“Chúc vui” và chữ ký'], dung: 1 }
+      { hoi: 'Vì sao cuộc họp phải dời lại?', en: "Why does the meeting have to be postponed?", chon: ['Bà Giám đốc chưa đọc email', 'Bà Giám đốc đi công tác ở Đà Nẵng', 'Phòng họp đang sửa chữa'], dung: 1 },
+      { hoi: 'Cuộc họp mới diễn ra khi nào?', en: "When will the new meeting take place?", chon: ['Chín giờ sáng thứ Ba tuần sau', 'Năm giờ chiều thứ Sáu', 'Chín giờ sáng thứ Năm tuần này'], dung: 0 },
+      { hoi: 'Daniel cần làm gì trước năm giờ chiều thứ Sáu?', en: "What does Daniel need to do before 5 p.m. on Friday?", chon: ['Gọi lại cho chị Phương', 'Đến công ty Sen Việt', 'Gửi email xác nhận'], dung: 2 },
+      { hoi: 'Theo chị Phương, Daniel nên kết thư thế nào?', en: "According to Ms Phương, how should Daniel end the email?", chon: ['“Thân mến” và tên riêng', '“Trân trọng” và họ tên', '“Chúc vui” và chữ ký'], dung: 1 }
     ]
   },
   nhiemVu: {

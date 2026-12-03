@@ -164,10 +164,10 @@ const BAI_HOC = {
       'Đêm ấy, tôi ngồi viết thư tay cho mẹ, lần đầu tiên sau mười năm xa nhà.'
     ],
     hoi: [
-      { hoi: 'Truyện được kể theo ngôi nào?', chon: ['Ngôi thứ nhất: người con xưng “tôi”', 'Ngôi thứ ba: người kể giấu mình', 'Người mẹ xưng “tôi”'], dung: 0 },
-      { hoi: 'Câu nào là lời thoại của nhân vật?', chon: ['“Tôi gấp chiếc áo cất vào tủ.”', '“Áo có vừa không con?”', '“Mùa đông năm ấy, tôi nhận được một gói quà.”'], dung: 1 },
-      { hoi: 'Vì sao lúc đầu người con cất áo đi?', chon: ['Vì áo bị rách', 'Vì không thích màu nâu', 'Vì nghĩ áo mua ở cửa hàng tốt hơn, rẻ hơn'], dung: 2 },
-      { hoi: 'Câu “Mẹ đan rộng một chút để con mặc được nhiều năm” có hàm ý gì?', chon: ['Mẹ không biết đan', 'Mẹ biết con nói dối và mong con khoẻ mạnh lâu dài', 'Mẹ muốn con gửi áo về'], dung: 1 }
+      { hoi: 'Truyện được kể theo ngôi nào?', en: "From which point of view is the story told?", chon: ['Ngôi thứ nhất: người con xưng “tôi”', 'Ngôi thứ ba: người kể giấu mình', 'Người mẹ xưng “tôi”'], dung: 0 },
+      { hoi: 'Câu nào là lời thoại của nhân vật?', en: "Which sentence is a character's dialogue?", chon: ['“Tôi gấp chiếc áo cất vào tủ.”', '“Áo có vừa không con?”', '“Mùa đông năm ấy, tôi nhận được một gói quà.”'], dung: 1 },
+      { hoi: 'Vì sao lúc đầu người con cất áo đi?', en: "Why did the narrator put the sweater away at first?", chon: ['Vì áo bị rách', 'Vì không thích màu nâu', 'Vì nghĩ áo mua ở cửa hàng tốt hơn, rẻ hơn'], dung: 2 },
+      { hoi: 'Câu “Mẹ đan rộng một chút để con mặc được nhiều năm” có hàm ý gì?', en: "What does “Mẹ đan rộng một chút để con mặc được nhiều năm” imply?", chon: ['Mẹ không biết đan', 'Mẹ biết con nói dối và mong con khoẻ mạnh lâu dài', 'Mẹ muốn con gửi áo về'], dung: 1 }
     ]
   },
   nhiemVu: {
