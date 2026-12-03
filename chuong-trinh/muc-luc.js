@@ -37,16 +37,16 @@
       { chuDiem: 'tho-ca', vi: 'Đọc thơ, viết thư', en: 'Reading poems, writing letters', href: 'chuong-trinh/cv-b3-10/' }
     ]) },
     { bac: 4, vi: 'Bậc 4 · Trung cấp', en: 'Level 4 · Intermediate', bai: B(4, [
-      { chuDiem: 'xa-hoi', vi: 'Môi trường quanh ta', en: 'Our environment' },
-      { chuDiem: 'xa-hoi', vi: 'Công nghệ và mạng xã hội', en: 'Technology and social media' },
-      { chuDiem: 'xa-hoi', vi: 'Sống giữa hai nền văn hoá', en: 'Living between two cultures' },
-      { chuDiem: 'lap-luan', vi: 'Chọn cái nào?', en: 'Which one to choose?' },
-      { chuDiem: 'xa-hoi', vi: 'Bản tin ngắn', en: 'Short news reports' },
-      { chuDiem: 'lap-luan', vi: 'Thuyết trình ngắn', en: 'A short presentation' },
-      { chuDiem: 'xa-hoi', vi: 'Phố phường và làng quê', en: 'Town and village life' },
-      { chuDiem: 'xa-hoi', vi: 'Từ Hán-Việt quanh ta', en: 'Sino-Vietnamese words around us' },
-      { chuDiem: 'lap-luan', vi: 'Viết bài nêu quan điểm', en: 'Writing an opinion piece' },
-      { chuDiem: 'lap-luan', vi: 'Tranh luận lịch sự', en: 'Polite debate' }
+      { chuDiem: 'xa-hoi', vi: 'Môi trường quanh ta', en: 'Our environment', href: 'chuong-trinh/cv-b4-01/' },
+      { chuDiem: 'xa-hoi', vi: 'Công nghệ và mạng xã hội', en: 'Technology and social media', href: 'chuong-trinh/cv-b4-02/' },
+      { chuDiem: 'xa-hoi', vi: 'Sống giữa hai nền văn hoá', en: 'Living between two cultures', href: 'chuong-trinh/cv-b4-03/' },
+      { chuDiem: 'lap-luan', vi: 'Chọn cái nào?', en: 'Which one to choose?', href: 'chuong-trinh/cv-b4-04/' },
+      { chuDiem: 'xa-hoi', vi: 'Bản tin ngắn', en: 'Short news reports', href: 'chuong-trinh/cv-b4-05/' },
+      { chuDiem: 'lap-luan', vi: 'Thuyết trình ngắn', en: 'A short presentation', href: 'chuong-trinh/cv-b4-06/' },
+      { chuDiem: 'xa-hoi', vi: 'Phố phường và làng quê', en: 'Town and village life', href: 'chuong-trinh/cv-b4-07/' },
+      { chuDiem: 'xa-hoi', vi: 'Từ Hán-Việt quanh ta', en: 'Sino-Vietnamese words around us', href: 'chuong-trinh/cv-b4-08/' },
+      { chuDiem: 'lap-luan', vi: 'Viết bài nêu quan điểm', en: 'Writing an opinion piece', href: 'chuong-trinh/cv-b4-09/' },
+      { chuDiem: 'lap-luan', vi: 'Tranh luận lịch sự', en: 'Polite debate', href: 'chuong-trinh/cv-b4-10/' }
     ]) },
     { bac: 5, vi: 'Bậc 5 · Cao cấp', en: 'Level 5 · Advanced', bai: B(5, [
       { chuDiem: 'cong-viec', vi: 'Email trang trọng', en: 'Formal emails', href: 'chuong-trinh/cv-b5-01/' },
