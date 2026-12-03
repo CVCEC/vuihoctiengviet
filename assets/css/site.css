@@ -525,3 +525,9 @@ html[data-vh-nn="en"] .sx-bank:empty::before{content:'All placed – press “Ch
 /* Nhãn chạm trên tranh (thẻ "?") giữ đúng cỡ vẽ, nhưng vùng chạm nở ra ít nhất 44 × 44px */
 .tag::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%);border-radius:999px}
 .foot .dk a{display:inline-flex;align-items:center;min-height:44px}
+/* Đợt D (03-12-2026): nút "Làm bài xếp bậc" dưới ô chọn quyển; nhãn số "B0·1" của bài mẫu người lớn */
+.vh-xep-bac{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:-6px 0 16px}
+.vh-xep-bac .btn{min-height:44px;display:inline-flex;align-items:center}
+.vh-xep-bac span{color:var(--ink-2);font-size:15px}
+.les .n.nho{font-size:12px;letter-spacing:-.02em}
+.nc-gt-nhom{margin-top:-4px}

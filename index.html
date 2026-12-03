@@ -13,10 +13,10 @@
 <link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
 <script src="assets/js/song-ngu.js?v=1"></script>
-<script src="assets/js/song-ngu-chung.js?v=3"></script>
+<script src="assets/js/song-ngu-chung.js?v=4"></script>
 <!-- Cảnh làng quê dùng chung với cổng vietclass.cvcec.org -->
 <script src="https://vietclass.cvcec.org/chung/canh.js" defer></script>
-<link rel="stylesheet" href="assets/css/site.css?v=6">
+<link rel="stylesheet" href="assets/css/site.css?v=7">
 </head>
 <body>
 <header class="top">
@@ -60,6 +60,8 @@
     <button class="book q2" type="button" data-q="2" aria-pressed="false"><b>Quyển 2 · Bậc 1</b><small>Luyện nói, bắt đầu đọc – viết · 20 bài</small></button>
     <button class="book nc" type="button" data-q="cv" aria-pressed="false"><b>Chương trình CVCEC · Bậc 2–5</b><small>CVCEC biên soạn · 40 bài</small></button>
   </div>
+  <!-- Bài xếp bậc (Đợt D, 03-12-2026): gợi ý bậc bắt đầu cho người học từ 15 tuổi; chỉ lưu khoá vuihoc:xep-bac (bậc gợi ý) -->
+  <p class="vh-xep-bac"><a class="btn soft vh-nut-xep-bac" href="chuong-trinh/xep-bac/">Làm bài xếp bậc</a><span>Chưa biết bắt đầu từ đâu? 18 câu ngắn, khoảng 5–8 phút.</span></p>
 
   <div id="list"></div>
 
@@ -121,7 +123,7 @@
 
 <script src="assets/js/bao-ve.js"></script>
 <script src="assets/js/muc-luc.js"></script>
-<script src="chuong-trinh/muc-luc.js?v=2"></script>
+<script src="chuong-trinh/muc-luc.js?v=4"></script>
 <script src="assets/js/khoa.js"></script>
 <script>
 (function () {
@@ -162,8 +164,18 @@
     p.textContent = 'Tham chiếu Bậc 2–5 của Khung năng lực tiếng Việt dùng cho người nước ngoài (TT 17/2015/TT-BGDĐT). Đây là bài học, không phải chứng chỉ.';
     list.append(p);
     if (thu) list.append(daiMoi());
-    (window.CV_MUC_LUC || []).forEach(bac => {
+    /* Đợt D (03-12-2026): nhóm bài người lớn và Đọc – viết (CV_MUC_LUC_THEM; bài mẫu CVCEC duyệt 03-12-2026) – "Bậc 0–1 cho người lớn" đứng trước Bậc 2,
+       tuyến "Đọc – viết cho người đã nói được" đứng cuối. Quyển 1–2 vẫn giữ, là lựa chọn khác cho Bậc 0–1. */
+    const THEM = window.CV_MUC_LUC_THEM || [];
+    const GT_THEM = {
+      'nguoi-lon': 'Cho người lớn mới bắt đầu: tình huống đời sống, công việc. Quyển 1 và Quyển 2 vẫn là lựa chọn khác cho Bậc 0–1.',
+      'doc-viet': 'Cho người học từ 13 tuổi đã nghe, nói được tiếng Việt ở nhà và muốn học đọc, viết.'
+    };
+    const nhomCV = THEM.filter(x => x.nhom === 'nguoi-lon').map(x => Object.assign({ gt: GT_THEM[x.nhom] }, x))
+      .concat(window.CV_MUC_LUC || [], THEM.filter(x => x.nhom !== 'nguoi-lon').map(x => Object.assign({ gt: GT_THEM[x.nhom] }, x)));
+    nhomCV.forEach(bac => {
       const h = document.createElement('h2'); h.className = 'chap'; h.textContent = bac.vi; list.append(h);
+      if (bac.gt) { const gp = document.createElement('p'); gp.className = 'nc-gt nc-gt-nhom'; gp.textContent = bac.gt; list.append(gp); }
       const g = document.createElement('div'); g.className = 'grid'; list.append(g);
       bac.bai.forEach(b => {
         const san = !!b.href;
@@ -172,12 +184,12 @@
         a.style.setProperty('--c', 'var(--ttv-chu, #003060)');
         a.dataset.ma = b.ma;
         if (san) { if (thu) { a.href = duongDangNhap(false); a.target = '_top'; } else a.href = b.href; }
-        a.innerHTML = '<span class="n">' + b.so + '</span><span><span class="t"></span><br><span class="s"></span></span>';
+        a.innerHTML = '<span class="n' + (b.nhanSo ? ' nho' : '') + '">' + (b.nhanSo || b.so) + '</span><span><span class="t"></span><br><span class="s"></span></span>';
         a.querySelector('.t').textContent = b.vi;
         const sub = a.querySelector('.s');
         if (!san) sub.textContent = 'Đang soạn';
         else if (thu) { sub.innerHTML = ICON_KHOA; sub.append('Đăng nhập để học'); }
-        else sub.textContent = ((b.nguon === 'tc' && saoTC(b.ma)) || 'Bắt đầu học') + (b.mau ? ' · bài mẫu' : '');
+        else sub.textContent = ((b.nguon === 'tc' && saoTC(b.ma)) || 'Bắt đầu học') + (b.trangThai === 'mau-cho-duyet' ? ' · bài mẫu – chờ CVCEC duyệt' : b.mau ? ' · bài mẫu' : '');
         g.append(a);
       });
     });

@@ -1,7 +1,13 @@
 /* Mục lục "Chương trình CVCEC" (Bậc 2–5) – Lộ trình 15+ của Vui học tiếng Việt (CVCEC duyệt 30-11-2026).
    Quyển 1 = Bậc 0, Quyển 2 = Bậc 1; từ Bậc 2 đến Bậc 5 là bài do CVCEC tự soạn. Khung chi tiết: CHUONG-TRINH-CVCEC.md.
    Mỗi bài: { ma, bac, so, chuDiem, vi, en, href? (bài đã có), mau? (bài mẫu) }.
-   Bậc 3 · Bài 1 là bài "Tết ở nhà em" đã có ở trung-cap/bai-01 (giữ mã tc-b01 và đường dẫn cũ). */
+   Bậc 3 · Bài 1 là bài "Tết ở nhà em" đã có ở trung-cap/bai-01 (giữ mã tc-b01 và đường dẫn cũ).
+   Đợt D (03-12-2026, CVCEC duyệt theo bình duyệt chuyên môn):
+     – CV_MUC_LUC_THEM: hai nhóm bài (bài mẫu CVCEC duyệt 03-12-2026) – "Bậc 0–1 cho người lớn" (cv-b0-NN, cv-b1-NN; Quyển 1–2 vẫn giữ,
+       là lựa chọn khác cho Bậc 0–1) và tuyến "Đọc – viết cho người đã nói được" (dv-NN, từ 13 tuổi). Mỗi bài thêm
+       trangThai ('mau-cho-duyet' | 'dang-soan') và nhanSo (nhãn ô số trên trang chủ). Chỉ bài mẫu đã có href.
+     – CV_NGU_PHAP_VUI: tuyến "Ngữ pháp vui" xếp lại theo thứ tự học tự nhiên, 6 điểm mỗi bậc (bảng đầy đủ và lý do đổi:
+       CHUONG-TRINH-CVCEC.md). bai = bài đang luyện điểm đó (nếu có). */
 (function (root) {
   'use strict';
   const B = (bac, ds) => ds.map((x, i) => Object.assign({ ma: 'cv-b' + bac + '-' + String(i + 1).padStart(2, '0'), bac, so: i + 1 }, x));
@@ -55,6 +61,105 @@
       { chuDiem: 'lich-su', vi: 'Bàn luận một vấn đề', en: 'Discussing an issue' }
     ]) }
   ];
+
+  // Đợt D: bài mẫu Bậc 0–1 cho người lớn và tuyến Đọc – viết (CVCEC duyệt bài mẫu 03-12-2026, đang soạn tiếp). Khung đủ chủ điểm: CHUONG-TRINH-CVCEC.md.
+  const NL = (bac, ds) => ds.map((x, i) => Object.assign({ ma: 'cv-b' + bac + '-' + String(i + 1).padStart(2, '0'), bac, so: i + 1, nhanSo: 'B' + bac + '·' + (i + 1), trangThai: x.href ? 'san-sang' : 'dang-soan' }, x));
+  const DV = ds => ds.map((x, i) => Object.assign({ ma: 'dv-' + String(i + 1).padStart(2, '0'), bac: 'dv', so: i + 1, trangThai: x.href ? 'san-sang' : 'dang-soan' }, x));
+  const CV_MUC_LUC_THEM = [
+    { nhom: 'nguoi-lon', vi: 'Bậc 0–1 cho người lớn', en: 'Levels 0–1 for adults', bai: [].concat(
+      NL(0, [
+        { chuDiem: 'chao-hoi', vi: 'Xin chào, tôi là…', en: 'Hello, I’m…', href: 'chuong-trinh/cv-b0-01/' },
+        { chuDiem: 'chu-cai', vi: 'Sáu thanh và bảng chữ cái', en: 'Six tones and the alphabet', href: 'chuong-trinh/cv-b0-02/' },
+        { chuDiem: 'quoc-tich', vi: 'Bạn là người nước nào?', en: 'Where are you from?', href: 'chuong-trinh/cv-b0-03/' },
+        { chuDiem: 'nghe-nghiep', vi: 'Tôi không phải là bác sĩ', en: 'I’m not a doctor', href: 'chuong-trinh/cv-b0-04/' },
+        { chuDiem: 'con-so', vi: 'Số 0–100, số điện thoại', en: 'Numbers 0–100, phone numbers', href: 'chuong-trinh/cv-b0-05/' },
+        { chuDiem: 'le-phep', vi: 'Cảm ơn, xin lỗi, không sao', en: 'Thank you, sorry, no problem', href: 'chuong-trinh/cv-b0-06/' },
+        { chuDiem: 'quoc-tich', vi: 'Anh là người Canada à?', en: 'You’re Canadian, right?', href: 'chuong-trinh/cv-b0-07/' },
+        { chuDiem: 'thong-tin', vi: 'Đánh vần tên, địa chỉ email', en: 'Spelling names and email addresses', href: 'chuong-trinh/cv-b0-08/' },
+        { chuDiem: 'lop-hoc', vi: 'Câu dùng trong lớp học', en: 'Classroom phrases', href: 'chuong-trinh/cv-b0-09/' },
+        { chuDiem: 'cong-viec', vi: 'Ôn tập: gặp đồng nghiệp mới', en: 'Review: meeting a new colleague', href: 'chuong-trinh/cv-b0-10/' }
+      ]),
+      NL(1, [
+        { chuDiem: 'mua-ban', vi: 'Tôi muốn mua…', en: 'I’d like to buy…', href: 'chuong-trinh/cv-b1-01/' },
+        { chuDiem: 'gia-dinh', vi: 'Gia đình tôi', en: 'My family', href: 'chuong-trinh/cv-b1-02/' },
+        { chuDiem: 'nha-o', vi: 'Bạn có… không?', en: 'Do you have…?', href: 'chuong-trinh/cv-b1-03/' },
+        { chuDiem: 'di-lai', vi: 'Bao nhiêu tiền? Mấy giờ?', en: 'How much? What time?', href: 'chuong-trinh/cv-b1-04/' },
+        { chuDiem: 'an-uong', vi: 'Ở quán cà phê', en: 'At the café', href: 'chuong-trinh/cv-b1-05/' },
+        { chuDiem: 'hoi-duong', vi: 'Hỏi đường đơn giản', en: 'Asking the way: the basics', href: 'chuong-trinh/cv-b1-06/' },
+        { chuDiem: 'cong-viec', vi: 'Công việc của tôi', en: 'My job', href: 'chuong-trinh/cv-b1-07/' },
+        { chuDiem: 'nha-o', vi: 'Nhà tôi', en: 'My home', href: 'chuong-trinh/cv-b1-08/' },
+        { chuDiem: 'thoi-gian', vi: 'Ngày, tháng, lịch hẹn', en: 'Dates and appointments', href: 'chuong-trinh/cv-b1-09/' },
+        { chuDiem: 'giay-to', vi: 'Điền phiếu đăng ký', en: 'Filling in a form', href: 'chuong-trinh/cv-b1-10/' },
+        { chuDiem: 'ru-moi', vi: 'Rủ đi chơi, mời, đề nghị', en: 'Invitations and suggestions', href: 'chuong-trinh/cv-b1-11/' },
+        { chuDiem: 'on-tap', vi: 'Ôn tập Bậc 1', en: 'Level 1 review', href: 'chuong-trinh/cv-b1-12/' }
+      ])
+    ) },
+    { nhom: 'doc-viet', vi: 'Đọc – viết cho người đã nói được', en: 'Reading & writing for speakers', bai: DV([
+      { chuDiem: 'chu-viet', vi: 'Từ tiếng nói đến chữ viết', en: 'From speaking to writing', href: 'chuong-trinh/dv-01/' },
+      { chuDiem: 'gia-dinh', vi: 'Tên người trong nhà', en: 'Family names', href: 'chuong-trinh/dv-02/' },
+      { chuDiem: 'chu-viet', vi: 'Sáu thanh trên chữ', en: 'Six tones on the page', href: 'chuong-trinh/dv-03/' },
+      { chuDiem: 'mon-an', vi: 'Món ăn ở nhà', en: 'Food at home', href: 'chuong-trinh/dv-04/' },
+      { chuDiem: 'gia-dinh', vi: 'Tin nhắn cho ông bà', en: 'A message to grandparents', href: 'chuong-trinh/dv-05/' },
+      { chuDiem: 'le-tet', vi: 'Đọc thiệp Tết', en: 'Reading a Tết card', href: 'chuong-trinh/dv-06/' },
+      { chuDiem: 'sinh-hoat', vi: 'Kể chuyện cuối tuần', en: 'Telling about the weekend', href: 'chuong-trinh/dv-07/' },
+      { chuDiem: 'truyen-ke', vi: 'Đọc truyện ngắn', en: 'Reading a short story', href: 'chuong-trinh/dv-08/' },
+      { chuDiem: 'viet-thu', vi: 'Viết thư cho bạn ở Việt Nam', en: 'Writing to a friend in Vietnam', href: 'chuong-trinh/dv-09/' },
+      { chuDiem: 'nhat-ky', vi: 'Ôn tập: nhật ký một ngày', en: 'Review: a diary entry', href: 'chuong-trinh/dv-10/' }
+    ]) }
+  ];
+  // Ngữ pháp vui – xếp lại 03-12-2026 (6 điểm mỗi bậc, Bậc 0–5)
+  const CV_NGU_PHAP_VUI = [
+    { bac: 0, diem: [
+      { ma: 'np-b0-la', vi: 'là: Tôi là… / Tôi tên là… / Đây là…', bai: 'cv-b0-01' },
+      { ma: 'np-b0-xung-ho', vi: 'Xưng hô theo quan hệ: tôi; anh, chị, em, bạn; ông, bà, cô, chú, bác', bai: 'cv-b0-01' },
+      { ma: 'np-b0-a', vi: 'ạ – lễ phép (Chào bà ạ. Dạ, vâng ạ.)', bai: 'cv-b0-01' },
+      { ma: 'np-b0-tu-hoi', vi: 'Từ hỏi: gì, ai, đâu, nào', bai: 'cv-b0-03' },
+      { ma: 'np-b0-khong-phai', vi: 'không phải (là)', bai: 'cv-b0-04' },
+      { ma: 'np-b0-a-hoi-lai', vi: 'à – hỏi lại cho chắc (Anh là người Canada à?)', bai: 'cv-b0-07' }
+    ] },
+    { bac: 1, diem: [
+      { ma: 'np-b1-co-khong', vi: 'có … không? – hỏi có / không', bai: 'cv-b1-03' },
+      { ma: 'np-b1-muon-thich-can', vi: 'muốn / thích / cần + động từ', bai: 'cv-b1-01' },
+      { ma: 'np-b1-loai-tu', vi: 'Loại từ cơ bản: số + cái / con / quả / quyển / chiếc + danh từ', bai: 'cv-b1-01' },
+      { ma: 'np-b1-cua-nay-kia', vi: 'của; này / kia / đó', bai: 'cv-b1-02' },
+      { ma: 'np-b1-may-bao-nhieu', vi: 'mấy / bao nhiêu', bai: 'cv-b1-04' },
+      { ma: 'np-b1-nhe-di-dung', vi: 'nhé, đi, đừng – rủ, đề nghị, dặn nhẹ', bai: 'cv-b1-11' }
+    ] },
+    { bac: 2, diem: [
+      { ma: 'np-b2-da-dang-se', vi: 'đã / đang / sẽ (đã, sẽ có thể bỏ khi có từ chỉ thời gian)', bai: 'cv-b2-04' },
+      { ma: 'np-b2-chua-roi', vi: 'chưa / rồi', bai: 'cv-b2-07' },
+      { ma: 'np-b2-so-sanh', vi: 'So sánh: hơn / nhất / bằng', bai: 'cv-b2-02' },
+      { ma: 'np-b2-vi-tri', vi: 'ở / trong / trên / dưới', bai: 'cv-b2-06' },
+      { ma: 'np-b2-truoc-sau-khi', vi: 'trước khi / sau khi', bai: 'cv-b2-03' },
+      { ma: 'np-b2-loai-tu-mo-rong', vi: 'Loại từ và đơn vị mở rộng: chiếc, tờ, đôi, bộ, cân, hộp, bó, bát, ly', on: ['cv-b2-01', 'cv-b2-02'] } // trò riêng chờ CVCEC duyệt
+    ] },
+    { bac: 3, diem: [
+      { ma: 'np-b3-vi-nen', vi: 'vì … nên', bai: 'cv-b3-04' },
+      { ma: 'np-b3-neu-thi', vi: 'nếu … thì', bai: 'cv-b3-05' },
+      { ma: 'np-b3-tuy-nhung', vi: 'tuy … nhưng', bai: 'cv-b3-09' },
+      { ma: 'np-b3-bi-duoc', vi: 'bị / được', bai: 'cv-b3-03' },
+      { ma: 'np-b3-ma-loai-tu', vi: 'Mệnh đề với “mà”; ôn loại từ (chiếc đèn mà…)', bai: 'cv-b3-02' },
+      { ma: 'np-b3-nhi-chu-u', vi: 'nhỉ, chứ, ư – tình thái thường gặp; ôn đi / đừng / nhé', bai: 'cv-b3-06' }
+    ] },
+    { bac: 4, diem: [
+      { ma: 'np-b4-tinh-thai', vi: 'Tình thái tinh tế cuối câu: mà, cơ, đấy, thôi, kia', bai: 'cv-b4-03' },
+      { ma: 'np-b4-cang-cang', vi: 'càng … càng', bai: 'cv-b4-01' },
+      { ma: 'np-b4-khong-nhung', vi: 'không những … mà còn', bai: 'cv-b4-02' },
+      { ma: 'np-b4-tu-lay', vi: 'Từ láy', bai: 'cv-b4-07' },
+      { ma: 'np-b4-gian-tiep', vi: 'Nói gián tiếp (bảo, nói rằng, cho biết)', bai: 'cv-b4-05' },
+      { ma: 'np-b4-lien-ket', vi: 'Liên kết đoạn (trước hết, ngoài ra, cuối cùng)', bai: 'cv-b4-06' }
+    ] },
+    { bac: 5, diem: [
+      { ma: 'np-b5-thanh-ngu', vi: 'Thành ngữ trong câu', bai: 'cv-b5-08' },
+      { ma: 'np-b5-bi-dong', vi: 'Bị động trang trọng (được xây dựng vào…, do… khởi công)', bai: 'cv-b5-04' },
+      { ma: 'np-b5-van-viet', vi: 'Văn viết và văn nói' },
+      { ma: 'np-b5-tu-noi', vi: 'tuy nhiên / do đó / mặt khác', bai: 'cv-b5-03' },
+      { ma: 'np-b5-xung-ho-thu', vi: 'Xưng hô trong thư và email', bai: 'cv-b5-01' },
+      { ma: 'np-b5-nhan-manh', vi: 'Nhấn mạnh (chính, đến cả)', bai: 'cv-b5-02' }
+    ] }
+  ];
   root.CV_MUC_LUC = CV_MUC_LUC;
-  if (typeof module !== 'undefined' && module.exports) module.exports = CV_MUC_LUC;
+  root.CV_MUC_LUC_THEM = CV_MUC_LUC_THEM;
+  root.CV_NGU_PHAP_VUI = CV_NGU_PHAP_VUI;
+  if (typeof module !== 'undefined' && module.exports) { module.exports = CV_MUC_LUC; module.exports.THEM = CV_MUC_LUC_THEM; module.exports.NGU_PHAP_VUI = CV_NGU_PHAP_VUI; }
 })(typeof window !== 'undefined' ? window : globalThis);

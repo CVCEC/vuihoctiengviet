@@ -1,0 +1,4 @@
+/* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
+var AM_AI = {"Kore|Đây là ai?":"../../am-ai/77d1536aeff8.mp3",
+"Kore|Tôi là người Pháp.":"../../am-ai/43ddbb1783c5.mp3",
+"Kore|Tôi là người Đức.":"../../am-ai/1eb2a04fff38.mp3"};

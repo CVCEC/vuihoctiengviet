@@ -202,6 +202,13 @@
     'Quyển 1 · Bậc 0': 'Book 1 · Level 0', 'Quyển 2 · Bậc 1': 'Book 2 · Level 1', 'Chương trình CVCEC · Bậc 2–5': 'CVCEC Programme · Levels 2–5',
     'CVCEC biên soạn · 40 bài': 'Written by CVCEC · 40 lessons', 'Bài do CVCEC biên soạn': 'Lessons written by CVCEC',
     'Bậc 2 · Sơ cấp': 'Level 2 · Elementary', 'Bậc 4 · Trung cấp': 'Level 4 · Intermediate', 'Bậc 5 · Cao cấp': 'Level 5 · Advanced',
+    /* Đợt D (03-12-2026): bài xếp bậc, bài mẫu Bậc 0–1 cho người lớn, tuyến Đọc – viết */
+    'Làm bài xếp bậc': 'Placement check', 'Chưa biết bắt đầu từ đâu? 18 câu ngắn, khoảng 5–8 phút.': 'Not sure where to start? 18 short questions, about 5–8 minutes.',
+    'Bậc 0–1 cho người lớn (bài mẫu)': 'Levels 0–1 for adults (sample lessons)',
+    'Đọc – viết cho người đã nói được (bài mẫu)': 'Reading & writing for speakers (sample lesson)',
+    'Bài mẫu cho người lớn mới bắt đầu, chờ CVCEC duyệt. Quyển 1 và Quyển 2 vẫn là lựa chọn khác cho Bậc 0–1.': 'Sample lessons for adult beginners, awaiting CVCEC approval. Books 1 and 2 remain another option for Levels 0–1.',
+    'Cho người học từ 13 tuổi đã nghe, nói được tiếng Việt ở nhà và muốn học đọc, viết. Bài mẫu, chờ CVCEC duyệt.': 'For learners aged 13+ who already understand and speak Vietnamese at home and want to learn to read and write. Sample lesson, awaiting CVCEC approval.',
+    'Xin chào, tôi là…': 'Hello, I’m…', 'Tôi muốn mua…': 'I’d like to buy…', 'Từ tiếng nói đến chữ viết': 'From speaking to writing',
     'Vui học tiếng Việt – Quyển 1, 2': '⟪Vui học tiếng Việt⟫ – Books 1, 2',
     'Tham chiếu Bậc 2–5 của Khung năng lực tiếng Việt dùng cho người nước ngoài (TT 17/2015/TT-BGDĐT). Đây là bài học, không phải chứng chỉ.': 'With reference to Levels 2–5 of the Vietnamese Language Proficiency Framework for Foreigners (Circular 17/2015/TT-BGDĐT). These are lessons, not a certificate.',
     'Vui học nâng cao dành cho người học từ 15 tuổi đã học xong Quyển 1–2: luyện nghe, đọc hiểu, ngữ pháp, viết văn và làm thơ, vè, tham chiếu Bậc 3–5 của Khung năng lực tiếng Việt. Bài do Trường Tiếng Việt Của Em biên soạn.': 'The Advanced course is for learners aged 15+ who have finished Books 1–2: listening, reading comprehension, grammar, writing, and composing poems and folk verse, with reference to Levels 3–5 of the Vietnamese Language Proficiency Framework. Lessons are written by ⟪Trường Tiếng Việt Của Em⟫.'
@@ -366,6 +373,7 @@
   M(/^(\d+) sao$/, '$1 stars');
   M(/^Cần đủ sao Bài (\d+)$/, 'Needs all stars of Lesson $1');
   M(/^Chữ: (.+)$/, m => 'Letters: ' + vi(m[1]));
+  M(/^(.+) · bài mẫu – chờ CVCEC duyệt$/, (m, d) => d(m[1]) + ' · sample lesson – awaiting CVCEC approval');
   M(/^(.+) · bài mẫu$/, (m, d) => d(m[1]) + ' · sample lesson');
   M(/^Quyển (\d) · (.+)$/, (m, d) => 'Book ' + m[1] + ' · ' + d(m[2]));
   // cuối cùng: lời khen kèm giải thích riêng của bài
