@@ -26,15 +26,15 @@
     ]) },
     { bac: 3, vi: 'Bậc 3 · Trung cấp', en: 'Level 3 · Intermediate', bai: B(3, [
       { ma: 'tc-b01', chuDiem: 'le-tet', vi: 'Tết ở nhà em', en: 'Tết at home', href: 'trung-cap/bai-01/', mau: true, nguon: 'tc' },
-      { chuDiem: 'le-tet', vi: 'Trung thu và Rằm tháng Giêng', en: 'Mid-Autumn and the first full moon' },
-      { chuDiem: 'truyen-ke', vi: 'Kể lại một truyện cổ tích', en: 'Retelling a folk tale' },
-      { chuDiem: 'que-huong', vi: 'Chuyến về quê', en: 'A trip to the countryside' },
-      { chuDiem: 'que-huong', vi: 'Đi lại ở Việt Nam', en: 'Travelling around Vietnam' },
-      { chuDiem: 'dao-duc', vi: 'Đến chơi nhà người Việt', en: 'Visiting a Vietnamese home' },
-      { chuDiem: 'ca-dao-tuc-ngu', vi: 'Ca dao, tục ngữ về gia đình', en: 'Folk verses and proverbs about family' },
-      { chuDiem: 'ca-dao-tuc-ngu', vi: 'Thành ngữ trong đời sống', en: 'Idioms in everyday life' },
-      { chuDiem: 'dao-duc', vi: 'Theo bạn thì sao?', en: 'What do you think?' },
-      { chuDiem: 'tho-ca', vi: 'Đọc thơ, viết thư', en: 'Reading poems, writing letters' }
+      { chuDiem: 'le-tet', vi: 'Trung thu và Rằm tháng Giêng', en: 'Mid-Autumn and the first full moon', href: 'chuong-trinh/cv-b3-02/' },
+      { chuDiem: 'truyen-ke', vi: 'Kể lại một truyện cổ tích', en: 'Retelling a folk tale', href: 'chuong-trinh/cv-b3-03/' },
+      { chuDiem: 'que-huong', vi: 'Chuyến về quê', en: 'A trip to the countryside', href: 'chuong-trinh/cv-b3-04/' },
+      { chuDiem: 'que-huong', vi: 'Đi lại ở Việt Nam', en: 'Travelling around Vietnam', href: 'chuong-trinh/cv-b3-05/' },
+      { chuDiem: 'dao-duc', vi: 'Đến chơi nhà người Việt', en: 'Visiting a Vietnamese home', href: 'chuong-trinh/cv-b3-06/' },
+      { chuDiem: 'ca-dao-tuc-ngu', vi: 'Ca dao, tục ngữ về gia đình', en: 'Folk verses and proverbs about family', href: 'chuong-trinh/cv-b3-07/' },
+      { chuDiem: 'ca-dao-tuc-ngu', vi: 'Thành ngữ trong đời sống', en: 'Idioms in everyday life', href: 'chuong-trinh/cv-b3-08/' },
+      { chuDiem: 'dao-duc', vi: 'Theo bạn thì sao?', en: 'What do you think?', href: 'chuong-trinh/cv-b3-09/' },
+      { chuDiem: 'tho-ca', vi: 'Đọc thơ, viết thư', en: 'Reading poems, writing letters', href: 'chuong-trinh/cv-b3-10/' }
     ]) },
     { bac: 4, vi: 'Bậc 4 · Trung cấp', en: 'Level 4 · Intermediate', bai: B(4, [
       { chuDiem: 'xa-hoi', vi: 'Môi trường quanh ta', en: 'Our environment' },
