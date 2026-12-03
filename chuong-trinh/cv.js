@@ -429,7 +429,8 @@
     const k0 = st.xong ? (st.chonK != null ? st.chonK : l.dung) : null;
     const p = $('p', 'cv-cau-dien'); p.lang = 'vi';
     const sau = nfc(l.sau), dinh = /^[.,!?…;:]/.test(sau) ? '' : ' ';
-    p.append(doc.createTextNode(nfc(l.truoc) + ' '));
+    const chiDau = l.chon.every(c => /^[.,!?…;:]$/.test(c)); // lượt chọn dấu câu: không cách trước dấu
+    p.append(doc.createTextNode(nfc(l.truoc) + (chiDau ? '' : ' ')));
     const o = $('span', 'cv-cho-trong' + (st.xong ? ' dien' : ''));
     if (st.xong && l.chon[k0] === KHONG_TU) { o.textContent = '—'; o.classList.add('bo-trong'); o.setAttribute('aria-label', tx(UI.khongTu)); }
     else o.textContent = st.xong ? l.chon[k0] : '……';
