@@ -159,15 +159,15 @@ Cho người học **từ 13 tuổi** đã nghe, nói được tiếng Việt �
 | Mã | Chủ điểm | Trọng tâm chữ viết |
 |---|---|---|
 | dv-01 | **Từ tiếng nói đến chữ viết** – **bài mẫu đã làm** (`chuong-trinh/dv-01/`) | c / k / qu; viết câu đã biết nói |
-| dv-02 | Tên người trong nhà | g / gh, ng / ngh |
-| dv-03 | Sáu thanh trên chữ | dấu thanh; bỏ dấu kiểu mới (hoà, khoẻ, thuỷ) |
-| dv-04 | Món ăn ở nhà | ch / tr, s / x (tuỳ giọng miền) |
-| dv-05 | Tin nhắn cho ông bà | câu lễ phép: ạ, dạ; dấu câu |
-| dv-06 | Đọc thiệp Tết | đọc to, đọc hiểu câu ngắn |
-| dv-07 | Kể chuyện cuối tuần | d / gi / r (tuỳ giọng miền) |
-| dv-08 | Đọc truyện ngắn | đọc hiểu đoạn 80–120 tiếng |
-| dv-09 | Viết thư cho bạn ở Việt Nam | đoạn văn 5–6 câu |
-| dv-10 | Ôn tập: nhật ký một ngày | viết đoạn, tự soát chính tả |
+| dv-02 | **Tên người trong nhà** – đã làm (`chuong-trinh/dv-02/`) | g / gh, ng / ngh. Nghe: chị Ngân kể về ảnh Tết cả nhà (116 tiếng). Viết: giới thiệu 2 người trong nhà (3–5 câu) |
+| dv-03 | **Sáu thanh trên chữ** – đã làm (`chuong-trinh/dv-03/`) | dấu thanh; bỏ dấu kiểu mới (hoà, khoẻ, thuỷ), kiểu cũ (hòa, khỏe, thủy) vẫn đúng, được tính đúng ở trò điền từ. Nghe: anh Khoa kể chuyến đi thuỷ cung. Viết: thư trả lời Khoa |
+| dv-04 | **Món ăn ở nhà** – đã làm (`chuong-trinh/dv-04/`) | ch / tr, s / x (tuỳ giọng miền; dạy qua nghĩa, từ quen). Nghe: tin nhắn thoại của mẹ về bữa tối. Viết: kể một bữa ăn |
+| dv-05 | **Tin nhắn cho ông bà** – đã làm (`chuong-trinh/dv-05/`) | dạ, vâng, ạ; dấu phẩy, chấm, hỏi, than. Nghe: tin nhắn thoại của ông. Viết: tin nhắn mừng sinh nhật bà |
+| dv-06 | **Đọc thiệp Tết** – đã làm (`chuong-trinh/dv-06/`) | đọc to, hiểu lời chúc Tết. Nghe: thiệp Tết của dì Lan. Viết: một tấm thiệp Tết ngắn |
+| dv-07 | **Kể chuyện cuối tuần** – đã làm (`chuong-trinh/dv-07/`) | d / gi / r (tuỳ giọng miền; dạy qua nghĩa, từ quen). Nghe: Duy kể cuối tuần. Viết: kể cuối tuần (4–6 câu) |
+| dv-08 | **Đọc truyện ngắn** – đã làm (`chuong-trinh/dv-08/`) | đọc hiểu truyện “Bánh chuối của bà” (khoảng 110 tiếng). Viết: kể lại câu chuyện |
+| dv-09 | **Viết thư cho bạn ở Việt Nam** – đã làm (`chuong-trinh/dv-09/`) | đoạn thư 5–6 câu (mở đầu – thân thư – kết thư). Nghe: thư của Thảo ở Đà Nẵng. Viết: thư trả lời Thảo |
+| dv-10 | **Ôn tập: nhật ký một ngày** – đã làm (`chuong-trinh/dv-10/`) | ôn chính tả cả tuyến, tự soát. Nghe: nhật ký thứ Bảy của An. Viết: nhật ký 5–8 câu; bài cuối nối sang cv-b2-01 |
 
 **Bài mẫu dv-01**: trò 1 nghe từ quen (cá, kẹo, quà, kem, cô, quê, kể chuyện) rồi chọn cách viết đúng giữa các cách viết sai cố ý (ká, cẹo, qà… – không đọc thành tiếng); trò 2 điền từ đúng c / k / qu; trò 3 xếp lại câu nói với bà (Con chào bà ạ., Bà có khoẻ không ạ?). Quy tắc: **k** trước i, e, ê; **q** luôn đi với u (qu); **c** trước các vần còn lại. Đoạn nghe (khoảng 104 tiếng): tin nhắn thoại của bà ở quê – "Sáng nay ông đi chợ mua được một con cá to. Bà nấu canh chua cá, món con thích nhất đó. … Con viết cho bà một tin nhắn ngắn nhé." Nhiệm vụ **Viết**: tin nhắn trả lời bà (3–5 câu, có ạ, khoẻ, cảm ơn).
 

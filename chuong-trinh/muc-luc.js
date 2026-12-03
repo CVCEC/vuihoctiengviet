@@ -95,7 +95,16 @@
       ])
     ) },
     { nhom: 'doc-viet', vi: 'Đọc – viết cho người đã nói được', en: 'Reading & writing for speakers', bai: DV([
-      { chuDiem: 'chu-viet', vi: 'Từ tiếng nói đến chữ viết', en: 'From speaking to writing', href: 'chuong-trinh/dv-01/' }
+      { chuDiem: 'chu-viet', vi: 'Từ tiếng nói đến chữ viết', en: 'From speaking to writing', href: 'chuong-trinh/dv-01/' },
+      { chuDiem: 'gia-dinh', vi: 'Tên người trong nhà', en: 'Family names', href: 'chuong-trinh/dv-02/' },
+      { chuDiem: 'chu-viet', vi: 'Sáu thanh trên chữ', en: 'Six tones on the page', href: 'chuong-trinh/dv-03/' },
+      { chuDiem: 'mon-an', vi: 'Món ăn ở nhà', en: 'Food at home', href: 'chuong-trinh/dv-04/' },
+      { chuDiem: 'gia-dinh', vi: 'Tin nhắn cho ông bà', en: 'A message to grandparents', href: 'chuong-trinh/dv-05/' },
+      { chuDiem: 'le-tet', vi: 'Đọc thiệp Tết', en: 'Reading a Tết card', href: 'chuong-trinh/dv-06/' },
+      { chuDiem: 'sinh-hoat', vi: 'Kể chuyện cuối tuần', en: 'Telling about the weekend', href: 'chuong-trinh/dv-07/' },
+      { chuDiem: 'truyen-ke', vi: 'Đọc truyện ngắn', en: 'Reading a short story', href: 'chuong-trinh/dv-08/' },
+      { chuDiem: 'viet-thu', vi: 'Viết thư cho bạn ở Việt Nam', en: 'Writing to a friend in Vietnam', href: 'chuong-trinh/dv-09/' },
+      { chuDiem: 'nhat-ky', vi: 'Ôn tập: nhật ký một ngày', en: 'Review: a diary entry', href: 'chuong-trinh/dv-10/' }
     ]) }
   ];
   // Ngữ pháp vui – xếp lại 03-12-2026 (6 điểm mỗi bậc, Bậc 0–5)

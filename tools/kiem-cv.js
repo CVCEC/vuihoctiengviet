@@ -4,7 +4,8 @@
    Đợt D (03-12-2026): độ dài đoạn nghe theo bậc (Bậc 0: 80–140 tiếng, Bậc 1: 100–180, dv: 100–200, Bậc 2 trở lên: 120–200);
    điền từ có cungDung / '∅' / ghiChu hợp lệ; câu điền "đã"/"sẽ" có từ chỉ thời gian phải chấp nhận cả bỏ trống;
    bài nutEn (Bậc 0–1 người lớn, dv) phải có nghĩa tiếng Anh ở mọi lượt, dich cho đoạn nghe, chonEn, mauEn;
-   cách bỏ dấu kiểu mới (hoà, khoẻ, thuỷ); bài xếp bậc: dữ liệu hợp lệ và 4 hồ sơ trả lời ra đúng gợi ý.
+   cách bỏ dấu kiểu mới (hoà, khoẻ, thuỷ) – dòng ghi chú cuối "// kiểu cũ" được phép nêu kiểu cũ (dv-03: kiểu cũ vẫn gặp, không sai);
+   cân bằng Nói/Viết chỉ tính bài cv-b… (tuyến dv luôn là Viết); bài xếp bậc: dữ liệu hợp lệ và 4 hồ sơ trả lời ra đúng gợi ý.
    Mỗi bài: mỗi trò 6–8 lượt; đáp án nằm trong lựa chọn; xếp câu có thứ tự trộn hợp lệ; một đoạn nghe 120–200 tiếng
    với 3–4 câu hỏi; đúng một nhiệm vụ Nói hoặc Viết (bài mẫu viết đạt chấm hình thức, bài trống không đạt);
    câu mục tiêu xưng "Tôi"; chữ chuẩn NFC; chữ hướng dẫn { vi, en } đủ hai thứ tiếng. */
@@ -29,7 +30,7 @@ for (const b of fs.readdirSync(dir).sort()) {
   delete require.cache[require.resolve(f)];
   const D = require(f);
   const coEn = !!D.nutEn;
-  src.split('\n').forEach((dong, i) => { const m = dong.match(DAU_CU); if (m && !/^\s*(\/\/|\/\*|\*)/.test(dong) && !/\btu: \[/.test(dong)) L('dòng ' + (i + 1) + ': bỏ dấu kiểu cũ "' + m[2] + '" (dùng kiểu mới: hoà, khoẻ, thuỷ)'); });
+  src.split('\n').forEach((dong, i) => { const m = dong.match(DAU_CU); if (m && !/^\s*(\/\/|\/\*|\*)/.test(dong) && !/\btu: \[/.test(dong) && !/\/\/ kiểu cũ/.test(dong)) L('dòng ' + (i + 1) + ': bỏ dấu kiểu cũ "' + m[2] + '" (dùng kiểu mới: hoà, khoẻ, thuỷ)'); });
   if (D.ma !== b) L('ma "' + D.ma + '" khác tên thư mục');
   if (!/^Tôi /.test(D.mucTieu.chu)) L('câu mục tiêu chưa xưng "Tôi": ' + D.mucTieu.chu);
   if (!/^I can /.test(D.mucTieu.en)) L('câu mục tiêu EN chưa bắt đầu "I can"');
@@ -97,7 +98,7 @@ for (const b of fs.readdirSync(dir).sort()) {
   if (!nv || Array.isArray(nv)) L('cần đúng một nhiemVu');
   else {
     if (!['noi', 'viet'].includes(nv.loai)) L('nhiemVu.loai phải là noi/viet');
-    else dem[nv.loai]++;
+    else if (D.bac !== 'dv') dem[nv.loai]++;   // tuyến Đọc – viết: mọi bài đều là nhiệm vụ Viết, không tính vào cân bằng Nói/Viết
     song(nv.tinhHuong, 'nhiemVu.tinhHuong', L);
     if (!nv.y || nv.y.length < 2 || nv.y.length > 3) L('nhiemVu.y cần 2–3 ý'); else nv.y.forEach(y => song(y, 'nhiemVu.y', L));
     if (nv.loai === 'noi') {
