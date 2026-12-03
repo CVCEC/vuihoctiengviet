@@ -221,7 +221,7 @@ const BAI_HOC = {
       { chu: 'Cháu chào bà ạ.', en: 'Hello, madam (polite).', noi: true }
     ]
   },
-  // 5. Bài tiếp: bài mẫu Bậc 1 cho người lớn
-  tiep: { href: '../cv-b1-01/', nhan: { vi: 'Bài mẫu Bậc 1 →', en: 'Level 1 sample →' } }
+  // 5. Bài tiếp
+  tiep: { href: '../cv-b0-02/' }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = BAI_HOC;
