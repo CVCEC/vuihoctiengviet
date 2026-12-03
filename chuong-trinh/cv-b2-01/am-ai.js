@@ -8,5 +8,7 @@ var AM_AI = {"Kore|Tôi muốn ăn phở.":"../../am-ai/2cca8bcfb30a.mp3",
 "Kore|Anh ấy thích uống cà phê.":"../../am-ai/362231ec3e15.mp3",
 "Kore|cà phê":"../../am-ai/07893783a4c4.mp3",
 "Kore|Mẹ cần mua cá.":"../../am-ai/04a4b39afb50.mp3",
+"Kore|trứng":"../../am-ai/6582143147bc.mp3",
+"Kore|rau":"../../am-ai/5fa2db396346.mp3",
 "Kore|Tôi muốn gọi một bát phở bò.":"../../am-ai/1d7f464cbdc8.mp3",
 "Kore|Miền Bắc nói “bát phở”, miền Nam nói “tô phở”.":"../../am-ai/296607194a84.mp3"};

@@ -10,3 +10,13 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  Tôi thường tắm trước khi đi ngủ.  |  Tôi thường tắm trước khi đi ngủ.
 1.00  Cam có ngọt bằng quýt không?  |  Cam có ngọt bằng quýt không?
 1.00  Mình kể được một ngày của mình theo thứ tự.  |  Mình kể được một ngày của mình theo thứ tự.
+1.00  Nhiều người Việt uống cà phê trước khi đi làm.  |  nhiều người Việt uống cà phê trước khi đi làm
+1.00  Táo đắt hơn chuối.  |  Táo đắt hơn chuối
+0.88  Đi thẳng, đến ngã tư thì rẽ trái.  |  Đi thẳng, đến ngã tư thì dễ trái
+1.00  Xin lỗi, nhà vệ sinh ở đâu ạ? – Ở cuối hành lang, bên trái.  |  Xin lỗi! Nhà vệ sinh ở đâu ạ? Ở cuối hành lang, bên trái
+0.00  rau  |  Zau!
+1.00  Cuối tuần, Hoa thích đi bơi.  |  Cuối tuần, Hoa thích đi bơi
+1.00  Bác sĩ dặn: chị cần uống thuốc ngày ba lần.  |  Bác sĩ dặn, chị cần uống thuốc ngày ba lần.
+0.00  nho  |  Nhớ like và subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn
+0.00  trứng  |  chung
+1.00  Anh ấy thích đạp xe hơn đi bộ.  |  Anh ấy thích đạp xe hơn đi bộ

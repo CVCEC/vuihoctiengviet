@@ -6,5 +6,6 @@ var AM_AI = {"Kore|Mình kể được một ngày của mình theo thứ tự."
 "Kore|đi làm":"../../am-ai/256b44caf30f.mp3",
 "Kore|Sau khi ăn tối, chị ấy rửa bát.":"../../am-ai/388c9a722675.mp3",
 "Kore|xem ti vi":"../../am-ai/2bb6313a3d14.mp3",
+"Kore|Nhiều người Việt uống cà phê trước khi đi làm.":"../../am-ai/5c74f73446c9.mp3",
 "Kore|Họ ngồi ghế nhựa thấp bên vỉa hè, trò chuyện với bạn bè.":"../../am-ai/2bf7b3c493b2.mp3",
 "Kore|Cho tôi một ly cà phê sữa đá.":"../../am-ai/551f00fcedc1.mp3"};

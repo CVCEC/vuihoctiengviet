@@ -5,6 +5,8 @@ var AM_AI = {"Kore|Xoài rẻ hơn nho.":"../../am-ai/56846feca8a8.mp3",
 "Kore|Cam bốn mươi nghìn, quýt cũng bốn mươi nghìn. Cam đắt bằng quýt.":"../../am-ai/20b7bf9da666.mp3",
 "Kore|Cam bốn mươi nghìn một cân.":"../../am-ai/0207b411adb5.mp3",
 "Kore|40.000 đồng":"../../am-ai/37ca94a2abeb.mp3",
+"Kore|nho":"../../am-ai/63ce2b7372f3.mp3",
 "Kore|dứa":"../../am-ai/1c1fabfeff08.mp3",
 "Kore|hai cân cam":"../../am-ai/549cfd2ea3b3.mp3",
+"Kore|Táo đắt hơn chuối.":"../../am-ai/5ce67950d979.mp3",
 "Kore|Cam có ngọt bằng quýt không?":"../../am-ai/5add23b73630.mp3"};

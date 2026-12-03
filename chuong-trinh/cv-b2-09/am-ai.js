@@ -1,5 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Mình nói được điều mình thích và không thích, kèm lý do ngắn.":"../../am-ai/5069bffed819.mp3",
+"Kore|Anh ấy thích đạp xe hơn đi bộ.":"../../am-ai/66e00379f32a.mp3",
+"Kore|Cuối tuần, Hoa thích đi bơi.":"../../am-ai/60db4eaa20b2.mp3",
 "Kore|đọc sách":"../../am-ai/4a7e09e25743.mp3",
 "Kore|đá bóng":"../../am-ai/152d197fd87f.mp3",
 "Kore|Chị Lan không thích chạy bộ, chị thích tập yoga.":"../../am-ai/14d3711cbb0c.mp3",
