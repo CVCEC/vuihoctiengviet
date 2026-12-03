@@ -101,20 +101,31 @@ Câu đã có từ chỉ thời gian (hôm qua, tuần trước, ngày mai, tu�
 
 Cho người học từ 15 tuổi mới bắt đầu: tình huống đời sống, công việc; người học xưng "tôi". **Quyển 1–2 vẫn giữ**, là lựa chọn khác cho Bậc 0–1 (sách dạy theo chủ đề gia đình, trường học). Mã bài `cv-b0-NN`, `cv-b1-NN`. Bài theo khuôn dày của Bậc 2: 3 trò × 6–8 lượt, một đoạn nghe 60–90 giây (Bậc 0: 80–140 tiếng; Bậc 1: 100–180 tiếng) với 3–4 câu hỏi, một nhiệm vụ Nói hoặc Viết, câu mục tiêu "Tôi làm được…", song ngữ đầy đủ (`nutEn`: nút EN bật nghĩa tiếng Anh của mọi câu, lượt, câu hỏi; ở English luôn hiện). Bậc 0: trò nghe – chọn; cách đọc đưa bằng âm thanh (nút loa) và lời tả giọng (lên, xuống, ngang…), không IPA, không ghi cách đọc dưới chữ.
 
-**Bậc 0 (10 chủ điểm)**
+**Bậc 0 (10 chủ điểm)** – **đã làm đủ 10 bài** (Đợt E, 03-12-2026; theo khuôn bài mẫu cv-b0-01; nối nhau bằng nút "Bài tiếp", cv-b0-10 nối sang cv-b1-01). Nhiệm vụ xen kẽ: bài lẻ **Nói**, bài chẵn **Viết**.
 
 | Mã | Chủ điểm | Ngữ pháp vui |
 |---|---|---|
 | cv-b0-01 | **Xin chào, tôi là…** – **bài mẫu đã làm** (`chuong-trinh/cv-b0-01/`) | là · xưng hô · ạ |
-| cv-b0-02 | Sáu thanh và bảng chữ cái (nghe – chọn, đánh vần tên) | ôn ạ |
-| cv-b0-03 | Bạn là người nước nào? | gì / ai / đâu / nào |
-| cv-b0-04 | Tôi không phải là bác sĩ (nghề nghiệp) | không phải (là) |
-| cv-b0-05 | Số 0–100, số điện thoại | ôn từ hỏi |
-| cv-b0-06 | Cảm ơn, xin lỗi, không sao | ạ, dạ, vâng |
-| cv-b0-07 | Anh là người Canada à? | à – hỏi lại |
-| cv-b0-08 | Đánh vần tên, địa chỉ email (dữ liệu giả) | ôn là |
-| cv-b0-09 | Câu dùng trong lớp học (Xin nói chậm lại ạ.) | ôn ạ, gì |
-| cv-b0-10 | Ôn tập: gặp đồng nghiệp mới | ôn 6 điểm Bậc 0 |
+| cv-b0-02 | Sáu thanh và bảng chữ cái (nghe – chọn, đánh vần tên) – **đã làm** | ôn ạ |
+| cv-b0-03 | Bạn là người nước nào? – **đã làm** | gì / ai / đâu / nào |
+| cv-b0-04 | Tôi không phải là bác sĩ (nghề nghiệp) – **đã làm** | không phải (là) |
+| cv-b0-05 | Số 0–100, số điện thoại – **đã làm** | ôn từ hỏi |
+| cv-b0-06 | Cảm ơn, xin lỗi, không sao – **đã làm** | ạ, dạ, vâng |
+| cv-b0-07 | Anh là người Canada à? – **đã làm** | à – hỏi lại |
+| cv-b0-08 | Đánh vần tên, địa chỉ email (dữ liệu giả) – **đã làm** | ôn là |
+| cv-b0-09 | Câu dùng trong lớp học (Xin nói chậm lại ạ.) – **đã làm** | ôn ạ, gì |
+| cv-b0-10 | Ôn tập: gặp đồng nghiệp mới – **đã làm** | ôn 6 điểm Bậc 0 |
+
+Tóm tắt các bài Bậc 0 đã làm (mỗi bài 3 trò × 6–7 lượt, đoạn nghe 80–100 tiếng với 4 câu hỏi, song ngữ `nutEn`):
+- **cv-b0-02** (Viết): nghe – chọn tiếng theo 6 thanh (cà, bố, phở, sữa, mẹ, thư, nghĩ; dấu thanh trên chữ "a" làm tranh); điền chữ khi đánh vần tên theo âm (lờ, a, nờ – Lan; hờ, a, ha, huyền – Hà) và tên dấu thanh. Đoạn nghe: cô Hà dạy sáu thanh (ma, mà, má…) và đánh vần tên. Viết: tin nhắn trả lời đồng nghiệp, nói và đánh vần tên.
+- **cv-b0-03** (Nói): nghe – chọn tên nước (tranh cờ); điền và xếp câu hỏi với gì / ai / đâu / nào. Đoạn nghe: anh Hùng giới thiệu hai bạn mới ở câu lạc bộ tiếng Việt Đà Nẵng (chị Yuki người Nhật sống ở Hội An, anh Ben người Anh). Nói: hỏi tên, quốc tịch, nơi ở của một người mới.
+- **cv-b0-04** (Viết): nghe – chọn nghề (bác sĩ, giáo viên, đầu bếp, kỹ sư, nông dân, sinh viên, lái xe / tài xế); điền "không phải là" khác "không", "không là". Đoạn nghe: chị Linh giới thiệu ảnh – "Chị Thu không phải là ca sĩ. Chị Thu là giáo viên âm nhạc." Viết: vài câu giới thiệu mình cho đồng nghiệp, có một câu "không phải là".
+- **cv-b0-05** (Nói): nghe – chọn số (15, 21, 34, 90, 75, 68, 100; mười / mươi, mốt, lăm, tư); điền số và ôn từ hỏi; "hai mươi một" cũng được nhận (cungDung). Đoạn nghe: tin nhắn thoại của chị Hạnh, công ty Sao Mai – tầng 15, phòng 21, số văn phòng và số di động (số giả đầu 012). Nói: đọc số điện thoại giả cho đồng nghiệp và hỏi lại số của chị ấy.
+- **cv-b0-06** (Viết): nghe – chọn lời (cảm ơn, xin lỗi, không sao, không có gì, dạ vâng, tạm biệt); điền theo tình huống có tranh (đổ cà phê, bà hàng xóm gọi – "Dạ" chứ không "Ừ", sếp dặn – "Vâng"). Đoạn nghe: một buổi sáng ở văn phòng của anh Peter (đến muộn, làm đổ nước, bác bảo vệ đưa thư). Viết: tin nhắn xin lỗi vì đến họp muộn.
+- **cv-b0-07** (Nói): nghe – chọn câu có "à" (hỏi lại) / "ạ" (lễ phép) / câu kể; điền "à", trả lời Vâng / Không, "Thế à?" (miền Nam: "Vậy hả?"). Đoạn nghe: chị Lan gặp David ở tiệc công ty – "Anh là người Mỹ à? – Không, tôi không phải là người Mỹ. Tôi là người Canada." Nói: hỏi lại cho chắc quê và nghề của anh Hải.
+- **cv-b0-08** (Viết): nghe đánh vần / đọc email rồi chọn cách viết đúng (Lan, Tom, Hà, Minh; @ = a còng, . = chấm, _ = gạch dưới; email @vidu.vn); điền là, a còng, chấm, gạch dưới. Đoạn nghe: tin nhắn thoại của trung tâm tiếng Việt Hoa Sen đọc lại tên, email, số điện thoại (dữ liệu giả) của chị Sara. Viết: 3–5 dòng gửi cô giáo, có tên, đánh vần, email giả.
+- **cv-b0-09** (Nói): nghe – chọn việc trong lớp (nói chậm lại, nhắc lại, không hiểu, mở sách, nghe, viết, hiểu rồi); điền và xếp câu "Xin cô nói chậm lại ạ.", "… tiếng Anh là gì ạ?", "Chữ này đọc thế nào ạ?". Đoạn nghe: lời cô giáo đầu giờ (mở sách trang 12, viết năm câu, nghỉ mười phút). Nói: trong lớp trực tuyến, xin cô nói chậm lại và hỏi nghĩa từ "hẹn".
+- **cv-b0-10** (Viết, ôn tập): nghe – chọn tổng hợp (nghề, số tầng, quốc tịch, à / ạ, không phải là, cảm ơn, email giả); điền và xếp câu ôn đủ 6 điểm. Đoạn nghe: chị Thanh, trưởng phòng, giới thiệu anh Daniel (người Úc, không phải kế toán mà là kỹ sư phần mềm, bàn ở tầng 10). Viết: tin nhắn chào nhóm chat của phòng ngày đầu đi làm (là, ạ, một câu hỏi).
 
 **Bậc 1 (12 chủ điểm)**
 

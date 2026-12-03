@@ -67,7 +67,18 @@
   const DV = ds => ds.map((x, i) => Object.assign({ ma: 'dv-' + String(i + 1).padStart(2, '0'), bac: 'dv', so: i + 1, trangThai: x.href ? 'san-sang' : 'dang-soan' }, x));
   const CV_MUC_LUC_THEM = [
     { nhom: 'nguoi-lon', vi: 'Bậc 0–1 cho người lớn', en: 'Levels 0–1 for adults', bai: [].concat(
-      NL(0, [{ chuDiem: 'chao-hoi', vi: 'Xin chào, tôi là…', en: 'Hello, I’m…', href: 'chuong-trinh/cv-b0-01/' }]),
+      NL(0, [
+        { chuDiem: 'chao-hoi', vi: 'Xin chào, tôi là…', en: 'Hello, I’m…', href: 'chuong-trinh/cv-b0-01/' },
+        { chuDiem: 'chu-cai', vi: 'Sáu thanh và bảng chữ cái', en: 'Six tones and the alphabet', href: 'chuong-trinh/cv-b0-02/' },
+        { chuDiem: 'quoc-tich', vi: 'Bạn là người nước nào?', en: 'Where are you from?', href: 'chuong-trinh/cv-b0-03/' },
+        { chuDiem: 'nghe-nghiep', vi: 'Tôi không phải là bác sĩ', en: 'I’m not a doctor', href: 'chuong-trinh/cv-b0-04/' },
+        { chuDiem: 'con-so', vi: 'Số 0–100, số điện thoại', en: 'Numbers 0–100, phone numbers', href: 'chuong-trinh/cv-b0-05/' },
+        { chuDiem: 'le-phep', vi: 'Cảm ơn, xin lỗi, không sao', en: 'Thank you, sorry, no problem', href: 'chuong-trinh/cv-b0-06/' },
+        { chuDiem: 'quoc-tich', vi: 'Anh là người Canada à?', en: 'You’re Canadian, right?', href: 'chuong-trinh/cv-b0-07/' },
+        { chuDiem: 'thong-tin', vi: 'Đánh vần tên, địa chỉ email', en: 'Spelling names and email addresses', href: 'chuong-trinh/cv-b0-08/' },
+        { chuDiem: 'lop-hoc', vi: 'Câu dùng trong lớp học', en: 'Classroom phrases', href: 'chuong-trinh/cv-b0-09/' },
+        { chuDiem: 'cong-viec', vi: 'Ôn tập: gặp đồng nghiệp mới', en: 'Review: meeting a new colleague', href: 'chuong-trinh/cv-b0-10/' }
+      ]),
       NL(1, [{ chuDiem: 'mua-ban', vi: 'Tôi muốn mua…', en: 'I’d like to buy…', href: 'chuong-trinh/cv-b1-01/' }])
     ) },
     { nhom: 'doc-viet', vi: 'Đọc – viết cho người đã nói được', en: 'Reading & writing for speakers', bai: DV([
@@ -80,9 +91,9 @@
       { ma: 'np-b0-la', vi: 'là: Tôi là… / Tôi tên là… / Đây là…', bai: 'cv-b0-01' },
       { ma: 'np-b0-xung-ho', vi: 'Xưng hô theo quan hệ: tôi; anh, chị, em, bạn; ông, bà, cô, chú, bác', bai: 'cv-b0-01' },
       { ma: 'np-b0-a', vi: 'ạ – lễ phép (Chào bà ạ. Dạ, vâng ạ.)', bai: 'cv-b0-01' },
-      { ma: 'np-b0-tu-hoi', vi: 'Từ hỏi: gì, ai, đâu, nào' },
-      { ma: 'np-b0-khong-phai', vi: 'không phải (là)' },
-      { ma: 'np-b0-a-hoi-lai', vi: 'à – hỏi lại cho chắc (Anh là người Canada à?)' }
+      { ma: 'np-b0-tu-hoi', vi: 'Từ hỏi: gì, ai, đâu, nào', bai: 'cv-b0-03' },
+      { ma: 'np-b0-khong-phai', vi: 'không phải (là)', bai: 'cv-b0-04' },
+      { ma: 'np-b0-a-hoi-lai', vi: 'à – hỏi lại cho chắc (Anh là người Canada à?)', bai: 'cv-b0-07' }
     ] },
     { bac: 1, diem: [
       { ma: 'np-b1-co-khong', vi: 'có … không? – hỏi có / không' },
