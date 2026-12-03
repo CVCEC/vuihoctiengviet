@@ -141,7 +141,7 @@ const BAI_HOC = {
   ],
   doanNghe: {
     bieu: '📜', kieu: { vi: 'Lời giảng', en: 'Mini-lecture' },
-    tinhHuong: { vi: 'Cô giáo giảng nghĩa bốn câu ca dao, tục ngữ về gia đình.', en: 'The teacher explains four folk verses and proverbs about family.' },
+    tinhHuong: { vi: 'Cô giáo giảng nghĩa năm câu ca dao, tục ngữ về gia đình.', en: 'The teacher explains five folk verses and proverbs about family.' },
     cau: [
       'Hôm nay chúng ta học một câu ca dao quen thuộc với người Việt.',
       '“Công cha như núi Thái Sơn, nghĩa mẹ như nước trong nguồn chảy ra.”',
