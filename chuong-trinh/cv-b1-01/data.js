@@ -1,4 +1,4 @@
-/* Chương trình CVCEC · Bậc 1 cho người lớn · Bài 1 (cv-b1-01) – BÀI MẪU, chờ CVCEC duyệt (Đợt D, 03-12-2026).
+/* Chương trình CVCEC · Bậc 1 cho người lớn · Bài 1 (cv-b1-01) – bài mẫu Đợt D, CVCEC duyệt 03-12-2026.
    Tuyến "Bậc 0–1 cho người lớn" (CHUONG-TRINH-CVCEC.md): tình huống đời sống, công việc; lựa chọn khác cho Quyển 1–2.
    Chủ điểm: mua-ban (mua đồ ở chợ, siêu thị). Ngữ pháp vui Bậc 1 (xếp lại 03-12-2026):
      muốn / thích / cần + động từ (np-b1-muon-thich-can) · loại từ cơ bản: số + cái / con / quả / quyển / chiếc + danh từ
@@ -7,7 +7,7 @@
    Mọi câu, ví dụ, trò chơi do CVCEC tự soạn (không chép sách). Bộ máy: chuong-trinh/cv.js. */
 const BAI_HOC = {
   ma: 'cv-b1-01', bac: 1, so: 1, chuDiem: 'mua-ban', tuyen: 'nguoi-lon', mau_cho_duyet: true, nutEn: true,
-  nhan: { vi: 'Bậc 1 cho người lớn · Bài 1 (bài mẫu)', en: 'Level 1 for adults · Lesson 1 (sample)' },
+  nhan: { vi: 'Bậc 1 cho người lớn · Bài 1', en: 'Level 1 for adults · Lesson 1' },
   ten: 'Tôi muốn mua…', tenEn: 'I’d like to buy…',
   // 1. Nghe câu mục tiêu (đối chiếu B1 · Nghe 2, B1 · Nói 2, B1 · Viết 1)
   mucTieu: { chu: 'Tôi nói được tôi muốn mua gì, mua mấy cái, và nhờ người khác mua giúp.', en: 'I can say what I want to buy and how many, and ask someone to buy things for me.' },

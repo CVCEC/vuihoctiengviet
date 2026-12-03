@@ -1,4 +1,4 @@
-/* Chương trình CVCEC · Bậc 0 cho người lớn · Bài 1 (cv-b0-01) – BÀI MẪU, chờ CVCEC duyệt (Đợt D, 03-12-2026).
+/* Chương trình CVCEC · Bậc 0 cho người lớn · Bài 1 (cv-b0-01) – bài mẫu Đợt D, CVCEC duyệt 03-12-2026.
    Tuyến "Bậc 0–1 cho người lớn" (CHUONG-TRINH-CVCEC.md): tình huống đời sống, công việc; lựa chọn khác cho Quyển 1–2.
    Chủ điểm: chao-hoi (Chào hỏi, lời lễ phép). Ngữ pháp vui Bậc 0: là (Tôi tên là…) · xưng hô theo quan hệ · ạ (lễ phép).
    Bậc 0 làm quen chữ và thanh: trò 1 nghe – chọn tiếng đúng (6 thanh, dấu thanh hiện trên chữ "a" làm tranh).
@@ -7,7 +7,7 @@
    Mọi câu, ví dụ, trò chơi do CVCEC tự soạn (không chép sách). Bộ máy: chuong-trinh/cv.js. */
 const BAI_HOC = {
   ma: 'cv-b0-01', bac: 0, so: 1, chuDiem: 'chao-hoi', tuyen: 'nguoi-lon', mau_cho_duyet: true, nutEn: true,
-  nhan: { vi: 'Bậc 0 cho người lớn · Bài 1 (bài mẫu)', en: 'Level 0 for adults · Lesson 1 (sample)' },
+  nhan: { vi: 'Bậc 0 cho người lớn · Bài 1', en: 'Level 0 for adults · Lesson 1' },
   ten: 'Xin chào, tôi là…', tenEn: 'Hello, I’m…',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nói 2, B0 · Nói 3, B0 · Nghe 1)
   mucTieu: { chu: 'Tôi chào hỏi lễ phép và nói được tên của tôi.', en: 'I can greet people politely and say my name.' },

@@ -164,12 +164,12 @@
     p.textContent = 'Tham chiếu Bậc 2–5 của Khung năng lực tiếng Việt dùng cho người nước ngoài (TT 17/2015/TT-BGDĐT). Đây là bài học, không phải chứng chỉ.';
     list.append(p);
     if (thu) list.append(daiMoi());
-    /* Đợt D (03-12-2026): nhóm bài mẫu chờ CVCEC duyệt (CV_MUC_LUC_THEM) – "Bậc 0–1 cho người lớn" đứng trước Bậc 2,
+    /* Đợt D (03-12-2026): nhóm bài người lớn và Đọc – viết (CV_MUC_LUC_THEM; bài mẫu CVCEC duyệt 03-12-2026) – "Bậc 0–1 cho người lớn" đứng trước Bậc 2,
        tuyến "Đọc – viết cho người đã nói được" đứng cuối. Quyển 1–2 vẫn giữ, là lựa chọn khác cho Bậc 0–1. */
     const THEM = window.CV_MUC_LUC_THEM || [];
     const GT_THEM = {
-      'nguoi-lon': 'Bài mẫu cho người lớn mới bắt đầu, chờ CVCEC duyệt. Quyển 1 và Quyển 2 vẫn là lựa chọn khác cho Bậc 0–1.',
-      'doc-viet': 'Cho người học từ 13 tuổi đã nghe, nói được tiếng Việt ở nhà và muốn học đọc, viết. Bài mẫu, chờ CVCEC duyệt.'
+      'nguoi-lon': 'Cho người lớn mới bắt đầu: tình huống đời sống, công việc. Quyển 1 và Quyển 2 vẫn là lựa chọn khác cho Bậc 0–1.',
+      'doc-viet': 'Cho người học từ 13 tuổi đã nghe, nói được tiếng Việt ở nhà và muốn học đọc, viết.'
     };
     const nhomCV = THEM.filter(x => x.nhom === 'nguoi-lon').map(x => Object.assign({ gt: GT_THEM[x.nhom] }, x))
       .concat(window.CV_MUC_LUC || [], THEM.filter(x => x.nhom !== 'nguoi-lon').map(x => Object.assign({ gt: GT_THEM[x.nhom] }, x)));

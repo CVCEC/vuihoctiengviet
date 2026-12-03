@@ -1,4 +1,4 @@
-/* Tuyến "Đọc – viết cho người đã nói được" · Bài 1 (dv-01) – BÀI MẪU, chờ CVCEC duyệt (Đợt D, 03-12-2026).
+/* Tuyến "Đọc – viết cho người đã nói được" · Bài 1 (dv-01) – bài mẫu Đợt D, CVCEC duyệt 03-12-2026.
    Cho người học từ 13 tuổi đã nghe, nói được tiếng Việt ở nhà (con em người Việt ở nước ngoài) nhưng còn yếu đọc, viết.
    Giọng trung tính về tuổi; người học xưng "tôi" ở lời hướng dẫn, xưng "con/cháu" khi nói với ông bà trong tình huống.
    Trọng tâm: từ tiếng nói đến chữ viết – nghe một từ quen → chọn cách viết đúng; quy tắc c / k / q
@@ -8,7 +8,7 @@
    Mọi câu, ví dụ, trò chơi do CVCEC tự soạn. Bộ máy: chuong-trinh/cv.js. */
 const BAI_HOC = {
   ma: 'dv-01', bac: 'dv', so: 1, chuDiem: 'chu-viet', tuyen: 'doc-viet', mau_cho_duyet: true, nutEn: true,
-  nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 1 (bài mẫu)', en: 'Reading & writing for speakers · Lesson 1 (sample)' },
+  nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 1', en: 'Reading & writing for speakers · Lesson 1' },
   ten: 'Từ tiếng nói đến chữ viết', tenEn: 'From speaking to writing',
   mucTieu: { chu: 'Tôi viết được những câu tôi đã biết nói, đúng c, k, q.', en: 'I can write sentences I already know how to say, spelling c, k and q correctly.' },
   kyNang: ['nghe', 'doc', 'viet'],

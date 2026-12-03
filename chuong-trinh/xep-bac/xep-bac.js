@@ -81,11 +81,11 @@
   const GOI_Y = {
     b0: { ten: { vi: 'Bắt đầu từ Bậc 0 · Làm quen', en: 'Start at Level 0 · Getting started' },
       ly: { vi: 'Bạn mới bắt đầu: làm quen chữ, thanh điệu, lời chào.', en: 'You are just starting: letters, tones and greetings.' },
-      lk: [{ href: '../cv-b0-01/', chu: { vi: 'Bậc 0 cho người lớn · Bài 1 (bài mẫu)', en: 'Level 0 for adults · Lesson 1 (sample)' } },
+      lk: [{ href: '../cv-b0-01/', chu: { vi: 'Bậc 0 cho người lớn · Bài 1', en: 'Level 0 for adults · Lesson 1' } },
         { href: '../../#quyen-1', chu: { vi: 'Quyển 1 · Bậc 0', en: 'Book 1 · Level 0' } }] },
     b1: { ten: { vi: 'Bắt đầu từ Bậc 1', en: 'Start at Level 1' },
       ly: { vi: 'Bạn đã biết chào hỏi, số đếm và câu rất ngắn.', en: 'You already know greetings, numbers and very short sentences.' },
-      lk: [{ href: '../cv-b1-01/', chu: { vi: 'Bậc 1 cho người lớn · Bài 1 (bài mẫu)', en: 'Level 1 for adults · Lesson 1 (sample)' } },
+      lk: [{ href: '../cv-b1-01/', chu: { vi: 'Bậc 1 cho người lớn · Bài 1', en: 'Level 1 for adults · Lesson 1' } },
         { href: '../../#quyen-2', chu: { vi: 'Quyển 2 · Bậc 1', en: 'Book 2 · Level 1' } }] },
     b2: { ten: { vi: 'Bắt đầu từ Bậc 2', en: 'Start at Level 2' },
       ly: { vi: 'Bạn hiểu câu đơn giản về mua bán, giờ giấc, sở thích.', en: 'You understand simple sentences about shopping, time and likes.' },
@@ -97,7 +97,7 @@
     dv: { ten: { vi: 'Tuyến Đọc – viết cho người đã nói được', en: 'Reading & writing for speakers' },
       ly: { vi: 'Bạn nghe hiểu khá tốt nhưng đọc còn khó. Tuyến này giúp bạn viết ra những câu bạn đã biết nói.',
         en: 'Your listening is quite good, but reading is harder. This track helps you write down what you can already say.' },
-      lk: [{ href: '../dv-01/', chu: { vi: 'Đọc – viết · Bài 1: Từ tiếng nói đến chữ viết (bài mẫu)', en: 'Reading & writing · Lesson 1: From speaking to writing (sample)' } }] }
+      lk: [{ href: '../dv-01/', chu: { vi: 'Đọc – viết · Bài 1: Từ tiếng nói đến chữ viết', en: 'Reading & writing · Lesson 1: From speaking to writing' } }] }
   };
 
   let D = null, app = null, S = null, daTuongTac = false, tuPhat = false;

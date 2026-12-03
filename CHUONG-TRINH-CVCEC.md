@@ -48,7 +48,7 @@ Bậc 3 vẫn tạm dừng: chờ CVCEC duyệt bài mẫu rồi mới làm ti�
 
 ## Đợt D (03-12-2026): xếp lại Ngữ pháp vui, Bậc 0–1 cho người lớn, tuyến Đọc – viết, bài xếp bậc
 
-CVCEC duyệt các điểm sửa theo bình duyệt chuyên môn. Các bài mới trong Đợt D đều là **bài mẫu, chờ CVCEC duyệt**: duyệt rồi mới soạn tiếp.
+CVCEC duyệt các điểm sửa theo bình duyệt chuyên môn. CVCEC **duyệt 3 bài mẫu Đợt D ngày 03-12-2026** (cv-b0-01, cv-b1-01, dv-01) và giao soạn tiếp các bài còn lại theo khung dưới đây.
 
 ### Ngữ pháp vui – thứ tự học mới (6 điểm mỗi bậc)
 
@@ -97,7 +97,7 @@ Câu đã có từ chỉ thời gian (hôm qua, tuần trước, ngày mai, tu�
 - Giữ bắt buộc: "đang" với "bây giờ", "trên đường" (bỏ "đang" làm đổi nghĩa); lượt chưa/rồi mà "đã" chỉ là phương án nhiễu.
 - `tools/kiem-cv.js` báo lỗi nếu một lượt có đáp án "đã"/"sẽ" và có từ chỉ thời gian mà không nhận "∅".
 
-### Bậc 0–1 cho người lớn (khung, bài mẫu chờ duyệt)
+### Bậc 0–1 cho người lớn (bài mẫu CVCEC duyệt 03-12-2026)
 
 Cho người học từ 15 tuổi mới bắt đầu: tình huống đời sống, công việc; người học xưng "tôi". **Quyển 1–2 vẫn giữ**, là lựa chọn khác cho Bậc 0–1 (sách dạy theo chủ đề gia đình, trường học). Mã bài `cv-b0-NN`, `cv-b1-NN`. Bài theo khuôn dày của Bậc 2: 3 trò × 6–8 lượt, một đoạn nghe 60–90 giây (Bậc 0: 80–140 tiếng; Bậc 1: 100–180 tiếng) với 3–4 câu hỏi, một nhiệm vụ Nói hoặc Viết, câu mục tiêu "Tôi làm được…", song ngữ đầy đủ (`nutEn`: nút EN bật nghĩa tiếng Anh của mọi câu, lượt, câu hỏi; ở English luôn hiện). Bậc 0: trò nghe – chọn; cách đọc đưa bằng âm thanh (nút loa) và lời tả giọng (lên, xuống, ngang…), không IPA, không ghi cách đọc dưới chữ.
 
@@ -137,7 +137,7 @@ Cho người học từ 15 tuổi mới bắt đầu: tình huống đời sốn
 
 **Bài mẫu cv-b1-01 "Tôi muốn mua…"**: trò 1 nghe – chọn tranh (số + loại từ + đồ vật); trò 2 điền loại từ, muốn/thích/cần, nhé; trò 3 xếp câu (số → loại từ → đồ vật; "nhé" cuối câu). Đoạn nghe (khoảng 107 tiếng): tin nhắn thoại của chị Hoa nhờ mua đồ ở siêu thị – "Chị cần sáu quả trứng và một chai sữa. … Bé Na thích ăn chuối, em mua cho bé năm quả chuối nhé." Nhiệm vụ **Viết**: tin nhắn nhờ bạn mua đồ ở chợ (3–5 câu, cần muốn/cần, một loại từ, nhé).
 
-### Tuyến "Đọc – viết cho người đã nói được" (dv-NN, khung, bài mẫu chờ duyệt)
+### Tuyến "Đọc – viết cho người đã nói được" (dv-NN, bài mẫu CVCEC duyệt 03-12-2026)
 
 Cho người học **từ 13 tuổi** đã nghe, nói được tiếng Việt ở nhà (thường là con em người Việt ở nước ngoài) nhưng còn yếu đọc, viết. Giọng trung tính về tuổi; không trẻ con hoá. Mỗi bài đi từ tiếng nói quen thuộc tới chữ viết: nghe một từ quen → chọn cách viết đúng → viết lại câu mình vẫn nói. Bài theo khuôn của Bậc 0–1 người lớn (song ngữ, đoạn nghe 100–200 tiếng, một nhiệm vụ Viết).
 

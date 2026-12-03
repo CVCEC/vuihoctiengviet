@@ -3,7 +3,7 @@
    Mỗi bài: { ma, bac, so, chuDiem, vi, en, href? (bài đã có), mau? (bài mẫu) }.
    Bậc 3 · Bài 1 là bài "Tết ở nhà em" đã có ở trung-cap/bai-01 (giữ mã tc-b01 và đường dẫn cũ).
    Đợt D (03-12-2026, CVCEC duyệt theo bình duyệt chuyên môn):
-     – CV_MUC_LUC_THEM: hai nhóm bài MẪU, chờ CVCEC duyệt – "Bậc 0–1 cho người lớn" (cv-b0-NN, cv-b1-NN; Quyển 1–2 vẫn giữ,
+     – CV_MUC_LUC_THEM: hai nhóm bài (bài mẫu CVCEC duyệt 03-12-2026) – "Bậc 0–1 cho người lớn" (cv-b0-NN, cv-b1-NN; Quyển 1–2 vẫn giữ,
        là lựa chọn khác cho Bậc 0–1) và tuyến "Đọc – viết cho người đã nói được" (dv-NN, từ 13 tuổi). Mỗi bài thêm
        trangThai ('mau-cho-duyet' | 'dang-soan') và nhanSo (nhãn ô số trên trang chủ). Chỉ bài mẫu đã có href.
      – CV_NGU_PHAP_VUI: tuyến "Ngữ pháp vui" xếp lại theo thứ tự học tự nhiên, 6 điểm mỗi bậc (bảng đầy đủ và lý do đổi:
@@ -62,16 +62,16 @@
     ]) }
   ];
 
-  // Đợt D: bài mẫu Bậc 0–1 cho người lớn và tuyến Đọc – viết (chờ CVCEC duyệt). Khung đủ chủ điểm: CHUONG-TRINH-CVCEC.md.
-  const NL = (bac, ds) => ds.map((x, i) => Object.assign({ ma: 'cv-b' + bac + '-' + String(i + 1).padStart(2, '0'), bac, so: i + 1, nhanSo: 'B' + bac + '·' + (i + 1), trangThai: x.href ? 'mau-cho-duyet' : 'dang-soan' }, x));
-  const DV = ds => ds.map((x, i) => Object.assign({ ma: 'dv-' + String(i + 1).padStart(2, '0'), bac: 'dv', so: i + 1, trangThai: x.href ? 'mau-cho-duyet' : 'dang-soan' }, x));
+  // Đợt D: bài mẫu Bậc 0–1 cho người lớn và tuyến Đọc – viết (CVCEC duyệt bài mẫu 03-12-2026, đang soạn tiếp). Khung đủ chủ điểm: CHUONG-TRINH-CVCEC.md.
+  const NL = (bac, ds) => ds.map((x, i) => Object.assign({ ma: 'cv-b' + bac + '-' + String(i + 1).padStart(2, '0'), bac, so: i + 1, nhanSo: 'B' + bac + '·' + (i + 1), trangThai: x.href ? 'san-sang' : 'dang-soan' }, x));
+  const DV = ds => ds.map((x, i) => Object.assign({ ma: 'dv-' + String(i + 1).padStart(2, '0'), bac: 'dv', so: i + 1, trangThai: x.href ? 'san-sang' : 'dang-soan' }, x));
   const CV_MUC_LUC_THEM = [
-    { nhom: 'nguoi-lon', vi: 'Bậc 0–1 cho người lớn (bài mẫu)', en: 'Levels 0–1 for adults (sample lessons)', bai: [].concat(
-      NL(0, [{ chuDiem: 'chao-hoi', vi: 'Xin chào, tôi là…', en: 'Hello, I’m…', href: 'chuong-trinh/cv-b0-01/', mau: true }]),
-      NL(1, [{ chuDiem: 'mua-ban', vi: 'Tôi muốn mua…', en: 'I’d like to buy…', href: 'chuong-trinh/cv-b1-01/', mau: true }])
+    { nhom: 'nguoi-lon', vi: 'Bậc 0–1 cho người lớn', en: 'Levels 0–1 for adults', bai: [].concat(
+      NL(0, [{ chuDiem: 'chao-hoi', vi: 'Xin chào, tôi là…', en: 'Hello, I’m…', href: 'chuong-trinh/cv-b0-01/' }]),
+      NL(1, [{ chuDiem: 'mua-ban', vi: 'Tôi muốn mua…', en: 'I’d like to buy…', href: 'chuong-trinh/cv-b1-01/' }])
     ) },
-    { nhom: 'doc-viet', vi: 'Đọc – viết cho người đã nói được (bài mẫu)', en: 'Reading & writing for speakers (sample lesson)', bai: DV([
-      { chuDiem: 'chu-viet', vi: 'Từ tiếng nói đến chữ viết', en: 'From speaking to writing', href: 'chuong-trinh/dv-01/', mau: true }
+    { nhom: 'doc-viet', vi: 'Đọc – viết cho người đã nói được', en: 'Reading & writing for speakers', bai: DV([
+      { chuDiem: 'chu-viet', vi: 'Từ tiếng nói đến chữ viết', en: 'From speaking to writing', href: 'chuong-trinh/dv-01/' }
     ]) }
   ];
   // Ngữ pháp vui – xếp lại 03-12-2026 (6 điểm mỗi bậc, Bậc 0–5)
