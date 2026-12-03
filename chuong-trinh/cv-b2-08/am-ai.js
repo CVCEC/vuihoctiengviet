@@ -6,6 +6,7 @@ var AM_AI = {"Kore|Tôi bị đau đầu từ hôm qua.":"../../am-ai/0e50390662
 "Kore|Em uống thuốc chưa? – Em uống rồi ạ, sau bữa trưa.":"../../am-ai/7072281919a5.mp3",
 "Kore|Tôi chưa khỏi ho, nên hôm nay vẫn nghỉ làm.":"../../am-ai/0847fdb840ad.mp3",
 "Kore|đau đầu":"../../am-ai/00f5d69f9f62.mp3",
+"Kore|đau răng":"../../am-ai/7edeb0ac106a.mp3",
 "Kore|đau bụng":"../../am-ai/3a8ff1892f3c.mp3",
 "Kore|không ăn đồ lạnh":"../../am-ai/1f4adc1cfa33.mp3",
 "Kore|uống nước ấm":"../../am-ai/011eebf44cf7.mp3",

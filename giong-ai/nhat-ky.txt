@@ -41,3 +41,16 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.00  đi ngủ  |  Lì ngũ
 1.00  Cam đắt bằng quýt.  |  cam đắt bằng quýt
 1.00  nấu cơm  |  nấu cơm
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+Lô 20 câu có đoạn cắt hỏng (Tết: đoạn quá ngắn) – chia đôi để đọc lại
+1.00  Chiều nay có mưa rào và gió mạnh.  |  Chiều nay có mưa rào và gió mạnh.
+1.00  Tết  |  Tết
+1.00  Nhiều phố ở phố cổ Hà Nội mang tên một nghề: Hàng Bạc, Hàng Đường, Hàng Mã.  |  Nhiều phố ở phố cổ Hà Nội mang tên một nghề Hàng Bạc, Hàng Đường, Hàng Mã
+1.00  “An khang thịnh vượng”: bình an, khoẻ mạnh, làm ăn phát đạt.  |  An khang thịnh vượng Bình an, khỏe mạnh, làm ăn phát đạt
+1.00  Bác sĩ nói: ông cần uống nhiều nước.  |  Bác sĩ nói, ông cần uống nhiều nước.
+1.00  trên tầng ba  |  trên tầng 3.
+0.50  đau răng  |  Đau dăng
+1.00  Chúc hai bạn trăm năm hạnh phúc!  |  Chúc hai bạn trăm năm hạnh phúc!
+1.00  Anh ấy tập thể dục sau khi thức dậy.  |  Anh ấy tập thể dục sau khi thức dậy.
+1.00  Bà đi ngủ lúc chín giờ. Nhớ gọi điện cho bà trước khi bà đi ngủ nhé!  |  Bà đi ngủ lúc 9 giờ, nhớ gọi điện cho bà trước khi bà đi ngủ nhé.

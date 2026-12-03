@@ -12,5 +12,6 @@ var AM_AI = {"Kore|Tôi muốn ăn phở.":"../../am-ai/2cca8bcfb30a.mp3",
 "Kore|rau":"../../am-ai/5fa2db396346.mp3",
 "Kore|Tôi muốn gọi một bát phở bò.":"../../am-ai/1d7f464cbdc8.mp3",
 "Kore|Chúng tôi cần mua hai cân xoài.":"../../am-ai/78f6fd898118.mp3",
+"Kore|Bác sĩ nói: ông cần uống nhiều nước.":"../../am-ai/7c9a366c55de.mp3",
 "Kore|Phở là món ăn sáng quen thuộc của người Hà Nội.":"../../am-ai/679f156b67a6.mp3",
 "Kore|Miền Bắc nói “bát phở”, miền Nam nói “tô phở”.":"../../am-ai/296607194a84.mp3"};

@@ -7,6 +7,7 @@ var AM_AI = {"Kore|Bây giờ trời đang mưa.":"../../am-ai/39710ea67511.mp3"
 "Kore|nắng":"../../am-ai/d2c7896a7a08.mp3",
 "Kore|mưa":"../../am-ai/fa2c08f5a7d7.mp3",
 "Kore|nhiều mây":"../../am-ai/1f3460cf1501.mp3",
+"Kore|Chiều nay có mưa rào và gió mạnh.":"../../am-ai/7b22e5da3990.mp3",
 "Kore|tuyết":"../../am-ai/6915f80416c3.mp3",
 "Kore|5 độ":"../../am-ai/67e01cf0e434.mp3",
 "Kore|15 độ":"../../am-ai/6796843a388a.mp3",

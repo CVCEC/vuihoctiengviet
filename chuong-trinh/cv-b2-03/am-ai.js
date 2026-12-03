@@ -4,6 +4,7 @@ var AM_AI = {"Kore|Mình kể được một ngày của mình theo thứ tự."
 "Kore|Sau khi ăn tối, tôi đọc sách.":"../../am-ai/6dd841668459.mp3",
 "Kore|Tôi thường tắm trước khi đi ngủ.":"../../am-ai/593d7665f079.mp3",
 "Kore|Sau khi tan làm, chị ấy đi chợ.":"../../am-ai/5640bae1c517.mp3",
+"Kore|Anh ấy tập thể dục sau khi thức dậy.":"../../am-ai/7fac5432e919.mp3",
 "Kore|đi làm":"../../am-ai/256b44caf30f.mp3",
 "Kore|đi ngủ":"../../am-ai/793519eb9eb1.mp3",
 "Kore|Sau khi ăn tối, chị ấy rửa bát.":"../../am-ai/388c9a722675.mp3",
