@@ -8,5 +8,6 @@ var AM_AI = {"Kore|Anh ấy thích bơi hơn chạy.":"../../am-ai/6cb085a33b27.
 "Kore|hát karaoke":"../../am-ai/557f86eba452.mp3",
 "Kore|trượt tuyết":"../../am-ai/b6c55bff2ba2.mp3",
 "Kore|Tôi thích bơi hơn chạy, vì bơi mát hơn.":"../../am-ai/45810efc48ac.mp3",
+"Kore|Tôi không thích chạy bộ, vì tôi thấy hơi mệt.":"../../am-ai/01bb594be236.mp3",
 "Kore|Người chơi dùng chân giữ quả cầu bay trên không, không để rơi.":"../../am-ai/6e448413e463.mp3",
 "Kore|Sáng mai mình đi đá cầu nhé!":"../../am-ai/094189662f43.mp3"};

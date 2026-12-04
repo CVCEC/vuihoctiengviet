@@ -18,3 +18,24 @@
 0.86  Tối đến, cả nhà cùng xem phim.  |  Tôi đến, cả nhà cùng xem phim.
 1.00  Đây là ảnh cả nhà mình chụp hôm Tết.  |  Đây là ảnh cả nhà mình chụp hôm Tết
 1.00  Em chưa lau nhà, em mới dọn giường thôi.  |  Em chưa lau nhà, em mới dọn giường thôi.
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Chị Thu là giáo viên âm nhạc.  |  Chị Thu là giáo viên âm nhạc
+0.00  à  |  Ơ
+1.00  Lời người mẹ “đan rộng một chút” ngầm nói rằng bà đã biết con nói dối, nhưng vẫn bao dung.  |  Lời người mẹ đan rộng một chút, ngầm nói rằng bà đã biết con nói dối, nhưng vẫn bao dung.
+1.00  Vì nhớ cánh đồng lúa nên tôi về quê.  |  vì nhớ cánh đồng lúa nên tôi về quê.
+0.50  Thế ạ.  |  Thì ạ
+1.00  Vì nhà máy xả nước thải ra sông nên cá chết rất nhiều.  |  Vì nhà máy xả nước thải ra sông, nên cá chết rất nhiều.
+0.00  tai  |  Bye
+1.00  Chuyến đi mà tôi nhớ nhất là chuyến về quê bà nội ở Nam Định năm ngoái.  |  Chuyến đi mà tôi nhớ nhất là chuyến về quê Bà Nội ở Nam Định năm ngoái.
+1.00  Món quà mà tôi nhớ nhất là một hộp bánh dẻo.  |  Món quà mà tôi nhớ nhất là một hộp bánh dẻo
+0.43  mai chấm hoa a còng vidu chấm vê nờ  |  my.hoa a.vidu.vn
+1.00  Anh là người Úc.  |  Anh là người Úc
+1.00  Theo khảo sát của nhóm, khoảng 60% hộ gia đình có ít nhất một tủ sách.  |  Theo khảo sát của nhóm, khoảng 60% hộ gia đình có ít nhất một tủ sách.
+1.00  Tôi viết thư này để xin một cuộc hẹn vào tuần tới.  |  Tôi viết thư này, để xin một cuộc hẹn vào tuần tới.
+1.00  Tôi không thích chạy bộ, vì tôi thấy hơi mệt.  |  Tôi không thích chạy bộ, vì tôi thấy hơi mệt.
+1.00  Mình là Thảo đây. Lâu rồi bạn chưa viết thư cho mình đấy nhé!  |  Mình là Thảo đây, lâu rồi bạn chưa viết thư cho mình đấy nhé.
+0.75  Nét chữ nết người.  |  Nét chữ, nét người
+0.73  Chị Mai cần mua thịt, rau và ba quả dưa chuột.  |  chị Mai cần mua thịt sau phá ba quả sư chuột
+0.40  qua cầu rồi rẽ trái  |  qua cầu sùi sẽ cháy.
+1.00  Anh Minh nói: Không sao đâu, em.  |  Anh Minh nói, không sao đâu, em
+0.78  Bố mẹ tôi làm ruộng một nắng hai sương.  |  bố mẹ tôi làm dụng một nắng hai xương
