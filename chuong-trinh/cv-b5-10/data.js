@@ -8,7 +8,7 @@ const BAI_HOC = {
   ma: 'cv-b5-10', bac: 5, so: 10, chuDiem: 'lich-su',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 10 · Ôn tập', en: 'CVCEC Programme · Level 5 · Lesson 10 · Review' },
   ten: 'Bàn luận một vấn đề', tenEn: 'Discussing an issue',
-  mucTieu: { chu: 'Tôi dùng tiếng Việt linh hoạt để bàn luận một vấn đề, có dẫn chứng và phản biện.', en: 'I can use Vietnamese flexibly to discuss an issue, with evidence and counter-arguments.' },
+  mucTieu: { chu: 'Hôm nay tôi học: bàn luận một vấn đề bằng tiếng Việt, có dẫn chứng và phản biện.', en: 'Today’s lesson: discussing an issue in Vietnamese, with evidence and counter-arguments.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Kính thưa quý vị,', 'chính gia đình', 'là nơi giữ tiếng Việt.', 'Tuy nhiên, …'],

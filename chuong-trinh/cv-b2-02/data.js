@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b2-02', bac: 2, so: 2, chuDiem: 'mon-an',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 2', en: 'CVCEC Programme · Level 2 · Lesson 2' },
   ten: 'Đi chợ, hỏi giá', tenEn: 'At the market: asking prices',
-  mucTieu: { chu: 'Tôi hỏi giá, so sánh và mua được đồ ở chợ.', en: 'I can ask prices, compare and buy things at the market.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở chợ.', en: 'Today’s lesson: asking prices, comparing and buying things at the market.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Xoài', 'rẻ hơn', 'nho.'],

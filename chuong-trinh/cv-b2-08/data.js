@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b2-08', bac: 2, so: 8, chuDiem: 'suc-khoe',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 8', en: 'CVCEC Programme · Level 2 · Lesson 8' },
   ten: 'Đi khám bệnh', tenEn: 'Seeing a doctor',
-  mucTieu: { chu: 'Tôi nói được tôi bị đau ở đâu và hiểu lời dặn của bác sĩ.', en: 'I can say where it hurts and understand the doctor’s advice.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nói mình bị đau ở đâu và nghe lời dặn của bác sĩ.', en: 'Today’s lesson: saying where it hurts and following the doctor’s advice.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Anh', 'cần', 'uống thuốc', 'sau khi ăn.'],

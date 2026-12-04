@@ -26,7 +26,7 @@
 - **Một đoạn nghe** khoảng 120–150 tiếng (60–90 giây) đúng kiểu khung đã hứa (tin nhắn thoại, lời người bán, bản tin thời tiết, lời chỉ đường, lời dặn của bác sĩ…), có 4 câu hỏi chọn đáp án. Nghe cả bài hoặc từng câu (`TTV.phat`, chưa có tệp giọng thì tạm giọng máy); lời chỉ hiện khi trả lời xong hoặc bấm "Xem lời". Tính vào Nghe.
 - **Một nhiệm vụ thật**, xen kẽ: **Nói** ở bài 1, 3, 5, 7, 9 (đóng vai, có 3 ý cần nói, câu mẫu có loa; ghi âm chỉ trên máy bằng MediaRecorder, nghe lại bản của mình và so với bản mẫu, tự đánh dấu 3 tiêu chí; không nhận dạng giọng nói, không gửi, không lưu bản ghi, đóng trang là mất; không có micro thì nói thành tiếng rồi bấm "Tôi đã nói"). **Viết** ở bài 2, 4, 6, 8, 10 (danh sách hoặc 2–6 câu; máy chấm hình thức trên máy: số câu/dòng, từ cần dùng, so chữ đã chuẩn hoá NFC; có bài mẫu để tự so; bài viết không lưu, không gửi).
 - Ngưỡng 80% tính trên 25 lượt đo khách quan (21 lượt trò chơi + 4 câu hỏi nghe). Nhiệm vụ Nói (tự đánh giá) và Viết (chấm hình thức) hiện riêng ở bước 5, không chặn "Bài tiếp".
-- Câu mục tiêu và nhãn đổi xưng "Tôi" cho người học 15+: "Tôi làm được…" / "I can…".
+- Câu mục tiêu đầu bài (CVCEC 04-12-2026): "Hôm nay tôi học: …" / EN "Today’s lesson: …" – bỏ "Tôi làm được…" / "I can…" vì dễ hiểu nhầm (học một bài chưa phải đã làm được). Câu "Tôi làm được…" của khung năng lực (`TTV_LO_TRINH`, cột đối chiếu) giữ nguyên.
 - Kiểm tra dữ liệu: `node tools/kiem-cv.js` (6–8 lượt mỗi trò, đoạn nghe 120–200 tiếng với 3–4 câu hỏi, đúng một nhiệm vụ, đáp án nằm trong lựa chọn, bài mẫu viết đạt, chữ NFC).
 
 | Bài | Đoạn nghe | Nhiệm vụ |
@@ -188,7 +188,7 @@ Cho người học **từ 13 tuổi** đã nghe, nói được tiếng Việt �
 Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi · so sánh hơn/nhất/bằng · ở/trong/trên/dưới · trước khi/sau khi · loại từ và đơn vị mở rộng. (muốn/thích/cần chuyển về Bậc 1; ở Bậc 2 chỉ ôn và mở rộng.)
 
 ### cv-b2-01 · Tôi muốn gọi món / I'd like to order — chủ điểm `mon-an` · **bài mẫu đã làm, CVCEC duyệt 30-11-2026**
-- Tôi làm được: Tôi gọi được món, hỏi và trả lời được về điều tôi muốn, thích, cần. (đối chiếu B2 · Nói 1, B2 · Nói 3) – câu mục tiêu sửa 03-12-2026.
+- Hôm nay tôi học: gọi món và nói điều mình muốn, thích, cần. (đối chiếu B2 · Nói 1, B2 · Nói 3) – câu mục tiêu sửa 03-12-2026.
 - Nghe: nghe câu gọi món, chọn tranh món ăn, đồ uống đúng (trò Chọn tranh).
 - Nói: nghe và nói theo 3 câu mẫu; đọc câu gọi món trên bưu thiếp.
 - Đọc: đọc câu có chỗ trống, chọn muốn / thích / cần hợp ngữ cảnh (trò Điền từ).
@@ -199,7 +199,7 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 - Đợt C: đoạn nghe tin nhắn thoại nhờ mua đồ ăn trưa; nhiệm vụ **Nói**: đóng vai gọi món ở quán phở.
 
 ### cv-b2-02 · Đi chợ, hỏi giá / At the market: asking prices — `mon-an` · **đã làm** (`chuong-trinh/cv-b2-02/`)
-- Tôi làm được: Tôi hỏi giá, so sánh và mua được đồ ở chợ. (B2 · Nói 1, B2 · Nghe 2)
+- Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở chợ. (B2 · Nói 1, B2 · Nghe 2)
 - Nghe: nghe người bán nói giá, chọn số tiền đúng.
 - Nói: đóng vai mua bán: "Bao nhiêu tiền một cân?", trả giá nhẹ nhàng.
 - Đọc: đọc bảng giá ở sạp hoa quả, tìm món rẻ nhất.
@@ -210,7 +210,7 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 - Đợt C: đoạn nghe lời người bán nói giá (giọng miền Nam); nhiệm vụ **Viết**: danh sách đi chợ có số lượng.
 
 ### cv-b2-03 · Một ngày của tôi / My day — `sinh-hoat` · **đã làm** (`chuong-trinh/cv-b2-03/`)
-- Tôi làm được: Tôi kể được một ngày của tôi theo thứ tự. (B2 · Nói 2, B2 · Viết 1)
+- Hôm nay tôi học: kể một ngày của mình theo thứ tự. (B2 · Nói 2, B2 · Viết 1)
 - Nghe: nghe một bạn kể ngày của mình, xếp tranh theo giờ.
 - Nói: kể 4–5 việc trong ngày với giờ giấc.
 - Đọc: đọc nhật ký ngắn, trả lời "làm gì, lúc mấy giờ".
@@ -221,7 +221,7 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 - Đợt C: đoạn nghe một người kể ngày làm việc; nhiệm vụ **Nói**: kể một ngày của mình.
 
 ### cv-b2-04 · Hẹn gặp: ngày và giờ / Making plans: days and times — `thoi-gian` · **đã làm** (`chuong-trinh/cv-b2-04/`)
-- Tôi làm được: Tôi hẹn được ngày giờ và nói việc đã làm, đang làm, sẽ làm. (B2 · Nghe 2, B2 · Nói 2)
+- Hôm nay tôi học: hẹn ngày giờ và nói việc đã làm, đang làm, sẽ làm. (B2 · Nghe 2, B2 · Nói 2)
 - Nghe: nghe tin nhắn thoại hẹn gặp, ghi ngày và giờ.
 - Nói: gọi điện hẹn bạn đi ăn, đổi lịch hẹn.
 - Đọc: đọc lịch tuần, tìm buổi còn trống.
@@ -232,7 +232,7 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 - Đợt C: đoạn nghe tin nhắn thoại hẹn gặp; nhiệm vụ **Viết**: tin nhắn hẹn gặp có ngày, giờ, nơi.
 
 ### cv-b2-05 · Thời tiết bốn mùa / Weather and seasons — `thoi-tiet` · **đã làm** (`chuong-trinh/cv-b2-05/`)
-- Tôi làm được: Tôi hiểu bản tin thời tiết ngắn và nói về thời tiết nơi tôi sống. (B2 · Nghe 3, B2 · Đọc 1)
+- Hôm nay tôi học: nghe bản tin thời tiết ngắn và nói về thời tiết nơi mình sống. (B2 · Nghe 3, B2 · Đọc 1)
 - Nghe: nghe dự báo thời tiết ngắn, chọn biểu tượng nắng, mưa, nhiệt độ.
 - Nói: so sánh thời tiết nơi mình sống với Hà Nội, TP. Hồ Chí Minh.
 - Đọc: đọc đoạn văn về bốn mùa ở miền Bắc.
@@ -243,7 +243,7 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 - Đợt C: đoạn nghe bản tin thời tiết; nhiệm vụ **Nói**: kể và so sánh thời tiết nơi mình sống.
 
 ### cv-b2-06 · Hỏi đường / Asking the way — `hoi-duong` · **đã làm** (`chuong-trinh/cv-b2-06/`)
-- Tôi làm được: Tôi hỏi đường và hiểu lời chỉ đường ngắn. (B2 · Nghe 1, B2 · Nói 1)
+- Hôm nay tôi học: hỏi đường và nghe lời chỉ đường ngắn. (B2 · Nghe 1, B2 · Nói 1)
 - Nghe: nghe lời chỉ đường, đi theo trên bản đồ phố.
 - Nói: hỏi đường lịch sự: "Xin lỗi, cho tôi hỏi… ở đâu ạ?"
 - Đọc: đọc biển báo, bảng chỉ dẫn trong ga, bệnh viện.
@@ -254,7 +254,7 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 - Đợt C: đoạn nghe lời chỉ đường; nhiệm vụ **Viết**: lời chỉ đường đến nhà mình.
 
 ### cv-b2-07 · Việc nhà / Housework — `sinh-hoat` · **đã làm** (`chuong-trinh/cv-b2-07/`)
-- Tôi làm được: Tôi hỏi và trả lời được việc gì đã làm xong, việc gì chưa làm. (B2 · Nói 2, B2 · Đọc 2)
+- Hôm nay tôi học: hỏi và trả lời việc gì đã làm xong, việc gì chưa làm. (B2 · Nói 2, B2 · Đọc 2)
 - Nghe: nghe cuộc trò chuyện trong gia đình, đánh dấu việc đã xong.
 - Nói: chia việc nhà, hỏi "Con rửa bát chưa?" – "Con rửa rồi."
 - Đọc: đọc giấy nhắn việc nhà dán trên tủ lạnh.
@@ -265,7 +265,7 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 - Đợt C: đoạn nghe tin nhắn thoại của mẹ về việc nhà; nhiệm vụ **Nói**: chia việc nhà. Từ mới hai miền: bố, mẹ (Bắc) / ba, má (Nam).
 
 ### cv-b2-08 · Đi khám bệnh / Seeing a doctor — `suc-khoe` · **đã làm** (`chuong-trinh/cv-b2-08/`)
-- Tôi làm được: Tôi nói được tôi bị đau ở đâu và hiểu lời dặn của bác sĩ. (B2 · Nghe 3, B2 · Nói 1)
+- Hôm nay tôi học: nói mình bị đau ở đâu và nghe lời dặn của bác sĩ. (B2 · Nghe 3, B2 · Nói 1)
 - Nghe: nghe bác sĩ dặn, chọn việc cần làm, việc không nên làm.
 - Nói: kể triệu chứng: "Tôi bị đau đầu từ hôm qua."
 - Đọc: đọc nhãn thuốc, đơn thuốc ngắn (sáng, trưa, tối).
@@ -276,7 +276,7 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 - Đợt C: đoạn nghe lời dặn của bác sĩ; nhiệm vụ **Viết**: tin nhắn xin nghỉ vì ốm.
 
 ### cv-b2-09 · Sở thích, thể thao / Hobbies and sport — `so-thich` · **đã làm** (`chuong-trinh/cv-b2-09/`)
-- Tôi làm được: Tôi nói được điều tôi thích và không thích, kèm lý do ngắn. (B2 · Nói 3)
+- Hôm nay tôi học: nói điều mình thích, không thích và lý do ngắn. (B2 · Nói 3)
 - Nghe: nghe hai bạn nói về sở thích, nối người với hoạt động.
 - Nói: hỏi – đáp về sở thích cuối tuần.
 - Đọc: đọc thông báo câu lạc bộ thể thao, tìm giờ tập.
@@ -287,7 +287,7 @@ Ngữ pháp vui Bậc 2 (xếp lại 03-12-2026): đã/đang/sẽ · chưa/rồi
 - Đợt C: đoạn nghe lời giới thiệu sở thích ở câu lạc bộ; nhiệm vụ **Nói**: giới thiệu sở thích.
 
 ### cv-b2-10 · Tin nhắn và thiệp chúc mừng / Messages and greeting cards — `thoi-gian` · ôn tập Bậc 2 · **đã làm** (`chuong-trinh/cv-b2-10/`)
-- Tôi làm được: Tôi viết được tin nhắn, thiệp chúc mừng ngắn. (B2 · Viết 2, B2 · Đọc 2)
+- Hôm nay tôi học: viết tin nhắn và thiệp chúc mừng ngắn. (B2 · Viết 2, B2 · Đọc 2)
 - Nghe: nghe lời chúc sinh nhật, chúc Tết, chọn dịp đúng.
 - Nói: nói lời chúc ngắn hợp người nghe (ông bà, bạn bè).
 - Đọc: đọc thiệp, tin nhắn, tìm thông tin ngày giờ, nơi.
@@ -306,7 +306,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 **Đã làm đủ 9 bài cv-b3-02 … cv-b3-10** (Đợt G, 03-12-2026; theo khuôn Bậc 2, nối nhau bằng nút "Bài tiếp"; cv-b3-10 nối sang cv-b4-01). tc-b01 giữ nguyên (bài chưa có nút "Bài tiếp"). Nhiệm vụ: bài chẵn **Nói**, bài lẻ **Viết**, riêng cv-b3-10 là **Viết**. Đoạn nghe 180–200 tiếng (trần 200 của tools/kiem-cv.js).
 
 ### tc-b01 (vị trí cv-b3-01) · Tết ở nhà em / Tết at home — `le-tet` · **bài đã có** (`trung-cap/bai-01`, giữ mã và đường dẫn)
-- Mình làm được: Mình kể lại được một lễ hội theo trình tự. (B3 · Nói 1, B3 · Viết 1)
+- Hôm nay tôi học: kể lại việc chuẩn bị Tết theo trình tự. (B3 · Nói 1, B3 · Viết 1)
 - Nghe: nghe hội thoại chuẩn bị Tết (ẩn chữ, nghe trước).
 - Nói: kể việc nhà mình làm dịp lễ, dùng từ chỉ trình tự.
 - Đọc: đọc bài văn kể về Tết, câu hỏi 4 mức.
@@ -316,7 +316,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - nguphap: Bài 1 "Ngữ pháp quanh em" (nhãn Bậc 3).
 
 ### cv-b3-02 · Trung thu và Rằm tháng Giêng / Mid-Autumn and the first full moon — `le-tet` · **đã làm** (`chuong-trinh/cv-b3-02/`)
-- Mình làm được: Mình so sánh được hai ngày lễ và kể điều mình thích. (B3 · Đọc 1, B3 · Nói 1)
+- Hôm nay tôi học: so sánh hai ngày lễ và kể về một đồ vật mình nhớ. (B3 · Đọc 1, B3 · Nói 1)
 - Nghe: nghe kể về đêm Trung thu, chọn chi tiết đúng.
 - Nói: kể về một đồ vật gắn với ngày lễ ("chiếc đèn mà bà làm cho mình").
 - Đọc: đọc hai đoạn về Trung thu và Rằm tháng Giêng, điền bảng giống – khác.
@@ -327,7 +327,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Đợt G: đoạn nghe chị Mai kể Trung thu thời nhỏ (chiếc đèn ông sao bà làm) và Rằm tháng Giêng – Ngày thơ Việt Nam; nhiệm vụ **Nói**: kể về một đồ vật gắn với ngày lễ.
 
 ### cv-b3-03 · Kể lại một truyện cổ tích / Retelling a folk tale — `truyen-ke` · **đã làm** (`chuong-trinh/cv-b3-03/`)
-- Mình làm được: Mình kể lại được một truyện ngắn bằng lời của mình. (B3 · Nói 1, B3 · Nghe 1)
+- Hôm nay tôi học: kể lại một truyện ngắn bằng lời của mình. (B3 · Nói 1, B3 · Nghe 1)
 - Nghe: nghe một truyện cổ tích do CVCEC kể lại, xếp tranh theo diễn biến.
 - Nói: kể lại truyện, có nhân vật bị hại và được giúp.
 - Đọc: đọc truyện, tìm câu cho thấy tính cách nhân vật.
@@ -338,7 +338,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Đợt G: đoạn nghe Trâu Con kể lại truyện "Cây khế"; nhiệm vụ **Viết**: tóm tắt một truyện cổ tích 5–8 câu, có bị/được và từ chỉ trình tự.
 
 ### cv-b3-04 · Chuyến về quê / A trip to the countryside — `que-huong` · **đã làm** (`chuong-trinh/cv-b3-04/`)
-- Mình làm được: Mình kể được một chuyến đi và giải thích lý do. (B3 · Nói 1, B3 · Nói 2)
+- Hôm nay tôi học: kể về một chuyến đi và giải thích lý do. (B3 · Nói 1, B3 · Nói 2)
 - Nghe: nghe bạn kể chuyến về quê, trả lời "vì sao".
 - Nói: kể chuyến đi đáng nhớ, nói vì sao nhớ.
 - Đọc: đọc bài văn tả làng quê, tìm từ chỉ cảnh vật.
@@ -349,7 +349,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Đợt G: đoạn nghe anh Minh kể chuyến về quê mẹ ở Đồng Tháp (có ghi chú từ miền Nam); nhiệm vụ **Nói**: kể một chuyến đi đáng nhớ có vì…nên.
 
 ### cv-b3-05 · Đi lại ở Việt Nam / Travelling around Vietnam — `que-huong` · **đã làm** (`chuong-trinh/cv-b3-05/`)
-- Mình làm được: Mình đặt vé, đặt phòng và xử lý tình huống khi đi lại. (B3 · Nói 3, B3 · Nghe 2)
+- Hôm nay tôi học: đặt vé, đặt phòng và xử lý tình huống khi đi lại. (B3 · Nói 3, B3 · Nghe 2)
 - Nghe: nghe thông báo ở ga, bến xe, chọn giờ tàu.
 - Nói: đặt vé tàu, đặt phòng qua điện thoại; nêu điều kiện.
 - Đọc: đọc lịch tàu, xác nhận đặt phòng.
@@ -360,7 +360,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Đợt G: đoạn nghe thông báo ở ga Hà Nội (tàu SE1, tàu SE19 chậm 40 phút); nhiệm vụ **Viết**: email hỏi phòng khách sạn có nếu…thì.
 
 ### cv-b3-06 · Đến chơi nhà người Việt / Visiting a Vietnamese home — `dao-duc` · **đã làm** (`chuong-trinh/cv-b3-06/`)
-- Mình làm được: Mình chào hỏi, mời, khuyên đúng phép lịch sự khi đến chơi nhà. (B3 · Nói 3, B3 · Nghe 2)
+- Hôm nay tôi học: chào hỏi, khen, nhận lời mời và cảm ơn đúng phép lịch sự khi đến chơi nhà. (B3 · Nói 3, B3 · Nghe 2)
 - Nghe: nghe cuộc thăm nhà, nhận ra lời mời, lời khuyên.
 - Nói: mời, khuyên, nhắc nhẹ: "Bác ngồi đi ạ", "Đừng khách sáo nhé".
 - Đọc: đọc mẹo "nhập gia tùy tục" khi đến nhà người Việt.
@@ -371,7 +371,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Đợt G: đoạn nghe Anna đến chơi nhà bố mẹ Lan (quà, lời mời, mời người lớn ăn trước); nhiệm vụ **Nói**: đóng vai khách đến chơi nhà.
 
 ### cv-b3-07 · Ca dao, tục ngữ về gia đình / Folk verses and proverbs about family — `ca-dao-tuc-ngu` · **đã làm** (`chuong-trinh/cv-b3-07/`)
-- Mình làm được: Mình hiểu nghĩa thường gặp của ca dao, tục ngữ quen về gia đình. (B3 · Đọc 2)
+- Hôm nay tôi học: nghĩa thường gặp của một số ca dao, tục ngữ quen thuộc về gia đình. (B3 · Đọc 2)
 - Nghe: nghe đọc ca dao, chọn hình ảnh được nhắc tới.
 - Nói: giải thích một câu tục ngữ bằng lời của mình.
 - Đọc: nối câu tục ngữ với tình huống.
@@ -382,7 +382,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Đợt G: đoạn nghe cô giáo giảng "Công cha như núi Thái Sơn", "Anh em như thể tay chân", "Thuận vợ thuận chồng…", "Bán anh em xa…"; nhiệm vụ **Viết**: đoạn 5–8 câu dùng một câu ca dao, tục ngữ và vì…nên.
 
 ### cv-b3-08 · Thành ngữ trong đời sống / Idioms in everyday life — `ca-dao-tuc-ngu` · **đã làm** (`chuong-trinh/cv-b3-08/`)
-- Mình làm được: Mình nhận ra và dùng được vài thành ngữ quen trong câu. (B3 · Đọc 2, B3 · Nói 2)
+- Hôm nay tôi học: nhận ra và dùng vài thành ngữ quen thuộc trong câu. (B3 · Đọc 2, B3 · Nói 2)
 - Nghe: nghe đoạn hội thoại có thành ngữ, chọn nghĩa.
 - Nói: kể một tình huống, chèn thành ngữ hợp.
 - Đọc: đọc mẩu chuyện, tìm thành ngữ.
@@ -393,7 +393,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Đợt G: đoạn nghe hai đồng nghiệp nói chuyện có thành ngữ (thuận buồm xuôi gió, cưỡi ngựa xem hoa, chân ướt chân ráo, đầu voi đuôi chuột, nước đổ đầu vịt); nhiệm vụ **Nói**: kể chuyện có hai thành ngữ và một câu "… mà …".
 
 ### cv-b3-09 · Theo bạn thì sao? / What do you think? — `dao-duc` · **đã làm** (`chuong-trinh/cv-b3-09/`)
-- Mình làm được: Mình nêu được ý kiến và giải thích lý do. (B3 · Nói 2, B3 · Viết 1)
+- Hôm nay tôi học: nêu ý kiến và giải thích lý do. (B3 · Nói 2, B3 · Viết 1)
 - Nghe: nghe hai ý kiến trái ngược, chọn lý do của mỗi bên.
 - Nói: nêu ý kiến về một tình huống ứng xử, thừa nhận điểm khác.
 - Đọc: đọc thư bạn đọc, tìm ý kiến và lý do.
@@ -404,7 +404,7 @@ Ngữ pháp vui Bậc 3 (xếp lại 03-12-2026): vì…nên · nếu…thì · 
 - Đợt G: đoạn nghe chương trình phát thanh "Theo bạn thì sao?" với hai ý kiến trái ngược về việc luôn nhận lời giúp đồng nghiệp; nhiệm vụ **Viết**: đoạn nêu ý kiến có tuy…nhưng.
 
 ### cv-b3-10 · Đọc thơ, viết thư / Reading poems, writing letters — `tho-ca` · ôn tập Bậc 3 · **đã làm** (`chuong-trinh/cv-b3-10/`)
-- Mình làm được: Mình viết được thư kể lại việc đã xảy ra. (B3 · Viết 2, B3 · Đọc 1)
+- Hôm nay tôi học: viết thư kể lại việc đã xảy ra. (B3 · Viết 2, B3 · Đọc 1)
 - Nghe: nghe đọc một bài thơ ngắn do CVCEC viết, chọn cảm xúc.
 - Nói: đọc diễn cảm, nói cảm nghĩ.
 - Đọc: đọc một lá thư, tìm việc được kể.
@@ -424,7 +424,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-01 · Môi trường quanh ta / Our environment — `xa-hoi`
 - **Đã làm** (`chuong-trinh/cv-b4-01/`, Đợt G 03-12-2026): Nói (nói về thay đổi nơi mình sống, tự ghi âm trên máy, tự đánh giá). Nghe: bản tin phát thanh về buổi dọn rác bãi biển miền Trung. Trò: càng… càng (ôn vì… nên).
-- Mình làm được: Mình hiểu bài nói về môi trường và nêu được nguyên nhân – hệ quả. (B4 · Nghe 1, B4 · Đọc 1)
+- Hôm nay tôi học: nghe bài nói về môi trường và nêu nguyên nhân – hệ quả. (B4 · Nghe 1, B4 · Đọc 1)
 - Nghe: nghe phóng sự ngắn về rác nhựa, ghi ý chính.
 - Nói: nói về thay đổi ở nơi mình sống.
 - Đọc: đọc bài báo ngắn, tìm số liệu và kết luận.
@@ -435,7 +435,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-02 · Công nghệ và mạng xã hội / Technology and social media — `xa-hoi`
 - **Đã làm** (`chuong-trinh/cv-b4-02/`, Đợt G 03-12-2026): Viết đoạn 8–12 câu nêu lợi và hại của mạng xã hội. Nghe: phỏng vấn trên đài, chị Mai hài lòng, anh Dũng lo lắng. Bưu thiếp: Chữ Quốc ngữ.
-- Mình làm được: Mình đọc bài báo và nêu được lợi, hại của một vấn đề. (B4 · Đọc 1, B4 · Viết 2)
+- Hôm nay tôi học: đọc bài báo và nêu lợi, hại của một vấn đề. (B4 · Đọc 1, B4 · Viết 2)
 - Nghe: nghe cuộc phỏng vấn, nhận ra thái độ người nói.
 - Nói: trao đổi về thói quen dùng điện thoại.
 - Đọc: đọc bài báo, phân loại lợi – hại.
@@ -446,7 +446,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-03 · Sống giữa hai nền văn hoá / Living between two cultures — `xa-hoi`
 - **Đã làm** (`chuong-trinh/cv-b4-03/`, Đợt G 03-12-2026): Nói (kể chuyện sống giữa hai nền văn hoá – viết cho mọi người sống giữa hai nền văn hoá, không mặc định gốc Việt). Nghe: Sophie (người Pháp ở Hà Nội) và Tuấn (người Việt ở Canada). Trò: mà / cơ / đấy / thôi / kia. Bưu thiếp: Áo dài.
-- Mình làm được: Mình trò chuyện tự nhiên và nhận ra thái độ của người nói. (B4 · Nói 1, B4 · Nghe 2)
+- Hôm nay tôi học: trò chuyện tự nhiên và nhận ra thái độ của người nói. (B4 · Nói 1, B4 · Nghe 2)
 - Nghe: nghe hội thoại tự nhiên, đoán thái độ qua từ cuối câu.
 - Nói: kể trải nghiệm sống ở hai nền văn hoá.
 - Đọc: đọc bài tâm sự, tìm điểm giống – khác.
@@ -457,7 +457,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-04 · Chọn cái nào? / Which one to choose? — `lap-luan`
 - **Đã làm** (`chuong-trinh/cv-b4-04/`, Đợt G 03-12-2026): Viết đoạn 8–12 câu so sánh hai lựa chọn, nêu ưu – nhược điểm. Nghe: Kevin và Linh bàn thuê căn hộ ở trung tâm hay nhà ở ngoại thành. Bưu thiếp: Xe máy.
-- Mình làm được: Mình so sánh và nêu ưu, nhược điểm của các lựa chọn. (B4 · Nói 3, B4 · Viết 2)
+- Hôm nay tôi học: so sánh các lựa chọn và nêu ưu, nhược điểm. (B4 · Nói 3, B4 · Viết 2)
 - Nghe: nghe hai người bàn chọn nơi ở, ghi ưu – nhược.
 - Nói: thuyết phục bạn chọn một phương án.
 - Đọc: đọc hai quảng cáo, so sánh.
@@ -468,7 +468,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-05 · Bản tin ngắn / Short news reports — `xa-hoi`
 - **Đã làm** (`chuong-trinh/cv-b4-05/`, Đợt G 03-12-2026): Nói (kể lại bản tin bằng lời gián tiếp). Nghe: bản tin phát thanh buổi sáng (tên phố, nhân vật giả). Trò: bảo / nói rằng / cho biết / hỏi. Bưu thiếp: Loa phường.
-- Mình làm được: Mình hiểu bản tin và kể lại lời người khác. (B4 · Nghe 1, B4 · Nói 1)
+- Hôm nay tôi học: nghe bản tin và kể lại lời người khác. (B4 · Nghe 1, B4 · Nói 1)
 - Nghe: nghe bản tin, chọn ý đúng.
 - Nói: kể lại bản tin bằng lời gián tiếp.
 - Đọc: đọc tin vắn, tìm ai – làm gì – ở đâu – khi nào.
@@ -479,7 +479,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-06 · Thuyết trình ngắn / A short presentation — `lap-luan`
 - **Đã làm** (`chuong-trinh/cv-b4-06/`, Đợt G 03-12-2026): Nói (thuyết trình 2 phút có mở – thân – kết; đổi chỗ với cv-b4-09 vì tên bài là "Thuyết trình ngắn"). Nghe: bài thuyết trình của Anna về chợ nổi Cái Răng, cây bẹo. Bưu thiếp: Hội Lim – quan họ.
-- Mình làm được: Mình thuyết trình ngắn và trả lời câu hỏi. (B4 · Nói 2)
+- Hôm nay tôi học: thuyết trình ngắn và trả lời câu hỏi. (B4 · Nói 2)
 - Nghe: nghe một bài thuyết trình mẫu, đánh dấu từ nối.
 - Nói: thuyết trình 2 phút có mở – thân – kết.
 - Đọc: đọc dàn ý, sắp xếp các ý.
@@ -490,7 +490,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-07 · Phố phường và làng quê / Town and village life — `xa-hoi`
 - **Đã làm** (`chuong-trinh/cv-b4-07/`, Đợt G 03-12-2026): Viết đoạn tả cảnh 8–12 câu, máy kiểm có từ láy ánh sáng, âm thanh, cảnh người, mùi/cảm xúc. Nghe: bác Hưng kể phiên chợ quê ngày xưa. Bưu thiếp: Gánh hàng rong.
-- Mình làm được: Mình miêu tả được cảnh vật, âm thanh sống động. (B4 · Viết 1, B4 · Đọc 1)
+- Hôm nay tôi học: miêu tả cảnh vật, âm thanh cho sống động. (B4 · Viết 1, B4 · Đọc 1)
 - Nghe: nghe đoạn tả phố chợ, chọn từ láy nghe được.
 - Nói: tả nơi mình sống bằng từ láy.
 - Đọc: đọc đoạn văn miêu tả, tìm từ láy và sắc thái.
@@ -501,7 +501,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-08 · Từ Hán-Việt quanh ta / Sino-Vietnamese words around us — `xa-hoi`
 - **Đã làm** (`chuong-trinh/cv-b4-08/`, Đợt G 03-12-2026): Nói (kể lại lời hướng dẫn viên bằng lời gián tiếp; theo khung "Nói: kể lại lời người khác"). Nghe: hướng dẫn viên ở Bảo tàng Dân tộc học Việt Nam. Trò: chọn từ Hán-Việt / thuần Việt hợp văn cảnh, yếu tố gia / quốc / hải / sơn. Bưu thiếp: Câu đối Tết.
-- Mình làm được: Mình hiểu từ Hán-Việt thường gặp và hàm ý đơn giản. (B4 · Đọc 2)
+- Hôm nay tôi học: từ Hán-Việt thường gặp và hàm ý đơn giản. (B4 · Đọc 2)
 - Nghe: nghe câu có từ Hán-Việt, chọn nghĩa.
 - Nói: kể lại lời người khác dùng từ Hán-Việt.
 - Đọc: đoán nghĩa từ theo yếu tố (học, gia, quốc…).
@@ -512,7 +512,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-09 · Viết bài nêu quan điểm / Writing an opinion piece — `lap-luan`
 - **Đã làm** (`chuong-trinh/cv-b4-09/`, Đợt G 03-12-2026): Viết bài 3 đoạn nêu quan điểm, 9–14 câu (luận điểm – dẫn chứng – phản bác – kết luận). Nghe: Hùng và Emma tranh luận học trực tuyến hay học ở lớp. Bưu thiếp: Văn Miếu – Quốc Tử Giám.
-- Mình làm được: Mình viết được bài rõ ràng, chi tiết, giải thích quan điểm. (B4 · Viết 1)
+- Hôm nay tôi học: viết bài rõ ràng, chi tiết, giải thích quan điểm của mình. (B4 · Viết 1)
 - Nghe: nghe tranh luận ngắn, ghi luận điểm.
 - Nói: trình bày quan điểm có dẫn chứng.
 - Đọc: đọc bài nghị luận mẫu, tìm luận điểm – dẫn chứng – kết luận.
@@ -523,7 +523,7 @@ Ngữ pháp vui Bậc 4 (xếp lại 03-12-2026): sắc thái tinh tế cuối c
 
 ### cv-b4-10 · Tranh luận lịch sự / Polite debate — `lap-luan` · ôn tập Bậc 4
 - **Đã làm** (`chuong-trinh/cv-b4-10/`, Đợt G 03-12-2026): Viết đoạn 8–12 câu tổng kết hai ý kiến. Nghe: họp tổ dân phố về khu đất trống (tên giả). Trò: ôn 6 điểm Bậc 4, đồng ý / phản đối lịch sự. Bưu thiếp: ca dao "Một cây làm chẳng nên non". Nút "Bài tiếp" nối sang cv-b5-01.
-- Mình làm được: Mình trao đổi trôi chảy, đồng ý hoặc phản đối lịch sự. (B4 · Nói 1, B4 · Nói 3)
+- Hôm nay tôi học: trao đổi trôi chảy, đồng ý hoặc phản đối một cách lịch sự. (B4 · Nói 1, B4 · Nói 3)
 - Nghe: nghe cuộc tranh luận, nhận ra thái độ qua từ cuối câu.
 - Nói: tranh luận theo cặp về một chủ đề quen.
 - Đọc: đọc biên bản ngắn, tóm tắt ý mỗi bên.
@@ -543,7 +543,7 @@ Ngữ pháp vui Bậc 5: thành ngữ trong câu · bị động trang trọng �
 Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dưới đây ghi rõ nhãn bậc để đọc thêm.
 
 ### cv-b5-01 · Email trang trọng / Formal emails — `cong-viec` · **đã làm** (`chuong-trinh/cv-b5-01/`)
-- Mình làm được: Mình viết được email trang trọng đúng cách xưng hô. (B5 · Viết 2)
+- Hôm nay tôi học: viết email trang trọng: xưng hô đúng vai, mở đầu và kết thư đúng phép. (B5 · Viết 2)
 - Nghe: nghe tin nhắn thoại công việc, ghi việc cần làm.
 - Nói: gọi điện cho văn phòng, xưng hô đúng vai.
 - Đọc: đọc ba email, nhận ra mức trang trọng.
@@ -554,7 +554,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Đợt G: nghe tin nhắn thoại của thư ký báo dời lịch họp; nhiệm vụ **Viết**: email trang trọng xác nhận lịch họp gửi bà giám đốc (Kính gửi…, Trân trọng…).
 
 ### cv-b5-02 · Phỏng vấn xin việc / Job interviews — `cong-viec` · **đã làm** (`chuong-trinh/cv-b5-02/`)
-- Mình làm được: Mình trình bày rõ về bản thân, có dẫn chứng. (B5 · Nói 3, B5 · Nói 2)
+- Hôm nay tôi học: giới thiệu bản thân khi phỏng vấn, nêu điểm mạnh kèm dẫn chứng. (B5 · Nói 3, B5 · Nói 2)
 - Nghe: nghe buổi phỏng vấn mẫu, nhận ra câu hỏi mở.
 - Nói: trả lời phỏng vấn, nhấn mạnh điểm mạnh.
 - Đọc: đọc tin tuyển dụng, tìm yêu cầu.
@@ -565,7 +565,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Đợt G: nghe buổi phỏng vấn ứng viên điều phối tour; nhiệm vụ **Nói**: trả lời phỏng vấn, nhấn mạnh bằng “chính”, “đến cả… cũng”.
 
 ### cv-b5-03 · Họp bàn: đồng ý và phản bác / Meetings: agreeing and disagreeing — `cong-viec` · **đã làm** (`chuong-trinh/cv-b5-03/`)
-- Mình làm được: Mình đồng ý, phản bác lịch sự và lập luận nhiều chiều. (B5 · Nói 2, B5 · Nghe 1)
+- Hôm nay tôi học: đồng ý, phản bác lịch sự và viết bản tóm tắt cuộc họp có lập luận nhiều chiều. (B5 · Nói 2, B5 · Nghe 1)
 - Nghe: nghe cuộc họp, nhận ra ý không nói thẳng.
 - Nói: đóng vai họp bàn, đưa ý kiến trái chiều lịch sự.
 - Đọc: đọc biên bản họp, tìm quyết định.
@@ -576,7 +576,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Đợt G: nghe cuộc họp nhóm tiếp thị chọn cách quảng bá; nhiệm vụ **Viết**: đoạn tóm tắt cuộc họp dùng tuy nhiên / do đó / mặt khác.
 
 ### cv-b5-04 · Những mốc lịch sử Việt Nam / Milestones in Vietnamese history — `lich-su` · **đã làm** (`chuong-trinh/cv-b5-04/`)
-- Mình làm được: Mình đọc hiểu văn bản dài và tóm tắt được. (B5 · Đọc 1)
+- Hôm nay tôi học: đọc, tóm tắt bài giới thiệu lịch sử và thuyết minh ngắn về một mốc lịch sử. (B5 · Đọc 1)
 - Nghe: nghe bài giới thiệu lịch sử, xếp mốc thời gian.
 - Nói: thuyết minh ngắn về một mốc lịch sử.
 - Đọc: đọc văn bản dài, tóm tắt từng đoạn.
@@ -587,7 +587,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Đợt G: nghe bài giới thiệu Văn Miếu – Quốc Tử Giám (1070, bia tiến sĩ); nhiệm vụ **Nói**: thuyết minh một mốc lịch sử bằng câu bị động.
 
 ### cv-b5-05 · Di sản văn hoá / Cultural heritage — `lich-su` · **đã làm** (`chuong-trinh/cv-b5-05/`)
-- Mình làm được: Mình viết được bài thuyết minh rõ ràng, đúng văn phong. (B5 · Viết 1, B5 · Viết 2)
+- Hôm nay tôi học: viết bài thuyết minh ba đoạn về một di sản, rõ ràng và đúng văn phong. (B5 · Viết 1, B5 · Viết 2)
 - Nghe: nghe hướng dẫn viên, chọn thông tin chính.
 - Nói: giới thiệu một di sản như hướng dẫn viên.
 - Đọc: đọc bài thuyết minh, tìm từ Hán-Việt chuyên đề.
@@ -598,7 +598,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Đợt G: nghe hướng dẫn viên ở phố cổ Hội An; nhiệm vụ **Viết**: bài thuyết minh 3 đoạn về một di sản.
 
 ### cv-b5-06 · Đọc truyện ngắn Việt Nam / Reading Vietnamese short stories — `van-hoc` · **đã làm** (`chuong-trinh/cv-b5-06/`)
-- Mình làm được: Mình đọc hiểu tác phẩm văn học và nhận ra hàm ý. (B5 · Đọc 1, B5 · Đọc 2)
+- Hôm nay tôi học: đọc truyện ngắn, phân biệt lời kể với lời thoại và nhận ra hàm ý của chi tiết. (B5 · Đọc 1, B5 · Đọc 2)
 - Nghe: nghe đọc trích đoạn, nhận ra giọng kể và lời thoại.
 - Nói: bàn về nhân vật, chi tiết, hàm ý.
 - Đọc: đọc truyện ngắn (CVCEC viết hoặc tác phẩm đã hết hạn bản quyền).
@@ -609,7 +609,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Đợt G: trích ngắn Thạch Lam "Hai đứa trẻ", Nam Cao "Lão Hạc" (đã hết hạn bản quyền, có ghi nguồn); nghe truyện CVCEC viết "Chiếc áo len"; nhiệm vụ **Nói**: bàn về chi tiết, hàm ý.
 
 ### cv-b5-07 · Thơ lục bát / Lục bát poetry — `van-hoc` · **đã làm** (`chuong-trinh/cv-b5-07/`)
-- Mình làm được: Mình nhận ra phong cách, cảm xúc của người viết trong thơ. (B5 · Đọc 2)
+- Hôm nay tôi học: nhịp, vần, cảm xúc trong thơ lục bát và viết một cặp lục bát đơn giản. (B5 · Đọc 2)
 - Nghe: nghe ngâm thơ, nhận ra nhịp 6 – 8.
 - Nói: đọc diễn cảm, bình một hình ảnh.
 - Đọc: đọc thơ lục bát (văn học dân gian, tác phẩm hết hạn bản quyền hoặc CVCEC viết).
@@ -620,7 +620,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Đợt G: ca dao, hai câu mở đầu Truyện Kiều, hai câu "Thề non nước" (Tản Đà) và hai cặp lục bát CVCEC viết; nghe bài giới thiệu luật lục bát; nhiệm vụ **Viết**: sáng tác cặp lục bát và giải thích vần, hình ảnh.
 
 ### cv-b5-08 · Thành ngữ trong văn chương và báo chí / Idioms in literature and the press — `van-hoc` · **đã làm** (`chuong-trinh/cv-b5-08/`)
-- Mình làm được: Mình hiểu và dùng được thành ngữ đúng văn cảnh. (B5 · Đọc 2, B5 · Nói 1)
+- Hôm nay tôi học: hiểu và dùng thành ngữ đúng văn cảnh khi bình luận. (B5 · Đọc 2, B5 · Nói 1)
 - Nghe: nghe bình luận có thành ngữ, chọn nghĩa.
 - Nói: dùng thành ngữ trong lời bình luận.
 - Đọc: tìm thành ngữ trong bài báo, giải thích tác dụng.
@@ -631,7 +631,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Đợt G: nghe lời bình luận về làng gốm khôi phục nghề (7 thành ngữ); nhiệm vụ **Nói**: bình luận trên đài, dùng ít nhất hai thành ngữ.
 
 ### cv-b5-09 · Báo cáo và bài luận / Reports and essays — `cong-viec` · **đã làm** (`chuong-trinh/cv-b5-09/`)
-- Mình làm được: Mình viết bài rõ ràng, chặt chẽ về chủ đề phức tạp. (B5 · Viết 1)
+- Hôm nay tôi học: viết bài luận có mở bài, thân bài, kết bài và lập luận chặt chẽ. (B5 · Viết 1)
 - Nghe: nghe bài trình bày số liệu, ghi chú.
 - Nói: trình bày một báo cáo ngắn.
 - Đọc: đọc bài luận mẫu, tìm cấu trúc lập luận.
@@ -642,7 +642,7 @@ Ngữ pháp tiếng Việt (nguphap) chưa có bài nhãn Bậc 5: các bài dư
 - Đợt G: nghe trình bày số liệu khảo sát (giả định) của câu lạc bộ đọc sách; nhiệm vụ **Viết**: bài luận "Học trực tuyến: lợi ích và hạn chế" có mở – thân – kết.
 
 ### cv-b5-10 · Bàn luận một vấn đề / Discussing an issue — `lich-su` · ôn tập Bậc 5 · **đã làm** (`chuong-trinh/cv-b5-10/`)
-- Mình làm được: Mình dùng tiếng Việt linh hoạt để bàn luận, có dẫn chứng. (B5 · Nói 2, B5 · Nói 3)
+- Hôm nay tôi học: bàn luận một vấn đề bằng tiếng Việt, có dẫn chứng và phản biện. (B5 · Nói 2, B5 · Nói 3)
 - Nghe: nghe chương trình bàn tròn, tóm tắt các ý.
 - Nói: bàn luận theo nhóm về giữ gìn tiếng Việt ở nước ngoài.
 - Đọc: đọc bài nghị luận nhiều chiều.

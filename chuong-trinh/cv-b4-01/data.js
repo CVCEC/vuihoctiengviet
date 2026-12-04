@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 1', en: 'CVCEC Programme · Level 4 · Lesson 1' },
   ten: 'Môi trường quanh ta', tenEn: 'Our environment',
   // đối chiếu B4 · Nghe 1, B4 · Đọc 1
-  mucTieu: { chu: 'Tôi hiểu bài nói về môi trường và nêu được nguyên nhân – hệ quả.', en: 'I can understand a talk about the environment and explain causes and effects.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nghe bài nói về môi trường và nêu nguyên nhân – hệ quả.', en: 'Today’s lesson: listening to a talk about the environment and explaining causes and effects.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Thành phố', 'càng đông,', 'rác thải', 'càng nhiều.'],

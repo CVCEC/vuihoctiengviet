@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 8', en: 'Level 1 for adults · Lesson 8' },
   ten: 'Nhà tôi', tenEn: 'My home',
   // 1. Câu mục tiêu (đối chiếu B1 · Nói 1, B1 · Đọc 1)
-  mucTieu: { chu: 'Tôi giới thiệu được nhà mình và chỉ được đồ vật: cái bàn này, bức tranh kia.', en: 'I can show people around my home and point out things: this table, that picture.' },
+  mucTieu: { chu: 'Hôm nay tôi học: giới thiệu nhà mình và chỉ đồ vật: cái bàn này, bức tranh kia.', en: 'Today’s lesson: showing people around your home and pointing out things: this table, that picture.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Căn phòng', 'này', 'có', 'hai', 'cái', 'cửa sổ.'],

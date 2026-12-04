@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 4', en: 'CVCEC Programme · Level 4 · Lesson 4' },
   ten: 'Chọn cái nào?', tenEn: 'Which one to choose?',
   // đối chiếu B4 · Nói 3, B4 · Viết 2
-  mucTieu: { chu: 'Tôi so sánh và nêu được ưu, nhược điểm của các lựa chọn.', en: 'I can compare options and state their advantages and disadvantages.' },
+  mucTieu: { chu: 'Hôm nay tôi học: so sánh các lựa chọn và nêu ưu, nhược điểm.', en: 'Today’s lesson: comparing options and stating their advantages and disadvantages.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Căn hộ này', 'không những rẻ', 'mà còn', 'gần chợ.'],

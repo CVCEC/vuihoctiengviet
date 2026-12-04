@@ -11,7 +11,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 8', en: 'Level 0 for adults · Lesson 8' },
   ten: 'Đánh vần tên, địa chỉ email', tenEn: 'Spelling names and email addresses',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nghe 2, B0 · Đọc 1, B0 · Viết 1)
-  mucTieu: { chu: 'Tôi đánh vần được tên và đọc được địa chỉ email.', en: 'I can spell names and say email addresses.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đánh vần tên và đọc địa chỉ email.', en: 'Today’s lesson: spelling names and saying email addresses.' },
   kyNang: ['nghe', 'doc', 'viet'],
   // 2. Xem mẫu
   mau: {

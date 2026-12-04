@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 5', en: 'Level 1 for adults · Lesson 5' },
   ten: 'Ở quán cà phê', tenEn: 'At the café',
   // 1. Câu mục tiêu (đối chiếu B1 · Nói 2, B1 · Viết 1)
-  mucTieu: { chu: 'Tôi gọi được đồ uống ở quán cà phê và nói rõ số lượng: một ly, hai cốc.', en: 'I can order drinks at a café and say how many: một ly, hai cốc.' },
+  mucTieu: { chu: 'Hôm nay tôi học: gọi đồ uống ở quán cà phê và nói số lượng: một ly, hai cốc.', en: 'Today’s lesson: ordering drinks at a café and saying how many: một ly, hai cốc.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Tôi', 'muốn', 'hai', 'ly', 'cà phê sữa.'],

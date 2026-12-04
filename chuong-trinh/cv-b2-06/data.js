@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b2-06', bac: 2, so: 6, chuDiem: 'hoi-duong',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 6', en: 'CVCEC Programme · Level 2 · Lesson 6' },
   ten: 'Hỏi đường', tenEn: 'Asking the way',
-  mucTieu: { chu: 'Tôi hỏi đường và hiểu lời chỉ đường ngắn.', en: 'I can ask the way and understand short directions.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hỏi đường và nghe lời chỉ đường ngắn.', en: 'Today’s lesson: asking the way and following short directions.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Quầy vé', 'ở trong', 'nhà ga.'],

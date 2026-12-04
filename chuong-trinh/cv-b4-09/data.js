@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 9', en: 'CVCEC Programme · Level 4 · Lesson 9' },
   ten: 'Viết bài nêu quan điểm', tenEn: 'Writing an opinion piece',
   // đối chiếu B4 · Viết 1
-  mucTieu: { chu: 'Tôi viết được bài rõ ràng, chi tiết, giải thích quan điểm của mình.', en: 'I can write a clear, detailed piece explaining my point of view.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết bài rõ ràng, chi tiết, giải thích quan điểm của mình.', en: 'Today’s lesson: writing a clear, detailed piece explaining your point of view.' },
   kyNang: ['nghe', 'viet', 'doc'],
   mau: {
     hinhDong: ['Theo tôi…', 'Thứ nhất…', 'Chẳng hạn…', 'Vì vậy…'],

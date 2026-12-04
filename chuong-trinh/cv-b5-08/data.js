@@ -10,7 +10,7 @@ const BAI_HOC = {
   ma: 'cv-b5-08', bac: 5, so: 8, chuDiem: 'van-hoc',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 8', en: 'CVCEC Programme · Level 5 · Lesson 8' },
   ten: 'Thành ngữ trong văn chương và báo chí', tenEn: 'Idioms in literature and the press',
-  mucTieu: { chu: 'Tôi hiểu và dùng được thành ngữ đúng văn cảnh khi bình luận.', en: 'I can understand idioms and use them in the right context when commenting.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hiểu và dùng thành ngữ đúng văn cảnh khi bình luận.', en: 'Today’s lesson: understanding idioms and using them in the right context when commenting.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Nhờ kiên trì,', 'nhóm đã thành công,', 'đúng là', 'nước chảy đá mòn.'],

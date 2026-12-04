@@ -351,7 +351,7 @@
     'Nội dung (đủ ý: mở đầu, kể việc, kết)': 'Content (all parts: opening, events, ending)', 'Chi tiết và trình tự': 'Details and order', 'Diễn đạt (viết hoa, dấu câu)': 'Expression (capitals, punctuation)',
     'Đúng rồi! Bài viết rõ ràng, đủ ý.': 'Correct! Your writing is clear and complete.', 'Thử lại nhé: sửa các tiêu chí chưa đủ 3 điểm rồi bấm lại.': 'Try again: improve the criteria below 3 points, then press again.',
     'Máy chỉ đếm câu, từ nối, chữ hoa và dấu câu; hãy nhờ thầy cô hoặc người thân đọc thêm nội dung.': 'The device only counts sentences, linking words, capitals and punctuation; ask a teacher or relative to read your content too.',
-    'Đúng rồi! Câu vè của bạn có nhịp và có vần.': 'Correct! Your line has rhythm and rhyme.', 'Học xong bài này, bạn làm được…': 'After this lesson, you can…', 'Các phần của bài': 'Parts of the lesson'
+    'Đúng rồi! Câu vè của bạn có nhịp và có vần.': 'Correct! Your line has rhythm and rhyme.', 'Hôm nay tôi học:': 'Today’s lesson:', 'Các phần của bài': 'Parts of the lesson'
   });
   MT(/^Nghe: (.+)$/, m => 'Listen: ' + m[1]);
   M(/^Chủ điểm: (.+)$/, (m, d) => 'Theme: ' + d(m[1]));

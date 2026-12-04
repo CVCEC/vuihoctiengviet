@@ -33,8 +33,10 @@ for (const b of fs.readdirSync(dir).sort()) {
   const coEn = !!D.nutEn && !(D.bac >= 3); // Bậc 3–5: tiếng Anh giảm dần, nút EN chỉ dịch hướng dẫn, gợi ý, từ khó (Đợt G)
   src.split('\n').forEach((dong, i) => { const m = dong.match(DAU_CU); if (m && !/^\s*(\/\/|\/\*|\*)/.test(dong) && !/\btu: \[/.test(dong) && !/\/\/ kiểu cũ/.test(dong)) L('dòng ' + (i + 1) + ': bỏ dấu kiểu cũ "' + m[2] + '" (dùng kiểu mới: hoà, khoẻ, thuỷ)'); });
   if (D.ma !== b) L('ma "' + D.ma + '" khác tên thư mục');
-  if (!/^Tôi /.test(D.mucTieu.chu)) L('câu mục tiêu chưa xưng "Tôi": ' + D.mucTieu.chu);
-  if (!/^I can /.test(D.mucTieu.en)) L('câu mục tiêu EN chưa bắt đầu "I can"');
+  // Câu mục tiêu đầu bài (CVCEC 04-12-2026): "Hôm nay tôi học: …" / "Today’s lesson: …", không dùng "Tôi làm được…" / "I can…"
+  if (!/^Hôm nay tôi học: \S/.test(D.mucTieu.chu)) L('câu mục tiêu chưa bắt đầu "Hôm nay tôi học: ": ' + D.mucTieu.chu);
+  if (!/^Today[’']s lesson: \S/.test(D.mucTieu.en)) L('câu mục tiêu EN chưa bắt đầu "Today’s lesson: "');
+  if (/làm được/.test(D.mucTieu.chu) || /\bI can\b/.test(D.mucTieu.en)) L('câu mục tiêu còn "làm được" / "I can"');
   D.troChoi.forEach(tc => {
     const P = tc.ma + ': ', n = tc.luot.length;
     if (n < 6 || n > 8) L(P + 'cần 6–8 lượt (đang ' + n + ')');

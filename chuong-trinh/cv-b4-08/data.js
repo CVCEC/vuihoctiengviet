@@ -9,7 +9,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 8', en: 'CVCEC Programme · Level 4 · Lesson 8' },
   ten: 'Từ Hán-Việt quanh ta', tenEn: 'Sino-Vietnamese words around us',
   // đối chiếu B4 · Đọc 2
-  mucTieu: { chu: 'Tôi hiểu từ Hán-Việt thường gặp và hàm ý đơn giản.', en: 'I can understand common Sino-Vietnamese words and their simple connotations.' },
+  mucTieu: { chu: 'Hôm nay tôi học: từ Hán-Việt thường gặp và hàm ý đơn giản.', en: 'Today’s lesson: common Sino-Vietnamese words and their simple connotations.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['nhà → gia', 'nước → quốc', 'người → nhân', 'biển → hải'],

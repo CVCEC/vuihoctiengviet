@@ -8,7 +8,7 @@ const BAI_HOC = {
   ma: 'dv-08', bac: 'dv', so: 8, chuDiem: 'truyen-ke', tuyen: 'doc-viet', nutEn: true,
   nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 8', en: 'Reading & writing for speakers · Lesson 8' },
   ten: 'Đọc truyện ngắn', tenEn: 'Reading a short story',
-  mucTieu: { chu: 'Tôi đọc hiểu được một truyện ngắn khoảng một trăm tiếng.', en: 'I can read and understand a short story of about a hundred words.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đọc hiểu một truyện ngắn khoảng một trăm tiếng.', en: 'Today’s lesson: reading a short story of about a hundred words.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Ai?', 'Làm gì?', 'Thế nào?'],

@@ -7,7 +7,7 @@ const BAI_HOC = {
   ma: 'cv-b5-09', bac: 5, so: 9, chuDiem: 'cong-viec',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 9', en: 'CVCEC Programme · Level 5 · Lesson 9' },
   ten: 'Báo cáo và bài luận', tenEn: 'Reports and essays',
-  mucTieu: { chu: 'Tôi viết được bài luận có mở bài, thân bài, kết bài và lập luận chặt chẽ.', en: 'I can write an essay with an introduction, body and conclusion and a tight argument.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết bài luận có mở bài, thân bài, kết bài và lập luận chặt chẽ.', en: 'Today’s lesson: writing an essay with an introduction, body and conclusion and a tight argument.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Trước hết,', 'Tuy nhiên,', 'Do đó,', 'Tóm lại,'],

@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b3-05', bac: 3, so: 5, chuDiem: 'que-huong', nutEn: true,
   nhan: { vi: 'Chương trình CVCEC · Bậc 3 · Bài 5', en: 'CVCEC Programme · Level 3 · Lesson 5' },
   ten: 'Đi lại ở Việt Nam', tenEn: 'Travelling around Vietnam',
-  mucTieu: { chu: 'Tôi đặt được vé, đặt được phòng và xử lý được tình huống khi đi lại.', en: 'I can book tickets and rooms and handle situations when travelling.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đặt vé, đặt phòng và xử lý tình huống khi đi lại.', en: 'Today’s lesson: booking tickets and rooms and handling situations when travelling.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Nếu', 'lỡ tàu', 'thì', 'anh đổi vé nhé.'],

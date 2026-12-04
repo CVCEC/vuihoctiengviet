@@ -197,7 +197,7 @@
     const app = document.getElementById('app'); app.textContent = '';
     const dau = $('section', 'tc-dau');
     dau.append($('p', 'tc-bac', D.nhanBac), $('h1', '', D.ten), $('p', 'tc-chude', 'Chủ điểm: ' + D.chuDe));
-    const mt = $('div', 'tc-muc-tieu'); mt.append($('h2', '', 'Học xong bài này, bạn làm được…'));
+    const mt = $('div', 'tc-muc-tieu'); mt.append($('h2', '', 'Hôm nay tôi học:'));
     const u = $('ul'); D.mucTieu.forEach(m => u.append($('li', '', m))); mt.append(u);
     const sao = $('p', 'tc-sao-dong'); sao.id = 'tc-sao'; dau.append(mt, sao); app.append(dau);
     const muc = $('nav', 'tc-muc'); muc.setAttribute('aria-label', 'Các phần của bài');

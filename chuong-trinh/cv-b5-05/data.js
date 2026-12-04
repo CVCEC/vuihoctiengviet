@@ -7,7 +7,7 @@ const BAI_HOC = {
   ma: 'cv-b5-05', bac: 5, so: 5, chuDiem: 'lich-su',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 5', en: 'CVCEC Programme · Level 5 · Lesson 5' },
   ten: 'Di sản văn hoá', tenEn: 'Cultural heritage',
-  mucTieu: { chu: 'Tôi viết được bài thuyết minh ba đoạn về một di sản, rõ ràng và đúng văn phong.', en: 'I can write a clear three-paragraph description of a heritage site in the right register.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết bài thuyết minh ba đoạn về một di sản, rõ ràng và đúng văn phong.', en: 'Today’s lesson: writing a clear three-paragraph description of a heritage site in the right register.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Hội An', 'được công nhận', 'là di sản', 'năm 1999.'],

@@ -10,7 +10,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 1', en: 'Level 0 for adults · Lesson 1' },
   ten: 'Xin chào, tôi là…', tenEn: 'Hello, I’m…',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nói 2, B0 · Nói 3, B0 · Nghe 1)
-  mucTieu: { chu: 'Tôi chào hỏi lễ phép và nói được tên của tôi.', en: 'I can greet people politely and say my name.' },
+  mucTieu: { chu: 'Hôm nay tôi học: chào hỏi lễ phép và giới thiệu tên của mình.', en: 'Today’s lesson: greeting people politely and saying your name.' },
   kyNang: ['nghe', 'noi', 'doc'],
   // 2. Xem mẫu
   mau: {

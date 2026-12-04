@@ -7,7 +7,7 @@ const BAI_HOC = {
   ma: 'cv-b5-02', bac: 5, so: 2, chuDiem: 'cong-viec',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 2', en: 'CVCEC Programme · Level 5 · Lesson 2' },
   ten: 'Phỏng vấn xin việc', tenEn: 'Job interviews',
-  mucTieu: { chu: 'Tôi trình bày rõ về bản thân khi phỏng vấn, nhấn mạnh điểm mạnh và có dẫn chứng.', en: 'I can present myself clearly in an interview, stressing my strengths with evidence.' },
+  mucTieu: { chu: 'Hôm nay tôi học: giới thiệu bản thân khi phỏng vấn, nêu điểm mạnh kèm dẫn chứng.', en: 'Today’s lesson: presenting yourself in an interview, stressing your strengths with evidence.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Đây', 'chính là', 'điểm mạnh', 'của tôi.'],

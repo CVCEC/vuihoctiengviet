@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 12', en: 'Level 1 for adults · Lesson 12' },
   ten: 'Ôn tập Bậc 1', tenEn: 'Level 1 review',
   // 1. Câu mục tiêu (ôn các câu "Tôi làm được" của Bậc 1)
-  mucTieu: { chu: 'Tôi hỏi, mua, rủ bạn và nói về đồ của mình trong một buổi đi chợ.', en: 'I can ask, buy, invite a friend and talk about my things on a trip to the market.' },
+  mucTieu: { chu: 'Hôm nay tôi học: ôn lại cách hỏi giá, mua hàng, rủ bạn và nói về đồ của mình khi đi chợ.', en: 'Today’s lesson: reviewing how to ask prices, buy, invite a friend and talk about your things at the market.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Chị', 'có', 'xoài', 'không?'],

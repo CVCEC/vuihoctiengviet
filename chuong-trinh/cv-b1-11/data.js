@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 11', en: 'Level 1 for adults · Lesson 11' },
   ten: 'Rủ đi chơi, mời, đề nghị', tenEn: 'Invitations and suggestions',
   // 1. Câu mục tiêu (đối chiếu B1 · Nói 2, B1 · Viết 1)
-  mucTieu: { chu: 'Tôi rủ, mời, đề nghị được bằng “nhé”, “đi”, và dặn nhẹ bằng “đừng”.', en: 'I can invite and suggest with “nhé” and “đi”, and give a gentle warning with “đừng”.' },
+  mucTieu: { chu: 'Hôm nay tôi học: rủ, mời, đề nghị bằng “nhé”, “đi” và dặn nhẹ bằng “đừng”.', en: 'Today’s lesson: inviting and suggesting with “nhé” and “đi”, and giving a gentle warning with “đừng”.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Mình', 'đi', 'ăn phở', 'nhé!'],

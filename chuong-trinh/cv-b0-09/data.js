@@ -7,7 +7,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 9', en: 'Level 0 for adults · Lesson 9' },
   ten: 'Câu dùng trong lớp học', tenEn: 'Classroom phrases',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nghe 1, B0 · Nói 1, B0 · Nói 3)
-  mucTieu: { chu: 'Tôi nói được những câu cần dùng trong lớp học.', en: 'I can use the key phrases I need in class.' },
+  mucTieu: { chu: 'Hôm nay tôi học: những câu thường dùng trong lớp học.', en: 'Today’s lesson: useful phrases for the classroom.' },
   kyNang: ['nghe', 'noi', 'doc'],
   // 2. Xem mẫu
   mau: {

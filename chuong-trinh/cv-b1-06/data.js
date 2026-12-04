@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 6', en: 'Level 1 for adults · Lesson 6' },
   ten: 'Hỏi đường đơn giản', tenEn: 'Asking the way: the basics',
   // 1. Câu mục tiêu (đối chiếu B1 · Nghe 1, B1 · Nói 2)
-  mucTieu: { chu: 'Tôi hỏi được một nơi ở đâu và hiểu lời chỉ đường đơn giản: đi thẳng, rẽ trái, rẽ phải.', en: 'I can ask where a place is and understand simple directions: go straight, turn left, turn right.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hỏi đường và nghe lời chỉ đường: đi thẳng, rẽ trái, rẽ phải.', en: 'Today’s lesson: asking where a place is and following directions: go straight, turn left, turn right.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Ga tàu', 'ở đâu', 'ạ?'],

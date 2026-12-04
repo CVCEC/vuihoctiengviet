@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b2-07', bac: 2, so: 7, chuDiem: 'sinh-hoat',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 7', en: 'CVCEC Programme · Level 2 · Lesson 7' },
   ten: 'Việc nhà', tenEn: 'Housework',
-  mucTieu: { chu: 'Tôi hỏi và trả lời được việc gì đã làm xong, việc gì chưa làm.', en: 'I can ask and answer about which jobs are done and which are not done yet.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hỏi và trả lời việc gì đã làm xong, việc gì chưa làm.', en: 'Today’s lesson: asking and answering which jobs are done and which are not done yet.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Con rửa bát', 'chưa?'],

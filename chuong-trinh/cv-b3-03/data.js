@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b3-03', bac: 3, so: 3, chuDiem: 'truyen-ke', nutEn: true,
   nhan: { vi: 'Chương trình CVCEC · Bậc 3 · Bài 3', en: 'CVCEC Programme · Level 3 · Lesson 3' },
   ten: 'Kể lại một truyện cổ tích', tenEn: 'Retelling a folk tale',
-  mucTieu: { chu: 'Tôi kể lại được một truyện ngắn bằng lời của mình.', en: 'I can retell a short story in my own words.' },
+  mucTieu: { chu: 'Hôm nay tôi học: kể lại một truyện ngắn bằng lời của mình.', en: 'Today’s lesson: retelling a short story in your own words.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Cô Tấm', 'được', 'Bụt', 'giúp đỡ.'],

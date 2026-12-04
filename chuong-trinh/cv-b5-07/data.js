@@ -9,7 +9,7 @@ const BAI_HOC = {
   ma: 'cv-b5-07', bac: 5, so: 7, chuDiem: 'van-hoc',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 7', en: 'CVCEC Programme · Level 5 · Lesson 7' },
   ten: 'Thơ lục bát', tenEn: 'Lục bát poetry',
-  mucTieu: { chu: 'Tôi nhận ra nhịp, vần và cảm xúc trong thơ lục bát, và viết được một cặp lục bát đơn giản.', en: 'I can recognise the rhythm, rhyme and feeling of lục bát poetry and write a simple lục bát couplet.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nhịp, vần, cảm xúc trong thơ lục bát và viết một cặp lục bát đơn giản.', en: 'Today’s lesson: the rhythm, rhyme and feeling of lục bát poetry, and writing a simple lục bát couplet.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Xa quê nhớ khói lam', 'chiều,', 'Nhớ lời mẹ hát, nhớ', 'diều trên đê.'],

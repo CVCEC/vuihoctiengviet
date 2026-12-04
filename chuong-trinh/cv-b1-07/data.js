@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 7', en: 'Level 1 for adults · Lesson 7' },
   ten: 'Công việc của tôi', tenEn: 'My job',
   // 1. Câu mục tiêu (đối chiếu B1 · Nói 1, B1 · Viết 2)
-  mucTieu: { chu: 'Tôi nói và viết được vài câu về công việc của mình: làm nghề gì, làm ở đâu, có thích không.', en: 'I can say and write a few sentences about my job: what I do, where I work, whether I like it.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nói và viết vài câu về công việc: làm nghề gì, làm ở đâu, có thích không.', en: 'Today’s lesson: saying and writing a few sentences about your job: what you do, where, and whether you like it.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Tôi', 'thích', 'công việc', 'này.'],

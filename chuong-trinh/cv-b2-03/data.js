@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b2-03', bac: 2, so: 3, chuDiem: 'sinh-hoat',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 3', en: 'CVCEC Programme · Level 2 · Lesson 3' },
   ten: 'Một ngày của tôi', tenEn: 'My day',
-  mucTieu: { chu: 'Tôi kể được một ngày của tôi theo thứ tự.', en: 'I can describe my day in order.' },
+  mucTieu: { chu: 'Hôm nay tôi học: kể một ngày của mình theo thứ tự.', en: 'Today’s lesson: describing your day in order.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Tôi uống cà phê', 'trước khi', 'đi làm.'],

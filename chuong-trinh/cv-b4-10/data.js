@@ -9,7 +9,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 10 · Ôn tập', en: 'CVCEC Programme · Level 4 · Lesson 10 · Review' },
   ten: 'Tranh luận lịch sự', tenEn: 'Polite debate',
   // đối chiếu B4 · Nói 1, B4 · Nói 3
-  mucTieu: { chu: 'Tôi trao đổi trôi chảy, đồng ý hoặc phản đối một cách lịch sự.', en: 'I can discuss fluently and agree or disagree politely.' },
+  mucTieu: { chu: 'Hôm nay tôi học: trao đổi trôi chảy, đồng ý hoặc phản đối một cách lịch sự.', en: 'Today’s lesson: discussing fluently and agreeing or disagreeing politely.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Tôi đồng ý…', 'Tôi hiểu, nhưng…', 'Hay là…', 'Như vậy…'],

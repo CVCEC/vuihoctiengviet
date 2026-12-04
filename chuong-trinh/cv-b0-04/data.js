@@ -7,7 +7,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 4', en: 'Level 0 for adults · Lesson 4' },
   ten: 'Tôi không phải là bác sĩ', tenEn: 'I’m not a doctor',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nói 2, B0 · Nghe 1, B0 · Viết 1)
-  mucTieu: { chu: 'Tôi nói được nghề của tôi và nói được “không phải là”.', en: 'I can say my job and say what I am not with “không phải là”.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nói về nghề nghiệp và cách dùng “không phải là”.', en: 'Today’s lesson: talking about jobs and using “không phải là”.' },
   kyNang: ['nghe', 'doc', 'viet'],
   // 2. Xem mẫu
   mau: {

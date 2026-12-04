@@ -7,7 +7,7 @@ const BAI_HOC = {
   ma: 'cv-b5-03', bac: 5, so: 3, chuDiem: 'cong-viec',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 3', en: 'CVCEC Programme · Level 5 · Lesson 3' },
   ten: 'Họp bàn: đồng ý và phản bác', tenEn: 'Meetings: agreeing and disagreeing',
-  mucTieu: { chu: 'Tôi đồng ý, phản bác lịch sự và viết được bản tóm tắt cuộc họp có lập luận nhiều chiều.', en: 'I can agree and disagree politely and write a meeting summary that weighs several sides.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đồng ý, phản bác lịch sự và viết bản tóm tắt cuộc họp có lập luận nhiều chiều.', en: 'Today’s lesson: agreeing and disagreeing politely and writing a meeting summary that weighs several sides.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Ý tưởng hay.', 'Tuy nhiên,', 'chi phí', 'còn cao.'],

@@ -7,7 +7,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 3', en: 'Level 0 for adults · Lesson 3' },
   ten: 'Bạn là người nước nào?', tenEn: 'Where are you from?',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nghe 1, B0 · Nói 2, B0 · Nói 3)
-  mucTieu: { chu: 'Tôi hỏi và nói được tên, quốc tịch và nơi ở.', en: 'I can ask and say a name, a nationality and where someone lives.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hỏi và nói tên, quốc tịch, nơi ở.', en: 'Today’s lesson: asking and saying a name, a nationality and where someone lives.' },
   kyNang: ['nghe', 'noi', 'doc'],
   // 2. Xem mẫu
   mau: {

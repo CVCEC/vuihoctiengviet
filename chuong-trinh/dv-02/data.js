@@ -8,7 +8,7 @@ const BAI_HOC = {
   ma: 'dv-02', bac: 'dv', so: 2, chuDiem: 'gia-dinh', tuyen: 'doc-viet', nutEn: true,
   nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 2', en: 'Reading & writing for speakers · Lesson 2' },
   ten: 'Tên người trong nhà', tenEn: 'Names for people in the family',
-  mucTieu: { chu: 'Tôi viết đúng tên gọi người trong nhà, đúng g, gh, ng, ngh.', en: 'I can write the names for family members, spelling g, gh, ng and ngh correctly.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết tên gọi người trong nhà, đúng g, gh, ng, ngh.', en: 'Today’s lesson: writing the names for family members, spelling g, gh, ng and ngh correctly.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['ngoại', 'nghe', 'ghế'],

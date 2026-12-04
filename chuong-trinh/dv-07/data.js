@@ -8,7 +8,7 @@ const BAI_HOC = {
   ma: 'dv-07', bac: 'dv', so: 7, chuDiem: 'sinh-hoat', tuyen: 'doc-viet', nutEn: true,
   nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 7', en: 'Reading & writing for speakers · Lesson 7' },
   ten: 'Kể chuyện cuối tuần', tenEn: 'Telling about the weekend',
-  mucTieu: { chu: 'Tôi viết được vài câu kể chuyện cuối tuần, đúng d, gi, r.', en: 'I can write a few sentences about my weekend, spelling d, gi and r correctly.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết vài câu kể chuyện cuối tuần, đúng d, gi, r.', en: 'Today’s lesson: writing a few sentences about your weekend, spelling d, gi and r correctly.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['dọn', 'giặt', 'rửa'],

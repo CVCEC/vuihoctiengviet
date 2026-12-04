@@ -7,7 +7,7 @@ const BAI_HOC = {
   ma: 'dv-10', bac: 'dv', so: 10, chuDiem: 'nhat-ky', tuyen: 'doc-viet', nutEn: true,
   nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 10', en: 'Reading & writing for speakers · Lesson 10' },
   ten: 'Ôn tập: nhật ký một ngày', tenEn: 'Review: a diary entry',
-  mucTieu: { chu: 'Tôi viết được một đoạn nhật ký và tự soát chính tả.', en: 'I can write a diary entry and check my own spelling.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết một đoạn nhật ký và tự soát chính tả.', en: 'Today’s lesson: writing a diary entry and checking your own spelling.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Viết', 'Đọc lại', 'Sửa'],

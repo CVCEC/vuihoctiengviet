@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 10', en: 'Level 1 for adults · Lesson 10' },
   ten: 'Điền phiếu đăng ký', tenEn: 'Filling in a form',
   // 1. Câu mục tiêu (đối chiếu B1 · Đọc 2, B1 · Nói 2)
-  mucTieu: { chu: 'Tôi hiểu được các mục trên phiếu đăng ký và trả lời được câu hỏi: tên, quốc tịch, nghề nghiệp, số điện thoại.', en: 'I can understand the items on a registration form and answer questions about name, nationality, job and phone number.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đọc các mục trên phiếu đăng ký và trả lời về tên, quốc tịch, nghề nghiệp, số điện thoại.', en: 'Today’s lesson: reading a registration form and answering questions about name, nationality, job and phone number.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Tên', 'của', 'chị', 'là', 'gì?'],

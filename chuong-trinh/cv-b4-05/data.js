@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 5', en: 'CVCEC Programme · Level 4 · Lesson 5' },
   ten: 'Bản tin ngắn', tenEn: 'Short news reports',
   // đối chiếu B4 · Nghe 1, B4 · Nói 1
-  mucTieu: { chu: 'Tôi hiểu bản tin và kể lại được lời người khác.', en: 'I can understand a news report and report what other people said.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nghe bản tin và kể lại lời người khác.', en: 'Today’s lesson: listening to a news report and reporting what other people said.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Chị Lan', 'nói rằng', 'chị ấy', 'sẽ đến muộn.'],

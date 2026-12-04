@@ -10,7 +10,7 @@ const BAI_HOC = {
   ma: 'cv-b5-06', bac: 5, so: 6, chuDiem: 'van-hoc',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 6', en: 'CVCEC Programme · Level 5 · Lesson 6' },
   ten: 'Đọc truyện ngắn Việt Nam', tenEn: 'Reading Vietnamese short stories',
-  mucTieu: { chu: 'Tôi đọc hiểu truyện ngắn, phân biệt lời kể với lời thoại và nhận ra hàm ý của chi tiết.', en: 'I can understand a short story, tell narration from dialogue and see what details imply.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đọc truyện ngắn, phân biệt lời kể với lời thoại và nhận ra hàm ý của chi tiết.', en: 'Today’s lesson: reading a short story, telling narration from dialogue and seeing what details imply.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['“Mẹ ơi,', 'con về rồi!”', '→', 'Anh báo với mẹ rằng anh đã về.'],

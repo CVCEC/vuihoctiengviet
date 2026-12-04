@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 7', en: 'CVCEC Programme · Level 4 · Lesson 7' },
   ten: 'Phố phường và làng quê', tenEn: 'Town and village life',
   // đối chiếu B4 · Viết 1, B4 · Đọc 1
-  mucTieu: { chu: 'Tôi miêu tả được cảnh vật, âm thanh sống động.', en: 'I can describe scenes and sounds vividly.' },
+  mucTieu: { chu: 'Hôm nay tôi học: miêu tả cảnh vật, âm thanh cho sống động.', en: 'Today’s lesson: describing scenes and sounds vividly.' },
   kyNang: ['nghe', 'viet', 'doc'],
   mau: {
     hinhDong: ['lấp lánh', 'rì rào', 'tấp nập', 'lung linh'],

@@ -8,7 +8,7 @@ const BAI_HOC = {
   ma: 'cv-b5-04', bac: 5, so: 4, chuDiem: 'lich-su',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 4', en: 'CVCEC Programme · Level 5 · Lesson 4' },
   ten: 'Những mốc lịch sử Việt Nam', tenEn: 'Milestones in Vietnamese history',
-  mucTieu: { chu: 'Tôi đọc hiểu, tóm tắt được bài giới thiệu lịch sử và thuyết minh ngắn về một mốc lịch sử.', en: 'I can understand and summarise a history text, and give a short talk about a historical milestone.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đọc, tóm tắt bài giới thiệu lịch sử và thuyết minh ngắn về một mốc lịch sử.', en: 'Today’s lesson: reading and summarising a history text, and giving a short talk about a historical milestone.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Văn Miếu', 'được xây dựng', 'vào', 'năm 1070.'],

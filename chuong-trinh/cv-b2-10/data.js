@@ -8,7 +8,7 @@ const BAI_HOC = {
   ma: 'cv-b2-10', bac: 2, so: 10, chuDiem: 'thoi-gian',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 10 · Ôn tập', en: 'CVCEC Programme · Level 2 · Lesson 10 · Review' },
   ten: 'Tin nhắn và thiệp chúc mừng', tenEn: 'Messages and greeting cards',
-  mucTieu: { chu: 'Tôi viết được tin nhắn, thiệp chúc mừng ngắn.', en: 'I can write short messages and greeting cards.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết tin nhắn và thiệp chúc mừng ngắn.', en: 'Today’s lesson: writing short messages and greeting cards.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Cháu', 'chúc', 'ông bà', 'mạnh khoẻ!'],

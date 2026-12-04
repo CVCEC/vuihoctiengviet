@@ -10,7 +10,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 1', en: 'Level 1 for adults · Lesson 1' },
   ten: 'Tôi muốn mua…', tenEn: 'I’d like to buy…',
   // 1. Nghe câu mục tiêu (đối chiếu B1 · Nghe 2, B1 · Nói 2, B1 · Viết 1)
-  mucTieu: { chu: 'Tôi nói được tôi muốn mua gì, mua mấy cái, và nhờ người khác mua giúp.', en: 'I can say what I want to buy and how many, and ask someone to buy things for me.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nói muốn mua gì, mua mấy cái và nhờ người khác mua giúp.', en: 'Today’s lesson: saying what you want to buy and how many, and asking someone to buy for you.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Tôi', 'muốn', 'mua', 'hai', 'quả', 'cam.'],

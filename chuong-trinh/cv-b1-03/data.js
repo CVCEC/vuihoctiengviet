@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 3', en: 'Level 1 for adults · Lesson 3' },
   ten: 'Bạn có… không?', tenEn: 'Do you have…?',
   // 1. Câu mục tiêu (đối chiếu B1 · Nói 2, B1 · Viết 1)
-  mucTieu: { chu: 'Tôi hỏi và trả lời được câu hỏi “có … không?”.', en: 'I can ask and answer yes/no questions with “có … không?”.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hỏi và trả lời câu “có … không?”.', en: 'Today’s lesson: asking and answering yes/no questions with “có … không?”.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Anh', 'có', 'xe máy', 'không?'],

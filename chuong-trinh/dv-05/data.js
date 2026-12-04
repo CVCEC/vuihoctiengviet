@@ -9,7 +9,7 @@ const BAI_HOC = {
   ma: 'dv-05', bac: 'dv', so: 5, chuDiem: 'gia-dinh', tuyen: 'doc-viet', nutEn: true,
   nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 5', en: 'Reading & writing for speakers · Lesson 5' },
   ten: 'Tin nhắn cho ông bà', tenEn: 'Messages to grandparents',
-  mucTieu: { chu: 'Tôi viết được tin nhắn lễ phép cho ông bà, có dạ, ạ và dấu câu đúng.', en: 'I can write a polite message to my grandparents, with dạ, ạ and correct punctuation.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết tin nhắn lễ phép cho ông bà, có dạ, ạ và dấu câu đúng.', en: 'Today’s lesson: writing a polite message to your grandparents, with dạ, ạ and correct punctuation.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Dạ,', 'con ăn rồi', 'ạ.'],

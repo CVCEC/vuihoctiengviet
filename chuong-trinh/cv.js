@@ -1,7 +1,7 @@
 /* Bộ máy bài "Chương trình CVCEC" (Bậc 2–5) – Lộ trình 15+ của Vui học tiếng Việt (CVCEC duyệt 30-11-2026).
    Mỗi trang bài nạp data.js (const BAI_HOC = {…}) rồi gọi CV.chay(BAI_HOC). Khuôn trang và nút lấy từ ../trung-cap/tc.css.
    Vòng học 5 bước (gamification ít chữ, CVCEC duyệt 29-11-2026):
-     1. Nghe câu mục tiêu "Mình làm được…" (nút loa)
+     1. Nghe câu mục tiêu "Hôm nay tôi học: …" / EN "Today’s lesson: …" (nút loa; CVCEC 04-12-2026 bỏ "Tôi làm được…")
      2. Xem mẫu (hình động 2 giây ghép câu, công thức, câu mẫu có loa)
      3. Chơi: các trò trong BAI_HOC.troChoi, mỗi trò 3–5 lượt; "Đúng rồi!" / "Thử lại nhé" + gợi ý theo loại lỗi
         loai: chon-tranh { luot: [{ chu, tu, dung, tranh: [{ bieu, ten, loi?, goiY? }] }] }
@@ -145,7 +145,7 @@
     buoc: { vi: 'Bước', en: 'Step' }, tro: { vi: 'Phần', en: 'Part' }, luot: { vi: 'Lượt', en: 'Turn' },
     baiTiep: { vi: 'Bài tiếp →', en: 'Next lesson →' }, onLai: { vi: '↻ Ôn lại', en: '↻ Review' },
     veDs: { vi: 'Về danh sách bài', en: 'Back to the lesson list' },
-    buuThiep: { vi: 'Bưu thiếp', en: 'Postcard' }, mucTieu: { vi: 'Tôi làm được…', en: 'I can…' },
+    buuThiep: { vi: 'Bưu thiếp', en: 'Postcard' },
     ngheLaiGoiY: { vi: 'Nghe lại câu có ý này.', en: 'Listen again for this part.' },
     khen3: { vi: 'Rất tốt!', en: 'Excellent!' }, khen2: { vi: 'Tốt lắm!', en: 'Well done!' }, khen1: { vi: 'Cố lên, bạn đã bắt đầu!', en: 'Keep going – you have made a start!' },
     dongVien: { vi: 'Không sao. Mình cùng ôn lại nhé!', en: 'That’s OK. Let’s review together!' },
@@ -316,7 +316,7 @@
     const o = $('div', 'cv-muc-tieu');
     o.append(nutLoa(B.mucTieu.chu, true));
     const c = $('div', 'cv-muc-tieu-chu');
-    c.append($('p', 'cv-nho', UI.mucTieu), VI('p', 'cv-cau-lon', B.mucTieu.chu));
+    c.append(VI('p', 'cv-cau-lon', B.mucTieu.chu));
     if (enHien()) c.append(dichEn(B.mucTieu.en));
     o.append(c); the.append(o);
     const kn = $('ul', 'cv-ky-nang');
@@ -776,7 +776,7 @@
     const { tl } = tong(), dat = tl >= 0.8;
     const mt = $('div', 'cv-muc-tieu nho');
     mt.append(nutLoa(B.mucTieu.chu));
-    const c = $('div'); c.append($('p', 'cv-nho', UI.mucTieu), VI('p', 'cv-cau', B.mucTieu.chu));
+    const c = $('div'); c.append(VI('p', 'cv-cau', B.mucTieu.chu));
     if (enHien()) c.append(dichEn(B.mucTieu.en));
     mt.append(c); the.append(mt);
     const kn = $('ul', 'cv-tien-ky-nang');

@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 9', en: 'Level 1 for adults · Lesson 9' },
   ten: 'Ngày, tháng, lịch hẹn', tenEn: 'Dates and appointments',
   // 1. Câu mục tiêu (đối chiếu B1 · Nghe 2, B1 · Viết 1)
-  mucTieu: { chu: 'Tôi hỏi và nói được thứ, ngày, tháng, giờ để hẹn gặp hoặc đổi lịch hẹn.', en: 'I can ask and say days, dates, months and times to make or change an appointment.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hỏi và nói thứ, ngày, tháng, giờ để hẹn gặp hoặc đổi lịch hẹn.', en: 'Today’s lesson: asking and saying days, dates, months and times to make or change an appointment.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Thứ', 'mấy', 'mình gặp nhau?'],
