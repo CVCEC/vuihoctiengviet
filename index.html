@@ -14,9 +14,8 @@
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
 <script src="assets/js/song-ngu.js?v=1"></script>
 <script src="assets/js/song-ngu-chung.js?v=5"></script>
-<!-- Cảnh làng quê dùng chung với cổng vietclass.cvcec.org -->
-<script src="https://vietclass.cvcec.org/chung/canh.js" defer></script>
 <link rel="stylesheet" href="assets/css/site.css?v=7">
+<link rel="stylesheet" href="assets/css/banner-2d.css?v=1">
 </head>
 <body>
 <header class="top">
@@ -25,8 +24,9 @@
   </div>
 </header>
 
-<!-- 1. Banner: cảnh làng quê + Trâu Con + thông tin sách -->
-<section class="vh-banner" id="vh-banner" aria-labelledby="vh-tieu-de">
+<!-- 1. Banner: tranh vẽ 2D (CVCEC 04-12-2026) – làng quê, quyển sách mở, Trâu Con (ảnh chính thức của bộ mẫu, không vẽ lại) + thẻ thông tin sách -->
+<section class="vh-banner vh-bn2d" id="vh-banner" aria-labelledby="vh-tieu-de">
+  <div class="bn2d-tranh" aria-hidden="true"><svg class="bn2d-nen" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" focusable="false"><rect class="bn-troi" width="1200" height="400"/><circle class="bn-mt" cx="640" cy="80" r="44"/><g class="bn-may bn-may-troi"><rect x="90" y="58" width="150" height="38" rx="19"/><circle cx="140" cy="58" r="28"/><circle cx="188" cy="64" r="20"/><rect x="760" y="44" width="120" height="30" rx="15"/><circle cx="800" cy="44" r="21"/><circle cx="838" cy="50" r="15"/><rect x="1040" y="118" width="96" height="24" rx="12"/><circle cx="1072" cy="118" r="15"/></g><path class="bn-doi1" d="M0 316 Q160 268 330 298 T660 290 T980 296 T1200 282 V400 H0Z"/><path class="bn-doi2" d="M0 350 Q210 314 430 338 T850 332 T1200 326 V400 H0Z"/><path class="bn-doi3" d="M0 384 Q300 362 600 378 T1200 370 V400 H0Z"/></svg><div class="bn2d-cd"><svg class="bn2d-cd-svg" viewBox="0 0 560 400" focusable="false"><path class="bn-rom" d="M150 400 Q210 352 300 336 L340 336 Q300 360 270 400Z"/><g class="vh-tre"><path d="M14 330 q-8-80 10-150 q12 70 6 150z"/><path d="M40 332 q6-96 34-160 q2 84-16 160z"/><path d="M-4 336 q-16-60-8-120 q18 56 20 120z"/><path d="M300 318 q-6-70 12-126 q8 62 4 126z"/><path d="M324 320 q6-80 30-130 q-2 70-14 130z"/></g><g transform="translate(70 232)"><rect class="vh-tuong" x="14" y="44" width="120" height="66" rx="4"/><rect class="vh-cua" x="62" y="66" width="26" height="44" rx="3"/><rect class="vh-cua" x="24" y="62" width="22" height="18" rx="3"/><rect class="vh-cua" x="104" y="62" width="22" height="18" rx="3"/><path class="vh-mai" d="M-8 50 Q8 10 40 2 H108 Q140 10 156 50Z"/><path class="bn-net vh-mai-net" d="M10 36 H138 M24 22 H124"/></g><g transform="translate(216 250) scale(.7)"><rect class="vh-tuong" x="14" y="44" width="110" height="60" rx="4"/><rect class="vh-cua" x="58" y="64" width="24" height="40" rx="3"/><path class="vh-mai" d="M-8 50 Q8 12 38 4 H100 Q130 12 146 50Z"/></g><g transform="translate(446 228) scale(.72)"><rect class="vh-tuong" x="14" y="44" width="110" height="60" rx="4"/><rect class="vh-cua" x="58" y="64" width="24" height="40" rx="3"/><rect class="vh-cua" x="24" y="60" width="20" height="16" rx="3"/><path class="vh-mai" d="M-8 50 Q8 12 38 4 H100 Q130 12 146 50Z"/><path class="bn-net vh-mai-net" d="M8 36 H130"/></g><g transform="translate(-26 0)"><path class="bn-goc-dam" d="M334 334 Q384 312 440 330 Q496 312 548 334 L548 372 Q496 352 440 370 Q384 352 334 372Z"/><path class="bn-trang" d="M342 326 Q386 304 436 322 L436 362 Q386 344 342 364Z"/><path class="bn-rom" d="M444 322 Q494 304 540 326 L540 364 Q494 344 444 362Z"/><path class="bn-net vh-dong" d="M358 334 Q388 324 420 332 M358 348 Q388 338 420 346 M460 332 Q490 324 522 334 M460 346 Q490 338 522 348"/><rect class="bn-chinh" x="434" y="322" width="12" height="62" rx="3"/></g></svg><img class="bn2d-trau" src="https://mau.cvcec.org/assets/trau-thumbs-up.png" alt="" width="313" height="350" draggable="false"></div></div>
   <div class="wrap vh-banner-ruot">
     <div class="vh-banner-the">
       <p class="vh-eyebrow">Trường Tiếng Việt Của Em</p>
@@ -47,7 +47,6 @@
       </div>
       <p class="vh-thuc-hien">Bản tương tác do Trường Tiếng Việt Của Em (CVCEC) thực hiện</p>
     </div>
-    <img class="vh-banner-trau" src="https://mau.cvcec.org/assets/trau-thumbs-up.png" alt="" width="220" height="220">
   </div>
 </section>
 
@@ -252,14 +251,7 @@
   }));
   document.addEventListener('ttv-che-do', () => { capNhatBanner(); show(qHien); });
 
-  // Cảnh làng quê (vẽ trong canh.js của cổng); thiếu tệp thì giữ nền trời
-  function veCanh() {
-    const c = window.CONG_CANH && CONG_CANH['lang-que'];
-    const bn = document.getElementById('vh-banner');
-    if (!c || bn.querySelector('.vn-hero-canh')) return;
-    bn.insertAdjacentHTML('afterbegin', '<svg class="vn-hero-canh" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">' + c.svg + '</svg>');
-  }
-  window.addEventListener('DOMContentLoaded', () => { veCanh(); capNhatBanner(); });
+  window.addEventListener('DOMContentLoaded', capNhatBanner);
 
   capNhatBanner();
   show(/^#(cvcec|nang-cao)$/.test(location.hash) ? 'cv' : location.hash === '#quyen-2' ? 2 : 1);
