@@ -2,4 +2,5 @@
 var AM_AI = {"Kore|ông ngoại":"../../am-ai/f981aea15dfe.mp3",
 "Kore|ghế":"../../am-ai/a0a09b5a6a88.mp3",
 "Kore|nghĩ":"../../am-ai/b2bc336b920a.mp3",
+"Kore|Cuối tuần, con ghé thăm ông bà.":"../../am-ai/02bd2f5bc822.mp3",
 "Kore|Đây là ảnh cả nhà mình chụp hôm Tết.":"../../am-ai/00e8ed776716.mp3"};

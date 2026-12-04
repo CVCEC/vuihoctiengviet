@@ -39,3 +39,25 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.40  qua cầu rồi rẽ trái  |  qua cầu sùi sẽ cháy.
 1.00  Anh Minh nói: Không sao đâu, em.  |  Anh Minh nói, không sao đâu, em
 0.78  Bố mẹ tôi làm ruộng một nắng hai sương.  |  bố mẹ tôi làm dụng một nắng hai xương
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Chị ấy bị mất ví trên xe buýt, nhưng có người trả lại.  |  Chị ấy bị mất ví trên xe buýt, nhưng có người trả lại.
+1.00  nhấn mạnh  |  Nhấn Mạnh
+1.00  Em là sinh viên.  |  Em là sinh viên
+1.00  Cuối tuần, con ghé thăm ông bà.  |  Cuối tuần, con ghé thăm ông bà.
+0.83  Bà ơi, con nhớ bà lắm!  |  Bà ơi, còn nhớ bà lắm!
+1.00  Bà ơi, bà có khoẻ không ạ?  |  Bà ơi, bà có khỏe không ạ?
+0.50  đi xuồng  |  đi suông
+0.83  Nếu ngày mai trời đẹp thì chúng tôi sẽ đi cắm trại.  |  Nếu ngày mai trời đẹp, thì chúng tôi sẽ đi cấm chạy.
+0.90  Ống khói nhà máy nhả khói đen suốt ngày đêm.  |  ống khói nhà máy, nhà khói đen suốt ngày đêm.
+1.00  ba mươi  |  Ba mươi
+1.00  Đây là con số đáng chú ý, vì câu lạc bộ có thể giúp giải quyết vấn đề này.  |  Đây là con số đáng chú ý. Vì câu lạc bộ có thể giúp giải quyết vấn đề này.
+1.00  Cô giáo cho biết rằng ngày mai lớp sẽ đi thăm bảo tàng.  |  Cô giáo cho biết rằng ngày mai lớp sẽ đi thăm bảo tàng.
+1.00  chỉ một chút  |  chỉ một chút
+1.00  Chị Hoa là trưởng phòng.  |  Chị Hoa là trưởng phòng.
+1.00  Tôi thích câu này vì nó nhắc tôi nhớ ơn cha mẹ.  |  Tôi thích câu này vì nó nhắc tôi nhớ ơn cha mẹ.
+0.00  Nga  |  Nha
+1.00  Đây là anh Nam ạ.  |  Đây là anh Nam ạ!
+1.00  Phòng khách có ba cái cửa sổ.  |  Phòng khách có 3 cái cửa sổ
+0.50  vé đứng  |  Vẽ đứng
+1.00  Anh ấy nói: Tôi tên là David.  |  Anh ấy nói Tôi tên là David

@@ -1,3 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Anh là người Úc.":"../../am-ai/017fdc4bc917.mp3",
-"Kore|Thế ạ.":"../../am-ai/013e32ff9881.mp3"};
+"Kore|Em là sinh viên.":"../../am-ai/02b2afadb921.mp3",
+"Kore|Đây là anh Nam ạ.":"../../am-ai/03f9f4346f0e.mp3",
+"Kore|Thế ạ.":"../../am-ai/013e32ff9881.mp3",
+"Kore|Anh ấy nói: Tôi tên là David.":"../../am-ai/042fccac8ba8.mp3"};

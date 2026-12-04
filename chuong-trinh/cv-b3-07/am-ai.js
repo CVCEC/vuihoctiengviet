@@ -1,3 +1,4 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|tai":"../../am-ai/014af3097ab9.mp3",
+"Kore|Tôi thích câu này vì nó nhắc tôi nhớ ơn cha mẹ.":"../../am-ai/03b924bb91b7.mp3",
 "Kore|Hôm nay chúng ta học một câu ca dao quen thuộc với người Việt.":"../../am-ai/003a40c4f80a.mp3"};
