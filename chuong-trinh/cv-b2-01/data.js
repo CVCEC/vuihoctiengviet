@@ -14,7 +14,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 1', en: 'CVCEC Programme · Level 2 · Lesson 1' },
   ten: 'Tôi muốn gọi món', tenEn: 'I’d like to order',
   // 1. Nghe câu mục tiêu
-  mucTieu: { chu: 'Tôi gọi được món, hỏi và trả lời được về điều tôi muốn, thích, cần.', en: 'I can order food, and ask and answer about what I want, like and need.' },
+  mucTieu: { chu: 'Hôm nay tôi học: gọi món và nói điều mình muốn, thích, cần.', en: 'Today’s lesson: ordering food and saying what you want, like and need.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   // 2. Xem mẫu: hình động 2 giây ghép câu, rồi công thức và 3 câu mẫu
   mau: {

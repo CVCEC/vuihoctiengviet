@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b2-05', bac: 2, so: 5, chuDiem: 'thoi-tiet',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 5', en: 'CVCEC Programme · Level 2 · Lesson 5' },
   ten: 'Thời tiết bốn mùa', tenEn: 'Weather and seasons',
-  mucTieu: { chu: 'Tôi hiểu bản tin thời tiết ngắn và nói về thời tiết nơi tôi sống.', en: 'I can understand a short weather report and talk about the weather where I live.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nghe bản tin thời tiết ngắn và nói về thời tiết nơi mình sống.', en: 'Today’s lesson: listening to a short weather report and talking about the weather where you live.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Ngày mai', 'sẽ', 'mưa to.'],

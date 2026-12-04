@@ -7,7 +7,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 7', en: 'Level 0 for adults · Lesson 7' },
   ten: 'Anh là người Canada à?', tenEn: 'You’re Canadian, right?',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nghe 1, B0 · Nói 2, B0 · Nói 3)
-  mucTieu: { chu: 'Tôi hỏi lại cho chắc bằng “à” và trả lời được.', en: 'I can check what I think is true with “à”, and answer such questions.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hỏi lại cho chắc bằng “à” và cách trả lời.', en: 'Today’s lesson: checking what you think is true with “à”, and how to answer.' },
   kyNang: ['nghe', 'noi', 'doc'],
   // 2. Xem mẫu
   mau: {

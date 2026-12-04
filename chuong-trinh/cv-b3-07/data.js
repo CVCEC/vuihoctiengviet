@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b3-07', bac: 3, so: 7, chuDiem: 'ca-dao-tuc-ngu', nutEn: true,
   nhan: { vi: 'Chương trình CVCEC · Bậc 3 · Bài 7', en: 'CVCEC Programme · Level 3 · Lesson 7' },
   ten: 'Ca dao, tục ngữ về gia đình', tenEn: 'Folk verses and proverbs about family',
-  mucTieu: { chu: 'Tôi hiểu được nghĩa thường gặp của một số ca dao, tục ngữ quen thuộc về gia đình.', en: 'I can understand the usual meaning of some well-known folk verses and proverbs about family.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nghĩa thường gặp của một số ca dao, tục ngữ quen thuộc về gia đình.', en: 'Today’s lesson: the usual meaning of some well-known folk verses and proverbs about family.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Anh em', 'như thể', 'tay chân.'],

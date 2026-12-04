@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b3-04', bac: 3, so: 4, chuDiem: 'que-huong', nutEn: true,
   nhan: { vi: 'Chương trình CVCEC · Bậc 3 · Bài 4', en: 'CVCEC Programme · Level 3 · Lesson 4' },
   ten: 'Chuyến về quê', tenEn: 'A trip to the countryside',
-  mucTieu: { chu: 'Tôi kể được một chuyến đi và giải thích được lý do.', en: 'I can describe a trip and explain the reasons.' },
+  mucTieu: { chu: 'Hôm nay tôi học: kể về một chuyến đi và giải thích lý do.', en: 'Today’s lesson: describing a trip and explaining the reasons.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Vì', 'đường xa', 'nên', 'chúng tôi đi sớm.'],

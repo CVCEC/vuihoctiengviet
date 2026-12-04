@@ -7,7 +7,7 @@ const BAI_HOC = {
   ma: 'cv-b3-02', bac: 3, so: 2, chuDiem: 'le-tet', nutEn: true,
   nhan: { vi: 'Chương trình CVCEC · Bậc 3 · Bài 2', en: 'CVCEC Programme · Level 3 · Lesson 2' },
   ten: 'Trung thu và Rằm tháng Giêng', tenEn: 'Mid-Autumn and the first full moon',
-  mucTieu: { chu: 'Tôi so sánh được hai ngày lễ và kể được về một đồ vật mà tôi nhớ.', en: 'I can compare two festivals and talk about an object I remember.' },
+  mucTieu: { chu: 'Hôm nay tôi học: so sánh hai ngày lễ và kể về một đồ vật mình nhớ.', en: 'Today’s lesson: comparing two festivals and talking about an object you remember.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Chiếc đèn', 'mà', 'bà làm', 'rất đẹp.'],

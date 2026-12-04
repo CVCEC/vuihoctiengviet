@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 2', en: 'Level 1 for adults · Lesson 2' },
   ten: 'Gia đình tôi', tenEn: 'My family',
   // 1. Câu mục tiêu (đối chiếu B1 · Nói 1, B1 · Nghe 1)
-  mucTieu: { chu: 'Tôi giới thiệu được gia đình mình và nói được đồ vật này, kia là của ai.', en: 'I can introduce my family and say who this or that thing belongs to.' },
+  mucTieu: { chu: 'Hôm nay tôi học: giới thiệu gia đình và nói đồ vật này, kia là của ai.', en: 'Today’s lesson: introducing your family and saying who this or that thing belongs to.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Mẹ', 'của', 'tôi', 'là', 'giáo viên.'],

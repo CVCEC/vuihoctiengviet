@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 5', en: 'Level 0 for adults · Lesson 5' },
   ten: 'Số 0–100, số điện thoại', tenEn: 'Numbers 0–100, phone numbers',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nghe 2, B0 · Nói 3, B0 · Đọc 1)
-  mucTieu: { chu: 'Tôi nói và nghe được số từ 0 đến 100 và số điện thoại.', en: 'I can say and understand numbers from 0 to 100 and phone numbers.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đếm từ 0 đến 100 và đọc số điện thoại.', en: 'Today’s lesson: counting from 0 to 100 and saying phone numbers.' },
   kyNang: ['nghe', 'noi', 'doc'],
   // 2. Xem mẫu
   mau: {

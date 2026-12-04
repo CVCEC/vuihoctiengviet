@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 3', en: 'CVCEC Programme · Level 4 · Lesson 3' },
   ten: 'Sống giữa hai nền văn hoá', tenEn: 'Living between two cultures',
   // đối chiếu B4 · Nói 1, B4 · Nghe 2
-  mucTieu: { chu: 'Tôi trò chuyện tự nhiên và nhận ra thái độ của người nói.', en: 'I can chat naturally and recognise the speaker’s attitude.' },
+  mucTieu: { chu: 'Hôm nay tôi học: trò chuyện tự nhiên và nhận ra thái độ của người nói.', en: 'Today’s lesson: chatting naturally and recognising the speaker’s attitude.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Tôi', 'muốn', 'cái màu xanh', 'cơ!'],

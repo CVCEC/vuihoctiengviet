@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b2-09', bac: 2, so: 9, chuDiem: 'so-thich',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 9', en: 'CVCEC Programme · Level 2 · Lesson 9' },
   ten: 'Sở thích, thể thao', tenEn: 'Hobbies and sport',
-  mucTieu: { chu: 'Tôi nói được điều tôi thích và không thích, kèm lý do ngắn.', en: 'I can say what I like and don’t like, with a short reason.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nói điều mình thích, không thích và lý do ngắn.', en: 'Today’s lesson: saying what you like and don’t like, with a short reason.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Tôi', 'thích', 'bơi', 'hơn chạy.'],

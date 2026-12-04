@@ -6,7 +6,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 1 cho người lớn · Bài 4', en: 'Level 1 for adults · Lesson 4' },
   ten: 'Bao nhiêu tiền? Mấy giờ?', tenEn: 'How much? What time?',
   // 1. Câu mục tiêu (đối chiếu B1 · Nghe 2, B1 · Nói 2)
-  mucTieu: { chu: 'Tôi hỏi được giá tiền, giờ giấc và số lượng bằng “mấy” và “bao nhiêu”.', en: 'I can ask about prices, times and amounts with “mấy” and “bao nhiêu”.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hỏi giá tiền, giờ giấc, số lượng bằng “mấy” và “bao nhiêu”.', en: 'Today’s lesson: asking about prices, times and amounts with “mấy” and “bao nhiêu”.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Vé', 'bao nhiêu', 'tiền?'],

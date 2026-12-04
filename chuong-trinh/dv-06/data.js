@@ -7,7 +7,7 @@ const BAI_HOC = {
   ma: 'dv-06', bac: 'dv', so: 6, chuDiem: 'le-tet', tuyen: 'doc-viet', nutEn: true,
   nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 6', en: 'Reading & writing for speakers · Lesson 6' },
   ten: 'Đọc thiệp Tết', tenEn: 'Reading a Tết card',
-  mucTieu: { chu: 'Tôi đọc to và hiểu được lời chúc trên thiệp Tết.', en: 'I can read aloud and understand the wishes on a Tết card.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đọc to và hiểu lời chúc trên thiệp Tết.', en: 'Today’s lesson: reading aloud and understanding the wishes on a Tết card.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Chúc', 'ông bà', 'mạnh khoẻ'],

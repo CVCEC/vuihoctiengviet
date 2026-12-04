@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b3-09', bac: 3, so: 9, chuDiem: 'dao-duc', nutEn: true,
   nhan: { vi: 'Chương trình CVCEC · Bậc 3 · Bài 9', en: 'CVCEC Programme · Level 3 · Lesson 9' },
   ten: 'Theo bạn thì sao?', tenEn: 'What do you think?',
-  mucTieu: { chu: 'Tôi nêu được ý kiến và giải thích được lý do.', en: 'I can give my opinion and explain why.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nêu ý kiến và giải thích lý do.', en: 'Today’s lesson: giving your opinion and explaining why.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Tuy', 'bận', 'nhưng', 'tôi vẫn giúp.'],

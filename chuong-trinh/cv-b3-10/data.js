@@ -7,7 +7,7 @@ const BAI_HOC = {
   ma: 'cv-b3-10', bac: 3, so: 10, chuDiem: 'tho-ca', nutEn: true,
   nhan: { vi: 'Chương trình CVCEC · Bậc 3 · Bài 10 · Ôn tập', en: 'CVCEC Programme · Level 3 · Lesson 10 · Review' },
   ten: 'Đọc thơ, viết thư', tenEn: 'Reading poems, writing letters',
-  mucTieu: { chu: 'Tôi viết được thư kể lại việc đã xảy ra.', en: 'I can write a letter telling what happened.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết thư kể lại việc đã xảy ra.', en: 'Today’s lesson: writing a letter about something that happened.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Vì', 'nhớ bà', 'nên', 'con viết thư.'],

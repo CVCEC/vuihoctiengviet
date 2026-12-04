@@ -7,7 +7,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 6', en: 'Level 0 for adults · Lesson 6' },
   ten: 'Cảm ơn, xin lỗi, không sao', tenEn: 'Thank you, sorry, no problem',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nói 1, B0 · Nghe 1, B0 · Viết 1)
-  mucTieu: { chu: 'Tôi nói được cảm ơn, xin lỗi và trả lời lễ phép.', en: 'I can say thank you and sorry, and reply politely.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nói cảm ơn, xin lỗi và đáp lại lễ phép.', en: 'Today’s lesson: saying thank you and sorry, and replying politely.' },
   kyNang: ['nghe', 'doc', 'viet'],
   // 2. Xem mẫu
   mau: {

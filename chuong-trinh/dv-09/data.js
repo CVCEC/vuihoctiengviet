@@ -8,7 +8,7 @@ const BAI_HOC = {
   ma: 'dv-09', bac: 'dv', so: 9, chuDiem: 'viet-thu', tuyen: 'doc-viet', nutEn: true,
   nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 9', en: 'Reading & writing for speakers · Lesson 9' },
   ten: 'Viết thư cho bạn ở Việt Nam', tenEn: 'Writing to a friend in Vietnam',
-  mucTieu: { chu: 'Tôi viết được một bức thư ngắn 5–6 câu cho một người bạn.', en: 'I can write a short letter of 5–6 sentences to a friend.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết một bức thư ngắn 5–6 câu cho một người bạn.', en: 'Today’s lesson: writing a short letter of 5–6 sentences to a friend.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Mở đầu', 'Thân thư', 'Kết thư'],

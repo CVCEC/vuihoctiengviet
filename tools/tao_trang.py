@@ -58,7 +58,7 @@ KHUON = '''<!doctype html>
 <link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
 <script src="https://mau.cvcec.org/v1/cvcec-chung.js" defer></script>
 <script src="../../assets/js/song-ngu.js?v=1"></script>
-<script src="../../assets/js/song-ngu-chung.js?v=2"></script>
+<script src="../../assets/js/song-ngu-chung.js?v=5"></script>
 <link rel="stylesheet" href="../../assets/css/site.css?v=6">
 </head>
 <body data-ttv-nen="don-gian">

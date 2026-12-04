@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b2-04', bac: 2, so: 4, chuDiem: 'thoi-gian',
   nhan: { vi: 'Chương trình CVCEC · Bậc 2 · Bài 4', en: 'CVCEC Programme · Level 2 · Lesson 4' },
   ten: 'Hẹn gặp: ngày và giờ', tenEn: 'Making plans: days and times',
-  mucTieu: { chu: 'Tôi hẹn được ngày giờ và nói việc đã làm, đang làm, sẽ làm.', en: 'I can arrange a day and time, and say what I did, am doing and will do.' },
+  mucTieu: { chu: 'Hôm nay tôi học: hẹn ngày giờ và nói việc đã làm, đang làm, sẽ làm.', en: 'Today’s lesson: arranging a day and time, and saying what you did, are doing and will do.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Tôi', 'sẽ', 'gặp bạn', 'lúc bảy giờ.'],

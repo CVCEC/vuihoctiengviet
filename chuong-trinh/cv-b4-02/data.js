@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 2', en: 'CVCEC Programme · Level 4 · Lesson 2' },
   ten: 'Công nghệ và mạng xã hội', tenEn: 'Technology and social media',
   // đối chiếu B4 · Đọc 1, B4 · Viết 2
-  mucTieu: { chu: 'Tôi đọc bài báo và nêu được lợi, hại của một vấn đề.', en: 'I can read an article and explain the pros and cons of an issue.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đọc bài báo và nêu lợi, hại của một vấn đề.', en: 'Today’s lesson: reading an article and explaining the pros and cons of an issue.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['Điện thoại', 'không những để gọi', 'mà còn', 'để học.'],

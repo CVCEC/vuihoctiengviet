@@ -10,7 +10,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 2', en: 'Level 0 for adults · Lesson 2' },
   ten: 'Sáu thanh và bảng chữ cái', tenEn: 'Six tones and the alphabet',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nghe 1, B0 · Đọc 1, B0 · Viết 1)
-  mucTieu: { chu: 'Tôi nghe được sáu thanh và đánh vần được tên của tôi.', en: 'I can hear the six tones and spell my name.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nghe sáu thanh và đánh vần tên của mình.', en: 'Today’s lesson: hearing the six tones and spelling your name.' },
   kyNang: ['nghe', 'doc', 'viet'],
   // 2. Xem mẫu
   mau: {

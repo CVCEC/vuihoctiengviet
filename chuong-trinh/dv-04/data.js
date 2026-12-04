@@ -9,7 +9,7 @@ const BAI_HOC = {
   ma: 'dv-04', bac: 'dv', so: 4, chuDiem: 'mon-an', tuyen: 'doc-viet', nutEn: true,
   nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 4', en: 'Reading & writing for speakers · Lesson 4' },
   ten: 'Món ăn ở nhà', tenEn: 'Food at home',
-  mucTieu: { chu: 'Tôi viết đúng tên món ăn ở nhà, đúng ch, tr, s, x.', en: 'I can write the names of home dishes, spelling ch, tr, s and x correctly.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết tên món ăn ở nhà, đúng ch, tr, s, x.', en: 'Today’s lesson: writing the names of home dishes, spelling ch, tr, s and x correctly.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['trứng', 'chả', 'xôi'],

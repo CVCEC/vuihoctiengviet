@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b3-08', bac: 3, so: 8, chuDiem: 'ca-dao-tuc-ngu', nutEn: true,
   nhan: { vi: 'Chương trình CVCEC · Bậc 3 · Bài 8', en: 'CVCEC Programme · Level 3 · Lesson 8' },
   ten: 'Thành ngữ trong đời sống', tenEn: 'Idioms in everyday life',
-  mucTieu: { chu: 'Tôi nhận ra và dùng được vài thành ngữ quen thuộc trong câu.', en: 'I can recognise and use some common idioms in sentences.' },
+  mucTieu: { chu: 'Hôm nay tôi học: nhận ra và dùng vài thành ngữ quen thuộc trong câu.', en: 'Today’s lesson: recognising and using some common idioms in sentences.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Người', 'mà', 'tôi giúp', 'mới chân ướt chân ráo.'],

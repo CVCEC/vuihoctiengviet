@@ -8,7 +8,7 @@ const BAI_HOC = {
   nhan: { vi: 'Bậc 0 cho người lớn · Bài 10 · Ôn tập', en: 'Level 0 for adults · Lesson 10 · Review' },
   ten: 'Ôn tập: gặp đồng nghiệp mới', tenEn: 'Review: meeting a new colleague',
   // 1. Nghe câu mục tiêu (đối chiếu B0 · Nghe 1–2, B0 · Nói 2–3, B0 · Viết 1)
-  mucTieu: { chu: 'Tôi chào, giới thiệu mình và hỏi đồng nghiệp mới bằng tiếng Việt.', en: 'I can greet, introduce myself and ask a new colleague questions in Vietnamese.' },
+  mucTieu: { chu: 'Hôm nay tôi học: chào, giới thiệu mình và hỏi chuyện đồng nghiệp mới.', en: 'Today’s lesson: greeting, introducing yourself and talking with a new colleague.' },
   kyNang: ['nghe', 'doc', 'viet'],
   // 2. Xem mẫu
   mau: {

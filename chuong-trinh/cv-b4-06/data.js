@@ -9,7 +9,7 @@ const BAI_HOC = {
   nhan: { vi: 'Chương trình CVCEC · Bậc 4 · Bài 6', en: 'CVCEC Programme · Level 4 · Lesson 6' },
   ten: 'Thuyết trình ngắn', tenEn: 'A short presentation',
   // đối chiếu B4 · Nói 2
-  mucTieu: { chu: 'Tôi thuyết trình ngắn và trả lời được câu hỏi.', en: 'I can give a short presentation and answer questions.' },
+  mucTieu: { chu: 'Hôm nay tôi học: thuyết trình ngắn và trả lời câu hỏi.', en: 'Today’s lesson: giving a short presentation and answering questions.' },
   kyNang: ['nghe', 'noi', 'doc'],
   mau: {
     hinhDong: ['Trước hết,', 'ngoài ra,', 'cuối cùng,', 'tóm lại.'],

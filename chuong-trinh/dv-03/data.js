@@ -9,7 +9,7 @@ const BAI_HOC = {
   ma: 'dv-03', bac: 'dv', so: 3, chuDiem: 'chu-viet', tuyen: 'doc-viet', nutEn: true,
   nhan: { vi: 'Đọc – viết cho người đã nói được · Bài 3', en: 'Reading & writing for speakers · Lesson 3' },
   ten: 'Sáu thanh trên chữ', tenEn: 'Six tones on the page',
-  mucTieu: { chu: 'Tôi đặt đúng dấu thanh trên chữ, theo cách bỏ dấu kiểu mới.', en: 'I can put tone marks on words correctly, using the new placement style.' },
+  mucTieu: { chu: 'Hôm nay tôi học: đặt dấu thanh trên chữ theo cách bỏ dấu kiểu mới.', en: 'Today’s lesson: putting tone marks on words, using the new placement style.' },
   kyNang: ['nghe', 'doc', 'viet'],
   mau: {
     hinhDong: ['hoà', 'khoẻ', 'thuỷ'],

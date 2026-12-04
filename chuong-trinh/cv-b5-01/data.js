@@ -8,7 +8,7 @@ const BAI_HOC = {
   ma: 'cv-b5-01', bac: 5, so: 1, chuDiem: 'cong-viec',
   nhan: { vi: 'Chương trình CVCEC · Bậc 5 · Bài 1', en: 'CVCEC Programme · Level 5 · Lesson 1' },
   ten: 'Email trang trọng', tenEn: 'Formal emails',
-  mucTieu: { chu: 'Tôi viết được email trang trọng, xưng hô đúng vai, mở đầu và kết thư đúng phép.', en: 'I can write a formal email with the right forms of address, opening and closing.' },
+  mucTieu: { chu: 'Hôm nay tôi học: viết email trang trọng: xưng hô đúng vai, mở đầu và kết thư đúng phép.', en: 'Today’s lesson: writing a formal email with the right forms of address, opening and closing.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Kính gửi', 'Bà', 'Trưởng phòng', 'Nhân sự,'],

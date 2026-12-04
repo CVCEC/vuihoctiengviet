@@ -6,7 +6,7 @@ const BAI_HOC = {
   ma: 'cv-b3-06', bac: 3, so: 6, chuDiem: 'dao-duc', nutEn: true,
   nhan: { vi: 'Chương trình CVCEC · Bậc 3 · Bài 6', en: 'CVCEC Programme · Level 3 · Lesson 6' },
   ten: 'Đến chơi nhà người Việt', tenEn: 'Visiting a Vietnamese home',
-  mucTieu: { chu: 'Tôi chào hỏi, khen, nhận lời mời và cảm ơn đúng phép lịch sự khi đến chơi nhà.', en: 'I can greet, compliment, accept invitations and thank people politely when visiting a home.' },
+  mucTieu: { chu: 'Hôm nay tôi học: chào hỏi, khen, nhận lời mời và cảm ơn đúng phép lịch sự khi đến chơi nhà.', en: 'Today’s lesson: greeting, complimenting, accepting invitations and thanking people politely when visiting a home.' },
   kyNang: ['nghe', 'noi', 'doc', 'viet'],
   mau: {
     hinhDong: ['Hoa lan', 'đẹp quá', 'bác', 'nhỉ!'],
