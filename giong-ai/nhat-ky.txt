@@ -1,56 +1,20 @@
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-1.00  hai cân cam  |  hai cân cam
-1.00  Cho tôi một ly cà phê sữa đá.  |  Cho tôi một ly cà phê sữa đá.
-1.00  Anh uống thuốc chưa?  |  Anh uống thuốc chưa?
-0.33  hát karaoke  |  hát gà ra ok.
-1.00  Sau khi tan làm, chị ấy đi chợ.  |  Sau khi tan làm, chị ấy đi chợ
-1.00  Xoài rẻ hơn nho.  |  xoài rẻ hơn nho.
-1.00  Trước khi ăn, người nhỏ tuổi mời người lớn.  |  Trước khi ăn, người nhỏ tuổi mời người lớn.
-1.00  Tôi thường tắm trước khi đi ngủ.  |  Tôi thường tắm trước khi đi ngủ.
-1.00  Cam có ngọt bằng quýt không?  |  Cam có ngọt bằng quýt không?
-1.00  Mình kể được một ngày của mình theo thứ tự.  |  Mình kể được một ngày của mình theo thứ tự.
-1.00  Nhiều người Việt uống cà phê trước khi đi làm.  |  nhiều người Việt uống cà phê trước khi đi làm
-1.00  Táo đắt hơn chuối.  |  Táo đắt hơn chuối
-0.88  Đi thẳng, đến ngã tư thì rẽ trái.  |  Đi thẳng, đến ngã tư thì dễ trái
-1.00  Xin lỗi, nhà vệ sinh ở đâu ạ? – Ở cuối hành lang, bên trái.  |  Xin lỗi! Nhà vệ sinh ở đâu ạ? Ở cuối hành lang, bên trái
-0.00  rau  |  Zau!
-1.00  Cuối tuần, Hoa thích đi bơi.  |  Cuối tuần, Hoa thích đi bơi
-1.00  Bác sĩ dặn: chị cần uống thuốc ngày ba lần.  |  Bác sĩ dặn, chị cần uống thuốc ngày ba lần.
-0.00  nho  |  Nhớ like và subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn
-0.00  trứng  |  chung
-1.00  Anh ấy thích đạp xe hơn đi bộ.  |  Anh ấy thích đạp xe hơn đi bộ
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-1.00  15 độ  |  15 độ
-1.00  Phở là món ăn sáng quen thuộc của người Hà Nội.  |  Phở là món ăn sáng quen thuộc của người Hà Nội.
-1.00  5 độ  |  5 độ
-0.92  Mỗi ghe treo hàng lên “cây bẹo” để khách nhìn từ xa.  |  Mỗi ghe treo hàng lên cây bèo để khách nhìn từ xa.
-0.00  tuyết  |  Do it!
-1.00  nghỉ ngơi  |  Nghỉ ngơi
-0.83  Hôm nay ấm hơn hôm qua.  |  Hôm nay ẩm hơn hôm qua.
-1.00  Mình gặp nhau lúc bảy giờ tối nhé.  |  Mình gặp nhau lúc 7 giờ tối nhé!
-1.00  Anh ấy thích bơi hơn chạy.  |  Anh ấy thích bơi hơn chạy
-0.71  Sau khi ăn tối, tôi đọc sách.  |  Sau khi anh tuổi, tôi đọc sách.
-0.92  Người chơi dùng chân giữ quả cầu bay trên không, không để rơi.  |  Người chơi dùng chân giữ quả cầu bay trên không, không để dôi.
-1.00  Chủ nhật tuần sau, chúng tôi sẽ đi Hội An.  |  Chủ nhật tuần sau, chúng tôi sẽ đi Hội An.
-0.91  Em uống thuốc chưa? – Em uống rồi ạ, sau bữa trưa.  |  Em uống thuốc chưa? Em uống rồi ạ, sau bữa chưa?
-1.00  Thứ bảy này chúng ta sẽ đi xem phim.  |  Thứ 7 này, chúng ta sẽ đi xem phim.
-0.90  Xin lỗi, cho tôi hỏi bưu điện ở đâu ạ?  |  Xin lỗi, cho tôi hỏi bu điện ở đâu ạ?
-1.00  Chúng tôi cần mua hai cân xoài.  |  Chúng tôi cần mua hai cân xoài.
-1.00  tốt nghiệp  |  Tốt nghiệp
-0.00  đi ngủ  |  Lì ngũ
-1.00  Cam đắt bằng quýt.  |  cam đắt bằng quýt
-1.00  nấu cơm  |  nấu cơm
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-Lô 20 câu có đoạn cắt hỏng (Tết: đoạn quá ngắn) – chia đôi để đọc lại
-1.00  Chiều nay có mưa rào và gió mạnh.  |  Chiều nay có mưa rào và gió mạnh.
-1.00  Tết  |  Tết
-1.00  Nhiều phố ở phố cổ Hà Nội mang tên một nghề: Hàng Bạc, Hàng Đường, Hàng Mã.  |  Nhiều phố ở phố cổ Hà Nội mang tên một nghề Hàng Bạc, Hàng Đường, Hàng Mã
-1.00  “An khang thịnh vượng”: bình an, khoẻ mạnh, làm ăn phát đạt.  |  An khang thịnh vượng Bình an, khỏe mạnh, làm ăn phát đạt
-1.00  Bác sĩ nói: ông cần uống nhiều nước.  |  Bác sĩ nói, ông cần uống nhiều nước.
-1.00  trên tầng ba  |  trên tầng 3.
-0.50  đau răng  |  Đau dăng
-1.00  Chúc hai bạn trăm năm hạnh phúc!  |  Chúc hai bạn trăm năm hạnh phúc!
-1.00  Anh ấy tập thể dục sau khi thức dậy.  |  Anh ấy tập thể dục sau khi thức dậy.
-1.00  Bà đi ngủ lúc chín giờ. Nhớ gọi điện cho bà trước khi bà đi ngủ nhé!  |  Bà đi ngủ lúc 9 giờ, nhớ gọi điện cho bà trước khi bà đi ngủ nhé.
+1.00  Trời dần tối, những ngọn đèn dầu lần lượt thắp lên.  |  Trời dần tối, những ngọn đèn dầu lần lượt thắp lên.
+1.00  Tuy công việc bận nhưng con vẫn ăn uống đầy đủ.  |  Tuy công việc bận, nhưng con vẫn ăn uống đầy đủ.
+1.00  Thứ nhất, người học tiết kiệm được thời gian đi lại.  |  Thứ nhất, người học tiết kiệm được thời gian đi lại.
+1.00  Số điện thoại của chị là bao nhiêu?  |  Số điện thoại của chị là bao nhiêu?
+1.00  Hôm nay chúng ta học một câu ca dao quen thuộc với người Việt.  |  Hôm nay chúng ta học một câu ca dao quen thuộc với người Việt.
+1.00  Giữ tiếng cần thời gian và sự kiên nhẫn, đúng là mưa dầm thấm lâu.  |  giữ tiếng, cần thời gian và sự kiên nhẫn, đúng là mưa dầm thấm lâu.
+1.00  Hôm nay tôi học: đọc, tóm tắt bài giới thiệu lịch sử và thuyết minh ngắn về một mốc lịch sử.  |  Hôm nay tôi học, đọc, tóm tắt bài giới thiệu lịch sử và thuyết minh ngắn về một mốc lịch sử.
+0.86  Hôm nay tôi học: viết một đoạn nhật ký và tự soát chính tả.  |  Hôm nay tôi học, viết một đoạn nhật ký và tự xót chính ta.
+1.00  Chẳng hạn, một người đọc mỗi ngày có thể đọc hết hơn mười cuốn sách một năm.  |  Chẳng hạn một người đọc mỗi ngày có thể đọc hết hơn 10 cuốn sách một năm.
+0.96  Từ ngày sang đây học rồi đi làm, tôi đã quen với những món đồ mua vội trên mạng, mặc vài lần rồi bỏ.  |  Từ ngày sang đây học rồi đi làm, tôi đã quen với những món đồ mua vội trên mạng, mặc vài lần rồi bò."
+1.00  một quả cam  |  Một quả cam
+1.00  năm 1802  |  năm 1802.
+0.67  A lô, chị Hoa đây.  |  Ano! Chị Hoa đây!
+1.00  Ông tôi thích ăn chè đậu xanh.  |  Ông tôi thích ăn chè đậu xanh.
+1.00  Tuần sau là sinh nhật bà.  |  Tuần sau là sinh nhật bà
+1.00  Có ý kiến cho rằng học tiếng qua phim ảnh hiệu quả hơn học trên lớp.  |  có ý kiến cho rằng học tiếng qua phim ảnh hiệu quả hơn học trên lớp.
+1.00  Phòng họp ở đâu ạ?  |  Phòng họp ở đâu ạ?
+0.86  Tối đến, cả nhà cùng xem phim.  |  Tôi đến, cả nhà cùng xem phim.
+1.00  Đây là ảnh cả nhà mình chụp hôm Tết.  |  Đây là ảnh cả nhà mình chụp hôm Tết
+1.00  Em chưa lau nhà, em mới dọn giường thôi.  |  Em chưa lau nhà, em mới dọn giường thôi.

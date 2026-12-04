@@ -1,2 +1,2 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {};
+var AM_AI = {"Kore|Hôm nay chúng ta học một câu ca dao quen thuộc với người Việt.":"../../am-ai/003a40c4f80a.mp3"};
