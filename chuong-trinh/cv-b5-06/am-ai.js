@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Trời dần tối, những ngọn đèn dầu lần lượt thắp lên.":"../../am-ai/00017f54c3b9.mp3",
 "Kore|Cô giáo cho biết rằng ngày mai lớp sẽ đi thăm bảo tàng.":"../../am-ai/03648e4aecbc.mp3",
+"Kore|Kèm theo là mảnh giấy với nét chữ run run của mẹ.":"../../am-ai/0513548e183c.mp3",
 "Kore|Từ ngày sang đây học rồi đi làm, tôi đã quen với những món đồ mua vội trên mạng, mặc vài lần rồi bỏ.":"../../am-ai/006c1c20703e.mp3",
 "Kore|Lời người mẹ “đan rộng một chút” ngầm nói rằng bà đã biết con nói dối, nhưng vẫn bao dung.":"../../am-ai/00ff6a300435.mp3",
 "Kore|Nét chữ nết người.":"../../am-ai/01c7bfe99e36.mp3"};

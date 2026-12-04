@@ -73,3 +73,13 @@ Lô 20 câu không cắt được, chia đôi để đọc lại
 1.00  Chị Lan nói rằng chị ấy sắp chuyển nhà.  |  Chị Lan nói rằng chị ấy sắp chuyển nhà.
 0.00  cửa chính  |  Cựa chín
 1.00  Tối nay mình đi ăn phở nhé!  |  Tối nay mình đi ăn phở nhé!
+1.00  Nhược điểm lớn nhất của căn nhà này là xa chợ và trường học.  |  Nhược điểm lớn nhất của căn nhà này là xa chợ và trường học
+1.00  Tôi hỏi: “Cái túi kia bao nhiêu tiền ạ?” Cô bán hàng nói: “Tám mươi nghìn.”  |  Tôi hỏi, cái túi kia bao nhiêu tiền ạ? Cô bán hàng nói, 80 nghìn
+0.83  Kèm theo là mảnh giấy với nét chữ run run của mẹ.  |  kèm theo là mảnh giấy với nét chữ giun giun của mẹ.
+1.00  những người trong nhà  |  Những người trong nhà
+1.00  Đọc sách giúp ta biết thêm nhiều điều. Ví dụ, đọc sách lịch sử giúp ta hiểu về một đất nước.  |  Đọc sách giúp ta biết thêm nhiều điều Ví dụ, đọc sách lịch sử giúp ta hiểu về một đất nước
+1.00  luận điểm  |  Luận điểm.
+1.00  Lan ơi, mua xong rồi, mình đi ăn phở nhé!  |  Lan ơi, mua xong rồi mình đi ăn phở nhé!
+1.00  Trời nắng to. Đừng quên đội mũ nhé!  |  Trời nắng to! Đừng quên đội mũ nhé!
+1.00  Em gái tôi thích vẽ tranh.  |  Em gái tôi thích vẽ tranh
+1.00  Thay mặt công ty, chúng tôi xin gửi lời cảm ơn chân thành đến Quý khách.  |  Thay mặt công ty, chúng tôi xin gửi lời cảm ơn chân thành đến quý khách.

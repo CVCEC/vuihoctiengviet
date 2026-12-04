@@ -1,3 +1,4 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|nhà":"../../am-ai/fe05a23a7c3f.mp3",
-"Kore|sách":"../../am-ai/e6e43364f9c9.mp3"};
+"Kore|sách":"../../am-ai/e6e43364f9c9.mp3",
+"Kore|những người trong nhà":"../../am-ai/051776b01fef.mp3"};
