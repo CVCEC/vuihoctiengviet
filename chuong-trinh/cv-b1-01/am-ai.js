@@ -1,3 +1,4 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Anh có muốn mua cái này không?":"../../am-ai/09e871cb67e6.mp3",
+var AM_AI = {"Kore|Chiều nay chúng mình đi chợ nhé! – Ừ, đi thôi.":"../../am-ai/0b1a38001912.mp3",
+"Kore|Anh có muốn mua cái này không?":"../../am-ai/09e871cb67e6.mp3",
 "Kore|A lô, chị Hoa đây.":"../../am-ai/00a60c8bdf60.mp3"};

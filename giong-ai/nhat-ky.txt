@@ -76,3 +76,13 @@ Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  làm ở nhà  |  làm ở nhà.
 1.00  Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.  |  Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.
 1.00  Ôi, em xin lỗi anh ạ.  |  Ôi! Em xin lỗi anh ạ!
+0.33  Mong thư bạn!  |  Mông thư bản
+1.00  Ông có khoẻ không ạ?  |  Ông có khỏe không ạ?
+1.00  Chiều nay chúng mình đi chợ nhé! – Ừ, đi thôi.  |  Chiều nay, chúng mình đi chợ nhé! Ừ, đi thôi!
+1.00  Tuy bạn ấy còn trẻ nhưng bạn ấy làm việc rất cẩn thận.  |  Tuy bạn ấy còn trẻ, nhưng bạn ấy làm việc rất cẩn thận.
+1.00  Cháu tên là Bông, năm nay cháu năm tuổi.  |  Cháu tên là Bông, năm nay cháu 5 tuổi.
+1.00  Thông báo, thông báo: sáng Chủ nhật, mời bà con ra dọn vệ sinh ngõ xóm.  |  Thông báo, thông báo, sáng chủ nhật, mời bà con ra dọn vệ sinh ngõ xóm.
+0.92  Phòng vé mở cửa từ năm giờ rưỡi sáng đến chín giờ tối.  |  Phòng vé mở cửa từ 5 giờ rưỡi sáng đến 9 giờ túi.
+0.86  Con chúc bà ngủ ngon! Mai con gọi cho bà ạ.  |  Con chúc bà ngủ ngon. May con gọi cho bà.
+1.00  Sophie: Năm năm rồi đấy! Lúc mới sang, tôi bị sốc văn hoá lắm.  |  Sophie, 5 năm rồi đấy, lúc mới sang tôi bị sốc văn hóa lắm.
+1.00  Hết gạo rồi! Chúng ta cần mua gạo ngay hôm nay.  |  Hết gạo rồi, chúng ta cần mua gạo ngay hôm nay
