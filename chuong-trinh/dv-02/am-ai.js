@@ -5,4 +5,5 @@ var AM_AI = {"Kore|Bà ngoại ngồi trên ghế.":"../../am-ai/0646b11a7f0b.mp
 "Kore|nghĩ":"../../am-ai/b2bc336b920a.mp3",
 "Kore|Em gái tôi thích vẽ tranh.":"../../am-ai/0569d3967ae7.mp3",
 "Kore|Cuối tuần, con ghé thăm ông bà.":"../../am-ai/02bd2f5bc822.mp3",
-"Kore|Đây là ảnh cả nhà mình chụp hôm Tết.":"../../am-ai/00e8ed776716.mp3"};
+"Kore|Đây là ảnh cả nhà mình chụp hôm Tết.":"../../am-ai/00e8ed776716.mp3",
+"Kore|Đứng sau ghế của ông là bố mẹ mình.":"../../am-ai/085ca429fb56.mp3"};

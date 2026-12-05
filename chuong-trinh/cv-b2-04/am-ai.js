@@ -6,6 +6,8 @@ var AM_AI = {"Kore|Hôm qua tôi đã gọi cho chị Mai.":"../../am-ai/08885b7
 "Kore|8 giờ tối":"../../am-ai/24ee726783ce.mp3",
 "Kore|thứ năm":"../../am-ai/4e5b3350becd.mp3",
 "Kore|ngày 5 tháng 3":"../../am-ai/2902b3ac0e21.mp3",
+"Kore|Tôi đang ở quán cà phê gần trường.":"../../am-ai/07b374f0d43a.mp3",
+"Kore|12 giờ 30 trưa":"../../am-ai/07e1092dfffc.mp3",
 "Kore|Chị có rảnh không? – Xin lỗi, bây giờ chị đang họp. Lát nữa chị gọi lại nhé.":"../../am-ai/1807e1b6700c.mp3",
 "Kore|Chủ nhật tuần sau, chúng tôi sẽ đi Hội An.":"../../am-ai/6f37f46b6767.mp3",
 "Kore|Đừng gọi anh ấy bây giờ, anh ấy đang lái xe.":"../../am-ai/0610a9a7e891.mp3",

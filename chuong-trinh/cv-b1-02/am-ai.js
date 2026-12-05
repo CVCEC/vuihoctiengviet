@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|ông":"../../am-ai/c028cf03cc31.mp3",
+var AM_AI = {"Kore|Cái túi này là của chị Lan.":"../../am-ai/086c3bbb0054.mp3",
+"Kore|ông":"../../am-ai/c028cf03cc31.mp3",
 "Kore|quyển sách":"../../am-ai/66ca2e166850.mp3",
 "Kore|Ngôi nhà kia là nhà của bố mẹ tôi.":"../../am-ai/074efa529750.mp3",
 "Kore|Chiếc áo này là của chồng tôi.":"../../am-ai/04635004f235.mp3"};

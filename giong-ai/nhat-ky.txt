@@ -31,3 +31,13 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.95  Thế nhưng các nghệ nhân vẫn làm việc một nắng hai sương, bền bỉ năm này qua năm khác.  |  Thế nhưng, các nghệ nhân vẫn làm việc một nắng hai xương, bền bỉ năm này qua năm khác.
 1.00  Ngôi nhà kia là nhà của bố mẹ tôi.  |  Ngôi nhà kia là nhà của bố mẹ tôi.
 0.58  Số điện thoại: không một hai, sáu sáu sáu, tám tám chín chín.  |  Số điện thoại 012-666-8899
+1.00  Đây là anh Nam.  |  Đây là anh Nam
+0.92  Anh Tom không phải là người Mỹ. Anh ấy là người Úc.  |  Anh Tôm không phải là người Mỹ, anh ấy là người Úc
+1.00  Tôi đang ở quán cà phê gần trường.  |  Tôi đang ở quán cà phê gần trường.
+0.91  Anh lau bàn chưa? – Lau rồi em ạ. Bàn sạch lắm.  |  Anh lau bàn chưa? Lâu rồi em ạ, bàn sạch lắm!
+1.00  12 giờ 30 trưa  |  12 giờ 30 trưa.
+1.00  Cho tôi ba cái bánh mì.  |  Cho tôi 3 cái bánh mì
+1.00  Tôi e rằng kế hoạch này hơi tốn kém.  |  Tôi e rằng kế hoạch này hơi tốn kém.
+1.00  một ly nước chanh  |  Một ly nước chanh
+1.00  Đứng sau ghế của ông là bố mẹ mình.  |  đứng sau ghế của ông là bố mẹ mình.
+1.00  Cái túi này là của chị Lan.  |  Cái túi này là của chị Lan
