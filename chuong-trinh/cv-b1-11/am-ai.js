@@ -1,3 +1,4 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|đá bóng":"../../am-ai/152d197fd87f.mp3",
+"Kore|ăn sô-cô-la":"../../am-ai/0688fe74224f.mp3",
 "Kore|Tối nay mình đi ăn phở nhé!":"../../am-ai/04be18b35d37.mp3"};

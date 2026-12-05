@@ -2,4 +2,5 @@
 var AM_AI = {"Kore|phở":"../../am-ai/20cfeb8f3d8e.mp3",
 "Kore|phố":"../../am-ai/6e720c522078.mp3",
 "Kore|sữa":"../../am-ai/b440bf0873d8.mp3",
-"Kore|nghĩ":"../../am-ai/b2bc336b920a.mp3"};
+"Kore|nghĩ":"../../am-ai/b2bc336b920a.mp3",
+"Kore|Thanh hỏi: mả. Giọng xuống rồi lên.":"../../am-ai/05f40f9a0d00.mp3"};

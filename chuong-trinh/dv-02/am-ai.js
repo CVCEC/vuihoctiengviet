@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|ông ngoại":"../../am-ai/f981aea15dfe.mp3",
+var AM_AI = {"Kore|Bà ngoại ngồi trên ghế.":"../../am-ai/0646b11a7f0b.mp3",
+"Kore|ông ngoại":"../../am-ai/f981aea15dfe.mp3",
 "Kore|ghế":"../../am-ai/a0a09b5a6a88.mp3",
 "Kore|nghĩ":"../../am-ai/b2bc336b920a.mp3",
 "Kore|Em gái tôi thích vẽ tranh.":"../../am-ai/0569d3967ae7.mp3",

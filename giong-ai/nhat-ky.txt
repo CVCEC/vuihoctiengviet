@@ -1,85 +1,21 @@
-1.00  Trời dần tối, những ngọn đèn dầu lần lượt thắp lên.  |  Trời dần tối, những ngọn đèn dầu lần lượt thắp lên.
-1.00  Tuy công việc bận nhưng con vẫn ăn uống đầy đủ.  |  Tuy công việc bận, nhưng con vẫn ăn uống đầy đủ.
-1.00  Thứ nhất, người học tiết kiệm được thời gian đi lại.  |  Thứ nhất, người học tiết kiệm được thời gian đi lại.
-1.00  Số điện thoại của chị là bao nhiêu?  |  Số điện thoại của chị là bao nhiêu?
-1.00  Hôm nay chúng ta học một câu ca dao quen thuộc với người Việt.  |  Hôm nay chúng ta học một câu ca dao quen thuộc với người Việt.
-1.00  Giữ tiếng cần thời gian và sự kiên nhẫn, đúng là mưa dầm thấm lâu.  |  giữ tiếng, cần thời gian và sự kiên nhẫn, đúng là mưa dầm thấm lâu.
-1.00  Hôm nay tôi học: đọc, tóm tắt bài giới thiệu lịch sử và thuyết minh ngắn về một mốc lịch sử.  |  Hôm nay tôi học, đọc, tóm tắt bài giới thiệu lịch sử và thuyết minh ngắn về một mốc lịch sử.
-0.86  Hôm nay tôi học: viết một đoạn nhật ký và tự soát chính tả.  |  Hôm nay tôi học, viết một đoạn nhật ký và tự xót chính ta.
-1.00  Chẳng hạn, một người đọc mỗi ngày có thể đọc hết hơn mười cuốn sách một năm.  |  Chẳng hạn một người đọc mỗi ngày có thể đọc hết hơn 10 cuốn sách một năm.
-0.96  Từ ngày sang đây học rồi đi làm, tôi đã quen với những món đồ mua vội trên mạng, mặc vài lần rồi bỏ.  |  Từ ngày sang đây học rồi đi làm, tôi đã quen với những món đồ mua vội trên mạng, mặc vài lần rồi bò."
-1.00  một quả cam  |  Một quả cam
-1.00  năm 1802  |  năm 1802.
-0.67  A lô, chị Hoa đây.  |  Ano! Chị Hoa đây!
-1.00  Ông tôi thích ăn chè đậu xanh.  |  Ông tôi thích ăn chè đậu xanh.
-1.00  Tuần sau là sinh nhật bà.  |  Tuần sau là sinh nhật bà
-1.00  Có ý kiến cho rằng học tiếng qua phim ảnh hiệu quả hơn học trên lớp.  |  có ý kiến cho rằng học tiếng qua phim ảnh hiệu quả hơn học trên lớp.
-1.00  Phòng họp ở đâu ạ?  |  Phòng họp ở đâu ạ?
-0.86  Tối đến, cả nhà cùng xem phim.  |  Tôi đến, cả nhà cùng xem phim.
-1.00  Đây là ảnh cả nhà mình chụp hôm Tết.  |  Đây là ảnh cả nhà mình chụp hôm Tết
-1.00  Em chưa lau nhà, em mới dọn giường thôi.  |  Em chưa lau nhà, em mới dọn giường thôi.
 Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  Chị Thu là giáo viên âm nhạc.  |  Chị Thu là giáo viên âm nhạc
-0.00  à  |  Ơ
-1.00  Lời người mẹ “đan rộng một chút” ngầm nói rằng bà đã biết con nói dối, nhưng vẫn bao dung.  |  Lời người mẹ đan rộng một chút, ngầm nói rằng bà đã biết con nói dối, nhưng vẫn bao dung.
-1.00  Vì nhớ cánh đồng lúa nên tôi về quê.  |  vì nhớ cánh đồng lúa nên tôi về quê.
-0.50  Thế ạ.  |  Thì ạ
-1.00  Vì nhà máy xả nước thải ra sông nên cá chết rất nhiều.  |  Vì nhà máy xả nước thải ra sông, nên cá chết rất nhiều.
-0.00  tai  |  Bye
-1.00  Chuyến đi mà tôi nhớ nhất là chuyến về quê bà nội ở Nam Định năm ngoái.  |  Chuyến đi mà tôi nhớ nhất là chuyến về quê Bà Nội ở Nam Định năm ngoái.
-1.00  Món quà mà tôi nhớ nhất là một hộp bánh dẻo.  |  Món quà mà tôi nhớ nhất là một hộp bánh dẻo
-0.43  mai chấm hoa a còng vidu chấm vê nờ  |  my.hoa a.vidu.vn
-1.00  Anh là người Úc.  |  Anh là người Úc
-1.00  Theo khảo sát của nhóm, khoảng 60% hộ gia đình có ít nhất một tủ sách.  |  Theo khảo sát của nhóm, khoảng 60% hộ gia đình có ít nhất một tủ sách.
-1.00  Tôi viết thư này để xin một cuộc hẹn vào tuần tới.  |  Tôi viết thư này, để xin một cuộc hẹn vào tuần tới.
-1.00  Tôi không thích chạy bộ, vì tôi thấy hơi mệt.  |  Tôi không thích chạy bộ, vì tôi thấy hơi mệt.
-1.00  Mình là Thảo đây. Lâu rồi bạn chưa viết thư cho mình đấy nhé!  |  Mình là Thảo đây, lâu rồi bạn chưa viết thư cho mình đấy nhé.
-0.75  Nét chữ nết người.  |  Nét chữ, nét người
-0.73  Chị Mai cần mua thịt, rau và ba quả dưa chuột.  |  chị Mai cần mua thịt sau phá ba quả sư chuột
-0.40  qua cầu rồi rẽ trái  |  qua cầu sùi sẽ cháy.
-1.00  Anh Minh nói: Không sao đâu, em.  |  Anh Minh nói, không sao đâu, em
-0.78  Bố mẹ tôi làm ruộng một nắng hai sương.  |  bố mẹ tôi làm dụng một nắng hai xương
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  Chị ấy bị mất ví trên xe buýt, nhưng có người trả lại.  |  Chị ấy bị mất ví trên xe buýt, nhưng có người trả lại.
-1.00  nhấn mạnh  |  Nhấn Mạnh
-1.00  Em là sinh viên.  |  Em là sinh viên
-1.00  Cuối tuần, con ghé thăm ông bà.  |  Cuối tuần, con ghé thăm ông bà.
-0.83  Bà ơi, con nhớ bà lắm!  |  Bà ơi, còn nhớ bà lắm!
-1.00  Bà ơi, bà có khoẻ không ạ?  |  Bà ơi, bà có khỏe không ạ?
-0.50  đi xuồng  |  đi suông
-0.83  Nếu ngày mai trời đẹp thì chúng tôi sẽ đi cắm trại.  |  Nếu ngày mai trời đẹp, thì chúng tôi sẽ đi cấm chạy.
-0.90  Ống khói nhà máy nhả khói đen suốt ngày đêm.  |  ống khói nhà máy, nhà khói đen suốt ngày đêm.
-1.00  ba mươi  |  Ba mươi
-1.00  Đây là con số đáng chú ý, vì câu lạc bộ có thể giúp giải quyết vấn đề này.  |  Đây là con số đáng chú ý. Vì câu lạc bộ có thể giúp giải quyết vấn đề này.
-1.00  Cô giáo cho biết rằng ngày mai lớp sẽ đi thăm bảo tàng.  |  Cô giáo cho biết rằng ngày mai lớp sẽ đi thăm bảo tàng.
-1.00  chỉ một chút  |  chỉ một chút
-1.00  Chị Hoa là trưởng phòng.  |  Chị Hoa là trưởng phòng.
-1.00  Tôi thích câu này vì nó nhắc tôi nhớ ơn cha mẹ.  |  Tôi thích câu này vì nó nhắc tôi nhớ ơn cha mẹ.
-0.00  Nga  |  Nha
-1.00  Đây là anh Nam ạ.  |  Đây là anh Nam ạ!
-1.00  Phòng khách có ba cái cửa sổ.  |  Phòng khách có 3 cái cửa sổ
-0.50  vé đứng  |  Vẽ đứng
-1.00  Anh ấy nói: Tôi tên là David.  |  Anh ấy nói Tôi tên là David
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 20 câu không cắt được, chia đôi để đọc lại
-1.00  rất bận  |  rất bận
-0.95  Tôi từng làm hướng dẫn viên cho một công ty lữ hành nhỏ, chuyên đón khách nói tiếng Anh và tiếng Pháp.  |  Tôi từng làm hướng dẫn viên cho một công ty lữ hành nhỏ chuyên đón khách đói tiếng Anh và tiếng Pháp.
-1.00  Hôm nay tôi học: đặt dấu thanh trên chữ theo cách bỏ dấu kiểu mới.  |  Hôm nay tôi học đặt dấu thanh trên chữ theo cách bỏ dấu kiểu mới.
-1.00  Vâng, chị điền phiếu đăng ký này nhé. Tên của chị là gì ạ?  |  Vâng! Chị Điền phiếu đăng ký này nhé! Tên của chị là gì ạ?
-1.00  Chiếc áo này là của chồng tôi.  |  Chiếc áo này là của chồng tôi.
-1.00  Tôi nhớ chuyến đi đó vì bà rất vui khi cả nhà về.  |  Tôi nhớ chuyến đi đó, vì bà rất vui khi cả nhà về."
-1.00  Cháu vào nhà đi, đừng đứng ngoài cửa nữa.  |  Cháu vào nhà đi, đừng đứng ngoài cửa nữa.
-1.00  Chị Lan nói rằng chị ấy sắp chuyển nhà.  |  Chị Lan nói rằng chị ấy sắp chuyển nhà.
-0.00  cửa chính  |  Cựa chín
-1.00  Tối nay mình đi ăn phở nhé!  |  Tối nay mình đi ăn phở nhé!
-1.00  Nhược điểm lớn nhất của căn nhà này là xa chợ và trường học.  |  Nhược điểm lớn nhất của căn nhà này là xa chợ và trường học
-1.00  Tôi hỏi: “Cái túi kia bao nhiêu tiền ạ?” Cô bán hàng nói: “Tám mươi nghìn.”  |  Tôi hỏi, cái túi kia bao nhiêu tiền ạ? Cô bán hàng nói, 80 nghìn
-0.83  Kèm theo là mảnh giấy với nét chữ run run của mẹ.  |  kèm theo là mảnh giấy với nét chữ giun giun của mẹ.
-1.00  những người trong nhà  |  Những người trong nhà
-1.00  Đọc sách giúp ta biết thêm nhiều điều. Ví dụ, đọc sách lịch sử giúp ta hiểu về một đất nước.  |  Đọc sách giúp ta biết thêm nhiều điều Ví dụ, đọc sách lịch sử giúp ta hiểu về một đất nước
-1.00  luận điểm  |  Luận điểm.
-1.00  Lan ơi, mua xong rồi, mình đi ăn phở nhé!  |  Lan ơi, mua xong rồi mình đi ăn phở nhé!
-1.00  Trời nắng to. Đừng quên đội mũ nhé!  |  Trời nắng to! Đừng quên đội mũ nhé!
-1.00  Em gái tôi thích vẽ tranh.  |  Em gái tôi thích vẽ tranh
-1.00  Thay mặt công ty, chúng tôi xin gửi lời cảm ơn chân thành đến Quý khách.  |  Thay mặt công ty, chúng tôi xin gửi lời cảm ơn chân thành đến quý khách.
+1.00  Văn Miếu được xây dựng vào năm 1070, dưới triều Lý.  |  Văn Miếu được xây dựng vào năm 1070 dưới Triều Lý.
+0.50  ví dụ  |  Ví du!
+1.00  nhắc lại  |  nhắc lại
+0.71  Thanh hỏi: mả. Giọng xuống rồi lên.  |  Thanh hỏi Mà Dọng xuống rồi lên
+1.00  Anh cứ trả lời vào email mà tôi đã gửi anh sáng nay, địa chỉ có ghi ở cuối thư.  |  Anh cứ trả lời vào email mà tôi đã gửi anh sáng nay, địa chỉ có ghi ở cuối thư.
+1.00  Đừng gọi anh ấy bây giờ, anh ấy đang lái xe.  |  Đừng gọi anh ấy bây giờ. Anh ấy đang lái xe.
+1.00  Chào bạn. Tôi là Linh.  |  Chào bạn, tôi là Linh.
+1.00  Bà dạy cháu làm bánh nhé.  |  Bà dạy cháu làm bánh nhé!
+0.00  rất vất vả  |  Dứt vứt và
+0.93  Không, chị chỉ cưỡi ngựa xem hoa thôi, vì lịch họp kín cả ba ngày.  |  Không, chị chỉ cưỡi ngụa xem hoa thôi, vì lịch họp kín cả 3 ngày.
+0.80  Bà ngoại ngồi trên ghế.  |  bà ngoại ngồi trên gí
+0.00  cửa sổ  |  Của sâu
+0.75  Con nhớ nhắn tin chúc mừng bà nhé.  |  Con nhớ nhánh tim chúc mừng bà nhé!
+0.86  Trong đầm gì đẹp bằng sen, Lá xanh bông trắng lại chen nhị vàng.  |  trong đầm dì đẹp bằng sen, lá xanh bông trắng lại trên nhị vàng.
+0.25  ăn sô-cô-la  |  ăn xúc u lá
+0.50  mời ăn hoa quả  |  Mùi ăn hoa quà
+1.00  Chúc bạn một năm vạn sự như ý.  |  Chúc bạn một năm vạn sự như ý!
+0.80  qua cầu rồi rẽ phải  |  Qua cầu rồi dễ phải
+0.86  Bưu điện ở bên cạnh trường học.  |  bu điện ở bên cạnh trường học.
+1.00  Vì nhà nghèo, nên chị phải nghỉ học từ năm mười hai tuổi.  |  Vì nhà nghèo nên chị phải nghỉ học từ năm 12 tuổi
