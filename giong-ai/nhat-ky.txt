@@ -63,3 +63,16 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.80  Chưa, tôi chưa đổ rác.  |  Chưa, tôi chưa đổ giác
 0.50  nước mía  |  Nước mìa
 1.00  Chị có con không? – Có, tôi có một con trai.  |  Chị có con không? Có, tôi có một con trai.
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.90  Buổi chiều, cả nhà ra vườn hái xoài, hái ổi.  |  Buổi chiều, cả nhà ra vườn hái xoài, hái ôi
+1.00  Anh có muốn mua cái này không?  |  Anh có muốn mua cái này không?
+1.00  Hôm nay tôi học: bàn luận một vấn đề bằng tiếng Việt, có dẫn chứng và phản biện.  |  Hôm nay tôi học, bàn luận một vấn đề bằng tiếng Việt, có dẫn chứng và phản biện.
+1.00  Bây giờ là bảy giờ sáng.  |  Bây giờ là bảy giờ sáng
+0.44  Không một hai, bốn năm sáu, ba không tám không.  |  012-456-3080
+1.00  Du khách được đề nghị giữ gìn vệ sinh chung.  |  du khách được đề nghị giữ gìn vệ sinh chung.
+1.00  Vì đường xa nên chúng tôi đi xe khách từ sáu giờ sáng.  |  vì đường xa nên chúng tôi đi xe khách từ 6 giờ sáng.
+1.00  làm ở nhà  |  làm ở nhà.
+1.00  Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.  |  Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.
+1.00  Ôi, em xin lỗi anh ạ.  |  Ôi! Em xin lỗi anh ạ!

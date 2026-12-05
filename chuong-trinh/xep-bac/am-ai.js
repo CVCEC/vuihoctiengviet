@@ -1,3 +1,4 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Đây là con mèo.":"../../am-ai/052d2ebd54d6.mp3",
+"Kore|Bây giờ là bảy giờ sáng.":"../../am-ai/0a15781c6ef2.mp3",
 "Kore|Nếu ngày mai trời đẹp thì chúng tôi sẽ đi cắm trại.":"../../am-ai/032bbe851359.mp3"};
