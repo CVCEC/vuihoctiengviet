@@ -9,4 +9,5 @@ var AM_AI = {"Kore|Bạn ơi, mình đã đến quán rồi. Bạn đang ở đ�
 "Kore|sinh nhật":"../../am-ai/1b944470da66.mp3",
 "Kore|tốt nghiệp":"../../am-ai/7911ffcbffdf.mp3",
 "Kore|Chúc hai bạn trăm năm hạnh phúc!":"../../am-ai/7f79e9e199a0.mp3",
+"Kore|Chào bạn, mình là Thảo đây.":"../../am-ai/089a3cb8dc29.mp3",
 "Kore|“An khang thịnh vượng”: bình an, khoẻ mạnh, làm ăn phát đạt.":"../../am-ai/7c8d3b79c2b8.mp3"};

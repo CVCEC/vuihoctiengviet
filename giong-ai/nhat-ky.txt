@@ -41,3 +41,25 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  một ly nước chanh  |  Một ly nước chanh
 1.00  Đứng sau ghế của ông là bố mẹ mình.  |  đứng sau ghế của ông là bố mẹ mình.
 1.00  Cái túi này là của chị Lan.  |  Cái túi này là của chị Lan
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.94  Kính gửi Ban điều hành, tôi trân trọng đề nghị mở thêm một lớp tiếng Việt buổi tối.  |  Kính gửi ban điều hành Tôi chân trọng đề nghị mở thêm một lớp tiếng Việt buổi tối
+1.00  Kế hoạch mà công ty đưa ra rất lớn, nhưng rồi đầu voi đuôi chuột.  |  Kế hoạch mà công ty đưa ra rất lớn, nhưng rồi đầu voi, đuôi chuột.
+1.00  Chào bạn, mình là Thảo đây.  |  Chào bạn! Mình là Thảo đây!
+1.00  “Tôi nghĩ khác một chút. Tuy giúp nhau là tốt nhưng không nên lúc nào cũng nhận lời.  |  Tôi nghĩ khác một chút. Tuy giúp nhau là tốt, nhưng không nên lúc nào cũng nhận lời.
+1.00  Tuy không đồng ý nhưng chị ấy vẫn lắng nghe ý kiến của tôi.  |  Tuy không đồng ý, nhưng chị ấy vẫn lắng nghe ý kiến của tôi.
+1.00  Ông có khoẻ không?  |  Ông có khỏe không?
+1.00  Hồi nhỏ, Trung thu là ngày lễ mà tôi mong nhất trong năm.  |  Hồi nhỏ, Trung Thu là ngày lễ mà tôi mong nhất trong năm.
+1.00  bà  |  Bà
+0.88  Hôm nay là ngày mấy? – Ngày hai mươi.  |  Hôm nay là ngày mới, ngày 20.
+0.00  bá  |  Bà
+1.00  Đừng mua nhiều quá nhé, mình cần hai cân thôi.  |  Đừng mua nhiều quá nhé, mình cần 2 cân thôi
+0.67  đi chân đất  |  Đi chân đật
+1.00  Bà nghe mẹ con nói con đang tập viết chữ Việt.  |  Bà nghe mẹ con nói con đang tập viết chữ Việt.
+1.00  Lớp học cuối tuần được hội người Việt tổ chức từ năm 1985.  |  lớp học cuối tuần được Hội Người Việt tổ chức từ năm 1985.
+0.50  đúng giờ  |  Đúng sờ
+1.00  Anh là quản lý à?  |  Anh là quản lý à?
+1.00  Xin cô nhắc lại ạ.  |  Xin cô nhắc lại ạ.
+0.80  Chưa, tôi chưa đổ rác.  |  Chưa, tôi chưa đổ giác
+0.50  nước mía  |  Nước mìa
+1.00  Chị có con không? – Có, tôi có một con trai.  |  Chị có con không? Có, tôi có một con trai.
