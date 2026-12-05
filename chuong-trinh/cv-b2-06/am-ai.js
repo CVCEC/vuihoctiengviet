@@ -11,6 +11,7 @@ var AM_AI = {"Kore|Xin lỗi, cho tôi hỏi bưu điện ở đâu ạ?":"../..
 "Kore|qua cầu rồi rẽ phải":"../../am-ai/06b89e6dce86.mp3",
 "Kore|Xin lỗi, cho tôi hỏi bệnh viện ở đâu ạ?":"../../am-ai/3220eea1e6bd.mp3",
 "Kore|Hiệu thuốc ở trong chợ.":"../../am-ai/00cf999a9a88.mp3",
+"Kore|Nhà vệ sinh ở trên tầng hai.":"../../am-ai/0735e832f9c1.mp3",
 "Kore|Vé tàu ở trong ví của tôi.":"../../am-ai/3f2812427287.mp3",
 "Kore|Xin lỗi, nhà vệ sinh ở đâu ạ? – Ở cuối hành lang, bên trái.":"../../am-ai/5e54d6de1231.mp3",
 "Kore|Nhiều phố ở phố cổ Hà Nội mang tên một nghề: Hàng Bạc, Hàng Đường, Hàng Mã.":"../../am-ai/7c36fbe49d4f.mp3",

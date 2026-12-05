@@ -19,3 +19,15 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.80  qua cầu rồi rẽ phải  |  Qua cầu rồi dễ phải
 0.86  Bưu điện ở bên cạnh trường học.  |  bu điện ở bên cạnh trường học.
 1.00  Vì nhà nghèo, nên chị phải nghỉ học từ năm mười hai tuổi.  |  Vì nhà nghèo nên chị phải nghỉ học từ năm 12 tuổi
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+0.90  Ngày xưa, có hai anh em mồ côi cha mẹ.  |  Ngày xưa, có hai anh em mổ côi cha mẹ.
+1.00  Đi xe đạp tốt cho sức khoẻ. Chẳng hạn, đạp xe ba mươi phút mỗi ngày giúp tim khoẻ hơn.  |  Đi xe đạp tốt cho sức khỏe. Chẳng hạn, đạp xe 30 phút mỗi ngày giúp tim khỏe hơn.
+1.00  Xe cứu thương, xe cứu hoả mà cần vào thì rất khó đấy.  |  Xe cứu thương, xe cứu hỏa mà cần vào thì rất khó đấy.
+1.00  Từ lúc trời còn tờ mờ, người các làng bên đã lũ lượt kéo về.  |  Từ lúc trời còn tờ mờ, người các làng bên đã lũ lượt kéo về.
+1.00  Nhìn chậu lan ngoài ban công, tôi khen: “Hoa lan đẹp quá bác nhỉ!”  |  Nhìn chậu lan ngoài ban công, tôi khen, hoa lan đẹp quá bác nhỉ!
+1.00  Tóm lại, đọc sách vẫn là thói quen cần được khuyến khích ở mọi lứa tuổi.  |  Tóm lại, đọc sách vẫn là thói quen cần được khuyến khích ở mọi lứa tuổi.
+1.00  Nhà vệ sinh ở trên tầng hai.  |  Nhà vệ sinh ở trên tầng 2
+0.95  Thế nhưng các nghệ nhân vẫn làm việc một nắng hai sương, bền bỉ năm này qua năm khác.  |  Thế nhưng, các nghệ nhân vẫn làm việc một nắng hai xương, bền bỉ năm này qua năm khác.
+1.00  Ngôi nhà kia là nhà của bố mẹ tôi.  |  Ngôi nhà kia là nhà của bố mẹ tôi.
+0.58  Số điện thoại: không một hai, sáu sáu sáu, tám tám chín chín.  |  Số điện thoại 012-666-8899
