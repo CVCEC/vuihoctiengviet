@@ -121,3 +121,24 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.50  Phong Nha – Kẻ Bàng  |  Phong Nha kể bằng
 0.95  Hôm nay tôi học: viết email trang trọng: xưng hô đúng vai, mở đầu và kết thư đúng phép.  |  Hôm nay tôi học, viết email trang trọng, sưng hô đúng vai, mở đầu và kết thư đúng phép.
 1.00  Chủ nhật  |  Chủ nhật
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Dự án mà phòng mình làm từ tháng trước sắp xong rồi.  |  Dự án mà phòng mình làm từ tháng trước sắp xong rồi
+1.00  một vé  |  Một vé
+0.00  trà  |  Chào!
+0.33  đi chăn trâu  |  Đi Chanh Châu
+0.82  Như vậy, cả hai bên đều có lí do hợp lí.  |  Như vậy, cả hai bên đều có lý do hợp lý.
+1.00  Phòng trọ này không những rộng mà còn có cửa sổ lớn.  |  Phòng trọ này không những rộng mà còn có cửa sổ lớn.
+0.89  Chiếc đèn mà bà làm cho tôi rất đẹp.  |  Chiếc đen mà bà làm cho tôi rất đẹp
+0.78  Đỉnh cao của thơ lục bát là Truyện Kiều của đại thi hào Nguyễn Du, dài 3254 câu.  |  Đỉnh cao của thơ lục bát là Chuyện Kiều của Đại thi Hào Nguyễn Du dài 3.254 câu.
+1.00  ba cái đĩa  |  Ba cái đĩa
+0.89  “Con ơi, bên ấy lạnh lắm phải không? Mẹ đan vội, chắc không đẹp bằng áo ngoài cửa hàng.”  |  Còn nơi, bên ấy lạnh lắm phải không? Mẹ đan vội, chắc không đẹp bằng áo ngoài cửa hàng.
+1.00  Tuần này mát hơn tuần trước.  |  tuần này mát hơn tuần trước.
+1.00  Kính thư.  |  Kính thư
+1.00  Tôi muốn mua ba quả cam.  |  Tôi muốn mua 3 quả cam
+0.67  Công cha như núi Thái Sơn.  |  Công tra như núi Thái Sôn
+1.00  một quả dừa  |  Một quả dừa.
+0.83  Con đường làng thay da đổi thịt, có cả xưởng trưng bày và lớp học cho du khách.  |  Còn đường làng thay ra đổi thịt, có cả xưởng chưng bày và lớp học cho du khách.
+0.60  Hờ, a, ha, huyền, Hà.  |  hờ, à, ha, huyền, ha
+0.93  Đề nghị các hộ gia đình nộp hồ sơ trước ngày 15 tháng 6.  |  đề nghị các hộ gia đình nộp hổ sơ trước ngày 15 tháng 6.
+1.00  Đây là bố của tôi.  |  Đây là bố của tôi
+1.00  Phương án nào cũng có cái lợi riêng, tôi cần xem thêm số liệu rồi mới quyết.  |  Phương án nào cũng có cái lợi riêng. Tôi cần xem thêm số liệu rồi mới quyết.

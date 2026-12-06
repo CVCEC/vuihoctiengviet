@@ -6,6 +6,7 @@ var AM_AI = {"Kore|đi chân đất":"../../am-ai/09411fd62b10.mp3",
 "Kore|hiểu biết hẹp":"../../am-ai/10e42351e5a6.mp3",
 "Kore|Kế hoạch mà công ty đưa ra rất lớn, nhưng rồi đầu voi đuôi chuột.":"../../am-ai/0896714f65bf.mp3",
 "Kore|con chuột":"../../am-ai/cd180e352fb1.mp3",
+"Kore|Dự án mà phòng mình làm từ tháng trước sắp xong rồi.":"../../am-ai/15151cc40dce.mp3",
 "Kore|Bố mẹ tôi làm ruộng một nắng hai sương.":"../../am-ai/029472e66ac5.mp3",
 "Kore|Không, chị chỉ cưỡi ngựa xem hoa thôi, vì lịch họp kín cả ba ngày.":"../../am-ai/0642f87208a3.mp3",
 "Kore|Người Việt hay nhắc câu này vào ngày Nhà giáo hai mươi tháng mười một.":"../../am-ai/1003ee66e5ad.mp3"};

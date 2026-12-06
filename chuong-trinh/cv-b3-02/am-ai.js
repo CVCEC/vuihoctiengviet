@@ -1,6 +1,8 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|phở":"../../am-ai/20cfeb8f3d8e.mp3",
+var AM_AI = {"Kore|Chiếc đèn mà bà làm cho tôi rất đẹp.":"../../am-ai/155c6356e531.mp3",
+"Kore|phở":"../../am-ai/20cfeb8f3d8e.mp3",
 "Kore|cây dừa":"../../am-ai/4680de16084e.mp3",
+"Kore|trà":"../../am-ai/15400f38a10a.mp3",
 "Kore|sữa":"../../am-ai/b440bf0873d8.mp3",
 "Kore|Món quà mà tôi nhớ nhất là một hộp bánh dẻo.":"../../am-ai/015d5cbc8286.mp3",
 "Kore|Tối nay, chiếc đèn mà chúng tôi làm sẽ sáng nhất.":"../../am-ai/12b100db8784.mp3",

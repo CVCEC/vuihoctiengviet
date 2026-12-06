@@ -1,3 +1,4 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Trong đầm gì đẹp bằng sen, Lá xanh bông trắng lại chen nhị vàng.":"../../am-ai/067bbd71e089.mp3",
-"Kore|Xa quê nhớ khói lam chiều, nhớ lời mẹ hát, nhớ diều trên đê.":"../../am-ai/148dca15801e.mp3"};
+"Kore|Xa quê nhớ khói lam chiều, nhớ lời mẹ hát, nhớ diều trên đê.":"../../am-ai/148dca15801e.mp3",
+"Kore|Đỉnh cao của thơ lục bát là Truyện Kiều của đại thi hào Nguyễn Du, dài 3254 câu.":"../../am-ai/156b6fd3d112.mp3"};

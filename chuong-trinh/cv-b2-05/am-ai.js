@@ -4,6 +4,7 @@ var AM_AI = {"Kore|Bây giờ trời đang mưa.":"../../am-ai/39710ea67511.mp3"
 "Kore|Mùa đông, Hà Nội lạnh hơn Thành phố Hồ Chí Minh.":"../../am-ai/273577e92723.mp3",
 "Kore|Chiều nay trời sẽ mưa.":"../../am-ai/2aa9a95aef0a.mp3",
 "Kore|Hôm nay ấm hơn hôm qua.":"../../am-ai/69b923934efe.mp3",
+"Kore|Tuần này mát hơn tuần trước.":"../../am-ai/159afc3b9784.mp3",
 "Kore|nắng":"../../am-ai/d2c7896a7a08.mp3",
 "Kore|mưa":"../../am-ai/fa2c08f5a7d7.mp3",
 "Kore|nhiều mây":"../../am-ai/1f3460cf1501.mp3",

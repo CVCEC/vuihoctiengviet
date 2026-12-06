@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|một cốc trà đá":"../../am-ai/1175d971c99c.mp3",
 "Kore|một ly nước chanh":"../../am-ai/0852d1f0d79b.mp3",
+"Kore|một quả dừa":"../../am-ai/16069b142089.mp3",
 "Kore|Cho tôi ba cái bánh mì.":"../../am-ai/080be223f8c1.mp3",
 "Kore|Chị ấy thích sinh tố bơ.":"../../am-ai/0cd4e84b8434.mp3",
 "Kore|Anh muốn uống gì ạ?":"../../am-ai/0d9381fde4ae.mp3",

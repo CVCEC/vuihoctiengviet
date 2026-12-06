@@ -2,6 +2,7 @@
 var AM_AI = {"Kore|xe máy":"../../am-ai/7ed7c2468578.mp3",
 "Kore|xe đạp":"../../am-ai/0e6e9968a1e7.mp3",
 "Kore|ô tô":"../../am-ai/3fee1f65097a.mp3",
+"Kore|trà":"../../am-ai/15400f38a10a.mp3",
 "Kore|cà phê":"../../am-ai/07893783a4c4.mp3",
 "Kore|rất bận":"../../am-ai/0439a49c85c9.mp3",
 "Kore|Anh có nuôi chó không? – Không, tôi nuôi một con mèo.":"../../am-ai/0bf6cf9e3ba9.mp3",
