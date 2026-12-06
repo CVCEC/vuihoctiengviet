@@ -1,2 +1,3 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Tôi e rằng kế hoạch này hơi tốn kém.":"../../am-ai/082edd76d482.mp3"};
+var AM_AI = {"Kore|Làm việc từ xa giúp tiết kiệm thời gian đi lại. Mặt khác, nhiều người lại thấy khó trao đổi với đồng nghiệp.":"../../am-ai/13a669ce6d27.mp3",
+"Kore|Tôi e rằng kế hoạch này hơi tốn kém.":"../../am-ai/082edd76d482.mp3"};

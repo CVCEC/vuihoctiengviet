@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Trời dần tối, những ngọn đèn dầu lần lượt thắp lên.":"../../am-ai/00017f54c3b9.mp3",
+var AM_AI = {"Kore|Gió bấc thổi rì rào qua rặng tre, mang theo cái lạnh đầu đông.":"../../am-ai/125ddbb1465f.mp3",
+"Kore|Trời dần tối, những ngọn đèn dầu lần lượt thắp lên.":"../../am-ai/00017f54c3b9.mp3",
 "Kore|Vì nhà nghèo, nên chị phải nghỉ học từ năm mười hai tuổi.":"../../am-ai/06f5266a7b00.mp3",
 "Kore|Cô giáo cho biết rằng ngày mai lớp sẽ đi thăm bảo tàng.":"../../am-ai/03648e4aecbc.mp3",
 "Kore|Mùa đông năm ấy, tôi nhận được một gói quà từ quê gửi sang Canada.":"../../am-ai/0f15cd18e09a.mp3",

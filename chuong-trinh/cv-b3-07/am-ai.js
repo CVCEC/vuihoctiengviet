@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|tai":"../../am-ai/014af3097ab9.mp3",
+var AM_AI = {"Kore|nước nguồn":"../../am-ai/12287ff964fa.mp3",
+"Kore|tai":"../../am-ai/014af3097ab9.mp3",
 "Kore|cửa chính":"../../am-ai/049cd7f7a467.mp3",
 "Kore|cửa sổ":"../../am-ai/066a8a38b1ef.mp3",
 "Kore|Tôi thích câu này vì nó nhắc tôi nhớ ơn cha mẹ.":"../../am-ai/03b924bb91b7.mp3",

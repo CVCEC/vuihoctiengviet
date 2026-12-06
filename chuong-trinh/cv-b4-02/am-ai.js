@@ -1,2 +1,3 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {};
+var AM_AI = {"Kore|Không nên đăng địa chỉ nhà lên mạng, vì đó là thông tin cá nhân của bạn.":"../../am-ai/134ef14d6033.mp3",
+"Kore|Điện thoại thông minh không những để gọi mà còn để chụp ảnh.":"../../am-ai/126f1b090191.mp3"};

@@ -3,4 +3,5 @@ var AM_AI = {"Kore|Tôi viết thư này để xin một cuộc hẹn vào tuầ
 "Kore|Xin chân thành cảm ơn Bà. Trân trọng, Lê Minh Anh":"../../am-ai/0f9df99a219b.mp3",
 "Kore|Thay mặt công ty, chúng tôi xin gửi lời cảm ơn chân thành đến Quý khách.":"../../am-ai/0570fad68145.mp3",
 "Kore|bà nội":"../../am-ai/a70e9cd7b51c.mp3",
+"Kore|Bà đề nghị dời cuộc họp sang chín giờ sáng thứ Ba tuần sau, tại phòng họp tầng năm của công ty.":"../../am-ai/120a148f1246.mp3",
 "Kore|Anh cứ trả lời vào email mà tôi đã gửi anh sáng nay, địa chỉ có ghi ở cuối thư.":"../../am-ai/06047bc0505f.mp3"};

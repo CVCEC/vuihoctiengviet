@@ -4,4 +4,5 @@ var AM_AI = {"Kore|một cốc trà đá":"../../am-ai/1175d971c99c.mp3",
 "Kore|Cho tôi ba cái bánh mì.":"../../am-ai/080be223f8c1.mp3",
 "Kore|Chị ấy thích sinh tố bơ.":"../../am-ai/0cd4e84b8434.mp3",
 "Kore|Anh muốn uống gì ạ?":"../../am-ai/0d9381fde4ae.mp3",
-"Kore|Chào anh chị, mời anh chị vào quán ạ.":"../../am-ai/10bf25f411cd.mp3"};
+"Kore|Chào anh chị, mời anh chị vào quán ạ.":"../../am-ai/10bf25f411cd.mp3",
+"Kore|Cà phê dừa là món đặc biệt của quán, giá ba mươi lăm nghìn.":"../../am-ai/121a345e25ca.mp3"};

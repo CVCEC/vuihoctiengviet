@@ -81,3 +81,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.91  Bia tiến sĩ được dựng từ năm 1484, dưới triều Lê.  |  Bia Tiến Sĩ được dựng từ năm 1484 dưới chiểu lê.
 0.94  Chị Hoa đang ăn kiêng, chị ấy chỉ cần một hộp rau trộn và một chai nước lọc.  |  Chị Hoa đang ăn kiêng. Chị ấy chỉ cần một hộp sâu trộn và một chai nước lọc.
 0.50  ăn sáng  |  Ấn sáng
+0.86  Ga gần lắm, mình đi bộ đi!  |  Gà gần lắm! Mình đi bộ đi!
+0.91  Bà đề nghị dời cuộc họp sang chín giờ sáng thứ Ba tuần sau, tại phòng họp tầng năm của công ty.  |  Bà đề nghị rời cuộc họp sang 9h sáng thứ 3 tuần sau tại phòng họp tầng 5 của công ty.
+1.00  Khu phố mình không có một chỗ nào cho trẻ con chơi cả.  |  khu phố mình không có một chỗ nào cho trẻ con chơi cả.
+1.00  Chị ấy là giáo viên.  |  Chị ấy là giáo viên.
+1.00  Cà phê dừa là món đặc biệt của quán, giá ba mươi lăm nghìn.  |  Cà phê dừa là món đặc biệt của quán, giá 35 nghìn.
+1.00  nước nguồn  |  Nước nguồn
+1.00  Tuần trước chị đã nói chuyện với em về lớp tiếng Việt cho nhóm bạn người Canada.  |  Tuần trước, chị đã nói chuyện với em về lớp tiếng Việt cho nhóm bạn người Canada.
+0.64  Gió bấc thổi rì rào qua rặng tre, mang theo cái lạnh đầu đông.  |  gió bức thủy dì rào qua dặng che, mang theo cái lạnh đầu đông.
+1.00  Điện thoại thông minh không những để gọi mà còn để chụp ảnh.  |  điện thoại thông minh không những để gọi mà còn để chụp ảnh.
+0.00  mời đặt câu hỏi  |  10 đạch cư hội
+1.00  Tối nay, chiếc đèn mà chúng tôi làm sẽ sáng nhất.  |  Tối nay, chiếc đèn mà chúng tôi làm sẽ sáng nhất.
+0.00  kế toán  |  ký đoạn
+1.00  Mỗi sản phẩm mang dấu ấn riêng của người thợ.  |  Mỗi sản phẩm mang dấu ấn riêng của người thợ.
+1.00  Mai xin bà dạy cách làm bánh.  |  Mai xin bà dạy cách làm bánh
+1.00  Sầu riêng là đắt nhất, một trăm hai mươi nghìn một ký.  |  Sầu riêng là đắt nhất, 120 nghìn một ký.
+0.91  Vì lúa đã chín nên cả làng ra đồng gặt lúa.  |  Vì lúa đã chín nên cả làng gia đồng gặt lúa.
+1.00  Đây là anh Daniel.  |  Đây là anh Daniel.
+1.00  Không nên đăng địa chỉ nhà lên mạng, vì đó là thông tin cá nhân của bạn.  |  Không nên đăng địa chỉ nhà lên mạng, vì đó là thông tin cá nhân của bạn.
+1.00  Mặt hồ lấp lánh dưới nắng sớm.  |  mặt hồ lấp lánh dưới nắng sớm.
+1.00  Làm việc từ xa giúp tiết kiệm thời gian đi lại. Mặt khác, nhiều người lại thấy khó trao đổi với đồng nghiệp.  |  làm việc từ xa giúp tiết kiệm thời gian đi lại. Mặt khác, nhiều người lại thấy khó trao đổi với đồng nghiệp.
