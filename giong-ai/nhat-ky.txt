@@ -18,3 +18,24 @@
 0.00  ăn phở  |  và phô
 1.00  Con mèo đang ngủ dưới gầm bàn.  |  Con mèo đang ngủ dưới gầm bàn.
 1.00  Anh muốn uống gì ạ?  |  Anh muốn uống gì ạ?
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.50  đi thẳng  |  lý thẳng
+1.00  Thuốc ho màu vàng, ngày uống ba lần, sáng, trưa, tối, mỗi lần một viên, sau khi ăn.  |  thuốc ho màu vàng, ngày uống 3 lần, sáng, trưa, tối, mỗi lần 1 viên, sau khi ăn
+0.50  Hội An  |  HÔI AN
+1.00  Tôi hoàn toàn đồng ý với chị Hằng.  |  Tôi hoàn toàn đồng ý với chị Hằng."
+1.00  Tôi rất thích ăn xoài. Ngày nào tôi cũng ăn.  |  Tôi rất thích ăn xoài, ngày nào tôi cũng ăn
+1.00  Bạn đã nhận được thiệp mời mình gửi qua email chưa?  |  Bạn đã nhận được thiệp mời mình gửi qua email chưa?
+1.00  Cuối tuần, phố đi bộ đông vui, nhộn nhịp.  |  Cuối tuần, phố đi bộ đông vui, nhộn nhịp.
+1.00  Vì ở thành phố lâu nên vợ tôi rất ngạc nhiên khi thấy trời đầy sao.  |  Vì ở thành phố Lâu, nên vợ tôi rất ngạc nhiên khi thấy trời đầy sao.
+0.80  Chủ nhật phòng khám nghỉ.  |  Chủ Nhật, phòng khám nghi
+1.00  Chúc em học hành tấn tới.  |  Chúc em học hành tấn tới!
+1.00  Nước biển càng ấm, bão càng mạnh.  |  Nước biển càng ấm, bão càng mạnh
+1.00  Đó là xe máy của bố tôi.  |  Đó là xe máy của bố tôi.
+1.00  Bây giờ, ai có câu hỏi thì xin mời ạ.  |  Bây giờ, ai có câu hỏi thì xin mời ạ
+1.00  Cuối tuần của bạn thế nào?  |  Cuối tuần của bạn thế nào?
+0.50  khói bụi  |  khỏi bụi.
+1.00  bảy mươi lăm  |  Bảy mươi lăm
+1.00  Tôi thích bơi hơn chạy bộ.  |  Tôi thích bơi hơn chạy bộ
+0.50  rửa xe  |  Rửa xay
+1.00  Mùa đông năm ấy, tôi nhận được một gói quà từ quê gửi sang Canada.  |  Mùa đông năm ấy, tôi nhận được một gói quà từ quê gửi sang Canada."
+1.00  Còn đây là chị Thu.  |  Còn đây là chị Thu

@@ -13,4 +13,5 @@ var AM_AI = {"Kore|Tôi bị đau đầu từ hôm qua.":"../../am-ai/0e50390662
 "Kore|nghỉ ngơi":"../../am-ai/69382d4fe0f4.mp3",
 "Kore|Em bị ho ba ngày rồi.":"../../am-ai/282297ce664a.mp3",
 "Kore|Chị đã đi khám chưa?":"../../am-ai/3d233ed15d36.mp3",
+"Kore|Thuốc ho màu vàng, ngày uống ba lần, sáng, trưa, tối, mỗi lần một viên, sau khi ăn.":"../../am-ai/0da605dd643a.mp3",
 "Kore|Khi trong nhà có người ốm, người Việt hay nấu cháo hành.":"../../am-ai/4bf3cd579212.mp3"};

@@ -1,2 +1,3 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {};
+var AM_AI = {"Kore|rửa xe":"../../am-ai/0efb9c40347a.mp3",
+"Kore|Cuối tuần của bạn thế nào?":"../../am-ai/0e7d63e9d1e4.mp3"};

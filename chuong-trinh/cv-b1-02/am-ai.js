@@ -5,4 +5,5 @@ var AM_AI = {"Kore|Cái túi này là của chị Lan.":"../../am-ai/086c3bbb005
 "Kore|quyển sách":"../../am-ai/66ca2e166850.mp3",
 "Kore|Ngôi nhà kia là nhà của bố mẹ tôi.":"../../am-ai/074efa529750.mp3",
 "Kore|Chiếc áo này là của chồng tôi.":"../../am-ai/04635004f235.mp3",
+"Kore|Đó là xe máy của bố tôi.":"../../am-ai/0e44ea4a0c65.mp3",
 "Kore|Cháu tên là Bông, năm nay cháu năm tuổi.":"../../am-ai/0b443d73f4c6.mp3"};

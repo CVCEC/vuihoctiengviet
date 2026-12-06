@@ -1,2 +1,3 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Chúc bạn một năm vạn sự như ý.":"../../am-ai/069b0cbafe20.mp3"};
+var AM_AI = {"Kore|Chúc em học hành tấn tới.":"../../am-ai/0e2f7f33941a.mp3",
+"Kore|Chúc bạn một năm vạn sự như ý.":"../../am-ai/069b0cbafe20.mp3"};
