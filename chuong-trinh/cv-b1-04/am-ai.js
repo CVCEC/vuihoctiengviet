@@ -1,2 +1,3 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Phòng vé mở cửa từ năm giờ rưỡi sáng đến chín giờ tối.":"../../am-ai/0bb2888cb031.mp3"};
+var AM_AI = {"Kore|Công ty anh có bao nhiêu nhân viên? – Khoảng hai trăm người.":"../../am-ai/0c24887142b2.mp3",
+"Kore|Phòng vé mở cửa từ năm giờ rưỡi sáng đến chín giờ tối.":"../../am-ai/0bb2888cb031.mp3"};

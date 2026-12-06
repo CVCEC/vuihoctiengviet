@@ -1,88 +1,20 @@
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  Văn Miếu được xây dựng vào năm 1070, dưới triều Lý.  |  Văn Miếu được xây dựng vào năm 1070 dưới Triều Lý.
-0.50  ví dụ  |  Ví du!
-1.00  nhắc lại  |  nhắc lại
-0.71  Thanh hỏi: mả. Giọng xuống rồi lên.  |  Thanh hỏi Mà Dọng xuống rồi lên
-1.00  Anh cứ trả lời vào email mà tôi đã gửi anh sáng nay, địa chỉ có ghi ở cuối thư.  |  Anh cứ trả lời vào email mà tôi đã gửi anh sáng nay, địa chỉ có ghi ở cuối thư.
-1.00  Đừng gọi anh ấy bây giờ, anh ấy đang lái xe.  |  Đừng gọi anh ấy bây giờ. Anh ấy đang lái xe.
-1.00  Chào bạn. Tôi là Linh.  |  Chào bạn, tôi là Linh.
-1.00  Bà dạy cháu làm bánh nhé.  |  Bà dạy cháu làm bánh nhé!
-0.00  rất vất vả  |  Dứt vứt và
-0.93  Không, chị chỉ cưỡi ngựa xem hoa thôi, vì lịch họp kín cả ba ngày.  |  Không, chị chỉ cưỡi ngụa xem hoa thôi, vì lịch họp kín cả 3 ngày.
-0.80  Bà ngoại ngồi trên ghế.  |  bà ngoại ngồi trên gí
-0.00  cửa sổ  |  Của sâu
-0.75  Con nhớ nhắn tin chúc mừng bà nhé.  |  Con nhớ nhánh tim chúc mừng bà nhé!
-0.86  Trong đầm gì đẹp bằng sen, Lá xanh bông trắng lại chen nhị vàng.  |  trong đầm dì đẹp bằng sen, lá xanh bông trắng lại trên nhị vàng.
-0.25  ăn sô-cô-la  |  ăn xúc u lá
-0.50  mời ăn hoa quả  |  Mùi ăn hoa quà
-1.00  Chúc bạn một năm vạn sự như ý.  |  Chúc bạn một năm vạn sự như ý!
-0.80  qua cầu rồi rẽ phải  |  Qua cầu rồi dễ phải
-0.86  Bưu điện ở bên cạnh trường học.  |  bu điện ở bên cạnh trường học.
-1.00  Vì nhà nghèo, nên chị phải nghỉ học từ năm mười hai tuổi.  |  Vì nhà nghèo nên chị phải nghỉ học từ năm 12 tuổi
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-0.90  Ngày xưa, có hai anh em mồ côi cha mẹ.  |  Ngày xưa, có hai anh em mổ côi cha mẹ.
-1.00  Đi xe đạp tốt cho sức khoẻ. Chẳng hạn, đạp xe ba mươi phút mỗi ngày giúp tim khoẻ hơn.  |  Đi xe đạp tốt cho sức khỏe. Chẳng hạn, đạp xe 30 phút mỗi ngày giúp tim khỏe hơn.
-1.00  Xe cứu thương, xe cứu hoả mà cần vào thì rất khó đấy.  |  Xe cứu thương, xe cứu hỏa mà cần vào thì rất khó đấy.
-1.00  Từ lúc trời còn tờ mờ, người các làng bên đã lũ lượt kéo về.  |  Từ lúc trời còn tờ mờ, người các làng bên đã lũ lượt kéo về.
-1.00  Nhìn chậu lan ngoài ban công, tôi khen: “Hoa lan đẹp quá bác nhỉ!”  |  Nhìn chậu lan ngoài ban công, tôi khen, hoa lan đẹp quá bác nhỉ!
-1.00  Tóm lại, đọc sách vẫn là thói quen cần được khuyến khích ở mọi lứa tuổi.  |  Tóm lại, đọc sách vẫn là thói quen cần được khuyến khích ở mọi lứa tuổi.
-1.00  Nhà vệ sinh ở trên tầng hai.  |  Nhà vệ sinh ở trên tầng 2
-0.95  Thế nhưng các nghệ nhân vẫn làm việc một nắng hai sương, bền bỉ năm này qua năm khác.  |  Thế nhưng, các nghệ nhân vẫn làm việc một nắng hai xương, bền bỉ năm này qua năm khác.
-1.00  Ngôi nhà kia là nhà của bố mẹ tôi.  |  Ngôi nhà kia là nhà của bố mẹ tôi.
-0.58  Số điện thoại: không một hai, sáu sáu sáu, tám tám chín chín.  |  Số điện thoại 012-666-8899
-1.00  Đây là anh Nam.  |  Đây là anh Nam
-0.92  Anh Tom không phải là người Mỹ. Anh ấy là người Úc.  |  Anh Tôm không phải là người Mỹ, anh ấy là người Úc
-1.00  Tôi đang ở quán cà phê gần trường.  |  Tôi đang ở quán cà phê gần trường.
-0.91  Anh lau bàn chưa? – Lau rồi em ạ. Bàn sạch lắm.  |  Anh lau bàn chưa? Lâu rồi em ạ, bàn sạch lắm!
-1.00  12 giờ 30 trưa  |  12 giờ 30 trưa.
-1.00  Cho tôi ba cái bánh mì.  |  Cho tôi 3 cái bánh mì
-1.00  Tôi e rằng kế hoạch này hơi tốn kém.  |  Tôi e rằng kế hoạch này hơi tốn kém.
-1.00  một ly nước chanh  |  Một ly nước chanh
-1.00  Đứng sau ghế của ông là bố mẹ mình.  |  đứng sau ghế của ông là bố mẹ mình.
-1.00  Cái túi này là của chị Lan.  |  Cái túi này là của chị Lan
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-0.94  Kính gửi Ban điều hành, tôi trân trọng đề nghị mở thêm một lớp tiếng Việt buổi tối.  |  Kính gửi ban điều hành Tôi chân trọng đề nghị mở thêm một lớp tiếng Việt buổi tối
-1.00  Kế hoạch mà công ty đưa ra rất lớn, nhưng rồi đầu voi đuôi chuột.  |  Kế hoạch mà công ty đưa ra rất lớn, nhưng rồi đầu voi, đuôi chuột.
-1.00  Chào bạn, mình là Thảo đây.  |  Chào bạn! Mình là Thảo đây!
-1.00  “Tôi nghĩ khác một chút. Tuy giúp nhau là tốt nhưng không nên lúc nào cũng nhận lời.  |  Tôi nghĩ khác một chút. Tuy giúp nhau là tốt, nhưng không nên lúc nào cũng nhận lời.
-1.00  Tuy không đồng ý nhưng chị ấy vẫn lắng nghe ý kiến của tôi.  |  Tuy không đồng ý, nhưng chị ấy vẫn lắng nghe ý kiến của tôi.
-1.00  Ông có khoẻ không?  |  Ông có khỏe không?
-1.00  Hồi nhỏ, Trung thu là ngày lễ mà tôi mong nhất trong năm.  |  Hồi nhỏ, Trung Thu là ngày lễ mà tôi mong nhất trong năm.
-1.00  bà  |  Bà
-0.88  Hôm nay là ngày mấy? – Ngày hai mươi.  |  Hôm nay là ngày mới, ngày 20.
-0.00  bá  |  Bà
-1.00  Đừng mua nhiều quá nhé, mình cần hai cân thôi.  |  Đừng mua nhiều quá nhé, mình cần 2 cân thôi
-0.67  đi chân đất  |  Đi chân đật
-1.00  Bà nghe mẹ con nói con đang tập viết chữ Việt.  |  Bà nghe mẹ con nói con đang tập viết chữ Việt.
-1.00  Lớp học cuối tuần được hội người Việt tổ chức từ năm 1985.  |  lớp học cuối tuần được Hội Người Việt tổ chức từ năm 1985.
-0.50  đúng giờ  |  Đúng sờ
-1.00  Anh là quản lý à?  |  Anh là quản lý à?
-1.00  Xin cô nhắc lại ạ.  |  Xin cô nhắc lại ạ.
-0.80  Chưa, tôi chưa đổ rác.  |  Chưa, tôi chưa đổ giác
-0.50  nước mía  |  Nước mìa
-1.00  Chị có con không? – Có, tôi có một con trai.  |  Chị có con không? Có, tôi có một con trai.
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-0.90  Buổi chiều, cả nhà ra vườn hái xoài, hái ổi.  |  Buổi chiều, cả nhà ra vườn hái xoài, hái ôi
-1.00  Anh có muốn mua cái này không?  |  Anh có muốn mua cái này không?
-1.00  Hôm nay tôi học: bàn luận một vấn đề bằng tiếng Việt, có dẫn chứng và phản biện.  |  Hôm nay tôi học, bàn luận một vấn đề bằng tiếng Việt, có dẫn chứng và phản biện.
-1.00  Bây giờ là bảy giờ sáng.  |  Bây giờ là bảy giờ sáng
-0.44  Không một hai, bốn năm sáu, ba không tám không.  |  012-456-3080
-1.00  Du khách được đề nghị giữ gìn vệ sinh chung.  |  du khách được đề nghị giữ gìn vệ sinh chung.
-1.00  Vì đường xa nên chúng tôi đi xe khách từ sáu giờ sáng.  |  vì đường xa nên chúng tôi đi xe khách từ 6 giờ sáng.
-1.00  làm ở nhà  |  làm ở nhà.
-1.00  Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.  |  Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.
-1.00  Ôi, em xin lỗi anh ạ.  |  Ôi! Em xin lỗi anh ạ!
-0.33  Mong thư bạn!  |  Mông thư bản
-1.00  Ông có khoẻ không ạ?  |  Ông có khỏe không ạ?
-1.00  Chiều nay chúng mình đi chợ nhé! – Ừ, đi thôi.  |  Chiều nay, chúng mình đi chợ nhé! Ừ, đi thôi!
-1.00  Tuy bạn ấy còn trẻ nhưng bạn ấy làm việc rất cẩn thận.  |  Tuy bạn ấy còn trẻ, nhưng bạn ấy làm việc rất cẩn thận.
-1.00  Cháu tên là Bông, năm nay cháu năm tuổi.  |  Cháu tên là Bông, năm nay cháu 5 tuổi.
-1.00  Thông báo, thông báo: sáng Chủ nhật, mời bà con ra dọn vệ sinh ngõ xóm.  |  Thông báo, thông báo, sáng chủ nhật, mời bà con ra dọn vệ sinh ngõ xóm.
-0.92  Phòng vé mở cửa từ năm giờ rưỡi sáng đến chín giờ tối.  |  Phòng vé mở cửa từ 5 giờ rưỡi sáng đến 9 giờ túi.
-0.86  Con chúc bà ngủ ngon! Mai con gọi cho bà ạ.  |  Con chúc bà ngủ ngon. May con gọi cho bà.
-1.00  Sophie: Năm năm rồi đấy! Lúc mới sang, tôi bị sốc văn hoá lắm.  |  Sophie, 5 năm rồi đấy, lúc mới sang tôi bị sốc văn hóa lắm.
-1.00  Hết gạo rồi! Chúng ta cần mua gạo ngay hôm nay.  |  Hết gạo rồi, chúng ta cần mua gạo ngay hôm nay
+1.00  Anh  |  Anh
+1.00  Anh có nuôi chó không? – Không, tôi nuôi một con mèo.  |  Anh có nuôi chó không? Không, tôi nuôi một con mèo
+1.00  hai mươi  |  20
+1.00  kết bài  |  Kết bài
+1.00  Trời mưa nên tôi ở nhà.  |  Trời mưa nên tôi ở nhà.
+1.00  Công ty anh có bao nhiêu nhân viên? – Khoảng hai trăm người.  |  Công ty anh có bao nhiêu nhân viên? Khoảng 200 người
+0.83  Người anh bị rơi xuống biển.  |  người Anh bị rôi xuống biển.
+0.89  Con cảm ơn bà ạ.  |  Con cảm ơn bà.
+1.00  Tôi đi ngủ lúc mười một giờ.  |  Tôi đi ngủ lúc 11 giờ.
+1.00  Chị ấy thích sinh tố bơ.  |  Chị ấy thích sinh tố bơ
+1.00  Vào cuối tuần, bảo tàng còn có biểu diễn múa rối nước bên một cái ao nhỏ.  |  Vào cuối tuần, bảo tàng còn có biểu diễn múa rối nước bên một cái ao nhỏ.
+1.00  Chỗ thứ hai là nhà riêng ở ngoại thành, rộng gấp đôi, có cả sân nhỏ, mà chỉ năm triệu.  |  Chỗ thứ hai là nhà riêng ở ngoại thành, rộng gấp đôi, có cả sân nhỏ mà chỉ 5 triệu.
+1.00  Em bị lạc đường hôm qua.  |  Em bị lạc đường hôm qua
+0.92  Đừng làm ếch ngồi đáy giếng, hãy đi xa để biết thêm.  |  Đừng làm ếch ngồi đáy diễn, hãy đi xa để biết thêm.
+1.00  Ổi cũng hai mươi nghìn, giá bằng chuối.  |  Ổi cũng 20 nghìn, giá bằng chuối.
+1.00  chiếc xe đạp  |  chiếc xe đạp
+1.00  Lan nói: Thế à? Chị gái tôi sống ở Canada.  |  Lan nói, Thế à, chị gái tôi sống ở Canada.
+0.00  ăn phở  |  và phô
+1.00  Con mèo đang ngủ dưới gầm bàn.  |  Con mèo đang ngủ dưới gầm bàn.
+1.00  Anh muốn uống gì ạ?  |  Anh muốn uống gì ạ?

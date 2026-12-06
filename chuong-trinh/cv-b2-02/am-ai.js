@@ -11,4 +11,5 @@ var AM_AI = {"Kore|Xoài rẻ hơn nho.":"../../am-ai/56846feca8a8.mp3",
 "Kore|hai cân cam":"../../am-ai/549cfd2ea3b3.mp3",
 "Kore|Táo đắt hơn chuối.":"../../am-ai/5ce67950d979.mp3",
 "Kore|Cam có ngọt bằng quýt không?":"../../am-ai/5add23b73630.mp3",
+"Kore|Ổi cũng hai mươi nghìn, giá bằng chuối.":"../../am-ai/0d32800f3a17.mp3",
 "Kore|Mỗi ghe treo hàng lên “cây bẹo” để khách nhìn từ xa.":"../../am-ai/68499d5a9cb0.mp3"};

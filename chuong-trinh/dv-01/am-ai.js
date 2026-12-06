@@ -1,3 +1,4 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|kem":"../../am-ai/54f3db3dd855.mp3",
+"Kore|Con cảm ơn bà ạ.":"../../am-ai/0ca0f0400be1.mp3",
 "Kore|Bà nghe mẹ con nói con đang tập viết chữ Việt.":"../../am-ai/0968b80af149.mp3"};
