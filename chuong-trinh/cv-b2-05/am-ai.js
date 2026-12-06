@@ -11,5 +11,6 @@ var AM_AI = {"Kore|Bây giờ trời đang mưa.":"../../am-ai/39710ea67511.mp3"
 "Kore|tuyết":"../../am-ai/6915f80416c3.mp3",
 "Kore|5 độ":"../../am-ai/67e01cf0e434.mp3",
 "Kore|15 độ":"../../am-ai/6796843a388a.mp3",
+"Kore|Thành phố Hồ Chí Minh nóng nhất cả nước, ba mươi bốn độ.":"../../am-ai/14d0286656ec.mp3",
 "Kore|Ở miền Nam, mùa mưa thường từ tháng năm đến tháng mười một.":"../../am-ai/3515f9aed276.mp3",
 "Kore|Mưa rào hay đến vào buổi chiều, rồi tạnh rất nhanh.":"../../am-ai/2b1dfe1a8691.mp3"};

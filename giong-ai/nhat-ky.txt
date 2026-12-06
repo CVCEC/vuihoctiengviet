@@ -101,3 +101,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Không nên đăng địa chỉ nhà lên mạng, vì đó là thông tin cá nhân của bạn.  |  Không nên đăng địa chỉ nhà lên mạng, vì đó là thông tin cá nhân của bạn.
 1.00  Mặt hồ lấp lánh dưới nắng sớm.  |  mặt hồ lấp lánh dưới nắng sớm.
 1.00  Làm việc từ xa giúp tiết kiệm thời gian đi lại. Mặt khác, nhiều người lại thấy khó trao đổi với đồng nghiệp.  |  làm việc từ xa giúp tiết kiệm thời gian đi lại. Mặt khác, nhiều người lại thấy khó trao đổi với đồng nghiệp.
+0.88  Cô đọc chậm, các bạn đọc theo cô.  |  Cô đọc trận. Các bạn đọc theo cô.
+1.00  một con vịt  |  Một con vịt
+1.00  Tôi cũng thích chơi thể thao.  |  Tôi cũng thích chơi thể thao
+1.00  Chủ đề của chúng ta là làm thế nào để giữ gìn và lan toả tiếng Việt ở nước ngoài.  |  Chủ đề của chúng ta là làm thế nào để giữ gìn và lan tỏa tiếng Việt ở nước ngoài.
+1.00  lá cờ của đất nước  |  Lá cờ của đất nước
+1.00  Nhóm mình đi ăn lẩu ở quán Bếp Nhà nhé.  |  nhóm mình đi ăn lẩu ở quán bếp nhà nhé
+0.86  Tôi rất thích đồng nghiệp của tôi.  |  Tôi rất thích đồng nhiệp của tôi
+1.00  nuôi cá  |  nuôi cá
+1.00  Hôm nay tôi học: nghe sáu thanh và đánh vần tên của mình.  |  Hôm nay tôi học, nghe sáu thanh và đánh vần tên của mình.
+0.93  Câu thứ ba vui hơn: “Thuận vợ thuận chồng, tát biển Đông cũng cạn.”  |  Câu thứ 3 vui hơn Thuận vợ thuận chồng Tác biển đông cũng cạn
+0.50  bể bơi  |  bị bơi.
+1.00  Ban đầu, dự án thuận buồm xuôi gió, nhưng sau đó gặp nhiều khó khăn.  |  Ban đầu, dự án thuận buồm xuôi gió, nhưng sau đó gặp nhiều khó khăn.
+0.86  Xa quê nhớ khói lam chiều, nhớ lời mẹ hát, nhớ diều trên đê.  |  Sa quê nhớ khói lam chiều, nhớ lời mẹ hát, nhớ dìu trên đê.
+1.00  Chị bị cảm cúm, không có gì nặng, chị đừng lo.  |  Chị bị cảm cúm. Không có gì nặng. Chị đừng lo.
+1.00  Không đúng! Anh nói sai hoàn toàn!  |  Không đúng, anh nói sai hoàn toàn
+0.92  Thành phố Hồ Chí Minh nóng nhất cả nước, ba mươi bốn độ.  |  thành phố Hồ Chí Minh nóng nhất cả nước, 34 độ
+1.00  Lịch tiêm phòng, dọn vệ sinh, mất điện, mất nước… cả phố đều nghe thấy.  |  Lịch tiêm phòng, dọn vệ sinh, mất điện, mất nước, cả phố đều nghe thấy.
+0.50  Phong Nha – Kẻ Bàng  |  Phong Nha kể bằng
+0.95  Hôm nay tôi học: viết email trang trọng: xưng hô đúng vai, mở đầu và kết thư đúng phép.  |  Hôm nay tôi học, viết email trang trọng, sưng hô đúng vai, mở đầu và kết thư đúng phép.
+1.00  Chủ nhật  |  Chủ nhật

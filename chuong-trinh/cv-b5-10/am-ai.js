@@ -6,4 +6,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: bàn luận một vấn đề bằng ti�
 "Kore|Lớp học cuối tuần được hội người Việt tổ chức từ năm 1985.":"../../am-ai/0977260aa9ba.mp3",
 "Kore|Kính gửi Ban điều hành, tôi trân trọng đề nghị mở thêm một lớp tiếng Việt buổi tối.":"../../am-ai/087068e1e0d6.mp3",
 "Kore|nhấn mạnh":"../../am-ai/02b0d22ac9a0.mp3",
-"Kore|Kính thưa quý thính giả, chào mừng quý vị đến với chương trình bàn tròn hôm nay.":"../../am-ai/0facd7de0ef9.mp3"};
+"Kore|Kính thưa quý thính giả, chào mừng quý vị đến với chương trình bàn tròn hôm nay.":"../../am-ai/0facd7de0ef9.mp3",
+"Kore|Chủ đề của chúng ta là làm thế nào để giữ gìn và lan toả tiếng Việt ở nước ngoài.":"../../am-ai/13e469c393d1.mp3"};
