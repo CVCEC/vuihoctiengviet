@@ -142,3 +142,23 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.93  Đề nghị các hộ gia đình nộp hồ sơ trước ngày 15 tháng 6.  |  đề nghị các hộ gia đình nộp hổ sơ trước ngày 15 tháng 6.
 1.00  Đây là bố của tôi.  |  Đây là bố của tôi
 1.00  Phương án nào cũng có cái lợi riêng, tôi cần xem thêm số liệu rồi mới quyết.  |  Phương án nào cũng có cái lợi riêng. Tôi cần xem thêm số liệu rồi mới quyết.
+1.00  Nếu chị đặt phòng sớm thì giá sẽ rẻ hơn.  |  Nếu chị đặt phòng sớm, thì giá sẽ rẻ hơn.
+1.00  Thứ hai tới tôi sẽ bay ra Hà Nội.  |  Thứ hai tới, tôi sẽ bay ra Hà Nội
+1.00  Mời anh chị ăn cơm ạ.  |  Mời anh chị ăn cơm ạ!
+0.88  Mình vừa có một kỳ nghỉ rất vui.  |  Mình vừa có một kỷ nghỉ rất vui.
+0.94  Kính gửi Ông Giám đốc, tôi xin trân trọng mời Ông dự lễ khai trương văn phòng mới.  |  Kính gửi ông giám đốc, tôi xin chân trọng mời ông dự lễ khai trương văn phòng mới.
+1.00  Trung thu là ngày lễ mà trẻ em mong nhất.  |  Trung Thu là ngày lễ mà trẻ em mong nhất.
+1.00  Các bác sĩ khuyên người cao tuổi và trẻ nhỏ nên mặc ấm, hạn chế ra ngoài vào sáng sớm.  |  Các bác sĩ khuyên người cao tuổi và trẻ nhỏ nên mặc ấm, hạn chế ra ngoài vào sáng sớm.
+1.00  một cái ô  |  một cái ô
+1.00  Mọi người chào anh Daniel nhé.  |  Mọi người chào anh Daniel nhé!
+1.00  Học trực tuyến không những tiện mà còn rẻ.  |  Học trực tuyến không những tiện mà còn rẻ
+0.00  Pháp  |  Phát
+1.00  Thư thân mật thường mở đầu bằng “… thân mến,” và kết thúc bằng lời chúc.  |  Thư thân mật thường mở đầu bằng thân mến và kết thúc bằng lời chúc.
+1.00  Chiếc áo mà bà đan cho con, con mặc suốt mùa đông.  |  Chiếc áo mà bà đan cho con, con mặc suốt mùa đông.
+0.62  Ve kêu râm ran suốt buổi trưa hè.  |  Ve kêu dâm gian suốt buổi chua hè.
+0.00  vứt rác  |  Vụt xác
+0.50  mở sách  |  màu sách
+0.20  Bây giờ là bảy giờ.  |  Bí dụ là bì dụ
+1.00  Tôi muốn mua ba quả xoài.  |  Tôi muốn mua 3 quả xoài
+0.89  Nhã nhạc là âm nhạc cung đình triều Nguyễn.  |  Nhã nhạc là âm nhạc Cung Đình Chiều Nguyễn.
+1.00  Đây là mẹ của tôi.  |  Đây là mẹ của tôi
