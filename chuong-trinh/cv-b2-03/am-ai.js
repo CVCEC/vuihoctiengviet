@@ -8,6 +8,7 @@ var AM_AI = {"Kore|Tôi uống cà phê trước khi đi làm.":"../../am-ai/2f6
 "Kore|đi ngủ":"../../am-ai/793519eb9eb1.mp3",
 "Kore|Sau khi ăn tối, chị ấy rửa bát.":"../../am-ai/388c9a722675.mp3",
 "Kore|xem ti vi":"../../am-ai/2bb6313a3d14.mp3",
+"Kore|ăn sáng":"../../am-ai/11f4b10d4487.mp3",
 "Kore|nấu cơm":"../../am-ai/799301d0576d.mp3",
 "Kore|hát":"../../am-ai/0c2a7c22cb27.mp3",
 "Kore|Tôi đi ngủ lúc mười một giờ.":"../../am-ai/0cc2ae7d08d6.mp3",

@@ -2,6 +2,7 @@
 var AM_AI = {"Kore|hai mươi":"../../am-ai/0bf8003e3a00.mp3",
 "Kore|Anh là người Úc.":"../../am-ai/017fdc4bc917.mp3",
 "Kore|Anh là quản lý à?":"../../am-ai/099c77754777.mp3",
+"Kore|Chị là người Huế à? – Vâng, tôi là người Huế.":"../../am-ai/1140fb60a5e6.mp3",
 "Kore|Cháu chào bác ạ.":"../../am-ai/7b6de64155b2.mp3",
 "Kore|Phòng họp ở đâu ạ?":"../../am-ai/00d944e72d7f.mp3",
 "Kore|Số điện thoại: không một hai, sáu sáu sáu, tám tám chín chín.":"../../am-ai/075b1666d967.mp3"};

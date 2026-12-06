@@ -60,3 +60,24 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Bài hát dễ thuộc: đến cả người mới học vài tháng cũng hát được bài dân ca này.  |  Bài hát dễ thuộc. Đến cả người mới học vài tháng cũng hát được bài dân ca này.
 0.50  lái xe  |  Lại xe
 1.00  Các bạn không hiểu thì hỏi cô.  |  Các bạn không hiểu thì hỏi cô
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.82  Tôi đáp: “Dạ, không mệt ạ. Hai bác khoẻ chứ ạ?”  |  Tối đáp Dạ không mệt ạ, hai bác khỏe chưa ạ?
+1.00  Chào anh chị, mời anh chị vào quán ạ.  |  Chào anh chị, mời anh chị vào quán ạ!
+1.00  chiếc ghế  |  chiếc ghế
+0.80  Chị sống ở Huế ạ.  |  Chị sống ở Huế à!
+1.00  hiểu biết hẹp  |  Hiểu biết hẹp
+1.00  Vì nhớ bà nên tôi về quê.  |  Vì nhớ bà nên tôi về quê
+1.00  Tôi muốn mua hai quả cam.  |  Tôi muốn mua hai quả cam
+1.00  Hôm đó cả nhà ăn cơm, nghe ông kể chuyện ngày xưa, vui lắm.  |  Hôm đó, cả nhà ăn cơm nghe ông kể chuyện ngày xưa vui lắm.
+1.00  Thông tin không đúng thì chị gọi lại cho tôi ạ.  |  Thông tin không đúng thì chị gọi lại cho tôi ạ.
+1.00  Đến cả những vị khách khó tính nhất cũng viết thư cảm ơn công ty sau chuyến đi.  |  đến cả những vị khách khó tính nhất cũng viết thư cảm ơn công ty sau chuyến đi.
+1.00  Chị là người Huế à? – Vâng, tôi là người Huế.  |  Chị là người Huế à? Vâng, tôi là người Huế.
+0.00  thứ Tư  |  thú đu
+0.94  Giọng nào cũng đúng. Viết đúng là nhờ nhớ từ: rửa tay, giặt đồ, đi dạo.  |  Dọng nào cũng đúng, viết đúng là nhờ nhớ từ, rửa tay, giặt đồ, đi dạo.
+1.00  một cốc trà đá  |  Một cốc trà đá
+1.00  Hoàng thành Thăng Long được UNESCO công nhận là di sản thế giới năm 2010.  |  Hoàng Thành Thăng Long được UNESCO công nhận là di sản thế giới năm 2010.
+1.00  Đến cả những ngày cuối năm bận rộn nhất, tôi cũng chưa nộp báo cáo muộn lần nào.  |  Đến cả những ngày cuối năm bận rộn nhất, tôi cũng chưa nộp báo cáo muộn lần nào.
+0.50  đi taxi  |  Đi táxi
+0.91  Bia tiến sĩ được dựng từ năm 1484, dưới triều Lê.  |  Bia Tiến Sĩ được dựng từ năm 1484 dưới chiểu lê.
+0.94  Chị Hoa đang ăn kiêng, chị ấy chỉ cần một hộp rau trộn và một chai nước lọc.  |  Chị Hoa đang ăn kiêng. Chị ấy chỉ cần một hộp sâu trộn và một chai nước lọc.
+0.50  ăn sáng  |  Ấn sáng
