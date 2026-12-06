@@ -3,4 +3,5 @@ var AM_AI = {"Kore|tàu hoả":"../../am-ai/ba559a14be1d.mp3",
 "Kore|máy bay":"../../am-ai/a7b6bdfd892b.mp3",
 "Kore|xe buýt":"../../am-ai/5d63e34940d1.mp3",
 "Kore|xe đạp":"../../am-ai/0e6e9968a1e7.mp3",
-"Kore|vé đứng":"../../am-ai/041daee6fa4d.mp3"};
+"Kore|vé đứng":"../../am-ai/041daee6fa4d.mp3",
+"Kore|Nếu đặt sớm thì vé rẻ hơn.":"../../am-ai/0fa1c07d7ab7.mp3"};

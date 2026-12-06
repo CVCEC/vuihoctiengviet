@@ -3,4 +3,5 @@ var AM_AI = {"Kore|Nhược điểm lớn nhất của căn nhà này là xa ch�
 "Kore|xe máy":"../../am-ai/7ed7c2468578.mp3",
 "Kore|xe buýt":"../../am-ai/5d63e34940d1.mp3",
 "Kore|ô tô":"../../am-ai/3fee1f65097a.mp3",
-"Kore|Chỗ thứ hai là nhà riêng ở ngoại thành, rộng gấp đôi, có cả sân nhỏ, mà chỉ năm triệu.":"../../am-ai/0d1fb00fe808.mp3"};
+"Kore|Chỗ thứ hai là nhà riêng ở ngoại thành, rộng gấp đôi, có cả sân nhỏ, mà chỉ năm triệu.":"../../am-ai/0d1fb00fe808.mp3",
+"Kore|Xe máy không những nhanh mà còn tiện, nhưng nhớ đội mũ bảo hiểm nhé!":"../../am-ai/0fa3c0f3e559.mp3"};

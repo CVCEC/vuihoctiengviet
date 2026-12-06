@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Chẳng hạn, một người đọc mỗi ngày có thể đọc hết hơn mười cuốn sách một năm.":"../../am-ai/0069afde2a81.mp3",
+"Kore|Đường phố ngày càng đông xe. Theo tôi, thành phố nên có thêm làn đường cho xe đạp.":"../../am-ai/104bab95b460.mp3",
 "Kore|Đi xe đạp tốt cho sức khoẻ. Chẳng hạn, đạp xe ba mươi phút mỗi ngày giúp tim khoẻ hơn.":"../../am-ai/071234b919c1.mp3",
 "Kore|Thứ nhất, người học tiết kiệm được thời gian đi lại.":"../../am-ai/00165594fa99.mp3",
 "Kore|luận điểm":"../../am-ai/05327113c093.mp3"};
