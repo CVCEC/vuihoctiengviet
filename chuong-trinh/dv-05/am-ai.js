@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Ông có khoẻ không ạ?":"../../am-ai/0af8ce5112f8.mp3",
+var AM_AI = {"Kore|Ông bà ngủ chưa ạ?":"../../am-ai/1e18dea460d9.mp3",
+"Kore|Ông có khoẻ không ạ?":"../../am-ai/0af8ce5112f8.mp3",
 "Kore|Ông có khoẻ không?":"../../am-ai/08a1b0fc4722.mp3",
 "Kore|Bà ơi, con nhớ bà lắm!":"../../am-ai/02c62c2c8267.mp3",
 "Kore|Con chúc bà ngủ ngon! Mai con gọi cho bà ạ.":"../../am-ai/0bcb8e6006b6.mp3",

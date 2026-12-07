@@ -4,4 +4,5 @@ var AM_AI = {"Kore|Chẳng hạn, một người đọc mỗi ngày có thể đ
 "Kore|Đi xe đạp tốt cho sức khoẻ. Chẳng hạn, đạp xe ba mươi phút mỗi ngày giúp tim khoẻ hơn.":"../../am-ai/071234b919c1.mp3",
 "Kore|Thứ nhất, người học tiết kiệm được thời gian đi lại.":"../../am-ai/00165594fa99.mp3",
 "Kore|luận điểm":"../../am-ai/05327113c093.mp3",
+"Kore|Tóm lại, vườn rau trường học mang lại nhiều lợi ích.":"../../am-ai/1ea2e6dd5dad.mp3",
 "Kore|Người dẫn: Cảm ơn anh Hùng. Còn chị Emma thì sao?":"../../am-ai/1a1f1e717d67.mp3"};

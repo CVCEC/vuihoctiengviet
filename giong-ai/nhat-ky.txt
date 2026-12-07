@@ -62,3 +62,16 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Trước hết, bánh mì Việt Nam có vỏ giòn, ruột mềm, kẹp thịt, rau thơm và nước sốt.  |  Trước hết, bánh mì Việt Nam có vỏ giòn, ruột mềm, kẹp thịt, rau thơm và nước sốt.
 1.00  Chào các bạn, tôi là Tuấn, tôi làm kỹ sư ở Đà Nẵng.  |  Chào các bạn! Tôi là Tuấn. Tôi làm kỹ sư ở Đà Nẵng.
 0.86  À, đừng đi ô tô nhé, ở đó không có chỗ đỗ ô tô.  |  À, đừng bi ô tô nhé. Ở đó không có chỗ đủ ô tô.
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.57  Gió thổi rì rào qua rặng tre.  |  Gió thổi di rào qua dặng che
+1.00  Ông bà ngủ chưa ạ?  |  Ông bà ngủ chưa ạ?
+1.00  Cả khu phố cùng trồng cây xanh dọc hai bên đường.  |  cả khu phố cùng trồng cây xanh dọc hai bên đường.
+1.00  Bà cười: “Cháu làm ngon hơn bà rồi đấy!”  |  Bà cười Cháu làm ngon hơn bà rồi đấy!
+1.00  Quê tôi rất đẹp, nhưng đường về hơi xa.  |  Quê tôi rất đẹp, nhưng đường về hơi xa.
+0.50  nắng nóng  |  Nẵng, nóng
+1.00  Tóm lại, vườn rau trường học mang lại nhiều lợi ích.  |  Tóm lại, vườn rau trường học mang lại nhiều lợi ích.
+1.00  Kế hoạch của chị rất chi tiết. Tuy nhiên, tôi lo rằng thời hạn hai tuần là quá ngắn.  |  Kế hoạch của chị rất chi tiết. Tuy nhiên, tôi lo rằng thời hạn hai tuần là quá ngắn.
+1.00  Ở nhiều khu phố Việt Nam, sáng sớm hay chiều tối từng có loa phường đọc thông báo.  |  Ở nhiều khu phố Việt Nam, sáng sớm hay chiều tối, từng có loa phường đọc thông báo.
+1.00  Tuy vậy, không phải mọi việc đều thuận buồm xuôi gió.  |  Tuy vậy, không phải mọi việc đều thuận buồm xuôi gió.

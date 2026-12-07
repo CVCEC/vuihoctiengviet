@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Mặt hồ lấp lánh dưới nắng sớm.":"../../am-ai/137e89993278.mp3",
+"Kore|Gió thổi rì rào qua rặng tre.":"../../am-ai/1e112b2519b6.mp3",
 "Kore|Cuối tuần, phố đi bộ đông vui, nhộn nhịp.":"../../am-ai/0e05daf3025f.mp3",
 "Kore|Ve kêu râm ran suốt buổi trưa hè.":"../../am-ai/17a72a6527f3.mp3",
 "Kore|nồi cơm":"../../am-ai/1ad14688c447.mp3",
