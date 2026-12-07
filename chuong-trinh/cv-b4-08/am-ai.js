@@ -1,7 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Cô ấy nói rằng hiện vật này rất quý.":"../../am-ai/0f66d8c64f2b.mp3",
 "Kore|nhà":"../../am-ai/fe05a23a7c3f.mp3",
-"Kore|lá cờ của đất nước":"../../am-ai/13f7ce5e5adb.mp3",
 "Kore|sách":"../../am-ai/e6e43364f9c9.mp3",
 "Kore|những người trong nhà":"../../am-ai/051776b01fef.mp3",
 "Kore|Vào cuối tuần, bảo tàng còn có biểu diễn múa rối nước bên một cái ao nhỏ.":"../../am-ai/0cfbfcd7ee28.mp3"};

@@ -46,9 +46,9 @@ const BAI_HOC = {
           { bieu: '2', ten: 'hai', loi: 'so', goiY: { vi: 'Nghe lại: có “mười” trước “hai”.', en: 'Listen again: there is “mười” before “hai”.' } }
         ] },
         { chu: 'Chị ấy là người Hàn Quốc.', tu: 'Hàn Quốc', dung: 2, en: 'She is Korean.', tranh: [
-          { bieu: '🇯🇵', ten: 'Nhật', loi: 'nghe', goiY: { vi: 'Nghe lại: hai tiếng, tiếng đầu giọng đi xuống.', en: 'Listen again: two syllables, the first one falls.' } },
-          { bieu: '🇹🇭', ten: 'Thái Lan', loi: 'nghe', goiY: { vi: 'Nghe lại: tiếng sau là “Quốc”.', en: 'Listen again: the second syllable is “Quốc”.' } },
-          { bieu: '🇰🇷', ten: 'Hàn Quốc' }
+          { bieu: '🗻', ten: 'Nhật', loi: 'nghe', goiY: { vi: 'Nghe lại: hai tiếng, tiếng đầu giọng đi xuống.', en: 'Listen again: two syllables, the first one falls.' } },
+          { bieu: '🛺', ten: 'Thái Lan', loi: 'nghe', goiY: { vi: 'Nghe lại: tiếng sau là “Quốc”.', en: 'Listen again: the second syllable is “Quốc”.' } },
+          { bieu: '🥢', ten: 'Hàn Quốc' }
         ] },
         { chu: 'Anh là người Úc à?', tu: 'à', dung: 0, en: 'You’re Australian, right?', tranh: [
           { bieu: '❓', ten: 'Anh là người Úc à?' },
