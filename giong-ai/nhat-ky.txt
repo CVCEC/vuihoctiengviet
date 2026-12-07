@@ -1,164 +1,20 @@
-1.00  Anh  |  Anh
-1.00  Anh có nuôi chó không? – Không, tôi nuôi một con mèo.  |  Anh có nuôi chó không? Không, tôi nuôi một con mèo
-1.00  hai mươi  |  20
-1.00  kết bài  |  Kết bài
-1.00  Trời mưa nên tôi ở nhà.  |  Trời mưa nên tôi ở nhà.
-1.00  Công ty anh có bao nhiêu nhân viên? – Khoảng hai trăm người.  |  Công ty anh có bao nhiêu nhân viên? Khoảng 200 người
-0.83  Người anh bị rơi xuống biển.  |  người Anh bị rôi xuống biển.
-0.89  Con cảm ơn bà ạ.  |  Con cảm ơn bà.
-1.00  Tôi đi ngủ lúc mười một giờ.  |  Tôi đi ngủ lúc 11 giờ.
-1.00  Chị ấy thích sinh tố bơ.  |  Chị ấy thích sinh tố bơ
-1.00  Vào cuối tuần, bảo tàng còn có biểu diễn múa rối nước bên một cái ao nhỏ.  |  Vào cuối tuần, bảo tàng còn có biểu diễn múa rối nước bên một cái ao nhỏ.
-1.00  Chỗ thứ hai là nhà riêng ở ngoại thành, rộng gấp đôi, có cả sân nhỏ, mà chỉ năm triệu.  |  Chỗ thứ hai là nhà riêng ở ngoại thành, rộng gấp đôi, có cả sân nhỏ mà chỉ 5 triệu.
-1.00  Em bị lạc đường hôm qua.  |  Em bị lạc đường hôm qua
-0.92  Đừng làm ếch ngồi đáy giếng, hãy đi xa để biết thêm.  |  Đừng làm ếch ngồi đáy diễn, hãy đi xa để biết thêm.
-1.00  Ổi cũng hai mươi nghìn, giá bằng chuối.  |  Ổi cũng 20 nghìn, giá bằng chuối.
-1.00  chiếc xe đạp  |  chiếc xe đạp
-1.00  Lan nói: Thế à? Chị gái tôi sống ở Canada.  |  Lan nói, Thế à, chị gái tôi sống ở Canada.
-0.00  ăn phở  |  và phô
-1.00  Con mèo đang ngủ dưới gầm bàn.  |  Con mèo đang ngủ dưới gầm bàn.
-1.00  Anh muốn uống gì ạ?  |  Anh muốn uống gì ạ?
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-0.50  đi thẳng  |  lý thẳng
-1.00  Thuốc ho màu vàng, ngày uống ba lần, sáng, trưa, tối, mỗi lần một viên, sau khi ăn.  |  thuốc ho màu vàng, ngày uống 3 lần, sáng, trưa, tối, mỗi lần 1 viên, sau khi ăn
-0.50  Hội An  |  HÔI AN
-1.00  Tôi hoàn toàn đồng ý với chị Hằng.  |  Tôi hoàn toàn đồng ý với chị Hằng."
-1.00  Tôi rất thích ăn xoài. Ngày nào tôi cũng ăn.  |  Tôi rất thích ăn xoài, ngày nào tôi cũng ăn
-1.00  Bạn đã nhận được thiệp mời mình gửi qua email chưa?  |  Bạn đã nhận được thiệp mời mình gửi qua email chưa?
-1.00  Cuối tuần, phố đi bộ đông vui, nhộn nhịp.  |  Cuối tuần, phố đi bộ đông vui, nhộn nhịp.
-1.00  Vì ở thành phố lâu nên vợ tôi rất ngạc nhiên khi thấy trời đầy sao.  |  Vì ở thành phố Lâu, nên vợ tôi rất ngạc nhiên khi thấy trời đầy sao.
-0.80  Chủ nhật phòng khám nghỉ.  |  Chủ Nhật, phòng khám nghi
-1.00  Chúc em học hành tấn tới.  |  Chúc em học hành tấn tới!
-1.00  Nước biển càng ấm, bão càng mạnh.  |  Nước biển càng ấm, bão càng mạnh
-1.00  Đó là xe máy của bố tôi.  |  Đó là xe máy của bố tôi.
-1.00  Bây giờ, ai có câu hỏi thì xin mời ạ.  |  Bây giờ, ai có câu hỏi thì xin mời ạ
-1.00  Cuối tuần của bạn thế nào?  |  Cuối tuần của bạn thế nào?
-0.50  khói bụi  |  khỏi bụi.
-1.00  bảy mươi lăm  |  Bảy mươi lăm
-1.00  Tôi thích bơi hơn chạy bộ.  |  Tôi thích bơi hơn chạy bộ
-0.50  rửa xe  |  Rửa xay
-1.00  Mùa đông năm ấy, tôi nhận được một gói quà từ quê gửi sang Canada.  |  Mùa đông năm ấy, tôi nhận được một gói quà từ quê gửi sang Canada."
-1.00  Còn đây là chị Thu.  |  Còn đây là chị Thu
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  rẽ phải rồi qua cầu  |  Rẽ phải, rồi qua cầu.
-1.00  Cô ấy nói rằng hiện vật này rất quý.  |  Cô ấy nói rằng hiện vật này rất quý.
-0.50  suôn sẻ  |  Suôn xe
-0.86  Sơn Tinh mang lễ vật đến trước nên được cưới công chúa Mị Nương.  |  Sơn Tình mang lễ vật đến trước nên được cưới công chúa Mỹ Nương.
-1.00  Quán phở ở trong ngõ nhỏ này.  |  quán phở ở trong ngõ nhỏ này.
-1.00  Chính công việc này đã giúp tôi cẩn thận với từng con số.  |  Chính công việc này đã giúp tôi cẩn thận với từng con số.
-0.91  Xin chân thành cảm ơn Bà. Trân trọng, Lê Minh Anh  |  Xin chân thành cảm ơn bà, chân trọng Lê Minh Anh.
-0.86  Nếu đặt sớm thì vé rẻ hơn.  |  Nếu đặt sớm thì vẽ rẻ hơn.
-1.00  Xe máy không những nhanh mà còn tiện, nhưng nhớ đội mũ bảo hiểm nhé!  |  Xe máy không những nhanh mà còn tiện, nhưng nhớ đội mũ bảo hiểm nhé!
-1.00  Kính thưa quý thính giả, chào mừng quý vị đến với chương trình bàn tròn hôm nay.  |  Kính thưa quý thính giả, chào mừng quý vị đến với chương trình bàn tròn hôm nay.
-1.00  Chào anh.  |  Chào anh!
-0.93  Người Việt hay nhắc câu này vào ngày Nhà giáo hai mươi tháng mười một.  |  Người Việt hãy nhắc câu này vào ngày nhà giáo 20 tháng 11.
-0.92  Đêm rằm tháng Tám, trẻ em cầm đèn ông sao rước quanh xóm.  |  Đêm dằm tháng 8, trẻ em cầm đèn ông sao rước quanh xóm.
-1.00  Hội hoa xuân sẽ mở cửa miễn phí trong năm ngày trước Tết.  |  Hội Hoa Xuân sẽ mở cửa miễn phí trong 5 ngày trước Tết.
-0.93  Sống xa nhà, tôi mới thấm câu đi một ngày đàng, học một sàng khôn.  |  Sống xa nhà, tôi mới thấm câu, đi một ngày đàn, học một sàng khôn.
-1.00  Đường phố ngày càng đông xe. Theo tôi, thành phố nên có thêm làn đường cho xe đạp.  |  Đường phố ngày càng đông xe. Theo tôi, thành phố nên có thêm làn đường cho xe đạp.
-1.00  Em đi học về thì cho em uống sữa.  |  Em đi học về thì cho em uống sữa.
-1.00  Bài hát dễ thuộc: đến cả người mới học vài tháng cũng hát được bài dân ca này.  |  Bài hát dễ thuộc. Đến cả người mới học vài tháng cũng hát được bài dân ca này.
-0.50  lái xe  |  Lại xe
-1.00  Các bạn không hiểu thì hỏi cô.  |  Các bạn không hiểu thì hỏi cô
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-0.82  Tôi đáp: “Dạ, không mệt ạ. Hai bác khoẻ chứ ạ?”  |  Tối đáp Dạ không mệt ạ, hai bác khỏe chưa ạ?
-1.00  Chào anh chị, mời anh chị vào quán ạ.  |  Chào anh chị, mời anh chị vào quán ạ!
-1.00  chiếc ghế  |  chiếc ghế
-0.80  Chị sống ở Huế ạ.  |  Chị sống ở Huế à!
-1.00  hiểu biết hẹp  |  Hiểu biết hẹp
-1.00  Vì nhớ bà nên tôi về quê.  |  Vì nhớ bà nên tôi về quê
-1.00  Tôi muốn mua hai quả cam.  |  Tôi muốn mua hai quả cam
-1.00  Hôm đó cả nhà ăn cơm, nghe ông kể chuyện ngày xưa, vui lắm.  |  Hôm đó, cả nhà ăn cơm nghe ông kể chuyện ngày xưa vui lắm.
-1.00  Thông tin không đúng thì chị gọi lại cho tôi ạ.  |  Thông tin không đúng thì chị gọi lại cho tôi ạ.
-1.00  Đến cả những vị khách khó tính nhất cũng viết thư cảm ơn công ty sau chuyến đi.  |  đến cả những vị khách khó tính nhất cũng viết thư cảm ơn công ty sau chuyến đi.
-1.00  Chị là người Huế à? – Vâng, tôi là người Huế.  |  Chị là người Huế à? Vâng, tôi là người Huế.
-0.00  thứ Tư  |  thú đu
-0.94  Giọng nào cũng đúng. Viết đúng là nhờ nhớ từ: rửa tay, giặt đồ, đi dạo.  |  Dọng nào cũng đúng, viết đúng là nhờ nhớ từ, rửa tay, giặt đồ, đi dạo.
-1.00  một cốc trà đá  |  Một cốc trà đá
-1.00  Hoàng thành Thăng Long được UNESCO công nhận là di sản thế giới năm 2010.  |  Hoàng Thành Thăng Long được UNESCO công nhận là di sản thế giới năm 2010.
-1.00  Đến cả những ngày cuối năm bận rộn nhất, tôi cũng chưa nộp báo cáo muộn lần nào.  |  Đến cả những ngày cuối năm bận rộn nhất, tôi cũng chưa nộp báo cáo muộn lần nào.
-0.50  đi taxi  |  Đi táxi
-0.91  Bia tiến sĩ được dựng từ năm 1484, dưới triều Lê.  |  Bia Tiến Sĩ được dựng từ năm 1484 dưới chiểu lê.
-0.94  Chị Hoa đang ăn kiêng, chị ấy chỉ cần một hộp rau trộn và một chai nước lọc.  |  Chị Hoa đang ăn kiêng. Chị ấy chỉ cần một hộp sâu trộn và một chai nước lọc.
-0.50  ăn sáng  |  Ấn sáng
-0.86  Ga gần lắm, mình đi bộ đi!  |  Gà gần lắm! Mình đi bộ đi!
-0.91  Bà đề nghị dời cuộc họp sang chín giờ sáng thứ Ba tuần sau, tại phòng họp tầng năm của công ty.  |  Bà đề nghị rời cuộc họp sang 9h sáng thứ 3 tuần sau tại phòng họp tầng 5 của công ty.
-1.00  Khu phố mình không có một chỗ nào cho trẻ con chơi cả.  |  khu phố mình không có một chỗ nào cho trẻ con chơi cả.
-1.00  Chị ấy là giáo viên.  |  Chị ấy là giáo viên.
-1.00  Cà phê dừa là món đặc biệt của quán, giá ba mươi lăm nghìn.  |  Cà phê dừa là món đặc biệt của quán, giá 35 nghìn.
-1.00  nước nguồn  |  Nước nguồn
-1.00  Tuần trước chị đã nói chuyện với em về lớp tiếng Việt cho nhóm bạn người Canada.  |  Tuần trước, chị đã nói chuyện với em về lớp tiếng Việt cho nhóm bạn người Canada.
-0.64  Gió bấc thổi rì rào qua rặng tre, mang theo cái lạnh đầu đông.  |  gió bức thủy dì rào qua dặng che, mang theo cái lạnh đầu đông.
-1.00  Điện thoại thông minh không những để gọi mà còn để chụp ảnh.  |  điện thoại thông minh không những để gọi mà còn để chụp ảnh.
-0.00  mời đặt câu hỏi  |  10 đạch cư hội
-1.00  Tối nay, chiếc đèn mà chúng tôi làm sẽ sáng nhất.  |  Tối nay, chiếc đèn mà chúng tôi làm sẽ sáng nhất.
-0.00  kế toán  |  ký đoạn
-1.00  Mỗi sản phẩm mang dấu ấn riêng của người thợ.  |  Mỗi sản phẩm mang dấu ấn riêng của người thợ.
-1.00  Mai xin bà dạy cách làm bánh.  |  Mai xin bà dạy cách làm bánh
-1.00  Sầu riêng là đắt nhất, một trăm hai mươi nghìn một ký.  |  Sầu riêng là đắt nhất, 120 nghìn một ký.
-0.91  Vì lúa đã chín nên cả làng ra đồng gặt lúa.  |  Vì lúa đã chín nên cả làng gia đồng gặt lúa.
-1.00  Đây là anh Daniel.  |  Đây là anh Daniel.
-1.00  Không nên đăng địa chỉ nhà lên mạng, vì đó là thông tin cá nhân của bạn.  |  Không nên đăng địa chỉ nhà lên mạng, vì đó là thông tin cá nhân của bạn.
-1.00  Mặt hồ lấp lánh dưới nắng sớm.  |  mặt hồ lấp lánh dưới nắng sớm.
-1.00  Làm việc từ xa giúp tiết kiệm thời gian đi lại. Mặt khác, nhiều người lại thấy khó trao đổi với đồng nghiệp.  |  làm việc từ xa giúp tiết kiệm thời gian đi lại. Mặt khác, nhiều người lại thấy khó trao đổi với đồng nghiệp.
-0.88  Cô đọc chậm, các bạn đọc theo cô.  |  Cô đọc trận. Các bạn đọc theo cô.
-1.00  một con vịt  |  Một con vịt
-1.00  Tôi cũng thích chơi thể thao.  |  Tôi cũng thích chơi thể thao
-1.00  Chủ đề của chúng ta là làm thế nào để giữ gìn và lan toả tiếng Việt ở nước ngoài.  |  Chủ đề của chúng ta là làm thế nào để giữ gìn và lan tỏa tiếng Việt ở nước ngoài.
-1.00  lá cờ của đất nước  |  Lá cờ của đất nước
-1.00  Nhóm mình đi ăn lẩu ở quán Bếp Nhà nhé.  |  nhóm mình đi ăn lẩu ở quán bếp nhà nhé
-0.86  Tôi rất thích đồng nghiệp của tôi.  |  Tôi rất thích đồng nhiệp của tôi
-1.00  nuôi cá  |  nuôi cá
-1.00  Hôm nay tôi học: nghe sáu thanh và đánh vần tên của mình.  |  Hôm nay tôi học, nghe sáu thanh và đánh vần tên của mình.
-0.93  Câu thứ ba vui hơn: “Thuận vợ thuận chồng, tát biển Đông cũng cạn.”  |  Câu thứ 3 vui hơn Thuận vợ thuận chồng Tác biển đông cũng cạn
-0.50  bể bơi  |  bị bơi.
-1.00  Ban đầu, dự án thuận buồm xuôi gió, nhưng sau đó gặp nhiều khó khăn.  |  Ban đầu, dự án thuận buồm xuôi gió, nhưng sau đó gặp nhiều khó khăn.
-0.86  Xa quê nhớ khói lam chiều, nhớ lời mẹ hát, nhớ diều trên đê.  |  Sa quê nhớ khói lam chiều, nhớ lời mẹ hát, nhớ dìu trên đê.
-1.00  Chị bị cảm cúm, không có gì nặng, chị đừng lo.  |  Chị bị cảm cúm. Không có gì nặng. Chị đừng lo.
-1.00  Không đúng! Anh nói sai hoàn toàn!  |  Không đúng, anh nói sai hoàn toàn
-0.92  Thành phố Hồ Chí Minh nóng nhất cả nước, ba mươi bốn độ.  |  thành phố Hồ Chí Minh nóng nhất cả nước, 34 độ
-1.00  Lịch tiêm phòng, dọn vệ sinh, mất điện, mất nước… cả phố đều nghe thấy.  |  Lịch tiêm phòng, dọn vệ sinh, mất điện, mất nước, cả phố đều nghe thấy.
-0.50  Phong Nha – Kẻ Bàng  |  Phong Nha kể bằng
-0.95  Hôm nay tôi học: viết email trang trọng: xưng hô đúng vai, mở đầu và kết thư đúng phép.  |  Hôm nay tôi học, viết email trang trọng, sưng hô đúng vai, mở đầu và kết thư đúng phép.
-1.00  Chủ nhật  |  Chủ nhật
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  Dự án mà phòng mình làm từ tháng trước sắp xong rồi.  |  Dự án mà phòng mình làm từ tháng trước sắp xong rồi
-1.00  một vé  |  Một vé
-0.00  trà  |  Chào!
-0.33  đi chăn trâu  |  Đi Chanh Châu
-0.82  Như vậy, cả hai bên đều có lí do hợp lí.  |  Như vậy, cả hai bên đều có lý do hợp lý.
-1.00  Phòng trọ này không những rộng mà còn có cửa sổ lớn.  |  Phòng trọ này không những rộng mà còn có cửa sổ lớn.
-0.89  Chiếc đèn mà bà làm cho tôi rất đẹp.  |  Chiếc đen mà bà làm cho tôi rất đẹp
-0.78  Đỉnh cao của thơ lục bát là Truyện Kiều của đại thi hào Nguyễn Du, dài 3254 câu.  |  Đỉnh cao của thơ lục bát là Chuyện Kiều của Đại thi Hào Nguyễn Du dài 3.254 câu.
-1.00  ba cái đĩa  |  Ba cái đĩa
-0.89  “Con ơi, bên ấy lạnh lắm phải không? Mẹ đan vội, chắc không đẹp bằng áo ngoài cửa hàng.”  |  Còn nơi, bên ấy lạnh lắm phải không? Mẹ đan vội, chắc không đẹp bằng áo ngoài cửa hàng.
-1.00  Tuần này mát hơn tuần trước.  |  tuần này mát hơn tuần trước.
-1.00  Kính thư.  |  Kính thư
-1.00  Tôi muốn mua ba quả cam.  |  Tôi muốn mua 3 quả cam
-0.67  Công cha như núi Thái Sơn.  |  Công tra như núi Thái Sôn
-1.00  một quả dừa  |  Một quả dừa.
-0.83  Con đường làng thay da đổi thịt, có cả xưởng trưng bày và lớp học cho du khách.  |  Còn đường làng thay ra đổi thịt, có cả xưởng chưng bày và lớp học cho du khách.
-0.60  Hờ, a, ha, huyền, Hà.  |  hờ, à, ha, huyền, ha
-0.93  Đề nghị các hộ gia đình nộp hồ sơ trước ngày 15 tháng 6.  |  đề nghị các hộ gia đình nộp hổ sơ trước ngày 15 tháng 6.
-1.00  Đây là bố của tôi.  |  Đây là bố của tôi
-1.00  Phương án nào cũng có cái lợi riêng, tôi cần xem thêm số liệu rồi mới quyết.  |  Phương án nào cũng có cái lợi riêng. Tôi cần xem thêm số liệu rồi mới quyết.
-1.00  Nếu chị đặt phòng sớm thì giá sẽ rẻ hơn.  |  Nếu chị đặt phòng sớm, thì giá sẽ rẻ hơn.
-1.00  Thứ hai tới tôi sẽ bay ra Hà Nội.  |  Thứ hai tới, tôi sẽ bay ra Hà Nội
-1.00  Mời anh chị ăn cơm ạ.  |  Mời anh chị ăn cơm ạ!
-0.88  Mình vừa có một kỳ nghỉ rất vui.  |  Mình vừa có một kỷ nghỉ rất vui.
-0.94  Kính gửi Ông Giám đốc, tôi xin trân trọng mời Ông dự lễ khai trương văn phòng mới.  |  Kính gửi ông giám đốc, tôi xin chân trọng mời ông dự lễ khai trương văn phòng mới.
-1.00  Trung thu là ngày lễ mà trẻ em mong nhất.  |  Trung Thu là ngày lễ mà trẻ em mong nhất.
-1.00  Các bác sĩ khuyên người cao tuổi và trẻ nhỏ nên mặc ấm, hạn chế ra ngoài vào sáng sớm.  |  Các bác sĩ khuyên người cao tuổi và trẻ nhỏ nên mặc ấm, hạn chế ra ngoài vào sáng sớm.
-1.00  một cái ô  |  một cái ô
-1.00  Mọi người chào anh Daniel nhé.  |  Mọi người chào anh Daniel nhé!
-1.00  Học trực tuyến không những tiện mà còn rẻ.  |  Học trực tuyến không những tiện mà còn rẻ
-0.00  Pháp  |  Phát
-1.00  Thư thân mật thường mở đầu bằng “… thân mến,” và kết thúc bằng lời chúc.  |  Thư thân mật thường mở đầu bằng thân mến và kết thúc bằng lời chúc.
-1.00  Chiếc áo mà bà đan cho con, con mặc suốt mùa đông.  |  Chiếc áo mà bà đan cho con, con mặc suốt mùa đông.
-0.62  Ve kêu râm ran suốt buổi trưa hè.  |  Ve kêu dâm gian suốt buổi chua hè.
-0.00  vứt rác  |  Vụt xác
-0.50  mở sách  |  màu sách
-0.20  Bây giờ là bảy giờ.  |  Bí dụ là bì dụ
-1.00  Tôi muốn mua ba quả xoài.  |  Tôi muốn mua 3 quả xoài
-0.89  Nhã nhạc là âm nhạc cung đình triều Nguyễn.  |  Nhã nhạc là âm nhạc Cung Đình Chiều Nguyễn.
-1.00  Đây là mẹ của tôi.  |  Đây là mẹ của tôi
+0.67  bốn quả trứng  |  bốn, quà, trứng
+1.00  Chị ơi, hai bó rau muống bao nhiêu tiền?  |  Chị ơi, hai bó rau muống bao nhiêu tiền?
+1.00  Cho em nửa cân thịt bò.  |  Cho em nửa cân thịt bò
+1.00  Ở chợ Việt Nam, người mua hay hỏi “Bớt cho em một chút nhé?” và cười vui vẻ.  |  Ở chợ Việt Nam người mua hay hỏi bớt cho em một chút nhé và cười vui vẻ
+1.00  Tuần trước, trường mình tổ chức hội chợ ẩm thực.  |  Tuần trước, trường mình tổ chức hội chợ ẩm thực
+1.00  Anh làm việc ở phòng nào? – Tôi làm ở phòng kế toán.  |  Anh làm việc ở phòng nào? Tôi làm ở phòng kế toán
+1.00  Quần áo khô rồi đấy, con cất vào tủ đi.  |  Quần áo khô rồi đấy, con cất vào tủ đi.
+1.00  nhà mới  |  Nhà mới
+0.86  Chị Sara không phải là người Mỹ.  |  Chị Sarah không phải là người Mỹ.
+1.00  Xin lỗi chị, hôm đó bác sĩ Minh bị ốm.  |  Xin lỗi chị, hôm đó bác sĩ Minh bị ốm
+0.93  Đi thêm khoảng một trăm mét, cháu sẽ thấy một cái chợ ở bên trái.  |  Đi thêm khoảng 100m, cháu sẽ thấy một cái chợ ở bên trái.
+1.00  Chào các bạn, mình là Duy.  |  Chào các bạn! Mình là Duy.
+1.00  Chữ “má” có dấu sắc.  |  Chữ má có dấu sắc
+1.00  Anh Nam là lái xe.  |  Anh Nam là lái xe
+0.95  Xưa kia, dân làng họp ở sân đình để bàn việc chung: đắp đê, sửa đường, mở hội làng.  |  Sưa kia, dân làng họp ở sân đình để bàn việc chung, đắp đê, sửa đường, mở hội làng.
+0.86  Bây giờ chúng ta đánh vần tên.  |  Bây giờ chúng ta đánh phần tên
+0.50  ngắm hoa  |  ngẩm, hoa
+0.94  Ngày Tết, nhiều gia đình treo câu đối đỏ hai bên cửa để chúc năm mới bình an.  |  Ngày Tết, nhiều gia đình treo câu đối đỏ hai bềm cửa để chúc năm mới bình an.
+1.00  Khách mời thứ ba là chị Hạnh, một phụ huynh có hai con đang học tiểu học.  |  Khách mời thứ 3 là chị Hạnh, một phụ huynh có hai con đang học tiểu học.
+1.00  Và đây là Bình, em trai tôi.  |  Và đây là Bình, em trai tôi

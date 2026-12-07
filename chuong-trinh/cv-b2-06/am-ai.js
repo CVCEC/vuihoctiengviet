@@ -17,6 +17,7 @@ var AM_AI = {"Kore|Xin lỗi, cho tôi hỏi bưu điện ở đâu ạ?":"../..
 "Kore|Quán phở ở trong ngõ nhỏ này.":"../../am-ai/0f7949d8565b.mp3",
 "Kore|Vé tàu ở trong ví của tôi.":"../../am-ai/3f2812427287.mp3",
 "Kore|Xin lỗi, nhà vệ sinh ở đâu ạ? – Ở cuối hành lang, bên trái.":"../../am-ai/5e54d6de1231.mp3",
+"Kore|Đi thêm khoảng một trăm mét, cháu sẽ thấy một cái chợ ở bên trái.":"../../am-ai/18b97f9fb81d.mp3",
 "Kore|Nhiều phố ở phố cổ Hà Nội mang tên một nghề: Hàng Bạc, Hàng Đường, Hàng Mã.":"../../am-ai/7c36fbe49d4f.mp3",
 "Kore|Người ta hay gọi nơi này là “36 phố phường”.":"../../am-ai/0df839628842.mp3",
 "Kore|Xin lỗi, cho tôi hỏi phố Hàng Mã ở đâu ạ?":"../../am-ai/4987290bb18d.mp3"};

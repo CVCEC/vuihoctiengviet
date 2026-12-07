@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Tôi muốn mua hai quả cam.":"../../am-ai/110bf0f517a4.mp3",
 "Kore|một cái ô":"../../am-ai/1710e086ea91.mp3",
+"Kore|bốn quả trứng":"../../am-ai/18266100f91a.mp3",
 "Kore|ba cái đĩa":"../../am-ai/158126ce2686.mp3",
 "Kore|một con vịt":"../../am-ai/13c68c034285.mp3",
 "Kore|Tôi rất thích ăn xoài. Ngày nào tôi cũng ăn.":"../../am-ai/0debec6e8039.mp3",
