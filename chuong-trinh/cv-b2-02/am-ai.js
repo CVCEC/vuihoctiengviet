@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Xoài rẻ hơn nho.":"../../am-ai/56846feca8a8.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở chợ.":"../../am-ai/1c1083f510b6.mp3",
+"Kore|Xoài rẻ hơn nho.":"../../am-ai/56846feca8a8.mp3",
 "Kore|Cam đắt bằng quýt.":"../../am-ai/798fd972c77d.mp3",
 "Kore|Nho bảy mươi nghìn một cân, xoài ba mươi nghìn. Xoài rẻ hơn nho.":"../../am-ai/0efd6c00ecd1.mp3",
 "Kore|Sầu riêng đắt nhất trong các loại quả ở sạp này.":"../../am-ai/10c790c89c57.mp3",

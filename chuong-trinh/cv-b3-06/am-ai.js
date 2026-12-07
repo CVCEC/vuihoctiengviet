@@ -2,4 +2,5 @@
 var AM_AI = {"Kore|Cháu vào nhà đi, đừng đứng ngoài cửa nữa.":"../../am-ai/0492b7c4241f.mp3",
 "Kore|mời ăn hoa quả":"../../am-ai/068b0d7daff4.mp3",
 "Kore|Tôi đáp: “Dạ, không mệt ạ. Hai bác khoẻ chứ ạ?”":"../../am-ai/108bdd3a964d.mp3",
-"Kore|Nhìn chậu lan ngoài ban công, tôi khen: “Hoa lan đẹp quá bác nhỉ!”":"../../am-ai/072fa4e07fcc.mp3"};
+"Kore|Nhìn chậu lan ngoài ban công, tôi khen: “Hoa lan đẹp quá bác nhỉ!”":"../../am-ai/072fa4e07fcc.mp3",
+"Kore|Bác tự làm món nem này ư? Ngon quá ạ!":"../../am-ai/1c818d40db50.mp3"};

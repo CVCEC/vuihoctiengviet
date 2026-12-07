@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|nhắc lại":"../../am-ai/05cd42e0a27f.mp3",
+var AM_AI = {"Kore|nói chậm lại":"../../am-ai/1d46b86aeadf.mp3",
+"Kore|nhắc lại":"../../am-ai/05cd42e0a27f.mp3",
 "Kore|Xin cô nhắc lại ạ.":"../../am-ai/09ae7ab32be2.mp3",
 "Kore|mở sách":"../../am-ai/17c26b2645ff.mp3",
 "Kore|“Thank you” tiếng Việt là gì ạ?":"../../am-ai/1baddb3b1144.mp3",

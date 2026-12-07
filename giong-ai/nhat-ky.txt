@@ -40,3 +40,25 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Hôm nay tôi học: trò chuyện tự nhiên và nhận ra thái độ của người nói.  |  Hôm nay tôi học, trò chuyện tự nhiên và nhận ra thái độ của người nói."
 0.92  Nhiều ngôi nhà cổ vẫn được bảo tồn gần như nguyên vẹn.  |  nhiều ngôi nhà cũ vẫn được bảo tồn gần như nguyên vẹn.
 1.00  Căn nhà kia có phải là nhà anh không?  |  Căn nhà kia có phải là nhà anh không?
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Thư viện mở cửa đến 21 giờ. Do đó, số sinh viên đến đọc sách buổi tối tăng gấp đôi.  |  Thư viện mở cửa đến 21 giờ, do đó số sinh viên đến đọc sách buổi tối tăng gấp đôi.
+1.00  Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở chợ.  |  Hôm nay tôi học, hỏi giá, so sánh và mua đồ ở chợ.
+1.00  người giao hàng  |  Người giao hàng
+1.00  Tôi không phải là người Pháp. Tôi là người Canada.  |  Tôi không phải là người Pháp, tôi là người Canada.
+0.80  Bác tự làm món nem này ư? Ngon quá ạ!  |  Bác tự làm món nem này ưu! Ngon quá à!
+1.00  Chị ấy không thích uống cà phê.  |  Chị ấy không thích uống cà phê
+1.00  Người Việt thêm “ạ” cuối câu khi nói với người lớn tuổi hơn mình.  |  Người Việt thêm ạ, cuối câu, khi nói với người lớn tuổi hơn mình.
+1.00  Tóm lại, việc đọc sách cần được khuyến khích ở mọi lứa tuổi.  |  Tóm lại, việc đọc sách cần được khuyến khích ở mọi lứa tuổi.
+1.00  Thật ra, tay áo dài quá cổ tay, vai áo rộng đến mức tôi có thể mặc thêm hai lớp bên trong.  |  Thật ra, tay áo dài quá cổ tay, vai áo rộng đến mức tôi có thể mặc thêm hai lớp bên trong.
+1.00  cái điện thoại  |  Cái điện thoại
+1.00  một ly mang về  |  Một ly mang về
+0.67  nói chậm lại  |  Nói chụp lại
+1.00  Miền Nam nói “ly”, miền Bắc thường nói “cốc”.  |  miền Nam nói ly, miền Bắc thường nói cốc.
+1.00  Hôm nay là thứ mấy?  |  Hôm nay là thứ mấy
+1.00  Tháng trước, mình đã vào đội bóng rổ của trường.  |  Tháng trước, mình đã vào đội bóng rổ của trường.
+0.96  Do đó, anh đề xuất các câu lạc bộ trò chuyện, nơi mọi người được nói thoải mái mà không bị chê cười.  |  Do đó, anh đề xuất các câu lạc bộ trò chuyện, nơi mọi người được nói thoải mái mà không bị che cười.
+0.67  chiếc xe máy  |  Chiếc xe mấy?
+1.00  Trước hết, bánh mì Việt Nam có vỏ giòn, ruột mềm, kẹp thịt, rau thơm và nước sốt.  |  Trước hết, bánh mì Việt Nam có vỏ giòn, ruột mềm, kẹp thịt, rau thơm và nước sốt.
+1.00  Chào các bạn, tôi là Tuấn, tôi làm kỹ sư ở Đà Nẵng.  |  Chào các bạn! Tôi là Tuấn. Tôi làm kỹ sư ở Đà Nẵng.
+0.86  À, đừng đi ô tô nhé, ở đó không có chỗ đỗ ô tô.  |  À, đừng bi ô tô nhé. Ở đó không có chỗ đủ ô tô.
