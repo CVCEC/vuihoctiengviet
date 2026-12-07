@@ -18,3 +18,25 @@
 0.94  Ngày Tết, nhiều gia đình treo câu đối đỏ hai bên cửa để chúc năm mới bình an.  |  Ngày Tết, nhiều gia đình treo câu đối đỏ hai bềm cửa để chúc năm mới bình an.
 1.00  Khách mời thứ ba là chị Hạnh, một phụ huynh có hai con đang học tiểu học.  |  Khách mời thứ 3 là chị Hạnh, một phụ huynh có hai con đang học tiểu học.
 1.00  Và đây là Bình, em trai tôi.  |  Và đây là Bình, em trai tôi
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  bình tĩnh  |  Bình tĩnh
+1.00  Người dẫn: Cảm ơn anh Hùng. Còn chị Emma thì sao?  |  Người dẫn? Cảm ơn anh Hùng! Còn chị Emma thì sao?
+1.00  Mạng xã hội có nhiều lợi ích; tuy nhiên, nó cũng có không ít tác hại.  |  Mạng xã hội có nhiều lợi ích, tuy nhiên nó cũng có không ít tác hại.
+0.33  sinh tố bơ  |  xin tổ bơ
+0.75  Ao sen gió thoảng, la đà khói rơm.  |  Ao sen gió thoảng La đà khỏi dơm
+1.00  Con chị năm nay bao nhiêu tuổi? – Cháu bốn tuổi.  |  Con chị năm nay bao nhiêu tuổi? Cháu 4 tuổi.
+1.00  Lục bát: một câu sáu chữ, một câu tám chữ, nối tiếp nhau.  |  Lục bát Một câu sáu chữ Một câu tám chữ Nối tiếp nhau
+0.50  nồi cơm  |  nổi cơm.
+1.00  cái kính  |  Cái kính?
+1.00  Lúc đầu tôi thấy hơi lạ, vì tôi quen ăn muộn kia.  |  Lúc đầu tôi thấy hơi lạ, vì tôi quen ăn muộn kia.
+1.00  Từ đó, người em trở nên giàu có và hay giúp người nghèo.  |  Từ đó, người em trở nên giàu có và hay giúp người nghèo.
+1.00  mua bánh mì  |  mua bánh mì
+0.90  Buổi chiều ở đây sẽ có mưa rào và giông.  |  Buổi chiều ở đây sẽ có mưa rào và rông.
+1.00  uống nước ngọt  |  uống nước ngọt
+1.00  một phút sau  |  một phút sau.
+1.00  “Thank you” tiếng Việt là gì ạ?  |  Thank you! Tiếng Việt là gì ạ?
+0.80  Món này cay lắm đấy!  |  Món này cay lẩm đấy!
+1.00  Hôm nay tôi học: trò chuyện tự nhiên và nhận ra thái độ của người nói.  |  Hôm nay tôi học, trò chuyện tự nhiên và nhận ra thái độ của người nói."
+0.92  Nhiều ngôi nhà cổ vẫn được bảo tồn gần như nguyên vẹn.  |  nhiều ngôi nhà cũ vẫn được bảo tồn gần như nguyên vẹn.
+1.00  Căn nhà kia có phải là nhà anh không?  |  Căn nhà kia có phải là nhà anh không?

@@ -3,4 +3,5 @@ var AM_AI = {"Kore|đi chăn trâu":"../../am-ai/154703e86282.mp3",
 "Kore|nấu cơm":"../../am-ai/799301d0576d.mp3",
 "Kore|Sơn Tinh mang lễ vật đến trước nên được cưới công chúa Mị Nương.":"../../am-ai/0f6ccd6325e7.mp3",
 "Kore|Người anh bị rơi xuống biển.":"../../am-ai/0c65e49d0636.mp3",
-"Kore|Ngày xưa, có hai anh em mồ côi cha mẹ.":"../../am-ai/070426073b31.mp3"};
+"Kore|Ngày xưa, có hai anh em mồ côi cha mẹ.":"../../am-ai/070426073b31.mp3",
+"Kore|Từ đó, người em trở nên giàu có và hay giúp người nghèo.":"../../am-ai/1afa3cf91d52.mp3"};
