@@ -97,10 +97,10 @@ const BAI_HOC = {
           { bieu: '⛰️', ten: 'núi', loi: 'nghia', goiY: { vi: '“hải” = biển: hải cảng là cảng biển.', en: '“hải” = sea: hải cảng is a seaport.' } },
           { bieu: '🏠', ten: 'nhà', loi: 'nghia', goiY: { vi: '“hải” = biển: hải cảng là cảng biển.', en: '“hải” = sea: hải cảng is a seaport.' } }
         ] },
-        { chu: 'Quốc kỳ tung bay trước toà nhà.', tu: 'quốc kỳ', dung: 1, tranh: [
-          { bieu: '👪', ten: 'gia đình', loi: 'nghia', goiY: { vi: '“quốc” = nước, “kỳ” = cờ: quốc kỳ là lá cờ của đất nước.', en: '“quốc” = nation, “kỳ” = flag: national flag.' } },
-          { bieu: '🚩', ten: 'lá cờ của đất nước' },
-          { bieu: '📚', ten: 'sách', loi: 'nghia', goiY: { vi: '“quốc” = nước, “kỳ” = cờ: quốc kỳ là lá cờ của đất nước.', en: '“quốc” = nation, “kỳ” = flag: national flag.' } }
+        { chu: 'Xe chạy trên quốc lộ một.', tu: 'quốc lộ', dung: 1, tranh: [
+          { bieu: '👪', ten: 'gia đình', loi: 'nghia', goiY: { vi: '“quốc” = nước, “lộ” = đường: quốc lộ là đường lớn của đất nước.', en: '“quốc” = nation, “lộ” = road: national highway.' } },
+          { bieu: '🛣️', ten: 'đường lớn của đất nước' },
+          { bieu: '📚', ten: 'sách', loi: 'nghia', goiY: { vi: '“quốc” = nước, “lộ” = đường: quốc lộ là đường lớn của đất nước.', en: '“quốc” = nation, “lộ” = road: national highway.' } }
         ] },
         { chu: 'Tôi hay mượn sách ở thư viện.', tu: 'thư viện', dung: 2, tranh: [
           { bieu: '🏥', ten: 'bệnh viện', loi: 'nghia', goiY: { vi: '“thư” = sách, “viện” = nơi: thư viện là nơi có sách.', en: '“thư” = book, “viện” = institution: library.' } },
@@ -113,7 +113,7 @@ const BAI_HOC = {
           { bieu: '👪', ten: 'gia đình', loi: 'nghia', goiY: { vi: '“sơn” = núi, “hà” = sông: sơn hà là núi sông, đất nước.', en: '“sơn” = mountain, “hà” = river: the land, the country.' } }
         ] },
         { chu: 'Chúc gia đình bạn năm mới an khang.', tu: 'gia đình', dung: 1, tranh: [
-          { bieu: '🚩', ten: 'lá cờ của đất nước', loi: 'nghia', goiY: { vi: '“gia” = nhà: gia đình là những người trong nhà.', en: '“gia” = house: family.' } },
+          { bieu: '🛣️', ten: 'đường lớn của đất nước', loi: 'nghia', goiY: { vi: '“gia” = nhà: gia đình là những người trong nhà.', en: '“gia” = house: family.' } },
           { bieu: '👪', ten: 'những người trong nhà' },
           { bieu: '🏞️', ten: 'núi sông, đất nước', loi: 'nghia', goiY: { vi: '“gia” = nhà: gia đình là những người trong nhà.', en: '“gia” = house: family.' } }
         ] },

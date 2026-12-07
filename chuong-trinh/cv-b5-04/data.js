@@ -49,7 +49,7 @@ const BAI_HOC = {
           { bieu: '📚', ten: 'năm 1070' },
           { bieu: '🐘', ten: 'năm 40', loi: 'nghia', goiY: { vi: 'Văn Miếu ra đời dưới triều Lý, thế kỷ 11.', en: 'The Temple of Literature dates from the Lý dynasty, 11th century.' } }
         ] },
-        { chu: 'Hai Bà Trưng phất cờ khởi nghĩa, được nhân dân khắp nơi hưởng ứng.', tu: 'năm 40', dung: 0, tranh: [
+        { chu: 'Hai Bà Trưng đứng lên khởi nghĩa, được nhân dân khắp nơi hưởng ứng.', tu: 'năm 40', dung: 0, tranh: [
           { bieu: '🐘', ten: 'năm 40' },
           { bieu: '📚', ten: 'năm 1070', loi: 'nghia', goiY: { vi: 'Khởi nghĩa Hai Bà Trưng là mốc rất xa xưa: năm 40.', en: 'The Trưng Sisters’ uprising is very early: the year 40.' } },
           { bieu: '👑', ten: 'năm 1802', loi: 'nghia', goiY: { vi: 'Khởi nghĩa Hai Bà Trưng là mốc rất xa xưa: năm 40.', en: 'The Trưng Sisters’ uprising is very early: the year 40.' } }

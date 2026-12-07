@@ -57,9 +57,9 @@ const BAI_HOC = {
           { bieu: '🧑‍⚕️', ten: 'bác sĩ', loi: 'nghia', goiY: { vi: 'Nghe lại: nghề gì?', en: 'Listen again: which job?' } }
         ] },
         { chu: 'Anh ấy là người Úc.', tu: 'người Úc', dung: 1, en: 'He is Australian.', tranh: [
-          { bieu: '🇨🇦', ten: 'người Canada', loi: 'nghia', goiY: { vi: 'Nghe lại: người nước nào?', en: 'Listen again: which country?' } },
-          { bieu: '🇦🇺', ten: 'người Úc' },
-          { bieu: '🇺🇸', ten: 'người Mỹ', loi: 'nghia', goiY: { vi: 'Nghe lại: người nước nào?', en: 'Listen again: which country?' } }
+          { bieu: '🍁', ten: 'người Canada', loi: 'nghia', goiY: { vi: 'Nghe lại: người nước nào?', en: 'Listen again: which country?' } },
+          { bieu: '🦘', ten: 'người Úc' },
+          { bieu: '🗽', ten: 'người Mỹ', loi: 'nghia', goiY: { vi: 'Nghe lại: người nước nào?', en: 'Listen again: which country?' } }
         ] },
         { chu: 'Chị ký tên ở cuối phiếu nhé.', tu: 'ký tên', dung: 2, en: 'Please sign at the bottom of the form.', tranh: [
           { bieu: '📷', ten: 'dán ảnh', loi: 'nghia', goiY: { vi: 'Nghe lại: “ký tên”.', en: 'Listen again: “ký tên” (sign).' } },

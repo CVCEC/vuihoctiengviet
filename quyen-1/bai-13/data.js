@@ -129,7 +129,7 @@ const BAI_HOC = {
         {
           id: 'hc2', so: 2, loai: 'tim-chu', lenh: 'Tìm và tô màu các chữ vừa học',
           dich: ['o', 'ô', 'ơ'],
-          cau: ['con bò, lá cờ, con voi', 'Cô Thơ có cái ô tô to.']
+          cau: ['con bò, cái nơ, con voi', 'Cô Thơ có cái ô tô to.']
         }
       ]
     }

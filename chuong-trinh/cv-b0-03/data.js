@@ -1,6 +1,6 @@
 /* Chương trình CVCEC · Bậc 0 cho người lớn · Bài 3 (cv-b0-03) – Đợt E, theo khuôn bài mẫu cv-b0-01 (CVCEC duyệt 03-12-2026).
    Chủ điểm: quoc-tich (Bạn là người nước nào?). Ngữ pháp vui Bậc 0 – trọng tâm: từ hỏi gì / ai / đâu / nào (np-b0-tu-hoi).
-   Trò 1 nghe – chọn tên nước (tranh = cờ). Cách đọc đưa bằng nút loa và lời tả giọng; không IPA, không ghi cách đọc dưới chữ.
+   Trò 1 nghe – chọn tên nước (tranh = biểu tượng quen của nước đó, không dùng lá cờ – CVCEC 07-12-2026). Cách đọc đưa bằng nút loa và lời tả giọng; không IPA, không ghi cách đọc dưới chữ.
    Song ngữ đầy đủ (nutEn). Mọi câu, ví dụ, trò chơi do CVCEC tự soạn; tên người trong bài là tên giả. Nhiệm vụ: Nói. */
 const BAI_HOC = {
   ma: 'cv-b0-03', bac: 0, so: 3, chuDiem: 'quoc-tich', tuyen: 'nguoi-lon', nutEn: true,
@@ -30,44 +30,44 @@ const BAI_HOC = {
     ]
   },
   troChoi: [
-    // Trò 1: nghe – chọn nước (tranh = cờ)
+    // Trò 1: nghe – chọn nước (tranh = biểu tượng của nước, không dùng cờ)
     { ma: 'chon-tranh', loai: 'chon-tranh', soTay: 'cham-tranh', mang: 'nghe-hieu',
       lenh: { vi: 'Nghe, chọn nước đúng.', en: 'Listen, pick the country.' },
       luot: [
         { chu: 'Tôi là người Pháp.', tu: 'Pháp', dung: 0, en: 'I am French.', tranh: [
-          { bieu: '🇫🇷', ten: 'Pháp' },
-          { bieu: '🇩🇪', ten: 'Đức', loi: 'nghe', goiY: { vi: 'Nghe lại: một tiếng, đầu tiếng là “ph”, giọng đi lên.', en: 'Listen again: one syllable starting with “ph”, rising voice.' } },
-          { bieu: '🇬🇧', ten: 'Anh', loi: 'nghe', goiY: { vi: 'Nghe lại: không phải “Anh”. Tiếng bạn nghe giọng đi lên.', en: 'Listen again: not “Anh”. The word you heard has a rising voice.' } }
+          { bieu: '🥖', ten: 'Pháp' },
+          { bieu: '🥨', ten: 'Đức', loi: 'nghe', goiY: { vi: 'Nghe lại: một tiếng, đầu tiếng là “ph”, giọng đi lên.', en: 'Listen again: one syllable starting with “ph”, rising voice.' } },
+          { bieu: '💂', ten: 'Anh', loi: 'nghe', goiY: { vi: 'Nghe lại: không phải “Anh”. Tiếng bạn nghe giọng đi lên.', en: 'Listen again: not “Anh”. The word you heard has a rising voice.' } }
         ] },
         { chu: 'Chị ấy là người Hàn Quốc.', tu: 'Hàn Quốc', dung: 1, en: 'She is Korean.', tranh: [
-          { bieu: '🇯🇵', ten: 'Nhật', loi: 'nghe', goiY: { vi: 'Nghe lại: hai tiếng, tiếng đầu giọng đi xuống.', en: 'Listen again: two syllables, the first one falls.' } },
-          { bieu: '🇰🇷', ten: 'Hàn Quốc' },
-          { bieu: '🇹🇭', ten: 'Thái Lan', loi: 'nghe', goiY: { vi: 'Nghe lại: tiếng sau là “Quốc”, không phải “Lan”.', en: 'Listen again: the second syllable is “Quốc”, not “Lan”.' } }
+          { bieu: '🗻', ten: 'Nhật', loi: 'nghe', goiY: { vi: 'Nghe lại: hai tiếng, tiếng đầu giọng đi xuống.', en: 'Listen again: two syllables, the first one falls.' } },
+          { bieu: '🥢', ten: 'Hàn Quốc' },
+          { bieu: '🛺', ten: 'Thái Lan', loi: 'nghe', goiY: { vi: 'Nghe lại: tiếng sau là “Quốc”, không phải “Lan”.', en: 'Listen again: the second syllable is “Quốc”, not “Lan”.' } }
         ] },
         { chu: 'Anh ấy là người Mỹ.', tu: 'Mỹ', dung: 2, en: 'He is American.', tranh: [
-          { bieu: '🇦🇺', ten: 'Úc', loi: 'nghe', goiY: { vi: 'Nghe lại: đầu tiếng là “m”, giọng lên, gãy ở giữa.', en: 'Listen again: it starts with “m”, rising with a break.' } },
-          { bieu: '🇨🇦', ten: 'Canada', loi: 'nghe', goiY: { vi: 'Nghe lại: chỉ một tiếng ngắn.', en: 'Listen again: just one short syllable.' } },
-          { bieu: '🇺🇸', ten: 'Mỹ' }
+          { bieu: '🦘', ten: 'Úc', loi: 'nghe', goiY: { vi: 'Nghe lại: đầu tiếng là “m”, giọng lên, gãy ở giữa.', en: 'Listen again: it starts with “m”, rising with a break.' } },
+          { bieu: '🍁', ten: 'Canada', loi: 'nghe', goiY: { vi: 'Nghe lại: chỉ một tiếng ngắn.', en: 'Listen again: just one short syllable.' } },
+          { bieu: '🗽', ten: 'Mỹ' }
         ] },
         { chu: 'Tôi là người Đức.', tu: 'Đức', dung: 0, en: 'I am German.', tranh: [
-          { bieu: '🇩🇪', ten: 'Đức' },
-          { bieu: '🇫🇷', ten: 'Pháp', loi: 'nghe', goiY: { vi: 'Nghe lại: đầu tiếng là “đ”.', en: 'Listen again: it starts with “đ”.' } },
-          { bieu: '🇷🇺', ten: 'Nga', loi: 'nghe', goiY: { vi: 'Nghe lại: giọng đi lên, không đều.', en: 'Listen again: the voice rises, it isn’t flat.' } }
+          { bieu: '🥨', ten: 'Đức' },
+          { bieu: '🥖', ten: 'Pháp', loi: 'nghe', goiY: { vi: 'Nghe lại: đầu tiếng là “đ”.', en: 'Listen again: it starts with “đ”.' } },
+          { bieu: '🪆', ten: 'Nga', loi: 'nghe', goiY: { vi: 'Nghe lại: giọng đi lên, không đều.', en: 'Listen again: the voice rises, it isn’t flat.' } }
         ] },
         { chu: 'Bạn ấy là người Lào.', tu: 'Lào', dung: 1, en: 'My friend is Lao.', tranh: [
-          { bieu: '🇹🇭', ten: 'Thái Lan', loi: 'nghe', goiY: { vi: 'Nghe lại: chỉ một tiếng, giọng đi xuống.', en: 'Listen again: just one syllable, falling voice.' } },
-          { bieu: '🇱🇦', ten: 'Lào' },
-          { bieu: '🇰🇭', ten: 'Campuchia', loi: 'nghe', goiY: { vi: 'Nghe lại: chỉ một tiếng, đầu tiếng là “l”.', en: 'Listen again: one syllable, starting with “l”.' } }
+          { bieu: '🛺', ten: 'Thái Lan', loi: 'nghe', goiY: { vi: 'Nghe lại: chỉ một tiếng, giọng đi xuống.', en: 'Listen again: just one syllable, falling voice.' } },
+          { bieu: '🐘', ten: 'Lào' },
+          { bieu: '🛕', ten: 'Campuchia', loi: 'nghe', goiY: { vi: 'Nghe lại: chỉ một tiếng, đầu tiếng là “l”.', en: 'Listen again: one syllable, starting with “l”.' } }
         ] },
         { chu: 'Ông ấy là người Ấn Độ.', tu: 'Ấn Độ', dung: 2, en: 'He is Indian.', tranh: [
-          { bieu: '🇮🇩', ten: 'Indonesia', loi: 'nghe', goiY: { vi: 'Nghe lại: hai tiếng, tiếng sau giọng thấp, nặng.', en: 'Listen again: two syllables, the second is low and heavy.' } },
-          { bieu: '🇲🇾', ten: 'Malaysia', loi: 'nghe', goiY: { vi: 'Nghe lại: hai tiếng ngắn: “Ấn” và “Độ”.', en: 'Listen again: two short syllables.' } },
-          { bieu: '🇮🇳', ten: 'Ấn Độ' }
+          { bieu: '🌋', ten: 'Indonesia', loi: 'nghe', goiY: { vi: 'Nghe lại: hai tiếng, tiếng sau giọng thấp, nặng.', en: 'Listen again: two syllables, the second is low and heavy.' } },
+          { bieu: '🏙️', ten: 'Malaysia', loi: 'nghe', goiY: { vi: 'Nghe lại: hai tiếng ngắn: “Ấn” và “Độ”.', en: 'Listen again: two short syllables.' } },
+          { bieu: '🕌', ten: 'Ấn Độ' }
         ] },
         { chu: 'Tôi là người Anh.', tu: 'Anh', dung: 1, en: 'I am English / British.', tranh: [
-          { bieu: '🇺🇸', ten: 'Mỹ', loi: 'nghe', goiY: { vi: 'Nghe lại: giọng đều, không có dấu thanh.', en: 'Listen again: the voice stays level, no tone mark.' } },
-          { bieu: '🇬🇧', ten: 'Anh' },
-          { bieu: '🇨🇦', ten: 'Canada', loi: 'nghe', goiY: { vi: 'Nghe lại: chỉ một tiếng.', en: 'Listen again: just one syllable.' } }
+          { bieu: '🗽', ten: 'Mỹ', loi: 'nghe', goiY: { vi: 'Nghe lại: giọng đều, không có dấu thanh.', en: 'Listen again: the voice stays level, no tone mark.' } },
+          { bieu: '💂', ten: 'Anh' },
+          { bieu: '🍁', ten: 'Canada', loi: 'nghe', goiY: { vi: 'Nghe lại: chỉ một tiếng.', en: 'Listen again: just one syllable.' } }
         ] }
       ] },
     // Trò 2: điền từ hỏi – gì / ai / đâu / nào

@@ -1,4 +1,6 @@
 /* Quyển 2 – Bài 18: Bạn là người nước nào?  (sách trang 116–123)
+   07-12-2026 (CVCEC, bỏ lá cờ): hình cờ các nước thay bằng biểu tượng quen của nước đó (Pháp 🥖, Nhật Bản 🗻, Mỹ 🗽, Đức 🥨, Nga 🪆,
+   Trung Quốc 🐼, Việt Nam 🪷); không mở trang sách quét có cờ (116–119, 122; tệp đã gỡ).
    Ghi âm của NXB chỉ có phần Từ ngữ và Hội thoại 1; các phần khác không có tiếng.
    Ghi âm Từ ngữ 1 đọc "3. Nhật Bản, 4. Nga" (sách in 3. Nga, 4. Nhật Bản) – thẻ giữ số như sách, mỗi thẻ đúng tiếng của nó. */
 const A = 'audio/', I = 'img/';
@@ -48,7 +50,7 @@ const BAI_HOC = {
   quyen: 2, bai: 18, ten: 'Bạn là người nước nào?', chuDe: 'Cộng đồng', chu: 'oang – oac, oanh – oach', amTen: A + 'tn-ten.mp3',
   phan: [
     {
-      id: 'tu-ngu', ten: 'Từ ngữ', mau: 'tn', trang: [116, 117],
+      id: 'tu-ngu', ten: 'Từ ngữ', mau: 'tn', trang: [],
       bt: [
         {
           id: 'tn1', so: 1, loai: 'the-hinh', lenh: 'Nhìn hình, nghe và nhắc lại', amLenh: A + 'tn-lenh.mp3', danhSo: true, anChu: true,
@@ -99,11 +101,11 @@ const BAI_HOC = {
       ]
     },
     {
-      id: 'hoi-thoai', ten: 'Hội thoại', mau: 'ht', trang: [117, 118, 119],
+      id: 'hoi-thoai', ten: 'Hội thoại', mau: 'ht', trang: [],
       bt: [
         {
           id: 'ht1a', so: 1, loai: 'loi-thoai', lenh: 'Nhìn hình, nghe và nhắc lại – A', amLenh: A + 'ht-lenh.mp3',
-          hinh: I + 'ht-a.webp', moTa: 'Yuki (cờ Nhật Bản) nói chuyện với Nam (cờ Việt Nam)', vai: VAI, loi: HT_A
+          hinh: I + 'ht-a.webp', moTa: 'Yuki (núi Phú Sĩ – Nhật Bản) nói chuyện với Nam (hoa sen – Việt Nam)', vai: VAI, loi: HT_A
         },
         {
           id: 'ht1b', so: 1, loai: 'loi-thoai', lenh: 'Nhìn hình, nghe và nhắc lại – B', amLenh: A + 'ht-lenh.mp3',
@@ -117,7 +119,7 @@ const BAI_HOC = {
         {
           id: 'ht3', so: 3, loai: 'chon-mau', lenh: 'Nhìn hình, hỏi đáp theo mẫu',
           mau: { cau: [{ c: 'Victor là người nước nào?' }, { c: 'Bạn ấy là người Pháp.' }] },
-          goiY: 'Hình 1 là mẫu. Nhìn lá cờ, chọn câu trả lời đúng rồi nói to cả câu.',
+          goiY: 'Hình 1 là mẫu. Nhìn hình nhỏ ở góc (món ăn, cảnh đẹp của nước đó), chọn câu trả lời đúng rồi nói to cả câu.',
           cau: [
             { hinh: I + 'ht3-1.webp', hoi: 'Victor là người nước nào?', dung: 'Bạn ấy là người Pháp.', sai: ['Bạn ấy là người Nga.', 'Bạn ấy là người Mỹ.'] },
             { hinh: I + 'ht3-2.webp', hoi: 'Yuto là người nước nào?', dung: 'Bạn ấy là người Nhật Bản.', sai: ['Bạn ấy là người Trung Quốc.', 'Bạn ấy là người Pháp.'] },
@@ -180,7 +182,7 @@ const BAI_HOC = {
       ]
     },
     {
-      id: 'luyen-viet', ten: 'Luyện viết', mau: 'lv', trang: [121, 122],
+      id: 'luyen-viet', ten: 'Luyện viết', mau: 'lv', trang: [121],
       bt: [
         {
           id: 'lv1', so: 1, loai: 'viet-o-li', lenh: 'Chép lại các từ ngữ sau',
@@ -203,12 +205,12 @@ const BAI_HOC = {
       ]
     },
     {
-      id: 'tieng-viet-vui', ten: 'Tiếng Việt vui', mau: 'tvv', trang: [122, 123],
+      id: 'tieng-viet-vui', ten: 'Tiếng Việt vui', mau: 'tvv', trang: [123],
       bt: [
         {
           id: 'tvv1', so: 1, loai: 'chon-mau', lenh: 'Trò chơi: Bạn là người nước nào?',
           mau: { cau: [{ c: 'Bạn là người nước nào?' }, { c: 'Tôi là người Nhật Bản.' }] },
-          goiY: 'Học sinh 1 (chỉ vào hình cờ, hỏi), học sinh 2 trả lời như mẫu. Đi theo đường trong sách: từ mũi tên đến dấu ✓.',
+          goiY: 'Học sinh 1 (chỉ vào một hình, hỏi), học sinh 2 trả lời như mẫu.',
           cau: NUOC.map(([ten, k], i) => ({
             hinh: I + 'tn-' + k + '.webp', hoi: 'Bạn là người nước nào?', dung: 'Tôi là người ' + ten + '.',
             sai: [NUOC[(i + 2) % 6][0], NUOC[(i + 4) % 6][0]].map(t => 'Tôi là người ' + t + '.')
