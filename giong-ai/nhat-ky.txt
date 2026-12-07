@@ -75,3 +75,13 @@ Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Kế hoạch của chị rất chi tiết. Tuy nhiên, tôi lo rằng thời hạn hai tuần là quá ngắn.  |  Kế hoạch của chị rất chi tiết. Tuy nhiên, tôi lo rằng thời hạn hai tuần là quá ngắn.
 1.00  Ở nhiều khu phố Việt Nam, sáng sớm hay chiều tối từng có loa phường đọc thông báo.  |  Ở nhiều khu phố Việt Nam, sáng sớm hay chiều tối, từng có loa phường đọc thông báo.
 1.00  Tuy vậy, không phải mọi việc đều thuận buồm xuôi gió.  |  Tuy vậy, không phải mọi việc đều thuận buồm xuôi gió.
+0.00  tin giả  |  Tín xa
+0.85  Sau buổi nhặt rác, ban tổ chức đặt thêm thùng rác phân loại và bảng nhắc khách mang rác về.  |  Sau buổi nhặt giác, ban tổ chức đặt thêm thùng giác phân loại và bảng nhắc khách mang giác về.
+1.00  Emma: Tôi hiểu ý anh Hùng. Tuy nhiên, tôi cho rằng học ở lớp vẫn hiệu quả hơn, nhất là khi học ngoại ngữ.  |  Emma Tôi hiểu ý anh Hùng Tuy nhiên, tôi cho rằng học ở lớp vẫn hiệu quả hơn, nhất là khi học ngoại ngữ
+1.00  Hai Bà Trưng đứng lên khởi nghĩa, được nhân dân khắp nơi hưởng ứng.  |  Hai bà trưng đứng lên khởi nghĩa, được nhân dân khắp nơi hưởng ứng.
+1.00  Em chào cô ạ.  |  Em chào cô ạ!
+1.00  Phố cổ Hội An được UNESCO công nhận là Di sản Văn hoá Thế giới năm 1999.  |  Phố cổ Hội An được UNESCO công nhận là di sản văn hóa thế giới năm 1999.
+1.00  Buổi trưa, mẹ nấu canh chua, tôi được nêm thử.  |  Buổi trưa, mẹ nấu canh chua, tôi được nêm thử
+1.00  Một tin nhắn ngắn bằng chữ Việt làm ông bà rất vui.  |  Một tin nhắn ngắn bằng chữ Việt làm ông bà rất vui.
+1.00  mời ăn cơm  |  Mời ăn cơm
+1.00  Xe máy là phương tiện quen thuộc nhất của phố phường Việt Nam.  |  Xe máy là phương tiện quen thuộc nhất của phố phường Việt Nam.

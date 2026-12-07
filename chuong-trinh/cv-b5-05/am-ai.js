@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Nhiều ngôi nhà cổ vẫn được bảo tồn gần như nguyên vẹn.":"../../am-ai/1bc5f8535060.mp3",
+var AM_AI = {"Kore|Phố cổ Hội An được UNESCO công nhận là Di sản Văn hoá Thế giới năm 1999.":"../../am-ai/1f4b9633a279.mp3",
+"Kore|Nhiều ngôi nhà cổ vẫn được bảo tồn gần như nguyên vẹn.":"../../am-ai/1bc5f8535060.mp3",
 "Kore|Hội An":"../../am-ai/0db330e0fec0.mp3",
 "Kore|Phong Nha – Kẻ Bàng":"../../am-ai/14d1edc8e212.mp3",
 "Kore|Nhã nhạc là âm nhạc cung đình triều Nguyễn.":"../../am-ai/17fbe97cd1c4.mp3",

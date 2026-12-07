@@ -5,4 +5,5 @@ var AM_AI = {"Kore|Vì nhà máy xả nước thải ra sông nên cá chết r�
 "Kore|Cả khu phố cùng trồng cây xanh dọc hai bên đường.":"../../am-ai/1e36cb611982.mp3",
 "Kore|vứt rác":"../../am-ai/17b72aa356be.mp3",
 "Kore|nắng nóng":"../../am-ai/1e96bd95112b.mp3",
-"Kore|khói bụi":"../../am-ai/0ea524ed6dd8.mp3"};
+"Kore|khói bụi":"../../am-ai/0ea524ed6dd8.mp3",
+"Kore|Sau buổi nhặt rác, ban tổ chức đặt thêm thùng rác phân loại và bảng nhắc khách mang rác về.":"../../am-ai/1eec67a3b446.mp3"};
