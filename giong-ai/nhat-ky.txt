@@ -40,3 +40,9 @@ Lô 10 câu bị cắt lệch (ví dụ: Anh có xe máy không?) – chia đôi
 1.00  Anh có xe máy không?  |  Anh có xe máy không?
 0.67  địa chỉ nhà  |  Liễn chỉ nhà
 1.00  Chị ấy sống ở Hội An.  |  Chị ấy sống ở Hội An
+Lô 5 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  đi leo núi  |  Đi leo núi
+0.67  Bà đưa cho Mai một nải chuối chín, bảo bóc vỏ rồi cắt lát mỏng.  |  Bà đưa cho Mai một nài chuối chín. Bạo bốc vò rồi cất lát mỏng.
+1.00  đến muộn  |  Đến muộn
+0.00  tắt máy  |  Tất mới!
+0.33  hai quả táo  |  Hay quả đau?
