@@ -10,3 +10,10 @@ Lô 20 câu có đoạn cắt hỏng (mẹ: đoạn quá ngắn) – chia đôi 
 1.00  Bây giờ, mời quý khách theo tôi đến thăm một ngôi nhà cổ hơn hai trăm năm tuổi.  |  Bây giờ, mời quý khách theo tôi đến thăm một ngôi nhà cổ hơn 200 năm tuổi.
 0.80  hai ly uống ở quán  |  hay ly uống ở quán
 1.00  Hay là mình làm thử ba tháng rồi họp lại?  |  hay là mình làm thử 3 tháng rồi họp lại.
+Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 10 câu không cắt được, chia đôi để đọc lại
+1.00  Chào em, anh Khoa đây.  |  Chào em! Anh Khoa đây!
+1.00  Cả nhà uống trà sau bữa cơm.  |  Cả nhà uống trà sau bữa cơm
+0.92  Phòng cũng có giường, tủ quần áo và một cái bàn nhỏ.  |  Phòng cũng có dương, tủ quần áo và một cái bàn nhỏ.
+0.00  khóc  |  Hát
+1.00  nước  |  Nước
