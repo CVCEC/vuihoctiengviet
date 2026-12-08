@@ -17,3 +17,8 @@ Lô 10 câu không cắt được, chia đôi để đọc lại
 0.92  Phòng cũng có giường, tủ quần áo và một cái bàn nhỏ.  |  Phòng cũng có dương, tủ quần áo và một cái bàn nhỏ.
 0.00  khóc  |  Hát
 1.00  nước  |  Nước
+1.00  Mình xin lỗi vì lâu rồi mới viết thư cho bạn.  |  Mình xin lỗi vì lâu rồi mới viết thư cho bạn.
+1.00  Kính chào quý thính giả. Hôm nay chúng ta cùng tìm hiểu thể thơ lục bát, thể thơ gần gũi nhất với người Việt.  |  Kính chào quý thính giả, hôm nay chúng ta cùng tìm hiểu thể thơ lục bát, thể thơ gần gũi nhất với người Việt.
+1.00  mong gặp lại  |  Mong gặp lại!
+0.00  giỏ tép  |  Rồi, tạm biệt!
+1.00  Tôi là nhân viên mới.  |  Tôi là nhân viên mới
