@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Chủ nhật":"../../am-ai/14e7f3559ae8.mp3",
+"Kore|ngày mười lăm tháng tám":"../../am-ai/2232c5b4bb6d.mp3",
 "Kore|thứ Tư":"../../am-ai/1161f401b631.mp3",
 "Kore|Hôm nay là ngày mấy? – Ngày hai mươi.":"../../am-ai/08ecdcd69ad8.mp3",
 "Kore|Xin lỗi chị, hôm đó bác sĩ Minh bị ốm.":"../../am-ai/18b8ff351da7.mp3",

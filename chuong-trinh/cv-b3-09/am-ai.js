@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|đi ngủ":"../../am-ai/793519eb9eb1.mp3",
+var AM_AI = {"Kore|trời mưa":"../../am-ai/22e33c788ce1.mp3",
+"Kore|đi ngủ":"../../am-ai/793519eb9eb1.mp3",
 "Kore|xem ti vi":"../../am-ai/2bb6313a3d14.mp3",
 "Kore|nấu cơm":"../../am-ai/799301d0576d.mp3",
 "Kore|khóc":"../../am-ai/200e5d4df505.mp3",

@@ -2,5 +2,7 @@
 var AM_AI = {"Kore|Hôm nay tôi học: viết một đoạn nhật ký và tự soát chính tả.":"../../am-ai/00680037b6e0.mp3",
 "Kore|Tối đến, cả nhà cùng xem phim.":"../../am-ai/00e05cbe06d4.mp3",
 "Kore|nghỉ ngơi":"../../am-ai/69382d4fe0f4.mp3",
+"Kore|trời mưa":"../../am-ai/22e33c788ce1.mp3",
 "Kore|Trời mưa nên tôi ở nhà.":"../../am-ai/0c1d6a990a82.mp3",
-"Kore|Buổi trưa, mẹ nấu canh chua, tôi được nêm thử.":"../../am-ai/1f5221930973.mp3"};
+"Kore|Buổi trưa, mẹ nấu canh chua, tôi được nêm thử.":"../../am-ai/1f5221930973.mp3",
+"Kore|Tối nay tôi viết nhật ký bằng tiếng Việt, rồi đọc lại để soát chính tả.":"../../am-ai/22aab941b055.mp3"};

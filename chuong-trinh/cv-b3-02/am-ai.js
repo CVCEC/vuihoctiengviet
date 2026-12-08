@@ -1,6 +1,8 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Chiếc đèn mà bà làm cho tôi rất đẹp.":"../../am-ai/155c6356e531.mp3",
 "Kore|Trung thu là ngày lễ mà trẻ em mong nhất.":"../../am-ai/16f28e2da5c7.mp3",
+"Kore|con thỏ":"../../am-ai/22382cc4586e.mp3",
+"Kore|cái kèn":"../../am-ai/2369d4bd5c2d.mp3",
 "Kore|phở":"../../am-ai/20cfeb8f3d8e.mp3",
 "Kore|cây dừa":"../../am-ai/4680de16084e.mp3",
 "Kore|trà":"../../am-ai/15400f38a10a.mp3",

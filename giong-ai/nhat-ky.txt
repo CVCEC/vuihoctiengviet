@@ -46,3 +46,23 @@ Lô 5 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  đến muộn  |  Đến muộn
 0.00  tắt máy  |  Tất mới!
 0.33  hai quả táo  |  Hay quả đau?
+0.91  Mời anh chị vào nhà ạ.  |  Mời anh chị vào nhà!
+0.89  Sáng nay mẹ nấu cháo gà cho cả nhà.  |  Sáng nay, mẹ nấu cháu gà cho cả nhà
+1.00  ngày mười lăm tháng tám  |  ngày 15 tháng 8
+0.00  con thỏ  |  Còn thà
+1.00  Nói mãi mà nó không nghe, đúng là nước đổ đầu vịt.  |  Nói mãi mà nó không nghe, đúng là nước đổ đầu vịt!
+1.00  một đĩa bánh ngọt  |  một đĩa bánh ngọt
+0.88  Văn Miếu được xây dựng ở kinh thành Thăng Long, dưới triều vua Lý Thánh Tông.  |  Văn Míu được xây dựng ở kinh thành Thăng Long dưới chiều vua Lý Thánh Tông.
+1.00  Theo số liệu của nhóm, khoảng 60% người tham gia đọc sách mỗi tuần.  |  Theo số liệu của nhóm, khoảng 60% người tham gia đọc sách mỗi tuần.
+1.00  Tối nay tôi viết nhật ký bằng tiếng Việt, rồi đọc lại để soát chính tả.  |  Tối nay, tôi viết nhật ký bằng tiếng Việt, rồi đọc lại để soát chính tả.
+1.00  Về nguyên tắc thì được, nhưng chúng ta có nên xem lại ngân sách không?  |  Về nguyên tắc thì được, nhưng chúng ta có nên xem lại ngân sách không?
+0.50  trời mưa  |  Chôi mưa!
+0.00  thời tiết  |  Thôi tiếp!
+1.00  Anh Tuấn thân mến, cảm ơn anh đã giúp em sửa bản báo cáo hôm qua.  |  Anh Tuấn thân mến, cảm ơn anh đã giúp em sửa bản báo cáo hôm qua.
+0.78  Vào đêm 14 âm lịch hằng tháng, nhiều con phố tắt đèn điện và thắp đèn lồng.  |  Vào đêm 14 âm lịch hàng tháng, nhiều con phú tắp đèn điện và tắp đèn lồng.
+0.50  nước dâng  |  Nước dông
+0.33  dưới gầm bàn  |  Dũi gầm ban
+0.00  cái kèn  |  cải kiện.
+1.00  Số điện thoại là gì ạ?  |  Số điện thoại là gì ạ?
+1.00  một trăm  |  100
+1.00  Tay và chân cùng một cơ thể, nên anh chị em trong nhà phải giúp đỡ nhau.  |  tay và chân cùng một cơ thể nên anh chị em trong nhà phải giúp đỡ nhau.
