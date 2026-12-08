@@ -4,4 +4,5 @@ var AM_AI = {"Kore|Phố cổ Hội An được UNESCO công nhận là Di sản
 "Kore|Hội An":"../../am-ai/0db330e0fec0.mp3",
 "Kore|Phong Nha – Kẻ Bàng":"../../am-ai/14d1edc8e212.mp3",
 "Kore|Nhã nhạc là âm nhạc cung đình triều Nguyễn.":"../../am-ai/17fbe97cd1c4.mp3",
-"Kore|Du khách được đề nghị giữ gìn vệ sinh chung.":"../../am-ai/0a3d76fd751a.mp3"};
+"Kore|Du khách được đề nghị giữ gìn vệ sinh chung.":"../../am-ai/0a3d76fd751a.mp3",
+"Kore|Bây giờ, mời quý khách theo tôi đến thăm một ngôi nhà cổ hơn hai trăm năm tuổi.":"../../am-ai/1fda5792d417.mp3"};

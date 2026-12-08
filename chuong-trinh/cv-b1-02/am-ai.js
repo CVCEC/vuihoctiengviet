@@ -2,6 +2,7 @@
 var AM_AI = {"Kore|Đây là mẹ của tôi.":"../../am-ai/18174e3000fc.mp3",
 "Kore|Cái túi này là của chị Lan.":"../../am-ai/086c3bbb0054.mp3",
 "Kore|Đây là bố của tôi.":"../../am-ai/1681df3886fe.mp3",
+"Kore|mẹ":"../../am-ai/1fc00bd8c119.mp3",
 "Kore|ông":"../../am-ai/c028cf03cc31.mp3",
 "Kore|cái kính":"../../am-ai/1aea3bc8069d.mp3",
 "Kore|chiếc xe đạp":"../../am-ai/0d3ea02d2f09.mp3",

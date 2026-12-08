@@ -1,87 +1,12 @@
-0.67  bốn quả trứng  |  bốn, quà, trứng
-1.00  Chị ơi, hai bó rau muống bao nhiêu tiền?  |  Chị ơi, hai bó rau muống bao nhiêu tiền?
-1.00  Cho em nửa cân thịt bò.  |  Cho em nửa cân thịt bò
-1.00  Ở chợ Việt Nam, người mua hay hỏi “Bớt cho em một chút nhé?” và cười vui vẻ.  |  Ở chợ Việt Nam người mua hay hỏi bớt cho em một chút nhé và cười vui vẻ
-1.00  Tuần trước, trường mình tổ chức hội chợ ẩm thực.  |  Tuần trước, trường mình tổ chức hội chợ ẩm thực
-1.00  Anh làm việc ở phòng nào? – Tôi làm ở phòng kế toán.  |  Anh làm việc ở phòng nào? Tôi làm ở phòng kế toán
-1.00  Quần áo khô rồi đấy, con cất vào tủ đi.  |  Quần áo khô rồi đấy, con cất vào tủ đi.
-1.00  nhà mới  |  Nhà mới
-0.86  Chị Sara không phải là người Mỹ.  |  Chị Sarah không phải là người Mỹ.
-1.00  Xin lỗi chị, hôm đó bác sĩ Minh bị ốm.  |  Xin lỗi chị, hôm đó bác sĩ Minh bị ốm
-0.93  Đi thêm khoảng một trăm mét, cháu sẽ thấy một cái chợ ở bên trái.  |  Đi thêm khoảng 100m, cháu sẽ thấy một cái chợ ở bên trái.
-1.00  Chào các bạn, mình là Duy.  |  Chào các bạn! Mình là Duy.
-1.00  Chữ “má” có dấu sắc.  |  Chữ má có dấu sắc
-1.00  Anh Nam là lái xe.  |  Anh Nam là lái xe
-0.95  Xưa kia, dân làng họp ở sân đình để bàn việc chung: đắp đê, sửa đường, mở hội làng.  |  Sưa kia, dân làng họp ở sân đình để bàn việc chung, đắp đê, sửa đường, mở hội làng.
-0.86  Bây giờ chúng ta đánh vần tên.  |  Bây giờ chúng ta đánh phần tên
-0.50  ngắm hoa  |  ngẩm, hoa
-0.94  Ngày Tết, nhiều gia đình treo câu đối đỏ hai bên cửa để chúc năm mới bình an.  |  Ngày Tết, nhiều gia đình treo câu đối đỏ hai bềm cửa để chúc năm mới bình an.
-1.00  Khách mời thứ ba là chị Hạnh, một phụ huynh có hai con đang học tiểu học.  |  Khách mời thứ 3 là chị Hạnh, một phụ huynh có hai con đang học tiểu học.
-1.00  Và đây là Bình, em trai tôi.  |  Và đây là Bình, em trai tôi
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
 Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  bình tĩnh  |  Bình tĩnh
-1.00  Người dẫn: Cảm ơn anh Hùng. Còn chị Emma thì sao?  |  Người dẫn? Cảm ơn anh Hùng! Còn chị Emma thì sao?
-1.00  Mạng xã hội có nhiều lợi ích; tuy nhiên, nó cũng có không ít tác hại.  |  Mạng xã hội có nhiều lợi ích, tuy nhiên nó cũng có không ít tác hại.
-0.33  sinh tố bơ  |  xin tổ bơ
-0.75  Ao sen gió thoảng, la đà khói rơm.  |  Ao sen gió thoảng La đà khỏi dơm
-1.00  Con chị năm nay bao nhiêu tuổi? – Cháu bốn tuổi.  |  Con chị năm nay bao nhiêu tuổi? Cháu 4 tuổi.
-1.00  Lục bát: một câu sáu chữ, một câu tám chữ, nối tiếp nhau.  |  Lục bát Một câu sáu chữ Một câu tám chữ Nối tiếp nhau
-0.50  nồi cơm  |  nổi cơm.
-1.00  cái kính  |  Cái kính?
-1.00  Lúc đầu tôi thấy hơi lạ, vì tôi quen ăn muộn kia.  |  Lúc đầu tôi thấy hơi lạ, vì tôi quen ăn muộn kia.
-1.00  Từ đó, người em trở nên giàu có và hay giúp người nghèo.  |  Từ đó, người em trở nên giàu có và hay giúp người nghèo.
-1.00  mua bánh mì  |  mua bánh mì
-0.90  Buổi chiều ở đây sẽ có mưa rào và giông.  |  Buổi chiều ở đây sẽ có mưa rào và rông.
-1.00  uống nước ngọt  |  uống nước ngọt
-1.00  một phút sau  |  một phút sau.
-1.00  “Thank you” tiếng Việt là gì ạ?  |  Thank you! Tiếng Việt là gì ạ?
-0.80  Món này cay lắm đấy!  |  Món này cay lẩm đấy!
-1.00  Hôm nay tôi học: trò chuyện tự nhiên và nhận ra thái độ của người nói.  |  Hôm nay tôi học, trò chuyện tự nhiên và nhận ra thái độ của người nói."
-0.92  Nhiều ngôi nhà cổ vẫn được bảo tồn gần như nguyên vẹn.  |  nhiều ngôi nhà cũ vẫn được bảo tồn gần như nguyên vẹn.
-1.00  Căn nhà kia có phải là nhà anh không?  |  Căn nhà kia có phải là nhà anh không?
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  Thư viện mở cửa đến 21 giờ. Do đó, số sinh viên đến đọc sách buổi tối tăng gấp đôi.  |  Thư viện mở cửa đến 21 giờ, do đó số sinh viên đến đọc sách buổi tối tăng gấp đôi.
-1.00  Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở chợ.  |  Hôm nay tôi học, hỏi giá, so sánh và mua đồ ở chợ.
-1.00  người giao hàng  |  Người giao hàng
-1.00  Tôi không phải là người Pháp. Tôi là người Canada.  |  Tôi không phải là người Pháp, tôi là người Canada.
-0.80  Bác tự làm món nem này ư? Ngon quá ạ!  |  Bác tự làm món nem này ưu! Ngon quá à!
-1.00  Chị ấy không thích uống cà phê.  |  Chị ấy không thích uống cà phê
-1.00  Người Việt thêm “ạ” cuối câu khi nói với người lớn tuổi hơn mình.  |  Người Việt thêm ạ, cuối câu, khi nói với người lớn tuổi hơn mình.
-1.00  Tóm lại, việc đọc sách cần được khuyến khích ở mọi lứa tuổi.  |  Tóm lại, việc đọc sách cần được khuyến khích ở mọi lứa tuổi.
-1.00  Thật ra, tay áo dài quá cổ tay, vai áo rộng đến mức tôi có thể mặc thêm hai lớp bên trong.  |  Thật ra, tay áo dài quá cổ tay, vai áo rộng đến mức tôi có thể mặc thêm hai lớp bên trong.
-1.00  cái điện thoại  |  Cái điện thoại
-1.00  một ly mang về  |  Một ly mang về
-0.67  nói chậm lại  |  Nói chụp lại
-1.00  Miền Nam nói “ly”, miền Bắc thường nói “cốc”.  |  miền Nam nói ly, miền Bắc thường nói cốc.
-1.00  Hôm nay là thứ mấy?  |  Hôm nay là thứ mấy
-1.00  Tháng trước, mình đã vào đội bóng rổ của trường.  |  Tháng trước, mình đã vào đội bóng rổ của trường.
-0.96  Do đó, anh đề xuất các câu lạc bộ trò chuyện, nơi mọi người được nói thoải mái mà không bị chê cười.  |  Do đó, anh đề xuất các câu lạc bộ trò chuyện, nơi mọi người được nói thoải mái mà không bị che cười.
-0.67  chiếc xe máy  |  Chiếc xe mấy?
-1.00  Trước hết, bánh mì Việt Nam có vỏ giòn, ruột mềm, kẹp thịt, rau thơm và nước sốt.  |  Trước hết, bánh mì Việt Nam có vỏ giòn, ruột mềm, kẹp thịt, rau thơm và nước sốt.
-1.00  Chào các bạn, tôi là Tuấn, tôi làm kỹ sư ở Đà Nẵng.  |  Chào các bạn! Tôi là Tuấn. Tôi làm kỹ sư ở Đà Nẵng.
-0.86  À, đừng đi ô tô nhé, ở đó không có chỗ đỗ ô tô.  |  À, đừng bi ô tô nhé. Ở đó không có chỗ đủ ô tô.
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-0.57  Gió thổi rì rào qua rặng tre.  |  Gió thổi di rào qua dặng che
-1.00  Ông bà ngủ chưa ạ?  |  Ông bà ngủ chưa ạ?
-1.00  Cả khu phố cùng trồng cây xanh dọc hai bên đường.  |  cả khu phố cùng trồng cây xanh dọc hai bên đường.
-1.00  Bà cười: “Cháu làm ngon hơn bà rồi đấy!”  |  Bà cười Cháu làm ngon hơn bà rồi đấy!
-1.00  Quê tôi rất đẹp, nhưng đường về hơi xa.  |  Quê tôi rất đẹp, nhưng đường về hơi xa.
-0.50  nắng nóng  |  Nẵng, nóng
-1.00  Tóm lại, vườn rau trường học mang lại nhiều lợi ích.  |  Tóm lại, vườn rau trường học mang lại nhiều lợi ích.
-1.00  Kế hoạch của chị rất chi tiết. Tuy nhiên, tôi lo rằng thời hạn hai tuần là quá ngắn.  |  Kế hoạch của chị rất chi tiết. Tuy nhiên, tôi lo rằng thời hạn hai tuần là quá ngắn.
-1.00  Ở nhiều khu phố Việt Nam, sáng sớm hay chiều tối từng có loa phường đọc thông báo.  |  Ở nhiều khu phố Việt Nam, sáng sớm hay chiều tối, từng có loa phường đọc thông báo.
-1.00  Tuy vậy, không phải mọi việc đều thuận buồm xuôi gió.  |  Tuy vậy, không phải mọi việc đều thuận buồm xuôi gió.
-0.00  tin giả  |  Tín xa
-0.85  Sau buổi nhặt rác, ban tổ chức đặt thêm thùng rác phân loại và bảng nhắc khách mang rác về.  |  Sau buổi nhặt giác, ban tổ chức đặt thêm thùng giác phân loại và bảng nhắc khách mang giác về.
-1.00  Emma: Tôi hiểu ý anh Hùng. Tuy nhiên, tôi cho rằng học ở lớp vẫn hiệu quả hơn, nhất là khi học ngoại ngữ.  |  Emma Tôi hiểu ý anh Hùng Tuy nhiên, tôi cho rằng học ở lớp vẫn hiệu quả hơn, nhất là khi học ngoại ngữ
-1.00  Hai Bà Trưng đứng lên khởi nghĩa, được nhân dân khắp nơi hưởng ứng.  |  Hai bà trưng đứng lên khởi nghĩa, được nhân dân khắp nơi hưởng ứng.
-1.00  Em chào cô ạ.  |  Em chào cô ạ!
-1.00  Phố cổ Hội An được UNESCO công nhận là Di sản Văn hoá Thế giới năm 1999.  |  Phố cổ Hội An được UNESCO công nhận là di sản văn hóa thế giới năm 1999.
-1.00  Buổi trưa, mẹ nấu canh chua, tôi được nêm thử.  |  Buổi trưa, mẹ nấu canh chua, tôi được nêm thử
-1.00  Một tin nhắn ngắn bằng chữ Việt làm ông bà rất vui.  |  Một tin nhắn ngắn bằng chữ Việt làm ông bà rất vui.
-1.00  mời ăn cơm  |  Mời ăn cơm
-1.00  Xe máy là phương tiện quen thuộc nhất của phố phường Việt Nam.  |  Xe máy là phương tiện quen thuộc nhất của phố phường Việt Nam.
+Lô 20 câu có đoạn cắt hỏng (mẹ: đoạn quá ngắn) – chia đôi để đọc lại
+0.75  Anh Tom đánh vần  |  Anh tôm đánh vần
+1.00  Khi đó, một nhóm nghệ nhân lớn tuổi quyết định mở lớp dạy nghề miễn phí cho con cháu.  |  Khi đó, một nhóm nghệ nhân lớn tuổi quyết định mở lớp dạy nghề miễn phí cho con cháu.
+1.00  Đây là phòng khách.  |  Đây là phòng khách
+1.00  Linh: Ừ, hai chỗ thế nào?  |  Linh Ừ, hai chỗ thế nào?
+1.00  Tin thứ ba: Thư viện thành phố vừa mở thêm một phòng đọc dành cho người nước ngoài học tiếng Việt.  |  TIN thứ 3 Thư viện thành phố vừa mở thêm một phòng đọc dành cho người nước ngoài học tiếng Việt
+0.00  mẹ  |  MÊ
+0.86  Căn hộ này có hai phòng ngủ.  |  Cân hộ này có hai phòng ngủ.
+1.00  Bây giờ, mời quý khách theo tôi đến thăm một ngôi nhà cổ hơn hai trăm năm tuổi.  |  Bây giờ, mời quý khách theo tôi đến thăm một ngôi nhà cổ hơn 200 năm tuổi.
+0.80  hai ly uống ở quán  |  hay ly uống ở quán
+1.00  Hay là mình làm thử ba tháng rồi họp lại?  |  hay là mình làm thử 3 tháng rồi họp lại.

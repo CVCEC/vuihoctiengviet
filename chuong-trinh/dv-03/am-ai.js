@@ -3,5 +3,6 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt dấu thanh trên chữ theo các
 "Kore|Bà ơi, bà có khoẻ không ạ?":"../../am-ai/02f2f84d23c4.mp3",
 "Kore|bà":"../../am-ai/08c453c6e960.mp3",
 "Kore|bá":"../../am-ai/08fef5919eac.mp3",
+"Kore|mẹ":"../../am-ai/1fc00bd8c119.mp3",
 "Kore|sữa":"../../am-ai/b440bf0873d8.mp3",
 "Kore|khoẻ":"../../am-ai/1c4574d1d0c5.mp3"};
