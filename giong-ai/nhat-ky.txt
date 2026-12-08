@@ -34,3 +34,9 @@ Lô 20 câu không cắt được, chia đôi để đọc lại
 1.00  phản bác  |  Phản bác
 0.00  phòng ngủ  |  Phong Ú
 0.96  Phần lớn thành viên đồng ý với phương án A. Do đó, phương án này sẽ được trình lên giám đốc vào thứ Hai.  |  Phần lớn thành viên đồng ý với phương án A, do đó phương án này sẽ được chỉnh lên giám đốc vào thứ 2.
+Lô 10 câu bị cắt lệch (ví dụ: Anh có xe máy không?) – chia đôi để đọc lại
+1.00  bến xe buýt  |  Bến xe buýt
+1.00  Hai mươi mốt, hai mươi tư, hai mươi lăm.  |  Hai mươi mốt Hai mươi tư Hai mươi lăm
+1.00  Anh có xe máy không?  |  Anh có xe máy không?
+0.67  địa chỉ nhà  |  Liễn chỉ nhà
+1.00  Chị ấy sống ở Hội An.  |  Chị ấy sống ở Hội An
