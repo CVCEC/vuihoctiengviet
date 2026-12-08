@@ -22,3 +22,15 @@ Lô 10 câu không cắt được, chia đôi để đọc lại
 1.00  mong gặp lại  |  Mong gặp lại!
 0.00  giỏ tép  |  Rồi, tạm biệt!
 1.00  Tôi là nhân viên mới.  |  Tôi là nhân viên mới
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
+Lô 20 câu không cắt được, chia đôi để đọc lại
+1.00  Tôi rất thích nấu ăn. Tôi là đầu bếp.  |  Tôi rất thích nấu ăn. Tôi là đầu bếp.
+1.00  Tuy ở xa nhưng lúc nào người con cũng hướng về gia đình.  |  Tuy ở xa, nhưng lúc nào người con cũng hướng về gia đình.
+0.00  y tá  |  Ý ta
+1.00  Bé Na thích ăn chuối, em mua cho bé năm quả chuối nhé.  |  Bé Na thích ăn chuối, em mua cho bé 5 quả chuối nhé!
+1.00  Bây giờ, khi bận, tôi nói thật và hẹn giúp vào lúc khác.”  |  Bây giờ, khi bận, tôi nói thật và hẹn giúp vào lúc khác.
+1.00  Chúc cả nhà an khang thịnh vượng.  |  Chúc cả nhà an khang thịnh vượng.
+0.50  leo bộ  |  Léo bộ
+1.00  phản bác  |  Phản bác
+0.00  phòng ngủ  |  Phong Ú
+0.96  Phần lớn thành viên đồng ý với phương án A. Do đó, phương án này sẽ được trình lên giám đốc vào thứ Hai.  |  Phần lớn thành viên đồng ý với phương án A, do đó phương án này sẽ được chỉnh lên giám đốc vào thứ 2.

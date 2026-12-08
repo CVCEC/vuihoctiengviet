@@ -7,4 +7,5 @@ var AM_AI = {"Kore|đi ngủ":"../../am-ai/793519eb9eb1.mp3",
 "Kore|nghỉ ngơi":"../../am-ai/69382d4fe0f4.mp3",
 "Kore|sinh nhật":"../../am-ai/1b944470da66.mp3",
 "Kore|Tuy bạn ấy còn trẻ nhưng bạn ấy làm việc rất cẩn thận.":"../../am-ai/0b235cd8230b.mp3",
-"Kore|“Tôi nghĩ khác một chút. Tuy giúp nhau là tốt nhưng không nên lúc nào cũng nhận lời.":"../../am-ai/089bd02687f4.mp3"};
+"Kore|“Tôi nghĩ khác một chút. Tuy giúp nhau là tốt nhưng không nên lúc nào cũng nhận lời.":"../../am-ai/089bd02687f4.mp3",
+"Kore|Bây giờ, khi bận, tôi nói thật và hẹn giúp vào lúc khác.”":"../../am-ai/211a3956a18a.mp3"};

@@ -5,4 +5,5 @@ var AM_AI = {"Kore|Chị ấy bị mất ví trên xe buýt, nhưng có người
 "Kore|Chiếc áo mà bà đan cho con, con mặc suốt mùa đông.":"../../am-ai/17912ae00f5b.mp3",
 "Kore|Em bị lạc đường hôm qua.":"../../am-ai/0d24ae286bbc.mp3",
 "Kore|Ao sen gió thoảng, la đà khói rơm.":"../../am-ai/1a4c9479fed6.mp3",
+"Kore|Tuy ở xa nhưng lúc nào người con cũng hướng về gia đình.":"../../am-ai/20f5107d05b3.mp3",
 "Kore|Lục bát: một câu sáu chữ, một câu tám chữ, nối tiếp nhau.":"../../am-ai/1ab3bfc7a3b9.mp3"};
