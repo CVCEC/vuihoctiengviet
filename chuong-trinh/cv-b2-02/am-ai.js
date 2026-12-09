@@ -17,4 +17,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở c
 "Kore|Cam có ngọt bằng quýt không?":"../../am-ai/5add23b73630.mp3",
 "Kore|Sầu riêng là đắt nhất, một trăm hai mươi nghìn một ký.":"../../am-ai/133956cbdc30.mp3",
 "Kore|Ổi cũng hai mươi nghìn, giá bằng chuối.":"../../am-ai/0d32800f3a17.mp3",
+"Kore|Hôm nay chợ đông, em mua sớm thì hàng còn tươi.":"../../am-ai/2f1a10c98450.mp3",
 "Kore|Mỗi ghe treo hàng lên “cây bẹo” để khách nhìn từ xa.":"../../am-ai/68499d5a9cb0.mp3"};

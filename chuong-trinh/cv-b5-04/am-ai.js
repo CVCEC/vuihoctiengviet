@@ -8,4 +8,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: đọc, tóm tắt bài giới thiệu l
 "Kore|Hoàng thành Thăng Long được UNESCO công nhận là di sản thế giới năm 2010.":"../../am-ai/118d6d0b9959.mp3",
 "Kore|Năm 938, quân Nam Hán bị đánh bại trên sông Bạch Đằng.":"../../am-ai/2b115423abe8.mp3",
 "Kore|Bia tiến sĩ được dựng từ năm 1484, dưới triều Lê.":"../../am-ai/11b71697b3ff.mp3",
-"Kore|Ngày nay, Văn Miếu là nơi học sinh, sinh viên thường đến thăm trước mỗi kỳ thi quan trọng.":"../../am-ai/2a3afea4c08c.mp3"};
+"Kore|Ngày nay, Văn Miếu là nơi học sinh, sinh viên thường đến thăm trước mỗi kỳ thi quan trọng.":"../../am-ai/2a3afea4c08c.mp3",
+"Kore|Giỗ Tổ Hùng Vương được tổ chức vào ngày mùng 10 tháng Ba âm lịch ở Phú Thọ.":"../../am-ai/2e1a0077c2c1.mp3"};

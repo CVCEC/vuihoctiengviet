@@ -8,5 +8,6 @@ var AM_AI = {"Kore|Phố cổ Hội An được UNESCO công nhận là Di sản
 "Kore|Phong Nha – Kẻ Bàng":"../../am-ai/14d1edc8e212.mp3",
 "Kore|Nhã nhạc là âm nhạc cung đình triều Nguyễn.":"../../am-ai/17fbe97cd1c4.mp3",
 "Kore|Du khách được đề nghị giữ gìn vệ sinh chung.":"../../am-ai/0a3d76fd751a.mp3",
+"Kore|Vào đêm 14 âm lịch hằng tháng, nhiều con phố tắt đèn điện, chỉ thắp đèn lồng nhiều màu.":"../../am-ai/2d65cf8fd6dc.mp3",
 "Kore|Bây giờ, mời quý khách theo tôi đến thăm một ngôi nhà cổ hơn hai trăm năm tuổi.":"../../am-ai/1fda5792d417.mp3",
 "Kore|Chùa Cầu là cây cầu có mái che, nối hai bờ một con lạch nhỏ trong phố cổ.":"../../am-ai/258221e904bd.mp3"};

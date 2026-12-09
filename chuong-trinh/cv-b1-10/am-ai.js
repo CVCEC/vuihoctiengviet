@@ -3,4 +3,5 @@ var AM_AI = {"Kore|Số điện thoại của chị là bao nhiêu?":"../../am-a
 "Kore|địa chỉ nhà":"../../am-ai/21c0863fbe8a.mp3",
 "Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
 "Kore|quyển sách":"../../am-ai/66ca2e166850.mp3",
-"Kore|Vâng, chị điền phiếu đăng ký này nhé. Tên của chị là gì ạ?":"../../am-ai/044e99d18a27.mp3"};
+"Kore|Vâng, chị điền phiếu đăng ký này nhé. Tên của chị là gì ạ?":"../../am-ai/044e99d18a27.mp3",
+"Kore|Số điện thoại của chị là bao nhiêu ạ?":"../../am-ai/2f715c6035f2.mp3"};

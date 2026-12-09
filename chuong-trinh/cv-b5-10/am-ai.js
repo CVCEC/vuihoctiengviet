@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: bàn luận một vấn đề bằng tiếng Việt, có dẫn chứng và phản biện.":"../../am-ai/09fed732a15b.mp3",
+"Kore|Mở đầu buổi toạ đàm: Kính thưa quý vị đại biểu, tôi xin phát biểu ý kiến.":"../../am-ai/2df0a4f94387.mp3",
 "Kore|Bài hát dễ thuộc: đến cả người mới học vài tháng cũng hát được bài dân ca này.":"../../am-ai/10620f4883ca.mp3",
 "Kore|Giữ tiếng cần thời gian và sự kiên nhẫn, đúng là mưa dầm thấm lâu.":"../../am-ai/0042e04945a4.mp3",
 "Kore|Có ý kiến cho rằng học tiếng qua phim ảnh hiệu quả hơn học trên lớp.":"../../am-ai/00c8c820c494.mp3",

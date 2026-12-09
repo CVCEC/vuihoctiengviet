@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|đi thẳng":"../../am-ai/0da045fd3c9b.mp3",
+"Kore|ngân hàng":"../../am-ai/2ddda892e9e1.mp3",
 "Kore|ga tàu":"../../am-ai/2ad16e07850a.mp3",
 "Kore|bến xe buýt":"../../am-ai/2176fb0203d7.mp3",
 "Kore|xe buýt":"../../am-ai/5d63e34940d1.mp3",

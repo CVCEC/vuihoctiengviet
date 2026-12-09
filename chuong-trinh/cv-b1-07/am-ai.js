@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
+"Kore|ngân hàng":"../../am-ai/2ddda892e9e1.mp3",
 "Kore|làm ở nhà":"../../am-ai/0a99d38f3d9d.mp3",
 "Kore|người giao hàng":"../../am-ai/1c14f00c4768.mp3",
 "Kore|đi làm":"../../am-ai/256b44caf30f.mp3",

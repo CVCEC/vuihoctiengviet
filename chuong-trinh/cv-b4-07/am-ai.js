@@ -8,5 +8,6 @@ var AM_AI = {"Kore|Mặt hồ lấp lánh dưới nắng sớm.":"../../am-ai/13
 "Kore|Phiên chợ quê tấp nập từ lúc tinh mơ.":"../../am-ai/26b479ce0a5d.mp3",
 "Kore|Ve kêu râm ran suốt buổi trưa hè.":"../../am-ai/17a72a6527f3.mp3",
 "Kore|nồi cơm":"../../am-ai/1ad14688c447.mp3",
+"Kore|Hồi bác còn nhỏ, làng mình cứ năm ngày lại có một phiên chợ.":"../../am-ai/2f3d609a1f14.mp3",
 "Kore|Từ lúc trời còn tờ mờ, người các làng bên đã lũ lượt kéo về.":"../../am-ai/07207b7bc13f.mp3",
 "Kore|Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.":"../../am-ai/0a9f56bf1cc4.mp3"};

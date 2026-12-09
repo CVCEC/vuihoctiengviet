@@ -127,3 +127,25 @@ Lô 20 câu có đoạn cắt hỏng (mệt: đoạn quá ngắn) – chia đôi
 0.00  mệt  |  Mịt
 1.00  Khách mời thứ hai là anh David, một kỹ sư người Canada đã học tiếng Việt được bốn năm.  |  Khách mời thứ hai là anh David, một kỹ sư người Canada đã học tiếng Việt được 4 năm.
 1.00  Gia đình tôi có năm người: bố, mẹ, vợ tôi, con gái tôi và tôi.  |  gia đình tôi có 5 người, bố, mẹ, vợ tôi, con gái tôi và tôi.
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.95  Vào đêm 14 âm lịch hằng tháng, nhiều con phố tắt đèn điện, chỉ thắp đèn lồng nhiều màu.  |  Vào đêm 14 âm lịch hàng tháng, nhiều con phố tắt đèn điện, chỉ thắp đèn lồng nhiều màu.
+1.00  bánh nướng  |  Bánh nướng
+1.00  Mình đã mời các bạn trong lớp tiếng Việt, cả cô giáo nữa.  |  Mình đã mời các bạn trong lớp tiếng Việt, cả cô giáo nữa.
+1.00  ngân hàng  |  ngân hàng
+0.94  Mở đầu buổi toạ đàm: Kính thưa quý vị đại biểu, tôi xin phát biểu ý kiến.  |  mở đầu buổi tòa đàm. Kính thưa quý vị đại biểu, tôi xin phát biểu ý kiến.
+1.00  Hôm nay tôi học: viết bài rõ ràng, chi tiết, giải thích quan điểm của mình.  |  Hôm nay tôi học, viết bài rõ ràng, chi tiết, giải thích quan điểm của mình.
+0.91  Giỗ Tổ Hùng Vương được tổ chức vào ngày mùng 10 tháng Ba âm lịch ở Phú Thọ.  |  Dỗ Tổ Hùng Vương được tổ chức vào ngày 10 tháng 3 âm lịch ở Phú Thọ.
+0.67  Ở giọng miền Bắc, d, gi, r thường đọc giống nhau; ở nhiều giọng miền Nam, d và gi giống nhau còn r khác.  |  Ở dọng miền Bắc, dờ, di, rờ thường đọc giống nhau Ở nhiều dọng miền Nam, dờ và di giống nhau, còn rờ khác
+0.94  Tôi đề xuất mở một gian hàng lớn ở hội chợ nông sản tại Thành phố Hồ Chí Minh vào tháng Ba.  |  Tôi đề xuất mở một gian hàng lớn ở hội chợ nông sản tại thành phố Hồ Chí Minh vào tháng 3, ở tháng 3.
+1.00  Ăn sáng xong, tôi rửa bát đĩa giúp bố.  |  Ăn sáng xong, tôi rửa bát đĩa giúp bố.
+1.00  Bà ấy không phải là người Pháp.  |  Bà ấy không phải là người Pháp.
+1.00  Bà nấu canh chua cá, món con thích nhất đó.  |  Bà nấu canh chua cá, món con thích nhất đó!
+0.83  Hai bác vẫn khoẻ chứ ạ?  |  Hai bác vẫn khỏe chú ạ!
+0.67  lên cung trăng  |  Lên Cung Trang
+0.80  Bà rán (chiên) trứng cho con.  |  Bà rán chứng cho con
+1.00  nói  |  Nói
+0.33  năm quả trứng  |  5 quà chúng
+0.91  Hôm nay chợ đông, em mua sớm thì hàng còn tươi.  |  Hôm nay trộn đông, em mua sớm thì hàng còn tươi
+1.00  Hồi bác còn nhỏ, làng mình cứ năm ngày lại có một phiên chợ.  |  Hồi bác còn nhỏ, làng mình cứ 5 ngày lại có một phiên chợ.
+1.00  Số điện thoại của chị là bao nhiêu ạ?  |  Số điện thoại của chị là bao nhiêu ạ?

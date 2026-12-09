@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Cháu vào nhà đi, đừng đứng ngoài cửa nữa.":"../../am-ai/0492b7c4241f.mp3",
+var AM_AI = {"Kore|Hai bác vẫn khoẻ chứ ạ?":"../../am-ai/2ecc61c56f72.mp3",
+"Kore|Cháu vào nhà đi, đừng đứng ngoài cửa nữa.":"../../am-ai/0492b7c4241f.mp3",
 "Kore|mời vào nhà":"../../am-ai/23980ac43de2.mp3",
 "Kore|mời ăn cơm":"../../am-ai/1f5f4b842d65.mp3",
 "Kore|mời ăn hoa quả":"../../am-ai/068b0d7daff4.mp3",
