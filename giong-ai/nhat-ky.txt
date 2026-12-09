@@ -1,68 +1,22 @@
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
 Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-Lô 20 câu có đoạn cắt hỏng (mẹ: đoạn quá ngắn) – chia đôi để đọc lại
-0.75  Anh Tom đánh vần  |  Anh tôm đánh vần
-1.00  Khi đó, một nhóm nghệ nhân lớn tuổi quyết định mở lớp dạy nghề miễn phí cho con cháu.  |  Khi đó, một nhóm nghệ nhân lớn tuổi quyết định mở lớp dạy nghề miễn phí cho con cháu.
-1.00  Đây là phòng khách.  |  Đây là phòng khách
-1.00  Linh: Ừ, hai chỗ thế nào?  |  Linh Ừ, hai chỗ thế nào?
-1.00  Tin thứ ba: Thư viện thành phố vừa mở thêm một phòng đọc dành cho người nước ngoài học tiếng Việt.  |  TIN thứ 3 Thư viện thành phố vừa mở thêm một phòng đọc dành cho người nước ngoài học tiếng Việt
-0.00  mẹ  |  MÊ
-0.86  Căn hộ này có hai phòng ngủ.  |  Cân hộ này có hai phòng ngủ.
-1.00  Bây giờ, mời quý khách theo tôi đến thăm một ngôi nhà cổ hơn hai trăm năm tuổi.  |  Bây giờ, mời quý khách theo tôi đến thăm một ngôi nhà cổ hơn 200 năm tuổi.
-0.80  hai ly uống ở quán  |  hay ly uống ở quán
-1.00  Hay là mình làm thử ba tháng rồi họp lại?  |  hay là mình làm thử 3 tháng rồi họp lại.
-Lô 10 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 10 câu không cắt được, chia đôi để đọc lại
-1.00  Chào em, anh Khoa đây.  |  Chào em! Anh Khoa đây!
-1.00  Cả nhà uống trà sau bữa cơm.  |  Cả nhà uống trà sau bữa cơm
-0.92  Phòng cũng có giường, tủ quần áo và một cái bàn nhỏ.  |  Phòng cũng có dương, tủ quần áo và một cái bàn nhỏ.
-0.00  khóc  |  Hát
-1.00  nước  |  Nước
-1.00  Mình xin lỗi vì lâu rồi mới viết thư cho bạn.  |  Mình xin lỗi vì lâu rồi mới viết thư cho bạn.
-1.00  Kính chào quý thính giả. Hôm nay chúng ta cùng tìm hiểu thể thơ lục bát, thể thơ gần gũi nhất với người Việt.  |  Kính chào quý thính giả, hôm nay chúng ta cùng tìm hiểu thể thơ lục bát, thể thơ gần gũi nhất với người Việt.
-1.00  mong gặp lại  |  Mong gặp lại!
-0.00  giỏ tép  |  Rồi, tạm biệt!
-1.00  Tôi là nhân viên mới.  |  Tôi là nhân viên mới
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 20 câu không cắt được, chia đôi để đọc lại
-1.00  Tôi rất thích nấu ăn. Tôi là đầu bếp.  |  Tôi rất thích nấu ăn. Tôi là đầu bếp.
-1.00  Tuy ở xa nhưng lúc nào người con cũng hướng về gia đình.  |  Tuy ở xa, nhưng lúc nào người con cũng hướng về gia đình.
-0.00  y tá  |  Ý ta
-1.00  Bé Na thích ăn chuối, em mua cho bé năm quả chuối nhé.  |  Bé Na thích ăn chuối, em mua cho bé 5 quả chuối nhé!
-1.00  Bây giờ, khi bận, tôi nói thật và hẹn giúp vào lúc khác.”  |  Bây giờ, khi bận, tôi nói thật và hẹn giúp vào lúc khác.
-1.00  Chúc cả nhà an khang thịnh vượng.  |  Chúc cả nhà an khang thịnh vượng.
-0.50  leo bộ  |  Léo bộ
-1.00  phản bác  |  Phản bác
-0.00  phòng ngủ  |  Phong Ú
-0.96  Phần lớn thành viên đồng ý với phương án A. Do đó, phương án này sẽ được trình lên giám đốc vào thứ Hai.  |  Phần lớn thành viên đồng ý với phương án A, do đó phương án này sẽ được chỉnh lên giám đốc vào thứ 2.
-Lô 10 câu bị cắt lệch (ví dụ: Anh có xe máy không?) – chia đôi để đọc lại
-1.00  bến xe buýt  |  Bến xe buýt
-1.00  Hai mươi mốt, hai mươi tư, hai mươi lăm.  |  Hai mươi mốt Hai mươi tư Hai mươi lăm
-1.00  Anh có xe máy không?  |  Anh có xe máy không?
-0.67  địa chỉ nhà  |  Liễn chỉ nhà
-1.00  Chị ấy sống ở Hội An.  |  Chị ấy sống ở Hội An
-Lô 5 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-1.00  đi leo núi  |  Đi leo núi
-0.67  Bà đưa cho Mai một nải chuối chín, bảo bóc vỏ rồi cắt lát mỏng.  |  Bà đưa cho Mai một nài chuối chín. Bạo bốc vò rồi cất lát mỏng.
-1.00  đến muộn  |  Đến muộn
-0.00  tắt máy  |  Tất mới!
-0.33  hai quả táo  |  Hay quả đau?
-0.91  Mời anh chị vào nhà ạ.  |  Mời anh chị vào nhà!
-0.89  Sáng nay mẹ nấu cháo gà cho cả nhà.  |  Sáng nay, mẹ nấu cháu gà cho cả nhà
-1.00  ngày mười lăm tháng tám  |  ngày 15 tháng 8
-0.00  con thỏ  |  Còn thà
-1.00  Nói mãi mà nó không nghe, đúng là nước đổ đầu vịt.  |  Nói mãi mà nó không nghe, đúng là nước đổ đầu vịt!
-1.00  một đĩa bánh ngọt  |  một đĩa bánh ngọt
-0.88  Văn Miếu được xây dựng ở kinh thành Thăng Long, dưới triều vua Lý Thánh Tông.  |  Văn Míu được xây dựng ở kinh thành Thăng Long dưới chiều vua Lý Thánh Tông.
-1.00  Theo số liệu của nhóm, khoảng 60% người tham gia đọc sách mỗi tuần.  |  Theo số liệu của nhóm, khoảng 60% người tham gia đọc sách mỗi tuần.
-1.00  Tối nay tôi viết nhật ký bằng tiếng Việt, rồi đọc lại để soát chính tả.  |  Tối nay, tôi viết nhật ký bằng tiếng Việt, rồi đọc lại để soát chính tả.
-1.00  Về nguyên tắc thì được, nhưng chúng ta có nên xem lại ngân sách không?  |  Về nguyên tắc thì được, nhưng chúng ta có nên xem lại ngân sách không?
-0.50  trời mưa  |  Chôi mưa!
-0.00  thời tiết  |  Thôi tiếp!
-1.00  Anh Tuấn thân mến, cảm ơn anh đã giúp em sửa bản báo cáo hôm qua.  |  Anh Tuấn thân mến, cảm ơn anh đã giúp em sửa bản báo cáo hôm qua.
-0.78  Vào đêm 14 âm lịch hằng tháng, nhiều con phố tắt đèn điện và thắp đèn lồng.  |  Vào đêm 14 âm lịch hàng tháng, nhiều con phú tắp đèn điện và tắp đèn lồng.
-0.50  nước dâng  |  Nước dông
-0.33  dưới gầm bàn  |  Dũi gầm ban
-0.00  cái kèn  |  cải kiện.
-1.00  Số điện thoại là gì ạ?  |  Số điện thoại là gì ạ?
-1.00  một trăm  |  100
-1.00  Tay và chân cùng một cơ thể, nên anh chị em trong nhà phải giúp đỡ nhau.  |  tay và chân cùng một cơ thể nên anh chị em trong nhà phải giúp đỡ nhau.
+1.00  mời vào nhà  |  Mời vào nhà
+0.80  Anh Tom là người Úc.  |  Anh Tôm là người Úc
+1.00  Mua xong, chị Mai rủ: “Mình đi uống nước mía đi!”  |  Mua xong, chị Mai rủ Mình đi uống nước mía đi
+1.00  Ở chợ, người ta mua hoa quả theo cân hoặc theo quả.  |  Ở chợ, người ta mua hoa quả theo cân hoặc theo quả
+1.00  Ở nhiều thành phố Việt Nam, người dân hẹn nhau dọn rác, trồng cây vào sáng Chủ nhật.  |  Ở nhiều thành phố Việt Nam, người dân hẹn nhau dọn rác, trồng cây vào sáng Chủ Nhật.
+0.83  đầu to tát, cuối bỏ dở  |  Đầu to tát, cuối bỏ giờ
+1.00  Bây giờ là mấy giờ? – Bảy giờ rưỡi.  |  Bây giờ là mấy giờ? Bảy giờ rưỡi
+1.00  Trời nóng, mình đi ăn kem nhé!  |  Trời nóng! Mình đi ăn kem nhé!
+1.00  David nói: Tôi cũng rất vui được gặp chị.  |  David nói, tôi cũng rất vui được gặp chị.
+0.93  Trung thu là ngày rằm tháng Tám âm lịch, khi trăng tròn và sáng nhất.  |  Trung thu là ngày dằm tháng 8 âm lịch, khi trăng tròn và sáng nhất.
+1.00  Bài “Bình Ngô đại cáo” do Nguyễn Trãi viết năm 1428.  |  Bài Bình Ngô Đại Cáo do Nguyễn Trãi viết năm 1428
+1.00  Thảo thân mến,  |  Thảo Thân Mến
+1.00  Tôi là kỹ sư.  |  Tôi là kỹ sư
+1.00  một chiếc áo mưa  |  một chiếc áo mưa
+1.00  Xin lỗi, chị đánh vần lại ạ.  |  Xin lỗi, chị đánh vần lại ạ.
+1.00  Cô Kim ở nhà bên cạnh mới cho bà một hộp kẹo dừa.  |  Cô Kim ở nhà bên cạnh mới cho bà một hộp kẹo dừa.
+1.00  Bạn thân của Thảo,  |  Bạn thân của Thảo
+0.95  Buổi tối, tôi còn dành nửa tiếng đọc tin tức và học cách chụp ảnh sản phẩm cho đẹp.  |  Bối tối, tôi còn dành nửa tiếng đọc tin tức và học cách chụp ảnh sản phẩm cho đẹp.
+1.00  Tôi đặt mua sách trên mạng, hai ngày sau là có hàng.  |  Tôi đặt mua sách trên mạng, hai ngày sau là có hàng
+1.00  Cháu ngồi đi!  |  Cháu ngồi đi!

@@ -4,5 +4,6 @@ var AM_AI = {"Kore|Hôm nay tôi học: đọc, tóm tắt bài giới thiệu l
 "Kore|năm 1802":"../../am-ai/00a25b805912.mp3",
 "Kore|Văn Miếu được xây dựng ở kinh thành Thăng Long, dưới triều vua Lý Thánh Tông.":"../../am-ai/2275961dd4ef.mp3",
 "Kore|Hai Bà Trưng đứng lên khởi nghĩa, được nhân dân khắp nơi hưởng ứng.":"../../am-ai/1f25b09a18b9.mp3",
+"Kore|Bài “Bình Ngô đại cáo” do Nguyễn Trãi viết năm 1428.":"../../am-ai/247c1ffbf28d.mp3",
 "Kore|Hoàng thành Thăng Long được UNESCO công nhận là di sản thế giới năm 2010.":"../../am-ai/118d6d0b9959.mp3",
 "Kore|Bia tiến sĩ được dựng từ năm 1484, dưới triều Lê.":"../../am-ai/11b71697b3ff.mp3"};
