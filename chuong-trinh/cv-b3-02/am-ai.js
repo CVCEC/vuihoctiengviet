@@ -11,4 +11,5 @@ var AM_AI = {"Kore|Chiếc đèn mà bà làm cho tôi rất đẹp.":"../../am-
 "Kore|Tối nay, chiếc đèn mà chúng tôi làm sẽ sáng nhất.":"../../am-ai/12b100db8784.mp3",
 "Kore|Hồi nhỏ, Trung thu là ngày lễ mà tôi mong nhất trong năm.":"../../am-ai/08b5f5b8de8f.mp3",
 "Kore|Trung thu là ngày rằm tháng Tám âm lịch, khi trăng tròn và sáng nhất.":"../../am-ai/24713441a95d.mp3",
+"Kore|Sau đó, cả nhà ngồi ngoài sân ăn bánh, uống trà và ngắm trăng.":"../../am-ai/29045cc538f4.mp3",
 "Kore|Đêm rằm tháng Tám, trẻ em cầm đèn ông sao rước quanh xóm.":"../../am-ai/1008a1ed7322.mp3"};

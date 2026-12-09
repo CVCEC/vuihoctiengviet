@@ -41,3 +41,24 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.94  Nhiều câu ca dao và Truyện Kiều của Nguyễn Du đều viết bằng thể thơ này.  |  nhiều câu ca dao và chuyện kiều của Nguyễn Du đều viết bằng thể thơ này.
 1.00  Trước hết, tôi xin giới thiệu về bản thân.  |  Trước hết, tôi xin giới thiệu về bản thân.
 0.89  Phiên chợ quê tấp nập từ lúc tinh mơ.  |  phiên chợ quê tấp nập từ lúc tình mơ.
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.91  Không phải năm tiếng đâu, bay mất hai mươi tiếng kia!  |  Không phải 5 tiếng đâu, bày mất 20 tiếng kia
+1.00  ba mươi tư  |  34
+0.82  Rất mong sớm nhận được phản hồi của Bà. Trân trọng.  |  Rất mong sống nhận được phản hồi của bà, chân trọng.
+1.00  Kính gửi Quý khách, công ty xin thông báo lịch nghỉ Tết từ ngày 25 tháng Chạp.  |  Kính gửi quý khách. Công ty xin thông báo lịch nghỉ Tết từ ngày 25 tháng chạp.
+1.00  Tôi mua một giỏ hoa quả nhỏ làm quà, vì chị Lan dặn không cần quà to.  |  Tôi mua một giỏ hoa quả nhỏ làm quà, vì chị Lan dặn không cần quà to.
+0.00  Tràng An  |  chẳng ăn
+1.00  thành ngữ  |  thành ngữ
+1.00  Anh cần gì nữa không ạ? – Cho tôi thêm một đĩa rau sống.  |  Anh cần gì nữa không ạ? Cho tôi thêm một đĩa rau sống
+1.00  Bà vui lắm.  |  Bà vui lắm!
+1.00  Bạn viết thư cho mình bằng tiếng Việt nhé, mình sẽ trả lời bằng tiếng Anh, hai đứa cùng luyện.  |  Bạn viết thư cho mình bằng tiếng Việt nhé, mình sẽ trả lời bằng tiếng Anh, hai đứa cùng luyện.
+0.80  Các bạn viết vào vở.  |  các bạn viết vào vờ.
+0.91  Trước hết, Trung thu là ngày rằm tháng Tám âm lịch.  |  Trước hết, Trung Thu là ngày dằm tháng 8 âm lịch.
+1.00  Vì rừng bị chặt nên lũ lụt xảy ra thường xuyên hơn.  |  vì rừng bị chặt nên lũ lụt xảy ra thường xuyên hơn.
+1.00  Sau khi tắm, tôi ăn sáng với vợ và con gái.  |  Sau khi tắm, tôi ăn sáng với vợ và con gái.
+1.00  Các bạn có nhận ra không?  |  Các bạn có nhận ra không?
+0.93  Sau đó, cả nhà ngồi ngoài sân ăn bánh, uống trà và ngắm trăng.  |  Sau đó, cả nhà ngồi ngoài sân ăn bánh, uống trà và ngắm chăng.
+1.00  Người Việt chào theo tuổi và quan hệ: chào bác, chào anh, chào chị, chào em.  |  người Việt chào theo tuổi và quan hệ, chào bác, chào anh, chào chị, chào em.
+1.00  Miền Bắc nói “rẽ trái”, miền Nam nói “quẹo trái”.  |  miền Bắc nói rẽ trái, miền Nam nói quẹo trái
+1.00  Việc chung của làng, cả làng cùng bàn.  |  Việc chung của làng, cả làng cùng bàn.
+1.00  Cảm ơn chị, cho em một ít thôi ạ.  |  Cảm ơn chị, cho em một ít thôi ạ

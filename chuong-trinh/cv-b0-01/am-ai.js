@@ -5,4 +5,5 @@ var AM_AI = {"Kore|anh":"../../am-ai/768cb132f57f.mp3",
 "Kore|khoẻ":"../../am-ai/1c4574d1d0c5.mp3",
 "Kore|Cháu chào bà ạ.":"../../am-ai/2edff3853b7e.mp3",
 "Kore|Anh Tom là người Úc.":"../../am-ai/239ddfb438ac.mp3",
-"Kore|Chị Sara không phải là người Mỹ.":"../../am-ai/18acba98e106.mp3"};
+"Kore|Chị Sara không phải là người Mỹ.":"../../am-ai/18acba98e106.mp3",
+"Kore|Người Việt chào theo tuổi và quan hệ: chào bác, chào anh, chào chị, chào em.":"../../am-ai/2904a849671d.mp3"};

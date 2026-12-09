@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Vì nhà máy xả nước thải ra sông nên cá chết rất nhiều.":"../../am-ai/01479ac3ec3b.mp3",
+var AM_AI = {"Kore|Vì rừng bị chặt nên lũ lụt xảy ra thường xuyên hơn.":"../../am-ai/28620b3818e1.mp3",
+"Kore|Vì nhà máy xả nước thải ra sông nên cá chết rất nhiều.":"../../am-ai/01479ac3ec3b.mp3",
 "Kore|Nước biển càng ấm, bão càng mạnh.":"../../am-ai/0e3c88e7958c.mp3",
 "Kore|trồng cây":"../../am-ai/257d34c2a6bd.mp3",
 "Kore|Ống khói nhà máy nhả khói đen suốt ngày đêm.":"../../am-ai/03369c1c5de0.mp3",

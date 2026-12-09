@@ -19,6 +19,7 @@ var AM_AI = {"Kore|Tôi muốn ăn phở.":"../../am-ai/2cca8bcfb30a.mp3",
 "Kore|Chúng tôi cần mua hai cân xoài.":"../../am-ai/78f6fd898118.mp3",
 "Kore|Bác sĩ nói: ông cần uống nhiều nước.":"../../am-ai/7c9a366c55de.mp3",
 "Kore|Hết gạo rồi! Chúng ta cần mua gạo ngay hôm nay.":"../../am-ai/0bd295c3c340.mp3",
+"Kore|Anh cần gì nữa không ạ? – Cho tôi thêm một đĩa rau sống.":"../../am-ai/27c955260d73.mp3",
 "Kore|Chị Hoa đang ăn kiêng, chị ấy chỉ cần một hộp rau trộn và một chai nước lọc.":"../../am-ai/11eac233c707.mp3",
 "Kore|Phở là món ăn sáng quen thuộc của người Hà Nội.":"../../am-ai/679f156b67a6.mp3",
 "Kore|Miền Bắc nói “bát phở”, miền Nam nói “tô phở”.":"../../am-ai/296607194a84.mp3"};
