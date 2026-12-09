@@ -117,3 +117,13 @@ Lô 20 câu có đoạn cắt hỏng (mệt: đoạn quá ngắn) – chia đôi
 0.50  chào hỏi  |  Chào hói!
 1.00  Chị muốn mua hai quả xoài, em chọn xoài chín nhé.  |  Chị muốn mua 2 quả xoài, em chọn xoài chín nhé!
 1.00  Chào mừng chị Yuki và anh Ben!  |  Chào mừng chị Yuki và anh Ben.
+0.94  Các bạn thấy không, tiếng “sen” vần với tiếng “chen”, đọc lên nghe rất êm tai.  |  Các bạn thấy không, tiếng sen vần với tiếng chen đọc lên nghe rất êm tài.
+0.88  Chuyến tham quan kéo dài khoảng hai tiếng.  |  Chuyến thăm quan kéo dài khoảng 2 tiếng.
+0.00  ghế mềm  |  Gãy mìm
+1.00  Anh làm nghề gì ạ?  |  Anh làm nghề gì ạ?
+1.00  Chị ấy sống ở Huế à?  |  Chị ấy sống ở Huế à!
+1.00  văn viết  |  Văn viết
+0.67  thay bóng đèn  |  Thay bỗng đèn
+0.00  mệt  |  Mịt
+1.00  Khách mời thứ hai là anh David, một kỹ sư người Canada đã học tiếng Việt được bốn năm.  |  Khách mời thứ hai là anh David, một kỹ sư người Canada đã học tiếng Việt được 4 năm.
+1.00  Gia đình tôi có năm người: bố, mẹ, vợ tôi, con gái tôi và tôi.  |  gia đình tôi có 5 người, bố, mẹ, vợ tôi, con gái tôi và tôi.

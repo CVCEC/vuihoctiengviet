@@ -7,6 +7,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi và trả lời câu “có … kh
 "Kore|cà phê":"../../am-ai/07893783a4c4.mp3",
 "Kore|rất bận":"../../am-ai/0439a49c85c9.mp3",
 "Kore|Anh có nuôi chó không? – Không, tôi nuôi một con mèo.":"../../am-ai/0bf6cf9e3ba9.mp3",
+"Kore|mệt":"../../am-ai/2d2c251d6e78.mp3",
 "Kore|khoẻ":"../../am-ai/1c4574d1d0c5.mp3",
 "Kore|Anh có xe máy không?":"../../am-ai/21944c3a0d7a.mp3",
 "Kore|Chị có con không? – Có, tôi có một con trai.":"../../am-ai/09c94195c72c.mp3",
