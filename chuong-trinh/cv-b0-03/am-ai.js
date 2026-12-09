@@ -7,4 +7,5 @@ var AM_AI = {"Kore|Đây là ai?":"../../am-ai/77d1536aeff8.mp3",
 "Kore|Nga":"../../am-ai/03f7627f17bb.mp3",
 "Kore|Chị ấy là cô Mai.":"../../am-ai/25f523929b43.mp3",
 "Kore|Chị ấy sống ở Hội An.":"../../am-ai/21d0e5e3627c.mp3",
+"Kore|Chào mừng chị Yuki và anh Ben!":"../../am-ai/2cc28d7e5ee2.mp3",
 "Kore|Chào anh.":"../../am-ai/0fdf341d222b.mp3"};

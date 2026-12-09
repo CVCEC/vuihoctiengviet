@@ -9,6 +9,7 @@ var AM_AI = {"Kore|Vì nhớ bà nên tôi về quê.":"../../am-ai/10f2a28cdb43
 "Kore|Quê tôi rất đẹp, nhưng đường về hơi xa.":"../../am-ai/1e7500bc69f0.mp3",
 "Kore|Vì đường xa nên chúng tôi đi xe khách từ sáu giờ sáng.":"../../am-ai/0a4451ab394c.mp3",
 "Kore|Buổi chiều, cả nhà ra vườn hái xoài, hái ổi.":"../../am-ai/09e0082dc144.mp3",
+"Kore|Vì chuyến đi vui như vậy nên chúng tôi hẹn Tết này sẽ về lại.":"../../am-ai/2c3b3c330289.mp3",
 "Kore|Chuyến đi mà tôi nhớ nhất là chuyến về quê bà nội ở Nam Định năm ngoái.":"../../am-ai/014d31832dd4.mp3",
 "Kore|Tôi nhớ chuyến đi đó vì bà rất vui khi cả nhà về.":"../../am-ai/048c727cf599.mp3",
 "Kore|Vì nhớ cánh đồng lúa nên tôi về quê.":"../../am-ai/011a5c347782.mp3"};

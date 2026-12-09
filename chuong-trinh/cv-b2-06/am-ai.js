@@ -12,6 +12,7 @@ var AM_AI = {"Kore|Xin lỗi, cho tôi hỏi bưu điện ở đâu ạ?":"../..
 "Kore|qua cầu rồi rẽ trái":"../../am-ai/021610051df5.mp3",
 "Kore|qua cầu rồi rẽ phải":"../../am-ai/06b89e6dce86.mp3",
 "Kore|rẽ phải rồi qua cầu":"../../am-ai/0f4aa198d443.mp3",
+"Kore|trong siêu thị":"../../am-ai/2c3b8561ac5e.mp3",
 "Kore|Xin lỗi, cho tôi hỏi bệnh viện ở đâu ạ?":"../../am-ai/3220eea1e6bd.mp3",
 "Kore|Hiệu thuốc ở trong chợ.":"../../am-ai/00cf999a9a88.mp3",
 "Kore|Nhà vệ sinh ở trên tầng hai.":"../../am-ai/0735e832f9c1.mp3",

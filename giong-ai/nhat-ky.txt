@@ -105,3 +105,15 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Nhà càng gần trung tâm, giá thuê càng cao.  |  Nhà càng gần trung tâm, giá thuê càng cao
 1.00  Trong tranh luận cũng vậy: lắng nghe nhau thì sẽ tìm ra cách hay nhất.  |  trong tranh luận cũng vậy, lắng nghe nhau thì sẽ tìm ra cách hay nhất.
 0.83  Phòng ngủ có hai chiếc giường.  |  Phòng ngủ có hai chiếc dương
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+Lô 20 câu có đoạn cắt hỏng (mệt: đoạn quá ngắn) – chia đôi để đọc lại
+1.00  Văn phòng ở tầng ba.  |  Văn phòng ở tầng 3
+1.00  Sáng sớm, chợ đã tấp nập người mua kẻ bán.  |  Sáng sớm, chợ đã tấp nập người mua kẻ bán.
+0.71  Xa quê nhớ khói lam chiều, Nhớ lời mẹ hát, nhớ diều trên đê. (CVCEC)  |  xa quê nhứ khói lam chiều, nhứ lời mẹ hát, nhứ dìu trên đê.
+1.00  Vườn hoa không những đẹp mà còn là chỗ cho trẻ em chơi.  |  Vườn hoa không những đẹp mà còn là chỗ cho trẻ em chơi.
+1.00  Vì chuyến đi vui như vậy nên chúng tôi hẹn Tết này sẽ về lại.  |  Vì chuyến đi vui như vậy nên chúng tôi hẹn Tết này sẽ về lại.
+0.33  trong siêu thị  |  trông siêu thịt.
+0.91  Hôm nay tôi học: hỏi và trả lời câu “có … không?”.  |  Hôm nay tôi học, hỏi và trả lười câu Có không?
+0.50  chào hỏi  |  Chào hói!
+1.00  Chị muốn mua hai quả xoài, em chọn xoài chín nhé.  |  Chị muốn mua 2 quả xoài, em chọn xoài chín nhé!
+1.00  Chào mừng chị Yuki và anh Ben!  |  Chào mừng chị Yuki và anh Ben.

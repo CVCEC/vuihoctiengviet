@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|xe máy":"../../am-ai/7ed7c2468578.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: hỏi và trả lời câu “có … không?”.":"../../am-ai/2c4cf17c3c2d.mp3",
+"Kore|xe máy":"../../am-ai/7ed7c2468578.mp3",
 "Kore|xe đạp":"../../am-ai/0e6e9968a1e7.mp3",
 "Kore|ô tô":"../../am-ai/3fee1f65097a.mp3",
 "Kore|trà":"../../am-ai/15400f38a10a.mp3",
