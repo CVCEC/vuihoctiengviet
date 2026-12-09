@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|đi chân đất":"../../am-ai/09411fd62b10.mp3",
 "Kore|ngắm hoa":"../../am-ai/1981f5774cca.mp3",
+"Kore|đổ nước":"../../am-ai/25cd4f04d23b.mp3",
 "Kore|suôn sẻ":"../../am-ai/0f69f1b11843.mp3",
 "Kore|rất vất vả":"../../am-ai/0642c1db2f79.mp3",
 "Kore|Đừng làm ếch ngồi đáy giếng, hãy đi xa để biết thêm.":"../../am-ai/0d25a1120b7f.mp3",

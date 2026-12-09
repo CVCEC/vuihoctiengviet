@@ -6,4 +6,5 @@ var AM_AI = {"Kore|Tóm lại, đọc sách vẫn là thói quen cần được 
 "Kore|Tóm lại, việc đọc sách cần được khuyến khích ở mọi lứa tuổi.":"../../am-ai/1cbbc1663167.mp3",
 "Kore|kết bài":"../../am-ai/0bf9267b8d71.mp3",
 "Kore|luận điểm":"../../am-ai/05327113c093.mp3",
-"Kore|Đây là con số đáng chú ý, vì câu lạc bộ có thể giúp giải quyết vấn đề này.":"../../am-ai/033d34992134.mp3"};
+"Kore|Đây là con số đáng chú ý, vì câu lạc bộ có thể giúp giải quyết vấn đề này.":"../../am-ai/033d34992134.mp3",
+"Kore|Do đó, ban điều hành đề xuất hai việc.":"../../am-ai/25709849cc7d.mp3"};

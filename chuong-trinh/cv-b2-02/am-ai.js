@@ -11,6 +11,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở c
 "Kore|dứa":"../../am-ai/1c1fabfeff08.mp3",
 "Kore|hai cân cam":"../../am-ai/549cfd2ea3b3.mp3",
 "Kore|Cho em nửa cân thịt bò.":"../../am-ai/18337db7b52d.mp3",
+"Kore|năm cân thịt bò":"../../am-ai/25d4431b8a39.mp3",
 "Kore|Chị ơi, hai bó rau muống bao nhiêu tiền?":"../../am-ai/1827daa0cfeb.mp3",
 "Kore|Táo đắt hơn chuối.":"../../am-ai/5ce67950d979.mp3",
 "Kore|Cam có ngọt bằng quýt không?":"../../am-ai/5add23b73630.mp3",

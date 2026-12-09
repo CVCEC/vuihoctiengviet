@@ -20,3 +20,24 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.95  Buổi tối, tôi còn dành nửa tiếng đọc tin tức và học cách chụp ảnh sản phẩm cho đẹp.  |  Bối tối, tôi còn dành nửa tiếng đọc tin tức và học cách chụp ảnh sản phẩm cho đẹp.
 1.00  Tôi đặt mua sách trên mạng, hai ngày sau là có hàng.  |  Tôi đặt mua sách trên mạng, hai ngày sau là có hàng
 1.00  Cháu ngồi đi!  |  Cháu ngồi đi!
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Do đó, ban điều hành đề xuất hai việc.  |  Do đó, ban điều hành đề xuất hai việc.
+1.00  trồng cây  |  trồng cây
+1.00  Chùa Cầu là cây cầu có mái che, nối hai bờ một con lạch nhỏ trong phố cổ.  |  Chùa cầu là cây cầu có mái che, nối hai bờ một con lạch nhỏ trong phố cổ.
+1.00  Xin lỗi cô, em không hiểu ạ.  |  Xin lỗi cô, em không hiểu ạ
+1.00  đổ nước  |  Đổ nước
+0.60  Số điện thoại là gì ạ? – Không một hai, ba bốn năm, sáu bảy tám chín.  |  Số điện thoại là gì ạ? 012 345 6789
+1.00  năm cân thịt bò  |  Năm cân thịt bò
+0.71  Con nhớ đổ rác trước bảy giờ, vì xe rác đến lúc bảy giờ.  |  Con nhớ đổ giác trước bây giờ, vì xe giác đến lúc bây giờ
+1.00  Chị ấy là cô Mai.  |  Chị ấy là cô Mai.
+1.00  cửa hàng  |  cửa hàng
+1.00  Tóm lại, Trung thu là ngày đoàn tụ. Xin cảm ơn mọi người đã lắng nghe.  |  Tóm lại, Trung Thu là ngày đoàn tụ, xin cảm ơn mọi người đã lắng nghe.
+1.00  giáo viên  |  Giáo viên
+1.00  một con cá  |  Một con cá
+1.00  Chiều qua ông trồng thêm hai cây cam ngoài vườn, đẹp nhỉ!  |  Chiều qua, ông trồng thêm hai cây cam ngoài vườn. Đẹp nhỉ!
+0.78  Năm nay hoa đào ở quê nở sớm nhỉ!  |  Năm nay, hoa đào ở quê nở súng nhì.
+1.00  Khi viết cho bà Giám đốc, anh nên mở đầu bằng “Kính gửi Bà Lê Thanh Hương”.  |  Khi viết cho bà giám đốc, anh nên mở đầu bằng kính gửi bà Lê Thanh Hương.
+0.62  Hai mươi, hai mươi một, hai mươi hai.  |  Hai mươi, hai mười mút, hai mười hai
+0.94  Nhiều câu ca dao và Truyện Kiều của Nguyễn Du đều viết bằng thể thơ này.  |  nhiều câu ca dao và chuyện kiều của Nguyễn Du đều viết bằng thể thơ này.
+1.00  Trước hết, tôi xin giới thiệu về bản thân.  |  Trước hết, tôi xin giới thiệu về bản thân.
+0.89  Phiên chợ quê tấp nập từ lúc tinh mơ.  |  phiên chợ quê tấp nập từ lúc tình mơ.

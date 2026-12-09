@@ -5,4 +5,6 @@ var AM_AI = {"Kore|Hai mươi mốt, hai mươi tư, hai mươi lăm.":"../../am
 "Kore|ba mươi":"../../am-ai/0339a9a818d3.mp3",
 "Kore|bảy mươi lăm":"../../am-ai/0eed2f994e83.mp3",
 "Kore|một trăm":"../../am-ai/23884ef79959.mp3",
+"Kore|Hai mươi, hai mươi một, hai mươi hai.":"../../am-ai/268809bebad4.mp3",
+"Kore|Số điện thoại là gì ạ? – Không một hai, ba bốn năm, sáu bảy tám chín.":"../../am-ai/25d204fba789.mp3",
 "Kore|Không một hai, bốn năm sáu, ba không tám không.":"../../am-ai/0a1798f1ec77.mp3"};

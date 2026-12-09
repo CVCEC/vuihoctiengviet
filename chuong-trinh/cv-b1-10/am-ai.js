@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Số điện thoại của chị là bao nhiêu?":"../../am-ai/002aa8bfe7d1.mp3",
 "Kore|địa chỉ nhà":"../../am-ai/21c0863fbe8a.mp3",
+"Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
 "Kore|quyển sách":"../../am-ai/66ca2e166850.mp3",
 "Kore|Vâng, chị điền phiếu đăng ký này nhé. Tên của chị là gì ạ?":"../../am-ai/044e99d18a27.mp3"};

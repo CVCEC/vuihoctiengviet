@@ -5,6 +5,7 @@ var AM_AI = {"Kore|Tôi muốn mua hai quả cam.":"../../am-ai/110bf0f517a4.mp3
 "Kore|một chiếc áo mưa":"../../am-ai/24b767978c21.mp3",
 "Kore|bốn quả trứng":"../../am-ai/18266100f91a.mp3",
 "Kore|ba cái đĩa":"../../am-ai/158126ce2686.mp3",
+"Kore|một con cá":"../../am-ai/2617d98370bc.mp3",
 "Kore|một con vịt":"../../am-ai/13c68c034285.mp3",
 "Kore|Tôi rất thích ăn xoài. Ngày nào tôi cũng ăn.":"../../am-ai/0debec6e8039.mp3",
 "Kore|Chiều nay chúng mình đi chợ nhé! – Ừ, đi thôi.":"../../am-ai/0b1a38001912.mp3",
