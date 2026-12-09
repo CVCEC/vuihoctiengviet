@@ -62,3 +62,25 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Miền Bắc nói “rẽ trái”, miền Nam nói “quẹo trái”.  |  miền Bắc nói rẽ trái, miền Nam nói quẹo trái
 1.00  Việc chung của làng, cả làng cùng bàn.  |  Việc chung của làng, cả làng cùng bàn.
 1.00  Cảm ơn chị, cho em một ít thôi ạ.  |  Cảm ơn chị, cho em một ít thôi ạ
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  đồng ý  |  Đồng ý
+1.00  Tôi đồng ý một phần, vì vậy các buổi sinh hoạt nên kết hợp hát, đọc và viết.  |  Tôi đồng ý một phần. Vì vậy, các buổi sinh hoạt nên kết hợp hát, đọc và viết.
+0.89  Đây là chị Hoa à?  |  Đây là chị Hoa
+1.00  Bánh chuối nướng là món quà quê quen thuộc, nhất là ở miền Nam.  |  Bánh chuối nướng là món quà quê quen thuộc, nhất là ở miền Nam.
+0.00  chiếc hài  |  Chức hai
+0.88  Đi thẳng, rồi rẽ phải, phải không ạ?  |  Đi thẳng, rồi dễ phải, phải không ạ?
+1.00  cả cái bánh  |  cả cái bánh
+1.00  Tôi không phải là quản lý.  |  Tôi không phải là quản lý
+1.00  Bố đi chợ rồi, bố đã mua thịt và rau.  |  Bố đi chợ rồi, bố đã mua thịt và rau.
+1.00  Nếu có gì thay đổi, bạn gọi lại cho mình nhé.  |  Nếu có gì thay đổi, bạn gọi lại cho mình nhé!
+1.00  Còn các bạn? Các bạn làm nghề gì? Các bạn có thích công việc của mình không?  |  Còn các bạn? Các bạn làm nghề gì? Các bạn có thích công việc của mình không?
+1.00  Vì đường xa nên chúng tôi đi xe khách.  |  vì đường xa nên chúng tôi đi xe khách.
+0.00  đèn lồng  |  Đen Lùng
+0.90  Đêm Trung thu, đèn lồng lung linh khắp phố cổ.  |  Đêm trùng thu, đèn lồng lung linh khắp phố cổ
+0.80  Cháu cảm ơn ông ạ.  |  Cháu cảm ơn ông Hạ.
+0.96  Linh: Nghe hấp dẫn đấy. Nhưng từ đó đến công ty mất bao lâu?  |  Nghe hấp dẫn đấy, nhưng từ đó đến công ty mất bao lâu?
+0.95  Dân ca quan họ Bắc Ninh được UNESCO ghi danh là di sản văn hoá phi vật thể năm 2009.  |  dân ca quản họ Bắc Ninh được UNESCO ghi danh là di sản văn hóa phi vật thể năm 2009.
+0.95  Ngày nay, Văn Miếu là nơi học sinh, sinh viên thường đến thăm trước mỗi kỳ thi quan trọng.  |  Ngày nay, Văn Miếu là nơi học sinh, sinh viên thường đến thăm trước mỗi kỷ thi quan trọng.
+1.00  Ở Hà Nội, trời nhiều mây, sáng sớm có sương mù nhẹ.  |  Ở Hà Nội, trời nhiều mây, sáng sớm có sương mù nhẹ.
+1.00  Cuối giờ, chúng ta nghỉ mười phút.  |  Cuối giờ, chúng ta nghỉ 10 phút.

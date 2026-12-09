@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Vì nhớ bà nên tôi về quê.":"../../am-ai/10f2a28cdb43.mp3",
+"Kore|Vì đường xa nên chúng tôi đi xe khách.":"../../am-ai/2a23d439172a.mp3",
 "Kore|đi xuồng":"../../am-ai/03114826a2b5.mp3",
 "Kore|đi ngủ":"../../am-ai/793519eb9eb1.mp3",
 "Kore|Vì lúa đã chín nên cả làng ra đồng gặt lúa.":"../../am-ai/134675e33e00.mp3",

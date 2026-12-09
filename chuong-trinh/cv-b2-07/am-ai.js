@@ -12,6 +12,7 @@ var AM_AI = {"Kore|Em chưa quét nhà.":"../../am-ai/31274e31710c.mp3",
 "Kore|phơi quần áo":"../../am-ai/270af2bfddc6.mp3",
 "Kore|Em chưa lau nhà, em mới dọn giường thôi.":"../../am-ai/00ef2c30f1d5.mp3",
 "Kore|rửa xe":"../../am-ai/0efb9c40347a.mp3",
+"Kore|Bố đi chợ rồi, bố đã mua thịt và rau.":"../../am-ai/2a0e49495b27.mp3",
 "Kore|Con nhớ đổ rác trước bảy giờ, vì xe rác đến lúc bảy giờ.":"../../am-ai/25e3d333a9cf.mp3",
 "Kore|Chưa, tôi chưa đổ rác.":"../../am-ai/09b21ed0508d.mp3",
 "Kore|Trước khi ăn, người nhỏ tuổi mời người lớn.":"../../am-ai/56d9195e47c3.mp3"};

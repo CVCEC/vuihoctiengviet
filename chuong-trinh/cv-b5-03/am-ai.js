@@ -3,6 +3,7 @@ var AM_AI = {"Kore|Kế hoạch của chị rất chi tiết. Tuy nhiên, tôi l
 "Kore|Phần lớn thành viên đồng ý với phương án A. Do đó, phương án này sẽ được trình lên giám đốc vào thứ Hai.":"../../am-ai/217380ac988d.mp3",
 "Kore|Làm việc từ xa giúp tiết kiệm thời gian đi lại. Mặt khác, nhiều người lại thấy khó trao đổi với đồng nghiệp.":"../../am-ai/13a669ce6d27.mp3",
 "Kore|Tôi e rằng kế hoạch này hơi tốn kém.":"../../am-ai/082edd76d482.mp3",
+"Kore|đồng ý":"../../am-ai/29426b713500.mp3",
 "Kore|phản bác":"../../am-ai/2153a9b18fc6.mp3",
 "Kore|Phương án nào cũng có cái lợi riêng, tôi cần xem thêm số liệu rồi mới quyết.":"../../am-ai/16870f74656b.mp3",
 "Kore|Về nguyên tắc thì được, nhưng chúng ta có nên xem lại ngân sách không?":"../../am-ai/22cfa0dbd51f.mp3",

@@ -4,4 +4,5 @@ var AM_AI = {"Kore|đi thẳng":"../../am-ai/0da045fd3c9b.mp3",
 "Kore|xe buýt":"../../am-ai/5d63e34940d1.mp3",
 "Kore|Bưu điện ở bên cạnh trường học.":"../../am-ai/06dba937204a.mp3",
 "Kore|Ga gần lắm, mình đi bộ đi!":"../../am-ai/120758fe6f2f.mp3",
+"Kore|Đi thẳng, rồi rẽ phải, phải không ạ?":"../../am-ai/29cc00db8835.mp3",
 "Kore|Miền Bắc nói “rẽ trái”, miền Nam nói “quẹo trái”.":"../../am-ai/29179f9c0fbf.mp3"};
