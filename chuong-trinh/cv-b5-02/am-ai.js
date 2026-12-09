@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|đúng giờ":"../../am-ai/0987e15330fc.mp3",
 "Kore|bình tĩnh":"../../am-ai/1a0547b6d619.mp3",
+"Kore|Tôi muốn học hỏi chính từ những đồng nghiệp giỏi.":"../../am-ai/2adc0bae6cfc.mp3",
 "Kore|Tôi từng làm hướng dẫn viên cho một công ty lữ hành nhỏ, chuyên đón khách nói tiếng Anh và tiếng Pháp.":"../../am-ai/043aaf88114e.mp3",
 "Kore|Đến cả những vị khách khó tính nhất cũng viết thư cảm ơn công ty sau chuyến đi.":"../../am-ai/11361fc5e05a.mp3",
 "Kore|Chính công việc này đã giúp tôi cẩn thận với từng con số.":"../../am-ai/0f8badeb6a1c.mp3",

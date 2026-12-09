@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|cam":"../../am-ai/06af6b4038fc.mp3",
+var AM_AI = {"Kore|chuối":"../../am-ai/2b8ca1113b27.mp3",
+"Kore|cam":"../../am-ai/06af6b4038fc.mp3",
 "Kore|Tôi muốn mua ba quả cam.":"../../am-ai/15eac7190fc4.mp3",
 "Kore|một quả cam":"../../am-ai/007109c5f67c.mp3",
 "Kore|nho":"../../am-ai/63ce2b7372f3.mp3",
@@ -10,6 +11,7 @@ var AM_AI = {"Kore|cam":"../../am-ai/06af6b4038fc.mp3",
 "Kore|Trời nắng to. Đừng quên đội mũ nhé!":"../../am-ai/0537b687a76d.mp3",
 "Kore|Chị Mai cần mua thịt, rau và ba quả dưa chuột.":"../../am-ai/01ca8a665911.mp3",
 "Kore|Tôi hỏi: “Cái túi kia bao nhiêu tiền ạ?” Cô bán hàng nói: “Tám mươi nghìn.”":"../../am-ai/04f08590a4da.mp3",
+"Kore|Bây giờ chiếc túi đó là của tôi.":"../../am-ai/2b8a992ffd0e.mp3",
 "Kore|Mua xong, chị Mai rủ: “Mình đi uống nước mía đi!”":"../../am-ai/23b64b76cb63.mp3",
 "Kore|Lan ơi, mua xong rồi, mình đi ăn phở nhé!":"../../am-ai/05376cffd912.mp3",
 "Kore|Ở chợ Việt Nam, người mua hay hỏi “Bớt cho em một chút nhé?” và cười vui vẻ.":"../../am-ai/18474a5d62b2.mp3"};

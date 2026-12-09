@@ -84,3 +84,24 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 0.95  Ngày nay, Văn Miếu là nơi học sinh, sinh viên thường đến thăm trước mỗi kỳ thi quan trọng.  |  Ngày nay, Văn Miếu là nơi học sinh, sinh viên thường đến thăm trước mỗi kỷ thi quan trọng.
 1.00  Ở Hà Nội, trời nhiều mây, sáng sớm có sương mù nhẹ.  |  Ở Hà Nội, trời nhiều mây, sáng sớm có sương mù nhẹ.
 1.00  Cuối giờ, chúng ta nghỉ mười phút.  |  Cuối giờ, chúng ta nghỉ 10 phút.
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+0.50  ga tàu  |  Gà tàu
+1.00  Tôi muốn học hỏi chính từ những đồng nghiệp giỏi.  |  Tôi muốn học hỏi chính từ những đồng nghiệp giỏi
+0.93  Chẳng hạn, tôi vừa đi làm vừa học, tối nào rảnh thì tôi học.  |  Chẳng hạn, tôi vừa đi làm vừa học, tối nào dành thì tôi học.
+1.00  Trước bữa ăn, người Việt hay mời mọi người: “Mời cả nhà ăn cơm ạ.”  |  Trước bữa ăn, người Việt hay mời mọi người. Mời cả nhà ăn cơm ạ.
+1.00  Chủ nhật đi leo núi đi!  |  Chủ nhật đi leo núi đi!
+0.94  Năm 938, quân Nam Hán bị đánh bại trên sông Bạch Đằng.  |  Năm 938, quân Nam Hán bị đánh bại trên sông Bạch Đăng.
+0.93  Em mới chân ướt chân ráo đến công ty, mong mọi người giúp đỡ.  |  Em mới chân ướt chân giáo đến công ty, mong mọi người giúp đỡ.
+0.57  Email là ben a còng vidu chấm vê nờ.  |  Email là ben.vidu.vn
+1.00  Buổi chiều, trời mưa nên tôi ở nhà đọc sách.  |  Buổi chiều, trời mưa nên tôi ở nhà đọc sách.
+0.92  Xe máy thì để ở dưới tầng hầm, vào bằng cửa sau.  |  Xe máy thì để ở dưới tầng hầm, vào băng cửa sau.
+1.00  Hoàng thành Thăng Long  |  Hoàng Thành Thăng Long
+1.00  Bà con nơi đây làm lụng một nắng hai sương để có mùa lúa bội thu.  |  Bà con nơi đây làm lụng một nắng hai sương để có mùa lúa bội thu.
+1.00  Bây giờ chiếc túi đó là của tôi.  |  Bây giờ, chiếc túi đó là của tôi.
+0.00  chuối  |  Chú ý?
+0.83  Cho tôi một chai nước nhé.  |  Cho tôi một trái nước nhé
+1.00  Nhiều món ăn gia đình được truyền từ bà, mẹ sang con cháu qua những lần nấu cùng nhau.  |  nhiều món ăn gia đình được truyền từ bà, mẹ sang con cháu qua những lần nấu cùng nhau.
+1.00  Tôi là Thảo.  |  Tôi là Thảo
+1.00  Nhà càng gần trung tâm, giá thuê càng cao.  |  Nhà càng gần trung tâm, giá thuê càng cao
+1.00  Trong tranh luận cũng vậy: lắng nghe nhau thì sẽ tìm ra cách hay nhất.  |  trong tranh luận cũng vậy, lắng nghe nhau thì sẽ tìm ra cách hay nhất.
+0.83  Phòng ngủ có hai chiếc giường.  |  Phòng ngủ có hai chiếc dương

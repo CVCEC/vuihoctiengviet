@@ -5,4 +5,5 @@ var AM_AI = {"Kore|Tôi hoàn toàn đồng ý với chị Hằng.":"../../am-ai
 "Kore|Hay là mình làm thử ba tháng rồi họp lại?":"../../am-ai/1fe2b16725c6.mp3",
 "Kore|Không đúng! Anh nói sai hoàn toàn!":"../../am-ai/14bb4e216fb1.mp3",
 "Kore|Xe cứu thương, xe cứu hoả mà cần vào thì rất khó đấy.":"../../am-ai/0714823a79d4.mp3",
-"Kore|Khu phố mình không có một chỗ nào cho trẻ con chơi cả.":"../../am-ai/120bc14bb342.mp3"};
+"Kore|Khu phố mình không có một chỗ nào cho trẻ con chơi cả.":"../../am-ai/120bc14bb342.mp3",
+"Kore|Trong tranh luận cũng vậy: lắng nghe nhau thì sẽ tìm ra cách hay nhất.":"../../am-ai/2bccc1dd98bb.mp3"};

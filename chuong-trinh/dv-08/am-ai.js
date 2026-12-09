@@ -6,4 +6,5 @@ var AM_AI = {"Kore|Mai xin bà dạy cách làm bánh.":"../../am-ai/131bbdc713c
 "Kore|Bà cười: “Cháu làm ngon hơn bà rồi đấy!”":"../../am-ai/1e3cb9347ef7.mp3",
 "Kore|Bà đưa cho Mai một nải chuối chín, bảo bóc vỏ rồi cắt lát mỏng.":"../../am-ai/21d2cba71a12.mp3",
 "Kore|Bánh chuối nướng là món quà quê quen thuộc, nhất là ở miền Nam.":"../../am-ai/29a86effa194.mp3",
+"Kore|Nhiều món ăn gia đình được truyền từ bà, mẹ sang con cháu qua những lần nấu cùng nhau.":"../../am-ai/2bb23869f195.mp3",
 "Kore|Bà dạy cháu làm bánh nhé.":"../../am-ai/062ca1ba713e.mp3"};
