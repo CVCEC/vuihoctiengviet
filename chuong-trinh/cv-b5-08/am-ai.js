@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Bà con nơi đây làm lụng một nắng hai sương để có mùa lúa bội thu.":"../../am-ai/2b859c0c14ea.mp3",
+"Kore|Chỉ sau năm năm, khu phố ven sông đã thay da đổi thịt.":"../../am-ai/32fcfab3e4d2.mp3",
 "Kore|Sống xa nhà, tôi mới thấm câu đi một ngày đàng, học một sàng khôn.":"../../am-ai/104af931dddf.mp3",
 "Kore|Ban đầu, dự án thuận buồm xuôi gió, nhưng sau đó gặp nhiều khó khăn.":"../../am-ai/14772c4be4c0.mp3",
 "Kore|đầu to tát, cuối bỏ dở":"../../am-ai/240fe489df75.mp3",

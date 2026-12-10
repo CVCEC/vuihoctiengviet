@@ -4,6 +4,7 @@ var AM_AI = {"Kore|Bạn ơi, mình đã đến quán rồi. Bạn đang ở đ�
 "Kore|Bà đi ngủ lúc chín giờ. Nhớ gọi điện cho bà trước khi bà đi ngủ nhé!":"../../am-ai/7fc646ca7c9b.mp3",
 "Kore|Chúc bạn tuổi mới thật vui!":"../../am-ai/0db5c1a60065.mp3",
 "Kore|Mình muốn mời bạn đi ăn tối.":"../../am-ai/2126d06debbc.mp3",
+"Kore|Mình muốn mời cả nhà đến dự sinh nhật.":"../../am-ai/325f4dc86aaf.mp3",
 "Kore|Chúc mừng năm mới! An khang thịnh vượng!":"../../am-ai/296b053c008e.mp3",
 "Kore|Tết":"../../am-ai/7ba11819ca2a.mp3",
 "Kore|sinh nhật":"../../am-ai/1b944470da66.mp3",

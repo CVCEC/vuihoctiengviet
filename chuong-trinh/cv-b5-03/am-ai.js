@@ -8,5 +8,6 @@ var AM_AI = {"Kore|Kế hoạch của chị rất chi tiết. Tuy nhiên, tôi l
 "Kore|Phương án nào cũng có cái lợi riêng, tôi cần xem thêm số liệu rồi mới quyết.":"../../am-ai/16870f74656b.mp3",
 "Kore|Về nguyên tắc thì được, nhưng chúng ta có nên xem lại ngân sách không?":"../../am-ai/22cfa0dbd51f.mp3",
 "Kore|Tôi đề xuất mở một gian hàng lớn ở hội chợ nông sản tại Thành phố Hồ Chí Minh vào tháng Ba.":"../../am-ai/2e62f00af241.mp3",
+"Kore|Anh Minh: Ý tưởng này rất hay, khách đến hội chợ đều là người quan tâm đến thực phẩm sạch.":"../../am-ai/32b7da323ed7.mp3",
 "Kore|Xưa kia, dân làng họp ở sân đình để bàn việc chung: đắp đê, sửa đường, mở hội làng.":"../../am-ai/194592d0098c.mp3",
 "Kore|Việc chung của làng, cả làng cùng bàn.":"../../am-ai/291fe0cbcba8.mp3"};

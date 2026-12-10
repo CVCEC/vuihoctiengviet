@@ -7,4 +7,5 @@ var AM_AI = {"Kore|Nếu chị đặt phòng sớm thì giá sẽ rẻ hơn.":".
 "Kore|ghế mềm":"../../am-ai/2ce74c704337.mp3",
 "Kore|vé đứng":"../../am-ai/041daee6fa4d.mp3",
 "Kore|leo bộ":"../../am-ai/213251a32517.mp3",
-"Kore|Nếu đặt sớm thì vé rẻ hơn.":"../../am-ai/0fa1c07d7ab7.mp3"};
+"Kore|Nếu đặt sớm thì vé rẻ hơn.":"../../am-ai/0fa1c07d7ab7.mp3",
+"Kore|Tàu dừng ở các ga Vinh, Huế, Đà Nẵng, Nha Trang trước khi vào ga Sài Gòn.":"../../am-ai/32f457585424.mp3"};

@@ -33,3 +33,13 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  sống lâu trăm tuổi  |  Sống lâu trăm tuổi
 0.33  ba quả cam  |  bà quà cam
 1.00  Đúng là nước chảy đá mòn: đến nay làng đã có hơn ba mươi lò gốm hoạt động trở lại.  |  Đúng là nước chảy đá mòn. Đến nay, làng đã có hơn 30 lò gốm hoạt động trở lại.
+1.00  Mình muốn mời cả nhà đến dự sinh nhật.  |  Mình muốn mời cả nhà đến dự sinh nhật.
+1.00  Cho tôi thêm một cái bánh mì.  |  Cho tôi thêm một cái bánh mì
+1.00  Hôm nay tôi học: nói cảm ơn, xin lỗi và đáp lại lễ phép.  |  Hôm nay tôi học, nói cảm ơn, xin lỗi và đáp lại lễ phép.
+0.95  Chị có lịch hẹn khám răng vào thứ Năm tuần này, ngày mười bốn tháng ba, lúc chín giờ sáng.  |  Chị có lịch hẹn khám dăng vào thứ 5 tuần này, ngày 14 tháng 3, lúc 9 giờ sáng.
+1.00  Anh Minh: Ý tưởng này rất hay, khách đến hội chợ đều là người quan tâm đến thực phẩm sạch.  |  Anh Minh, ý tưởng này rất hay, khách đến hội chợ đều là người quan tâm đến thực phẩm sạch.
+1.00  Em ơi, vào xem hàng đi em, trái cây mới về sáng nay nè!  |  Em ơi, vào xem hàng đi em, trái cây mới về sáng nay nè!
+0.94  Núi Thái Sơn là một ngọn núi rất cao, nên công cha được so với núi.  |  Núi Thái Sơn là một ngọn núi rất cao, nền công cha được so với núi.
+0.88  Trên cánh đồng, lúa rì rào trong gió.  |  trên cánh đồng, lúa gì rào trong gió.
+0.94  Tàu dừng ở các ga Vinh, Huế, Đà Nẵng, Nha Trang trước khi vào ga Sài Gòn.  |  tàu rừng ở các ga Vinh, Huế, Đà Nẵng, Nha Trang trước khi vào ga Sài Gòn.
+0.92  Chỉ sau năm năm, khu phố ven sông đã thay da đổi thịt.  |  Chỉ sau 5 năm, khu phố Ven Sông đã thay ra đổi thịt.
