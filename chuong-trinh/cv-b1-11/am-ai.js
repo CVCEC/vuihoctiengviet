@@ -2,6 +2,7 @@
 var AM_AI = {"Kore|ăn phở":"../../am-ai/0d569ad25224.mp3",
 "Kore|đá bóng":"../../am-ai/152d197fd87f.mp3",
 "Kore|Chủ nhật đi leo núi đi!":"../../am-ai/2b0657a64980.mp3",
+"Kore|Đừng quên mang ô nhé, trời sắp mưa.":"../../am-ai/3128f2ec898b.mp3",
 "Kore|Mời anh chị ăn cơm ạ.":"../../am-ai/16c54675c288.mp3",
 "Kore|đi taxi":"../../am-ai/11b2aea30a6b.mp3",
 "Kore|ăn sô-cô-la":"../../am-ai/0688fe74224f.mp3",
