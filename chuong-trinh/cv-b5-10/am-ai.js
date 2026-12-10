@@ -9,6 +9,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: bàn luận một vấn đề bằng ti�
 "Kore|thành ngữ":"../../am-ai/278217ceb197.mp3",
 "Kore|nhấn mạnh":"../../am-ai/02b0d22ac9a0.mp3",
 "Kore|văn viết":"../../am-ai/2d1158d4fc7f.mp3",
+"Kore|Đến cả ông bà tôi, ở tuổi tám mươi, cũng học cách gọi video để nói chuyện với các cháu.":"../../am-ai/2fccfd368916.mp3",
 "Kore|Kính thưa quý thính giả, chào mừng quý vị đến với chương trình bàn tròn hôm nay.":"../../am-ai/0facd7de0ef9.mp3",
 "Kore|Chủ đề của chúng ta là làm thế nào để giữ gìn và lan toả tiếng Việt ở nước ngoài.":"../../am-ai/13e469c393d1.mp3",
 "Kore|Khách mời thứ hai là anh David, một kỹ sư người Canada đã học tiếng Việt được bốn năm.":"../../am-ai/2d5810635346.mp3",

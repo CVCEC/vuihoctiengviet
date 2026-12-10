@@ -9,6 +9,7 @@ var AM_AI = {"Kore|y tá":"../../am-ai/210708a006b3.mp3",
 "Kore|Tôi không phải là người Pháp. Tôi là người Canada.":"../../am-ai/1c3b8a3e8698.mp3",
 "Kore|Bà ấy không phải là người Pháp.":"../../am-ai/2ea939a01acd.mp3",
 "Kore|Chào bạn. Tôi là Linh.":"../../am-ai/0629890b0e47.mp3",
+"Kore|Anh Phong là bác sĩ.":"../../am-ai/2feee915267b.mp3",
 "Kore|Còn đây là chị Thu.":"../../am-ai/0f2ae11dcbc1.mp3",
 "Kore|Chị Thu là giáo viên âm nhạc.":"../../am-ai/00f961833a4a.mp3",
 "Kore|Và đây là Bình, em trai tôi.":"../../am-ai/19ab99d7d534.mp3"};
