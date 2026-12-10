@@ -11,3 +11,13 @@ Lô 20 câu không cắt được, chia đôi để đọc lại
 1.00  Vì sao chị muốn chuyển sang vị trí điều phối viên ở công ty chúng tôi?  |  Vì sao chị muốn chuyển sang vị trí điều phối viên ở công ty chúng tôi?
 1.00  Anh Phong là bác sĩ.  |  Anh Phong là bác sĩ
 1.00  bên phải ngân hàng  |  Bên phải, ngân hàng
+1.00  Vợ tôi là người Việt, cô ấy thích hát karaoke nhất.  |  Vợ tôi là người Việt. Cô ấy thích hát karaoke nhất.
+1.00  Tôi xin gửi kèm bản kế hoạch để Bà tham khảo.  |  Tôi xin gửi kèm bản kế hoạch để bà tham khảo.
+0.82  Món mà nhà tôi nấu ngày Rằm tháng Giêng là xôi.  |  Món mà nhà tôi nấu ngày giảm tháng riêng là xôi.
+1.00  Dạ, tôi tên là Emma, người Canada, đã sống và làm việc ở Đà Nẵng bốn năm.  |  Dạ, tôi tên là Emma, người Canada, đã sống và làm việc ở Đà Nẵng 4 năm.
+0.00  nghỉ  |  Ngì.
+0.94  Những tấm bia đầu tiên được dựng từ năm 1484, dưới triều vua Lê Thánh Tông.  |  những tấm bia đầu tiên được dựng từ năm 1484, dưới chiểu vua Lê Thánh Tông.
+1.00  Mình đi uống nước mía đi!  |  Mình đi uống nước mía đi!
+1.00  Đừng quên mang ô nhé.  |  Đừng quên mang ô nhé!
+1.00  Bây giờ công việc của tôi ở đây thuận buồm xuôi gió.  |  Bây giờ công việc của tôi ở đây thuận buồm xuôi gió.
+0.00  ra đảo  |  Gia đạo

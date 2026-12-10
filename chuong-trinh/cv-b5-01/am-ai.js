@@ -4,6 +4,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết email trang trọng: xưng hô đ
 "Kore|Rất mong sớm nhận được phản hồi của Bà. Trân trọng.":"../../am-ai/2703041bd2a4.mp3",
 "Kore|Xin chân thành cảm ơn Bà. Trân trọng, Lê Minh Anh":"../../am-ai/0f9df99a219b.mp3",
 "Kore|Thay mặt công ty, chúng tôi xin gửi lời cảm ơn chân thành đến Quý khách.":"../../am-ai/0570fad68145.mp3",
+"Kore|Tôi xin gửi kèm bản kế hoạch để Bà tham khảo.":"../../am-ai/304dd6754308.mp3",
 "Kore|Kính gửi Ông Giám đốc, tôi xin trân trọng mời Ông dự lễ khai trương văn phòng mới.":"../../am-ai/16d90a09305c.mp3",
 "Kore|bà nội":"../../am-ai/a70e9cd7b51c.mp3",
 "Kore|Kính gửi Quý khách, công ty xin thông báo lịch nghỉ Tết từ ngày 25 tháng Chạp.":"../../am-ai/27030ce9e33a.mp3",

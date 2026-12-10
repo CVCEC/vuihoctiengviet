@@ -4,6 +4,7 @@ var AM_AI = {"Kore|Chiếc đèn mà bà làm cho tôi rất đẹp.":"../../am-
 "Kore|đèn lồng":"../../am-ai/2a280ad26e58.mp3",
 "Kore|con thỏ":"../../am-ai/22382cc4586e.mp3",
 "Kore|cái kèn":"../../am-ai/2369d4bd5c2d.mp3",
+"Kore|Món mà nhà tôi nấu ngày Rằm tháng Giêng là xôi.":"../../am-ai/30596fd199ab.mp3",
 "Kore|bánh nướng":"../../am-ai/2dcca425dc85.mp3",
 "Kore|phở":"../../am-ai/20cfeb8f3d8e.mp3",
 "Kore|cây dừa":"../../am-ai/4680de16084e.mp3",
