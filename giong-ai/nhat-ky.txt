@@ -43,3 +43,5 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.88  Trên cánh đồng, lúa rì rào trong gió.  |  trên cánh đồng, lúa gì rào trong gió.
 0.94  Tàu dừng ở các ga Vinh, Huế, Đà Nẵng, Nha Trang trước khi vào ga Sài Gòn.  |  tàu rừng ở các ga Vinh, Huế, Đà Nẵng, Nha Trang trước khi vào ga Sài Gòn.
 0.92  Chỉ sau năm năm, khu phố ven sông đã thay da đổi thịt.  |  Chỉ sau 5 năm, khu phố Ven Sông đã thay ra đổi thịt.
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+Lô 20 câu có đoạn cắt hỏng (viết: đoạn quá ngắn) – chia đôi để đọc lại
