@@ -11,4 +11,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi và trả lời câu “có … kh
 "Kore|khoẻ":"../../am-ai/1c4574d1d0c5.mp3",
 "Kore|Anh có xe máy không?":"../../am-ai/21944c3a0d7a.mp3",
 "Kore|Chị có con không? – Có, tôi có một con trai.":"../../am-ai/09c94195c72c.mp3",
-"Kore|Phòng cũng có giường, tủ quần áo và một cái bàn nhỏ.":"../../am-ai/1ffe691caecc.mp3"};
+"Kore|Phòng cũng có giường, tủ quần áo và một cái bàn nhỏ.":"../../am-ai/1ffe691caecc.mp3",
+"Kore|Miền Bắc nói “điều hoà”, miền Nam nói “máy lạnh”.":"../../am-ai/3331ea5244ed.mp3"};

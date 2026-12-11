@@ -5,4 +5,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: trò chuyện tự nhiên và nhận ra 
 "Kore|Món này cay lắm đấy!":"../../am-ai/1bb0d0e65777.mp3",
 "Kore|chỉ một chút":"../../am-ai/03a07485d546.mp3",
 "Kore|Sophie: Năm năm rồi đấy! Lúc mới sang, tôi bị sốc văn hoá lắm.":"../../am-ai/0bce47f0afc9.mp3",
+"Kore|Sophie: Đúng thế. Tết vừa rồi, tôi còn được hàng xóm mời gói bánh chưng nữa đấy.":"../../am-ai/3464ff5c0a67.mp3",
 "Kore|Lúc đầu tôi thấy hơi lạ, vì tôi quen ăn muộn kia.":"../../am-ai/1aed53e003db.mp3"};

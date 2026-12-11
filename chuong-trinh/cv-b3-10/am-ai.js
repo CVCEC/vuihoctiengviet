@@ -9,6 +9,7 @@ var AM_AI = {"Kore|Chị ấy bị mất ví trên xe buýt, nhưng có người
 "Kore|Năm nay hoa đào ở quê nở sớm nhỉ!":"../../am-ai/266216a937ae.mp3",
 "Kore|Em bị lạc đường hôm qua.":"../../am-ai/0d24ae286bbc.mp3",
 "Kore|Ao sen gió thoảng, la đà khói rơm.":"../../am-ai/1a4c9479fed6.mp3",
+"Kore|Cả nhà vui vẻ mâm cơm sum vầy.":"../../am-ai/33a7f31cd107.mp3",
 "Kore|Các bạn có nhận ra không?":"../../am-ai/28ce61823e4e.mp3",
 "Kore|Tuy ở xa nhưng lúc nào người con cũng hướng về gia đình.":"../../am-ai/20f5107d05b3.mp3",
 "Kore|Lục bát: một câu sáu chữ, một câu tám chữ, nối tiếp nhau.":"../../am-ai/1ab3bfc7a3b9.mp3",

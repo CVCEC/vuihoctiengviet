@@ -16,6 +16,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở c
 "Kore|Táo đắt hơn chuối.":"../../am-ai/5ce67950d979.mp3",
 "Kore|Cam có ngọt bằng quýt không?":"../../am-ai/5add23b73630.mp3",
 "Kore|Em ơi, vào xem hàng đi em, trái cây mới về sáng nay nè!":"../../am-ai/32d8fe6d4dd3.mp3",
+"Kore|Xoài cát bốn mươi lăm nghìn một ký, ngọt lắm.":"../../am-ai/33152db791bf.mp3",
 "Kore|Sầu riêng là đắt nhất, một trăm hai mươi nghìn một ký.":"../../am-ai/133956cbdc30.mp3",
 "Kore|Ổi cũng hai mươi nghìn, giá bằng chuối.":"../../am-ai/0d32800f3a17.mp3",
 "Kore|Hôm nay chợ đông, em mua sớm thì hàng còn tươi.":"../../am-ai/2f1a10c98450.mp3",

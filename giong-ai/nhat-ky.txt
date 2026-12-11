@@ -1,47 +1,20 @@
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper – không được
-Lô 20 câu không cắt được, chia đôi để đọc lại
-0.00  cái máy giặt  |  Cảm ơn mọi người.
-1.00  Tuy tôi rất bận nhưng tôi vẫn giúp đồng nghiệp.  |  Tuy tôi rất bận, nhưng tôi vẫn giúp đồng nghiệp.
-1.00  Ngân hàng ở bên phải, gần siêu thị.  |  Ngân hàng ở bên phải gần siêu thị
-1.00  Vâng. Tôi cần điền phiếu này à?  |  Vâng, tôi cần điền phiếu này à?
-1.00  Tôi hẹn gặp bác sĩ lúc chín giờ sáng thứ Hai.  |  Tôi hẹn gặp bác sĩ lúc 9 giờ sáng thứ 2.
-1.00  Đến cả ông bà tôi, ở tuổi tám mươi, cũng học cách gọi video để nói chuyện với các cháu.  |  Đến cả ông bà tôi, ở tuổi 80, cũng học cách gọi video để nói chuyện với các cháu
-1.00  Đây là ai? Đây là chị Yuki.  |  Đây là ai? Đây là chị Yuki
-1.00  Vì sao chị muốn chuyển sang vị trí điều phối viên ở công ty chúng tôi?  |  Vì sao chị muốn chuyển sang vị trí điều phối viên ở công ty chúng tôi?
-1.00  Anh Phong là bác sĩ.  |  Anh Phong là bác sĩ
-1.00  bên phải ngân hàng  |  Bên phải, ngân hàng
-1.00  Vợ tôi là người Việt, cô ấy thích hát karaoke nhất.  |  Vợ tôi là người Việt. Cô ấy thích hát karaoke nhất.
-1.00  Tôi xin gửi kèm bản kế hoạch để Bà tham khảo.  |  Tôi xin gửi kèm bản kế hoạch để bà tham khảo.
-0.82  Món mà nhà tôi nấu ngày Rằm tháng Giêng là xôi.  |  Món mà nhà tôi nấu ngày giảm tháng riêng là xôi.
-1.00  Dạ, tôi tên là Emma, người Canada, đã sống và làm việc ở Đà Nẵng bốn năm.  |  Dạ, tôi tên là Emma, người Canada, đã sống và làm việc ở Đà Nẵng 4 năm.
-0.00  nghỉ  |  Ngì.
-0.94  Những tấm bia đầu tiên được dựng từ năm 1484, dưới triều vua Lê Thánh Tông.  |  những tấm bia đầu tiên được dựng từ năm 1484, dưới chiểu vua Lê Thánh Tông.
-1.00  Mình đi uống nước mía đi!  |  Mình đi uống nước mía đi!
-1.00  Đừng quên mang ô nhé.  |  Đừng quên mang ô nhé!
-1.00  Bây giờ công việc của tôi ở đây thuận buồm xuôi gió.  |  Bây giờ công việc của tôi ở đây thuận buồm xuôi gió.
-0.00  ra đảo  |  Gia đạo
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-1.00  Đây là bàn làm việc của tôi.  |  Đây là bàn làm việc của tôi.
-1.00  Đừng quên mang ô nhé, trời sắp mưa.  |  Đừng quên mang ô nhé! Trời sắp mưa!
-0.83  Thanh sắc: má. Giọng đi lên.  |  Thanh sắc Má Dọng đi lên
-1.00  Cái áo này bao nhiêu tiền?  |  Cái áo này, bao nhiêu tiền?
-0.86  Anh có rảnh vào thứ Bảy không?  |  Anh có dành vào thứ 7 không?
-1.00  Chị cần sáu quả trứng và một chai sữa.  |  Chị cần 6 quả trứng và 1 chai sữa.
-0.80  Chữ “mả” có dấu hỏi.  |  Chữ mà có dấu hỏi
-1.00  sống lâu trăm tuổi  |  Sống lâu trăm tuổi
-0.33  ba quả cam  |  bà quà cam
-1.00  Đúng là nước chảy đá mòn: đến nay làng đã có hơn ba mươi lò gốm hoạt động trở lại.  |  Đúng là nước chảy đá mòn. Đến nay, làng đã có hơn 30 lò gốm hoạt động trở lại.
-1.00  Mình muốn mời cả nhà đến dự sinh nhật.  |  Mình muốn mời cả nhà đến dự sinh nhật.
-1.00  Cho tôi thêm một cái bánh mì.  |  Cho tôi thêm một cái bánh mì
-1.00  Hôm nay tôi học: nói cảm ơn, xin lỗi và đáp lại lễ phép.  |  Hôm nay tôi học, nói cảm ơn, xin lỗi và đáp lại lễ phép.
-0.95  Chị có lịch hẹn khám răng vào thứ Năm tuần này, ngày mười bốn tháng ba, lúc chín giờ sáng.  |  Chị có lịch hẹn khám dăng vào thứ 5 tuần này, ngày 14 tháng 3, lúc 9 giờ sáng.
-1.00  Anh Minh: Ý tưởng này rất hay, khách đến hội chợ đều là người quan tâm đến thực phẩm sạch.  |  Anh Minh, ý tưởng này rất hay, khách đến hội chợ đều là người quan tâm đến thực phẩm sạch.
-1.00  Em ơi, vào xem hàng đi em, trái cây mới về sáng nay nè!  |  Em ơi, vào xem hàng đi em, trái cây mới về sáng nay nè!
-0.94  Núi Thái Sơn là một ngọn núi rất cao, nên công cha được so với núi.  |  Núi Thái Sơn là một ngọn núi rất cao, nền công cha được so với núi.
-0.88  Trên cánh đồng, lúa rì rào trong gió.  |  trên cánh đồng, lúa gì rào trong gió.
-0.94  Tàu dừng ở các ga Vinh, Huế, Đà Nẵng, Nha Trang trước khi vào ga Sài Gòn.  |  tàu rừng ở các ga Vinh, Huế, Đà Nẵng, Nha Trang trước khi vào ga Sài Gòn.
-0.92  Chỉ sau năm năm, khu phố ven sông đã thay da đổi thịt.  |  Chỉ sau 5 năm, khu phố Ven Sông đã thay ra đổi thịt.
-Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
-Lô 20 câu có đoạn cắt hỏng (viết: đoạn quá ngắn) – chia đôi để đọc lại
+1.00  Tôi là giáo viên. Tôi không phải là học sinh.  |  Tôi là giáo viên Tôi không phải là học sinh
+0.80  Xoài cát bốn mươi lăm nghìn một ký, ngọt lắm.  |  xoài cát 45.000 1 kỳ ngọt lắm
+1.00  Miền Bắc nói “điều hoà”, miền Nam nói “máy lạnh”.  |  miền Bắc nói Điều Hòa, miền Nam nói Máy Lạnh
+1.00  Mẹ tôi muốn mua một con gà.  |  Mẹ tôi muốn mua một con gà
+0.67  Chị làm việc ở phòng nào?  |  chị làm việc ở phong náo.
+1.00  năm 1902  |  năm 1902.
+1.00  Hôm qua ông nhận được tin nhắn của con rồi.  |  Hôm qua, ông nhận được tin nhắn của con rồi.
+1.00  Cảm ơn chị. Chúng tôi sẽ liên hệ lại với chị trong vòng một tuần.  |  Cảm ơn chị. Chúng tôi sẽ liên hệ lại với chị trong vòng một tuần.
+1.00  Ăn xong, mình đi dạo quanh hồ một chút.  |  ăn xong mình đi dạo quanh hồ một chút
+0.88  Cả nhà vui vẻ mâm cơm sum vầy.  |  Cả nhà vui vẻ, mâm cơm xung vầy.
+1.00  Chào các bạn, đây là chương trình Sống xanh mỗi tuần.  |  Chào các bạn, đây là chương trình Sống Xanh mỗi tuần.
+1.00  Lớp tiếng Việt của tôi học qua mạng vào mỗi tối thứ ba.  |  lớp tiếng Việt của tôi học qua mạng vào mỗi tối thứ ba.
+0.00  ghê  |  V
+0.00  viết  |  Việt
+1.00  Đây là phòng khách. Phòng khách rộng và sáng lắm.  |  Đây là phòng khách, phòng khách rộng và sáng lắm
+0.94  Tuy nhiên, chỉ 15% đọc mỗi ngày, phần lớn trong số này là người đã nghỉ hưu.  |  Tuy nhiên, chỉ 15% đọc mỗi ngày, phần lớn trong số này là người đã nghỉ hu.
+1.00  Chiều nay mình đi uống cà phê nhé!  |  Chiều nay mình đi uống cà phê nhé!
+1.00  Tôi rất thích bức tranh này.  |  Tôi rất thích bức tranh này.
+1.00  Người Việt dùng cả lịch dương và lịch âm; Tết tính theo lịch âm.  |  Người Việt dùng cả lịch dương và lịch âm. Tết tính theo lịch âm.
+1.00  Sophie: Đúng thế. Tết vừa rồi, tôi còn được hàng xóm mời gói bánh chưng nữa đấy.  |  Sophie! Đúng thế, Tết vừa rồi tôi còn được hàng xóm mời gói bánh chưng nữa đấy!
