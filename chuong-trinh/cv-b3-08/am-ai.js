@@ -13,5 +13,6 @@ var AM_AI = {"Kore|đi chân đất":"../../am-ai/09411fd62b10.mp3",
 "Kore|Nói mãi mà nó không nghe, đúng là nước đổ đầu vịt.":"../../am-ai/224fc041a50f.mp3",
 "Kore|Bố mẹ tôi làm ruộng một nắng hai sương.":"../../am-ai/029472e66ac5.mp3",
 "Kore|Không, chị chỉ cưỡi ngựa xem hoa thôi, vì lịch họp kín cả ba ngày.":"../../am-ai/0642f87208a3.mp3",
+"Kore|À, còn bạn thực tập sinh mà chị nhận tuần trước thì sao?":"../../am-ai/34b96623b6c3.mp3",
 "Kore|Bây giờ công việc của tôi ở đây thuận buồm xuôi gió.":"../../am-ai/30c2a4b29116.mp3",
 "Kore|Người Việt hay nhắc câu này vào ngày Nhà giáo hai mươi tháng mười một.":"../../am-ai/1003ee66e5ad.mp3"};

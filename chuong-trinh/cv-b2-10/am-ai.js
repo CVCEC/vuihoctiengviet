@@ -2,6 +2,7 @@
 var AM_AI = {"Kore|Bạn ơi, mình đã đến quán rồi. Bạn đang ở đâu?":"../../am-ai/1f0d69df50ff.mp3",
 "Kore|Tiệc sinh nhật ở nhà hàng Hoa Sen, trên tầng hai.":"../../am-ai/542003c9751b.mp3",
 "Kore|Bà đi ngủ lúc chín giờ. Nhớ gọi điện cho bà trước khi bà đi ngủ nhé!":"../../am-ai/7fc646ca7c9b.mp3",
+"Kore|Cảm ơn bạn đã đến dự tiệc. Đây là món quà đẹp nhất mình nhận được hôm nay.":"../../am-ai/348aafaad82d.mp3",
 "Kore|Chúc bạn tuổi mới thật vui!":"../../am-ai/0db5c1a60065.mp3",
 "Kore|Mình muốn mời bạn đi ăn tối.":"../../am-ai/2126d06debbc.mp3",
 "Kore|Mình muốn mời cả nhà đến dự sinh nhật.":"../../am-ai/325f4dc86aaf.mp3",

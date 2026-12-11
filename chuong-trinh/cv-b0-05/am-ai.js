@@ -8,4 +8,5 @@ var AM_AI = {"Kore|Hai mươi mốt, hai mươi tư, hai mươi lăm.":"../../am
 "Kore|một trăm":"../../am-ai/23884ef79959.mp3",
 "Kore|Hai mươi, hai mươi một, hai mươi hai.":"../../am-ai/268809bebad4.mp3",
 "Kore|Số điện thoại là gì ạ? – Không một hai, ba bốn năm, sáu bảy tám chín.":"../../am-ai/25d204fba789.mp3",
-"Kore|Không một hai, bốn năm sáu, ba không tám không.":"../../am-ai/0a1798f1ec77.mp3"};
+"Kore|Không một hai, bốn năm sáu, ba không tám không.":"../../am-ai/0a1798f1ec77.mp3",
+"Kore|Còn chị, số điện thoại là gì ạ?":"../../am-ai/3523eb473030.mp3"};

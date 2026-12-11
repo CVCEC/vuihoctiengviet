@@ -18,3 +18,15 @@
 1.00  Tôi rất thích bức tranh này.  |  Tôi rất thích bức tranh này.
 1.00  Người Việt dùng cả lịch dương và lịch âm; Tết tính theo lịch âm.  |  Người Việt dùng cả lịch dương và lịch âm. Tết tính theo lịch âm.
 1.00  Sophie: Đúng thế. Tết vừa rồi, tôi còn được hàng xóm mời gói bánh chưng nữa đấy.  |  Sophie! Đúng thế, Tết vừa rồi tôi còn được hàng xóm mời gói bánh chưng nữa đấy!
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+1.00  Cảm ơn bạn đã đến dự tiệc. Đây là món quà đẹp nhất mình nhận được hôm nay.  |  Cảm ơn bạn đã đến dự tiệc. Đây là món quà đẹp nhất mình nhận được hôm nay.
+1.00  Nếu anh đồng ý, anh vui lòng gửi email xác nhận cho tôi trước năm giờ chiều thứ Sáu.  |  Nếu anh đồng ý, anh vui lòng gửi email xác nhận cho tôi trước 5 giờ chiều thứ 6.
+0.92  Mỗi giọng vùng miền đều đẹp; chữ viết thì cả nước dùng chung.  |  Mỗi dọng vùng miền đều đẹp Chữ viết thì cả nước dùng chung
+0.50  bị ốm  |  bị ổn?
+1.00  À, còn bạn thực tập sinh mà chị nhận tuần trước thì sao?  |  À, còn bạn thực tập sinh mà chị nhận tuần trước thì sao?
+0.00  hỏi  |  Hói!
+1.00  Em gọi lại cho chị nhé. Cảm ơn em.  |  Em gọi lại cho chị nhé! Cảm ơn em!
+0.75  Bạn sống ở đâu?  |  Bạn súng ở đâu?
+1.00  Còn chị, số điện thoại là gì ạ?  |  Còn chị, số điện thoại là gì ạ?
+0.75  Tôi là người Anh.  |  Tôi là Nguyễn Anh
