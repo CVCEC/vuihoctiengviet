@@ -11,6 +11,7 @@ var AM_AI = {"Kore|Tôi uống cà phê trước khi đi làm.":"../../am-ai/2f6
 "Kore|ăn sáng":"../../am-ai/11f4b10d4487.mp3",
 "Kore|nấu cơm":"../../am-ai/799301d0576d.mp3",
 "Kore|hát":"../../am-ai/0c2a7c22cb27.mp3",
+"Kore|Chị Mai luôn xem dự báo thời tiết trước khi đi làm để biết có cần mang ô không.":"../../am-ai/36ce9c649808.mp3",
 "Kore|Chào các bạn, tôi là Tuấn, tôi làm kỹ sư ở Đà Nẵng.":"../../am-ai/1df49accbb8f.mp3",
 "Kore|Sau khi tắm, tôi ăn sáng với vợ và con gái.":"../../am-ai/28a94ef5007e.mp3",
 "Kore|Tôi đi ngủ lúc mười một giờ.":"../../am-ai/0cc2ae7d08d6.mp3",

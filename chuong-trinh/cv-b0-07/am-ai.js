@@ -1,9 +1,11 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Anh là người Úc.":"../../am-ai/017fdc4bc917.mp3",
+var AM_AI = {"Kore|Chị là giáo viên à?":"../../am-ai/36baf74a6dca.mp3",
+"Kore|Anh là người Úc.":"../../am-ai/017fdc4bc917.mp3",
 "Kore|Em là sinh viên.":"../../am-ai/02b2afadb921.mp3",
 "Kore|Đây là anh Nam ạ.":"../../am-ai/03f9f4346f0e.mp3",
 "Kore|Đây là anh Nam.":"../../am-ai/078fd9f6617e.mp3",
 "Kore|Chị sống ở Huế ạ.":"../../am-ai/10dc209fd513.mp3",
+"Kore|Thế à?":"../../am-ai/37773b4b7cb1.mp3",
 "Kore|Thế ạ.":"../../am-ai/013e32ff9881.mp3",
 "Kore|Chào anh.":"../../am-ai/0fdf341d222b.mp3",
 "Kore|Đây là chị Hoa à?":"../../am-ai/295dc2211ce0.mp3",

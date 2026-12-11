@@ -40,3 +40,23 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  Cuộc họp vào thứ Tư tuần này.  |  Cuộc họp vào thứ tư tuần này.
 1.00  Tôi hiểu ý anh, nhưng tôi nghĩ chúng ta nên thử ở một cửa hàng trước.  |  Tôi hiểu ý anh, nhưng tôi nghĩ chúng ta nên thử ở một cửa hàng trước.
 1.00  Bầu ơi thương lấy bí cùng, tuy rằng khác giống nhưng chung một giàn.  |  Bầu ơi, thương lấy bí cùng. Tuy rằng khác giống, nhưng chung một giàn.
+0.93  Đèn ông sao có năm cánh, làm bằng nan tre và giấy bóng kính.  |  Đèn ông sao có 5 cánh, làm bằng nan che và giấy bóng kính.
+1.00  Cho tôi năm quả trứng nhé.  |  Cho tôi 5 quả trứng nhé!
+1.00  Chiếc ghế dài màu xanh này con mới mua.  |  Chiếc ghế dài màu xanh này con mới mua.
+1.00  Mẹ bác thường bán mấy rổ trứng gà, rồi mua cân thịt, ít mắm muối mang về.  |  Mẹ bác thường bán mấy rổ trứng gà, rồi mua cân thịt, ít mắm muối mang về.
+1.00  53 độ  |  53 độ
+0.94  Công ty chúng tôi xin trân trọng thông báo: hồ sơ của Ông đã được tiếp nhận.  |  Công ty chúng tôi xin chân trọng thông báo, hồ sơ của ông đã được tiếp nhận.
+1.00  Chị là giáo viên à?  |  Chị là giáo viên à?
+1.00  Cô ấy nói rằng mỗi dân tộc có trang phục và phong tục riêng.  |  Cô ấy nói rằng mỗi dân tộc có trang phục và phong tục riêng.
+1.00  Chị Mai luôn xem dự báo thời tiết trước khi đi làm để biết có cần mang ô không.  |  Chị Mai luôn xem dự báo thời tiết trước khi đi làm để biết có cần mang ô không.
+1.00  Căn hộ này có một phòng ngủ và một phòng khách.  |  căn hộ này có một phòng ngủ và một phòng khách.
+1.00  một tiếng sau  |  một tiếng sau.
+1.00  Vịnh Hạ Long nổi tiếng với hàng nghìn đảo đá vôi.  |  Vịnh Hạ Long nổi tiếng với hàng nghìn đảo đá vôi.
+1.00  Bác sĩ bảo tôi nên uống nhiều nước.  |  Bác sĩ bảo tôi nên uống nhiều nước.
+0.74  ben gạch dưới le a còng vidu chấm vê nờ.  |  Ben, gạch dưới, le a, cọng vidu, chấm vn
+0.00  rẽ trái  |  dễ cháy
+1.00  Tôi làm việc ở một công ty du lịch nhỏ ở Đà Nẵng.  |  Tôi làm việc ở một công ty du lịch nhỏ ở Đà Nẵng.
+0.89  Chị muốn hẹn em gặp nhau để bàn thêm.  |  Chị muốn hẹn em gặp nhau để bán thêm.
+1.00  Em cảm ơn chị ạ.  |  Em cảm ơn chị ạ.
+1.00  Thế à?  |  Thế à?
+1.00  Tôi làm việc ở một công ty.  |  tôi làm việc ở một công ty.

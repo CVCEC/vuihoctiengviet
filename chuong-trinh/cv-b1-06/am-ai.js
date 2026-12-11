@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Ngân hàng ở bên phải, gần siêu thị.":"../../am-ai/2fa21beb4bef.mp3",
 "Kore|đi thẳng":"../../am-ai/0da045fd3c9b.mp3",
+"Kore|rẽ trái":"../../am-ai/3753167df224.mp3",
 "Kore|ngân hàng":"../../am-ai/2ddda892e9e1.mp3",
 "Kore|ga tàu":"../../am-ai/2ad16e07850a.mp3",
 "Kore|bến xe buýt":"../../am-ai/2176fb0203d7.mp3",

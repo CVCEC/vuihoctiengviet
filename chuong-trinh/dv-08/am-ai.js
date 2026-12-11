@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Mai xin bà dạy cách làm bánh.":"../../am-ai/131bbdc713c5.mp3",
 "Kore|bánh mì":"../../am-ai/7982a31c3d7e.mp3",
+"Kore|một tiếng sau":"../../am-ai/3705458a284b.mp3",
 "Kore|một phút sau":"../../am-ai/1b906e36cdfb.mp3",
 "Kore|cả cái bánh":"../../am-ai/29f1ad015cdd.mp3",
 "Kore|Bà cười: “Cháu làm ngon hơn bà rồi đấy!”":"../../am-ai/1e3cb9347ef7.mp3",

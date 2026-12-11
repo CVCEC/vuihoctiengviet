@@ -6,6 +6,7 @@ var AM_AI = {"Kore|Phố cổ Hội An được UNESCO công nhận là Di sản
 "Kore|Tràng An":"../../am-ai/272f6f3f010c.mp3",
 "Kore|Hoàng thành Thăng Long":"../../am-ai/2b7dba874e8e.mp3",
 "Kore|Phong Nha – Kẻ Bàng":"../../am-ai/14d1edc8e212.mp3",
+"Kore|Vịnh Hạ Long nổi tiếng với hàng nghìn đảo đá vôi.":"../../am-ai/371ed550900e.mp3",
 "Kore|Nhã nhạc là âm nhạc cung đình triều Nguyễn.":"../../am-ai/17fbe97cd1c4.mp3",
 "Kore|Du khách được đề nghị giữ gìn vệ sinh chung.":"../../am-ai/0a3d76fd751a.mp3",
 "Kore|Vào đêm 14 âm lịch hằng tháng, nhiều con phố tắt đèn điện, chỉ thắp đèn lồng nhiều màu.":"../../am-ai/2d65cf8fd6dc.mp3",

@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|mai chấm hoa a còng vidu chấm vê nờ":"../../am-ai/0175a8417daf.mp3",
+"Kore|ben gạch dưới le a còng vidu chấm vê nờ.":"../../am-ai/3731c71f2013.mp3",
 "Kore|Email là ben a còng vidu chấm vê nờ.":"../../am-ai/2b1d49997d62.mp3",
 "Kore|Xin lỗi, chị đánh vần lại ạ.":"../../am-ai/24d54053bc2a.mp3",
 "Kore|Tôi là Thảo.":"../../am-ai/2bb4a54b7dc0.mp3",
