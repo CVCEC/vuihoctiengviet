@@ -2,6 +2,7 @@
 var AM_AI = {"Kore|Tôi hẹn gặp bác sĩ lúc chín giờ sáng thứ Hai.":"../../am-ai/2fc396ea9eed.mp3",
 "Kore|Chủ nhật":"../../am-ai/14e7f3559ae8.mp3",
 "Kore|ngày mười lăm tháng tám":"../../am-ai/2232c5b4bb6d.mp3",
+"Kore|Cuộc họp vào thứ Tư tuần này.":"../../am-ai/35dfef9c7133.mp3",
 "Kore|thứ Tư":"../../am-ai/1161f401b631.mp3",
 "Kore|Hôm nay là ngày mấy? – Ngày hai mươi.":"../../am-ai/08ecdcd69ad8.mp3",
 "Kore|Anh có rảnh vào thứ Bảy không?":"../../am-ai/317ea699db3e.mp3",

@@ -14,5 +14,6 @@ var AM_AI = {"Kore|Hôm qua tôi đã gọi cho chị Mai.":"../../am-ai/08885b7
 "Kore|Tối mai chúng ta sẽ ăn tối ở quán quen nhé.":"../../am-ai/05205fec4b71.mp3",
 "Kore|Thứ hai tới tôi sẽ bay ra Hà Nội.":"../../am-ai/16bdc5690171.mp3",
 "Kore|Tuần trước chị đã nói chuyện với em về lớp tiếng Việt cho nhóm bạn người Canada.":"../../am-ai/12570bf53478.mp3",
+"Kore|Chị sẽ đợi em lúc ba giờ chiều ở quán cà phê Hoa Sữa, trên tầng hai, gần Hồ Gươm.":"../../am-ai/356726cb5cd1.mp3",
 "Kore|Vào mùng một và ngày rằm âm lịch, nhiều nhà thắp hương.":"../../am-ai/17d7d6f2e0bc.mp3",
 "Kore|Hẹn gặp nhau vào mùng hai Tết nhé!":"../../am-ai/0800d6c78988.mp3"};

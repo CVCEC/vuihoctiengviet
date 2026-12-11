@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|anh":"../../am-ai/768cb132f57f.mp3",
 "Kore|chị":"../../am-ai/bc2bda9d7913.mp3",
+"Kore|chi":"../../am-ai/355ad8bfabd1.mp3",
 "Kore|à":"../../am-ai/00fa9e67d184.mp3",
 "Kore|khoẻ":"../../am-ai/1c4574d1d0c5.mp3",
 "Kore|Cháu chào bà ạ.":"../../am-ai/2edff3853b7e.mp3",

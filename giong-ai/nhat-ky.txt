@@ -30,3 +30,13 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.75  Bạn sống ở đâu?  |  Bạn súng ở đâu?
 1.00  Còn chị, số điện thoại là gì ạ?  |  Còn chị, số điện thoại là gì ạ?
 0.75  Tôi là người Anh.  |  Tôi là Nguyễn Anh
+1.00  Văn Miếu được xây dựng vào năm 1070.  |  Văn Miếu được xây dựng vào năm 1070.
+0.00  chi  |  Chí
+1.00  không hiểu  |  không hiểu."
+0.90  Chị sẽ đợi em lúc ba giờ chiều ở quán cà phê Hoa Sữa, trên tầng hai, gần Hồ Gươm.  |  Chị sẽ đợi em lúc 3 giờ chiều ở quán cà phê Hoa Sữa trên tường 2 gần Hồ Gương.
+1.00  Mình muốn ăn một bát phở bò, không hành.  |  Mình muốn ăn một bát phở bò, không hành
+1.00  Nước non nặng một lời thề, Nước đi đi mãi không về cùng non.  |  Nước non nặng một lời thề Nước đi, đi mãi, không về cùng non
+0.78  Cô gái mặc áo dài đỏ là dì Nga.  |  Cô gái mặc áo giày đỏ là gì nga?
+1.00  Cuộc họp vào thứ Tư tuần này.  |  Cuộc họp vào thứ tư tuần này.
+1.00  Tôi hiểu ý anh, nhưng tôi nghĩ chúng ta nên thử ở một cửa hàng trước.  |  Tôi hiểu ý anh, nhưng tôi nghĩ chúng ta nên thử ở một cửa hàng trước.
+1.00  Bầu ơi thương lấy bí cùng, tuy rằng khác giống nhưng chung một giàn.  |  Bầu ơi, thương lấy bí cùng. Tuy rằng khác giống, nhưng chung một giàn.
