@@ -60,3 +60,23 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 1.00  Em cảm ơn chị ạ.  |  Em cảm ơn chị ạ.
 1.00  Thế à?  |  Thế à?
 1.00  Tôi làm việc ở một công ty.  |  tôi làm việc ở một công ty.
+1.00  Con ơi, bà đây.  |  Con ơi, bà đây!
+1.00  Hôm nay tôi học: hẹn ngày giờ và nói việc đã làm, đang làm, sẽ làm.  |  Hôm nay tôi học, hẹn ngày giờ và nói việc đã làm, đang làm, sẽ làm
+1.00  Theo tôi, chính gia đình là nơi đầu tiên dạy tiếng mẹ đẻ.  |  Theo tôi, chính gia đình là nơi đầu tiên dạy tiếng mẹ đẻ.
+1.00  nghỉ ở nhà  |  nghỉ ở nhà
+1.00  Năm nay dì không về ăn Tết cùng cả nhà được, dì nhớ mọi người lắm.  |  Năm nay, dì không về ăn tết cùng cả nhà được. Dì nhớ mọi người lắm.
+1.00  người già  |  Người già
+0.93  Ga Hà Nội chúc quý khách một chuyến đi an toàn và vui vẻ.  |  Gà Hà Nội chúc quý khách một chuyến đi an toàn và vui vẻ.
+0.33  thẻ thư viện  |  Thể thư Việt
+0.89  Con chó nhỏ kia là của con gái tôi.  |  con chó nhỏ kia là của con gái tui.
+1.00  Năm mới, chúc cả nhà an khang thịnh vượng.  |  Năm mới, chúc cả nhà an khang thịnh vượng.
+0.93  Tuấn: Lịch sự theo kiểu khác mà. Mỗi nơi có một phong tục riêng.  |  Tuấn, lịch sự theo kiểu khác mà, mỗi nơi có một phong tụ riêng.
+1.00  Nếu lỡ tàu thì quý khách có thể đổi sang chuyến sau.  |  Nếu lỡ tàu thì quý khách có thể đổi sang chuyến sau.
+1.00  Cuộc họp bắt đầu lúc mấy giờ? – Mười giờ.  |  Cuộc họp bắt đầu lúc mấy giờ? Mười giờ.
+0.92  Xin chào chị Sara, đây là phòng khám nha khoa Nụ Cười.  |  Xin chào chị Sara, đây là phòng khám nhà khoa nụ cười
+0.90  Một ly cà phê đen giá hai mươi nghìn đồng.  |  một ly cà phê đen giá 20.000 đồng.
+1.00  ngày mười lăm tháng sáu  |  ngày 15 tháng 6.
+1.00  Sau khi tan học, em đi học bơi.  |  Sau khi tan học, em đi học bơi
+0.92  Đội bóng đá nữ của thành phố vừa thắng trận chung kết.  |  Đội bóng đá nữ của thành phố vừa thắng trận trung kết.
+1.00  Sáng nay, anh Peter đến văn phòng muộn.  |  Sáng nay, anh Peter đến văn phòng muộn.
+1.00  Anh ấy rất thích bóng đá. Tuần sau anh ấy đi xem trận chung kết.  |  Anh ấy rất thích bóng đá, tuần sau anh ấy đi xem trận chung kết

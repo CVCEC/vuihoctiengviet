@@ -12,5 +12,6 @@ var AM_AI = {"Kore|một cốc trà đá":"../../am-ai/1175d971c99c.mp3",
 "Kore|Chiều nay mình đi uống cà phê nhé!":"../../am-ai/34133c122242.mp3",
 "Kore|Anh muốn uống gì ạ?":"../../am-ai/0d9381fde4ae.mp3",
 "Kore|Chào anh chị, mời anh chị vào quán ạ.":"../../am-ai/10bf25f411cd.mp3",
+"Kore|Một ly cà phê đen giá hai mươi nghìn đồng.":"../../am-ai/38ab658f0418.mp3",
 "Kore|Cà phê dừa là món đặc biệt của quán, giá ba mươi lăm nghìn.":"../../am-ai/121a345e25ca.mp3",
 "Kore|Miền Nam nói “ly”, miền Bắc thường nói “cốc”.":"../../am-ai/1d582c5286a0.mp3"};

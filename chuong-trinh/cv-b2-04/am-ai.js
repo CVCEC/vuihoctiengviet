@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Hôm qua tôi đã gọi cho chị Mai.":"../../am-ai/08885b72bc8d.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: hẹn ngày giờ và nói việc đã làm, đang làm, sẽ làm.":"../../am-ai/37de68f79678.mp3",
+"Kore|Hôm qua tôi đã gọi cho chị Mai.":"../../am-ai/08885b72bc8d.mp3",
 "Kore|Thứ bảy này chúng ta sẽ đi xem phim.":"../../am-ai/71aa2cabad42.mp3",
 "Kore|Mình gặp nhau lúc bảy giờ tối nhé.":"../../am-ai/6a091bb85f4c.mp3",
 "Kore|7 giờ tối":"../../am-ai/2bd52a62955a.mp3",

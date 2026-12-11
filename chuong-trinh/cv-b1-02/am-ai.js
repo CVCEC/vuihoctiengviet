@@ -14,4 +14,5 @@ var AM_AI = {"Kore|Đây là mẹ của tôi.":"../../am-ai/18174e3000fc.mp3",
 "Kore|Chiếc áo này là của chồng tôi.":"../../am-ai/04635004f235.mp3",
 "Kore|Đó là xe máy của bố tôi.":"../../am-ai/0e44ea4a0c65.mp3",
 "Kore|Gia đình tôi có năm người: bố, mẹ, vợ tôi, con gái tôi và tôi.":"../../am-ai/2d5deb39849f.mp3",
-"Kore|Cháu tên là Bông, năm nay cháu năm tuổi.":"../../am-ai/0b443d73f4c6.mp3"};
+"Kore|Cháu tên là Bông, năm nay cháu năm tuổi.":"../../am-ai/0b443d73f4c6.mp3",
+"Kore|Con chó nhỏ kia là của con gái tôi.":"../../am-ai/3842a7c69a5a.mp3"};

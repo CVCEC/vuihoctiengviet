@@ -3,6 +3,7 @@ var AM_AI = {"Kore|Cô ấy nói rằng hiện vật này rất quý.":"../../am
 "Kore|nhà":"../../am-ai/fe05a23a7c3f.mp3",
 "Kore|sách":"../../am-ai/e6e43364f9c9.mp3",
 "Kore|những người trong nhà":"../../am-ai/051776b01fef.mp3",
+"Kore|người già":"../../am-ai/38189bbfc664.mp3",
 "Kore|Vào cuối tuần, bảo tàng còn có biểu diễn múa rối nước bên một cái ao nhỏ.":"../../am-ai/0cfbfcd7ee28.mp3",
 "Kore|Chuyến tham quan kéo dài khoảng hai tiếng.":"../../am-ai/2cd964443781.mp3",
 "Kore|Cô ấy nói rằng mỗi dân tộc có trang phục và phong tục riêng.":"../../am-ai/36c40dae84f9.mp3",
