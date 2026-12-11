@@ -80,3 +80,5 @@ Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"ca
 0.92  Đội bóng đá nữ của thành phố vừa thắng trận chung kết.  |  Đội bóng đá nữ của thành phố vừa thắng trận trung kết.
 1.00  Sáng nay, anh Peter đến văn phòng muộn.  |  Sáng nay, anh Peter đến văn phòng muộn.
 1.00  Anh ấy rất thích bóng đá. Tuần sau anh ấy đi xem trận chung kết.  |  Anh ấy rất thích bóng đá, tuần sau anh ấy đi xem trận chung kết
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
