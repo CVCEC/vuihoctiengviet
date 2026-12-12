@@ -6,5 +6,6 @@ var AM_AI = {"Kore|Trước hết, Trung thu là ngày rằm tháng Tám âm l�
 "Kore|mời đặt câu hỏi":"../../am-ai/12960896e301.mp3",
 "Kore|ví dụ":"../../am-ai/059055ad7498.mp3",
 "Kore|Bây giờ, ai có câu hỏi thì xin mời ạ.":"../../am-ai/0e50840cb9b7.mp3",
+"Kore|Tiếp theo, tôi xin nói về cách mua bán ở chợ.":"../../am-ai/3eb7738636e0.mp3",
 "Kore|Trước hết, bánh mì Việt Nam có vỏ giòn, ruột mềm, kẹp thịt, rau thơm và nước sốt.":"../../am-ai/1dd38bcd6301.mp3",
 "Kore|Dân ca quan họ Bắc Ninh được UNESCO ghi danh là di sản văn hoá phi vật thể năm 2009.":"../../am-ai/2a31e77e3933.mp3"};

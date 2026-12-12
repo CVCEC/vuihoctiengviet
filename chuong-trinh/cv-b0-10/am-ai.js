@@ -6,6 +6,7 @@ var AM_AI = {"Kore|Tôi không phải là quản lý.":"../../am-ai/29fa906f00c0
 "Kore|Anh là người Úc.":"../../am-ai/017fdc4bc917.mp3",
 "Kore|Anh là quản lý à?":"../../am-ai/099c77754777.mp3",
 "Kore|Em cảm ơn chị ạ.":"../../am-ai/3770680e2151.mp3",
+"Kore|không sao":"../../am-ai/3f69dd21fb69.mp3",
 "Kore|Anh làm việc ở phòng nào? – Tôi làm ở phòng kế toán.":"../../am-ai/187f711b40b0.mp3",
 "Kore|Chị là người Huế à? – Vâng, tôi là người Huế.":"../../am-ai/1140fb60a5e6.mp3",
 "Kore|Cháu chào bác ạ.":"../../am-ai/7b6de64155b2.mp3",

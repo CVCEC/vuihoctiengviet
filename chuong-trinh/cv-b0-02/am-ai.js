@@ -6,6 +6,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: nghe sáu thanh và đánh vần tên c�
 "Kore|mẹ":"../../am-ai/1fc00bd8c119.mp3",
 "Kore|me":"../../am-ai/39104a2474e4.mp3",
 "Kore|nghĩ":"../../am-ai/b2bc336b920a.mp3",
+"Kore|nghi":"../../am-ai/3e57d7c35637.mp3",
 "Kore|nghỉ":"../../am-ai/30701f00fe93.mp3",
 "Kore|Nam: nờ, a, mờ, Nam.":"../../am-ai/3ac787fd1c6c.mp3",
 "Kore|Chữ “má” có dấu sắc.":"../../am-ai/18d4be08b974.mp3",

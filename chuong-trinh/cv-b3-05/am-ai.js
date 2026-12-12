@@ -9,6 +9,7 @@ var AM_AI = {"Kore|Nếu chị đặt phòng sớm thì giá sẽ rẻ hơn.":".
 "Kore|leo bộ":"../../am-ai/213251a32517.mp3",
 "Kore|Nếu lỡ tàu thì quý khách có thể đổi sang chuyến sau.":"../../am-ai/3866db8b077b.mp3",
 "Kore|Nếu còn phòng thì tôi đặt hai đêm.":"../../am-ai/3a0a194f874f.mp3",
+"Kore|Nếu đi Sa Pa thì nhớ mang áo ấm.":"../../am-ai/3eb0676fec2a.mp3",
 "Kore|Nếu đặt sớm thì vé rẻ hơn.":"../../am-ai/0fa1c07d7ab7.mp3",
 "Kore|Tàu dừng ở các ga Vinh, Huế, Đà Nẵng, Nha Trang trước khi vào ga Sài Gòn.":"../../am-ai/32f457585424.mp3",
 "Kore|Quý khách đi tàu SE19 xin vui lòng chờ ở phòng đợi tầng hai.":"../../am-ai/3b5adba84372.mp3",

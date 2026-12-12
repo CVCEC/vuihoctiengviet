@@ -7,6 +7,7 @@ var AM_AI = {"Kore|Vì nhớ bà nên tôi về quê.":"../../am-ai/10f2a28cdb43
 "Kore|đến muộn":"../../am-ai/21ed52f20231.mp3",
 "Kore|Vì ở thành phố lâu nên vợ tôi rất ngạc nhiên khi thấy trời đầy sao.":"../../am-ai/0e060c81c39d.mp3",
 "Kore|Quê tôi rất đẹp, nhưng đường về hơi xa.":"../../am-ai/1e7500bc69f0.mp3",
+"Kore|Bà nấu canh chua vì tôi thích món này.":"../../am-ai/3e6029f91cc8.mp3",
 "Kore|Vì đường xa nên chúng tôi đi xe khách từ sáu giờ sáng.":"../../am-ai/0a4451ab394c.mp3",
 "Kore|Buổi chiều, cả nhà ra vườn hái xoài, hái ổi.":"../../am-ai/09e0082dc144.mp3",
 "Kore|Vì chuyến đi vui như vậy nên chúng tôi hẹn Tết này sẽ về lại.":"../../am-ai/2c3b3c330289.mp3",

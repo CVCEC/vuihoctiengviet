@@ -58,3 +58,23 @@
 1.00  Tuy bà đã già nhưng bà vẫn rất khoẻ.  |  Tuy bà đã già, nhưng bà vẫn rất khỏe.
 1.00  Tôi thường thức dậy lúc sáu giờ rưỡi.  |  Tôi thường thức dậy lúc 6 giờ rưỡi.
 1.00  sức khoẻ  |  Sức khỏe
+1.00  Hôm nay tôi dậy muộn vì là ngày nghỉ.  |  Hôm nay tôi dậy muộn vì là ngày nghỉ.
+1.00  Thứ bảy và chủ nhật tôi không đi làm, cả nhà thường về quê thăm ông bà.  |  thứ bảy và chủ nhật, tôi không đi làm, cả nhà thường về quê thăm ông bà.
+0.00  nghi  |  Ngì
+1.00  Bà nấu canh chua vì tôi thích món này.  |  Bà nấu canh chua vì tôi thích món này
+0.82  Còn theo quý vị thì sao? Xin gửi ý kiến cho chương trình qua email theobanthisao@vidu.vn.  |  Còn theo quý vị thì sao, xin gửi ý kiến cho chương trình qua email theo bạn thì sao avongvdu.vn
+0.50  chiếc nhẫn  |  trước nhẫn.
+0.88  Nhìn mây lại nhớ bóng cây sân nhà.  |  nhìn mây lại nhử bóng cây sân nhà.
+1.00  Khi người khác xin lỗi, người Việt hay nói “Không sao đâu” cho người kia yên tâm.  |  khi người khác xin lỗi, người Việt hay nói, không sao đâu, cho người kia yên tâm.
+1.00  tạm biệt  |  Tạm biệt.
+0.78  Nếu đi Sa Pa thì nhớ mang áo ấm.  |  Nếu đi sa pa thì nhớ mang ẩu ẩm.
+1.00  Tiếp theo, tôi xin nói về cách mua bán ở chợ.  |  Tiếp theo, tôi xin nói về cách mua bán ở chợ
+1.00  Bức tranh này được nhiều người yêu thích.  |  bức tranh này được nhiều người yêu thích.
+1.00  Mẹ pha cho em một ly (cốc) sữa.  |  Mẹ pha cho em một ly sữa.
+1.00  không sao  |  Không sao
+1.00  Chủ nhật vừa rồi, tôi được chị Lan mời đến nhà bố mẹ chị ở Hà Nội chơi.  |  Chủ nhật vừa rồi tôi được chị Lan mời đến nhà bố mẹ chị ở Hà Nội chơi.
+0.86  Hai bà cháu đổ bột vào khuôn.  |  Hai bà cháu đổ bụt vào khuôn.
+0.71  Hải Phòng là một thành phố cảng.  |  Hải Phong là một thành phố càng.
+0.50  Bà bảo bóc vỏ rồi cắt lát mỏng.  |  bà bạo, bốc vò, rồi cắt lát mồng.
+1.00  Kính chào quý khách. Hôm nay tôi rất vui được hướng dẫn đoàn tham quan Bảo tàng Dân tộc học Việt Nam.  |  Kính chào quý khách, hôm nay tôi rất vui được hướng dẫn đoàn tham quan bảo tàng dân tộc học Việt Nam."
+0.81  Chúc hai cháu học hành tấn tới, ngoan ngoãn, vâng lời ông bà và bố mẹ.  |  Chúc hai cháu học hành tấn tối, ngoan ngoãn, phân lổi ông bà và bố mẹ.

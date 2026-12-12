@@ -4,6 +4,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết một đoạn nhật ký và tự
 "Kore|cái kéo":"../../am-ai/3d3301effe72.mp3",
 "Kore|nghỉ ngơi":"../../am-ai/69382d4fe0f4.mp3",
 "Kore|trời mưa":"../../am-ai/22e33c788ce1.mp3",
+"Kore|Hôm nay tôi dậy muộn vì là ngày nghỉ.":"../../am-ai/3e2288aa27bd.mp3",
 "Kore|Ăn sáng xong, tôi rửa bát đĩa giúp bố.":"../../am-ai/2e8f2cfbb27c.mp3",
 "Kore|Buổi chiều, trời mưa nên tôi ở nhà đọc sách.":"../../am-ai/2b20df476da5.mp3",
 "Kore|Trời mưa nên tôi ở nhà.":"../../am-ai/0c1d6a990a82.mp3",

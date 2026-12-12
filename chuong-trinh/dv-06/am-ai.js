@@ -5,4 +5,5 @@ var AM_AI = {"Kore|Con chúc ông bà sống lâu trăm tuổi.":"../../am-ai/39
 "Kore|Chúc em học hành tấn tới.":"../../am-ai/0e2f7f33941a.mp3",
 "Kore|Năm mới, chúc cả nhà an khang thịnh vượng.":"../../am-ai/384a2c091333.mp3",
 "Kore|Chúc bạn một năm vạn sự như ý.":"../../am-ai/069b0cbafe20.mp3",
-"Kore|Năm nay dì không về ăn Tết cùng cả nhà được, dì nhớ mọi người lắm.":"../../am-ai/38016c75767e.mp3"};
+"Kore|Năm nay dì không về ăn Tết cùng cả nhà được, dì nhớ mọi người lắm.":"../../am-ai/38016c75767e.mp3",
+"Kore|Chúc hai cháu học hành tấn tới, ngoan ngoãn, vâng lời ông bà và bố mẹ.":"../../am-ai/400307a760b9.mp3"};
