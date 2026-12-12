@@ -11,6 +11,7 @@ var AM_AI = {"Kore|Tôi bị đau đầu từ hôm qua.":"../../am-ai/0e50390662
 "Kore|không ăn đồ lạnh":"../../am-ai/1f4adc1cfa33.mp3",
 "Kore|uống nước ấm":"../../am-ai/011eebf44cf7.mp3",
 "Kore|nghỉ ngơi":"../../am-ai/69382d4fe0f4.mp3",
+"Kore|trưa và tối":"../../am-ai/402d25506677.mp3",
 "Kore|Em bị ho ba ngày rồi.":"../../am-ai/282297ce664a.mp3",
 "Kore|Chị đã đi khám chưa?":"../../am-ai/3d233ed15d36.mp3",
 "Kore|Chị bị cảm cúm, không có gì nặng, chị đừng lo.":"../../am-ai/14959c8ab01e.mp3",

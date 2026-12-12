@@ -5,6 +5,7 @@ var AM_AI = {"Kore|Tôi hẹn gặp bác sĩ lúc chín giờ sáng thứ Hai.":
 "Kore|ngày mười lăm tháng sáu":"../../am-ai/38c8096860a1.mp3",
 "Kore|Cuộc họp vào thứ Tư tuần này.":"../../am-ai/35dfef9c7133.mp3",
 "Kore|thứ Tư":"../../am-ai/1161f401b631.mp3",
+"Kore|Chúng ta gặp nhau vào Chủ nhật nhé.":"../../am-ai/4013d1a23815.mp3",
 "Kore|Tôi đi công tác từ thứ Ba đến thứ Năm.":"../../am-ai/39f506817d85.mp3",
 "Kore|Hôm nay là ngày mấy? – Ngày hai mươi.":"../../am-ai/08ecdcd69ad8.mp3",
 "Kore|Anh có rảnh vào thứ Bảy không?":"../../am-ai/317ea699db3e.mp3",

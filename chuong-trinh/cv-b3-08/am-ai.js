@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|bị mưa ướt":"../../am-ai/3d7bbeb42b04.mp3",
+var AM_AI = {"Kore|Chuyến công tác của tôi thuận buồm xuôi gió.":"../../am-ai/40b3ba32706a.mp3",
+"Kore|bị mưa ướt":"../../am-ai/3d7bbeb42b04.mp3",
 "Kore|đi chân đất":"../../am-ai/09411fd62b10.mp3",
 "Kore|ngắm hoa":"../../am-ai/1981f5774cca.mp3",
 "Kore|đổ nước":"../../am-ai/25cd4f04d23b.mp3",

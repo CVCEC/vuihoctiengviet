@@ -78,3 +78,24 @@
 0.50  Bà bảo bóc vỏ rồi cắt lát mỏng.  |  bà bạo, bốc vò, rồi cắt lát mồng.
 1.00  Kính chào quý khách. Hôm nay tôi rất vui được hướng dẫn đoàn tham quan Bảo tàng Dân tộc học Việt Nam.  |  Kính chào quý khách, hôm nay tôi rất vui được hướng dẫn đoàn tham quan bảo tàng dân tộc học Việt Nam."
 0.81  Chúc hai cháu học hành tấn tới, ngoan ngoãn, vâng lời ông bà và bố mẹ.  |  Chúc hai cháu học hành tấn tối, ngoan ngoãn, phân lổi ông bà và bố mẹ.
+Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
+1.00  Chúng ta gặp nhau vào Chủ nhật nhé.  |  Chúng ta gặp nhau vào Chủ Nhật nhé!
+0.67  trưa và tối  |  Chưa và tối
+1.00  để túi  |  Để túi
+1.00  Rất vui được làm việc với mọi người.  |  rất vui được làm việc với mọi người.
+0.67  cây xương rồng  |  cây sương rồng
+1.00  Mười, mười một, mười lăm.  |  Mười, mười một, mười lăm
+1.00  Đi tàu, bạn ngắm được đèo Hải Vân, biển miền Trung và những cánh đồng lúa.  |  Đi tàu, bạn ngắm được đèo Hải Vân, biển miền Trung và những cánh đồng lúa.
+1.00  năm mươi  |  50
+0.92  Cháu có ăn được mắm tôm không? – Dạ, cháu ăn được chứ ạ!  |  Cháu có ăn được mắm tôm không? Dạ, cháu ăn được chưa ạ?
+1.00  Tên của chị là gì?  |  Tên của chị là gì?
+1.00  Tôi đồng ý về mục tiêu. Tuy nhiên, thời hạn ba tuần hơi gấp.  |  Tôi đồng ý về mục tiêu, tuy nhiên thời hạn 3 tuần hơi gấp.
+1.00  Có thời gian, một số cơ sở chạy theo số lượng, làm hàng kém chất lượng để bán nhanh.  |  Có thời gian, một số cơ sở chạy theo số lượng, làm hàng kém chất lượng để bán nhanh.
+0.95  Hay là chia đôi: một nửa làm chỗ đỗ xe, một nửa trồng cây và đặt vài chiếc ghế đá, được không?  |  hay là chia đôi, một nửa làm chỗ đỗ xe, một nửa trồng cây và đặt vài chiếc gí đá, được không?
+1.00  Anh Daniel là người Úc.  |  Anh Daniel là người Úc
+1.00  Ngày 20 tháng 11 là Ngày Nhà giáo Việt Nam: học trò tặng hoa, chúc thầy cô.  |  Ngày 20 tháng 11 là ngày nhà giáo Việt Nam, học trò tặng hoa, chúc thầy cô.
+1.00  Chuyến công tác của tôi thuận buồm xuôi gió.  |  chuyến công tác của tôi thuận buồm xuôi gió.
+0.00  cấy lúa  |  Gẩy lột
+1.00  Sáng Chủ nhật vừa rồi, chúng tôi có mặt ở một bãi biển nhỏ tại miền Trung.  |  Sáng chủ nhật vừa rồi, chúng tôi có mặt ở một bãi biển nhỏ tại miền Trung.
+1.00  Nói với bạn thân: “Cuối tuần này mình về nhà thăm bố mẹ.”  |  Nói với bạn thân, cuối tuần này mình về nhà thăm bố mẹ
+1.00  Để bảo vệ di sản, xe máy và ô tô không được đi vào khu phố cổ vào một số giờ trong ngày.  |  để bảo vệ di sản. Xe máy và ô tô không được đi vào khu phố cổ vào một số giờ trong ngày.

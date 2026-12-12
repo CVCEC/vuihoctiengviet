@@ -4,6 +4,7 @@ var AM_AI = {"Kore|Vì nhớ bà nên tôi về quê.":"../../am-ai/10f2a28cdb43
 "Kore|đi xuồng":"../../am-ai/03114826a2b5.mp3",
 "Kore|đi ngủ":"../../am-ai/793519eb9eb1.mp3",
 "Kore|Vì lúa đã chín nên cả làng ra đồng gặt lúa.":"../../am-ai/134675e33e00.mp3",
+"Kore|cấy lúa":"../../am-ai/40bcee84c6cb.mp3",
 "Kore|đến muộn":"../../am-ai/21ed52f20231.mp3",
 "Kore|Vì ở thành phố lâu nên vợ tôi rất ngạc nhiên khi thấy trời đầy sao.":"../../am-ai/0e060c81c39d.mp3",
 "Kore|Quê tôi rất đẹp, nhưng đường về hơi xa.":"../../am-ai/1e7500bc69f0.mp3",

@@ -12,4 +12,5 @@ var AM_AI = {"Kore|nói chậm lại":"../../am-ai/1d46b86aeadf.mp3",
 "Kore|Xin lỗi cô, em không hiểu ạ.":"../../am-ai/25baf7f39fa9.mp3",
 "Kore|Cô đọc chậm, các bạn đọc theo cô.":"../../am-ai/13bdec483765.mp3",
 "Kore|Các bạn không hiểu thì hỏi cô.":"../../am-ai/1089721858bc.mp3",
-"Kore|Cuối giờ, chúng ta nghỉ mười phút.":"../../am-ai/2ab5a502fb7a.mp3"};
+"Kore|Cuối giờ, chúng ta nghỉ mười phút.":"../../am-ai/2ab5a502fb7a.mp3",
+"Kore|Ngày 20 tháng 11 là Ngày Nhà giáo Việt Nam: học trò tặng hoa, chúc thầy cô.":"../../am-ai/409c3f25c5ad.mp3"};

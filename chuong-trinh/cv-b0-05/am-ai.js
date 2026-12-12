@@ -1,6 +1,8 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Hai mươi mốt, hai mươi tư, hai mươi lăm.":"../../am-ai/2191373d0855.mp3",
+var AM_AI = {"Kore|Mười, mười một, mười lăm.":"../../am-ai/40381dd291c9.mp3",
+"Kore|Hai mươi mốt, hai mươi tư, hai mươi lăm.":"../../am-ai/2191373d0855.mp3",
 "Kore|Số điện thoại là gì ạ?":"../../am-ai/2380dae487df.mp3",
+"Kore|năm mươi":"../../am-ai/405084b649fa.mp3",
 "Kore|hai mươi":"../../am-ai/0bf8003e3a00.mp3",
 "Kore|ba mươi tư":"../../am-ai/26c4e08c2c90.mp3",
 "Kore|ba mươi":"../../am-ai/0339a9a818d3.mp3",

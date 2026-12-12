@@ -14,5 +14,7 @@ var AM_AI = {"Kore|Tôi không phải là quản lý.":"../../am-ai/29fa906f00c0
 "Kore|Chị làm việc ở phòng nào?":"../../am-ai/3341b32a8eea.mp3",
 "Kore|Phòng họp ở đâu ạ?":"../../am-ai/00d944e72d7f.mp3",
 "Kore|Đây là anh Daniel.":"../../am-ai/134c5a824843.mp3",
+"Kore|Anh Daniel là người Úc.":"../../am-ai/408e64ac610b.mp3",
 "Kore|Số điện thoại: không một hai, sáu sáu sáu, tám tám chín chín.":"../../am-ai/075b1666d967.mp3",
-"Kore|Mọi người chào anh Daniel nhé.":"../../am-ai/1738412a699d.mp3"};
+"Kore|Mọi người chào anh Daniel nhé.":"../../am-ai/1738412a699d.mp3",
+"Kore|Rất vui được làm việc với mọi người.":"../../am-ai/40336582e54f.mp3"};
