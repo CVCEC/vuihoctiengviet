@@ -8,6 +8,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết một đoạn nhật ký và tự
 "Kore|Ăn sáng xong, tôi rửa bát đĩa giúp bố.":"../../am-ai/2e8f2cfbb27c.mp3",
 "Kore|Buổi chiều, trời mưa nên tôi ở nhà đọc sách.":"../../am-ai/2b20df476da5.mp3",
 "Kore|Trời mưa nên tôi ở nhà.":"../../am-ai/0c1d6a990a82.mp3",
+"Kore|Hôm nay tôi dậy sớm vì cả nhà định đi chợ phiên.":"../../am-ai/41548c169063.mp3",
 "Kore|Buổi trưa, mẹ nấu canh chua, tôi được nêm thử.":"../../am-ai/1f5221930973.mp3",
 "Kore|Tối nay tôi viết nhật ký bằng tiếng Việt, rồi đọc lại để soát chính tả.":"../../am-ai/22aab941b055.mp3",
 "Kore|Mỗi giọng vùng miền đều đẹp; chữ viết thì cả nước dùng chung.":"../../am-ai/349f88e171b4.mp3"};

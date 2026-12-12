@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Chị Lan nói rằng chị ấy sắp chuyển nhà.":"../../am-ai/0494ea02a75f.mp3",
 "Kore|Bác sĩ bảo tôi nên uống nhiều nước.":"../../am-ai/372735bf2d35.mp3",
+"Kore|Theo bản tin, ngày mai trời sẽ mưa to.":"../../am-ai/4188461c0be1.mp3",
 "Kore|thời tiết":"../../am-ai/22e73c2deec5.mp3",
 "Kore|Đội bóng đá nữ của thành phố vừa thắng trận chung kết.":"../../am-ai/38e02d1c9283.mp3",
 "Kore|Hội hoa xuân sẽ mở cửa miễn phí trong năm ngày trước Tết.":"../../am-ai/103343b49c04.mp3",

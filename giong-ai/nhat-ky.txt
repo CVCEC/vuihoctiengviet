@@ -99,3 +99,15 @@ Lô 20 câu: khoảng lặng chưa rõ, cắt theo mốc chữ của Whisper
 1.00  Sáng Chủ nhật vừa rồi, chúng tôi có mặt ở một bãi biển nhỏ tại miền Trung.  |  Sáng chủ nhật vừa rồi, chúng tôi có mặt ở một bãi biển nhỏ tại miền Trung.
 1.00  Nói với bạn thân: “Cuối tuần này mình về nhà thăm bố mẹ.”  |  Nói với bạn thân, cuối tuần này mình về nhà thăm bố mẹ
 1.00  Để bảo vệ di sản, xe máy và ô tô không được đi vào khu phố cổ vào một số giờ trong ngày.  |  để bảo vệ di sản. Xe máy và ô tô không được đi vào khu phố cổ vào một số giờ trong ngày.
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+1.00  Cái túi này là của mẹ tôi.  |  Cái túi này là của mẹ tôi.
+1.00  Tôi đọc lại tên và email ạ.  |  Tôi đọc lại tên và email ạ.
+1.00  Tôi nhớ nhất chiếc đèn ông sao mà ông làm cho tôi.  |  Tôi nhớ nhất, chiếc đèn ông sao mà ông làm cho tôi.
+1.00  Vì vậy, tôi chọn căn hộ gần chỗ làm.  |  Vì vậy, tôi chọn căn hộ gần chỗ làm.
+0.50  năm 1010  |  năm 2010.
+1.00  học bơi  |  Học bơi
+1.00  Vợ tôi làm ở ngân hàng.  |  Vợ tôi làm ở ngân hàng.
+1.00  Hôm nay tôi dậy sớm vì cả nhà định đi chợ phiên.  |  Hôm nay, tôi dậy sớm vì cả nhà định đi chợ phiên.
+1.00  Chào chị ạ.  |  Chào chị ạ
+1.00  Theo bản tin, ngày mai trời sẽ mưa to.  |  Theo bản tin, ngày mai trời sẽ mưa to.

@@ -2,6 +2,7 @@
 var AM_AI = {"Kore|Phòng trọ này không những rộng mà còn có cửa sổ lớn.":"../../am-ai/155927bdd07f.mp3",
 "Kore|Nhược điểm lớn nhất của căn nhà này là xa chợ và trường học.":"../../am-ai/04c31d889b82.mp3",
 "Kore|Nhà càng gần trung tâm, giá thuê càng cao.":"../../am-ai/2bc1749eb765.mp3",
+"Kore|Vì vậy, tôi chọn căn hộ gần chỗ làm.":"../../am-ai/410d69f13b5d.mp3",
 "Kore|xe máy":"../../am-ai/7ed7c2468578.mp3",
 "Kore|xe buýt":"../../am-ai/5d63e34940d1.mp3",
 "Kore|ô tô":"../../am-ai/3fee1f65097a.mp3",
