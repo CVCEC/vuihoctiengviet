@@ -14,5 +14,6 @@ var AM_AI = {"Kore|Bạn ơi, mình đã đến quán rồi. Bạn đang ở đ�
 "Kore|nhà mới":"../../am-ai/18a4549d9d2d.mp3",
 "Kore|Chào bạn, mình là Thảo đây.":"../../am-ai/089a3cb8dc29.mp3",
 "Kore|Mình đã mời các bạn trong lớp tiếng Việt, cả cô giáo nữa.":"../../am-ai/2dd7080ddf0f.mp3",
+"Kore|Trước khi đến, bạn nhắn cho mình một tin để mình xuống đón.":"../../am-ai/3bb8d9336e79.mp3",
 "Kore|Bạn đã nhận được thiệp mời mình gửi qua email chưa?":"../../am-ai/0defc3cdfd7e.mp3",
 "Kore|“An khang thịnh vượng”: bình an, khoẻ mạnh, làm ăn phát đạt.":"../../am-ai/7c8d3b79c2b8.mp3"};

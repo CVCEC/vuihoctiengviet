@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|đúng giờ":"../../am-ai/0987e15330fc.mp3",
 "Kore|bình tĩnh":"../../am-ai/1a0547b6d619.mp3",
+"Kore|Chính kinh nghiệm này đã giúp tôi tự tin hơn.":"../../am-ai/3c8d9aca9261.mp3",
 "Kore|Tôi muốn học hỏi chính từ những đồng nghiệp giỏi.":"../../am-ai/2adc0bae6cfc.mp3",
 "Kore|Dạ, tôi tên là Emma, người Canada, đã sống và làm việc ở Đà Nẵng bốn năm.":"../../am-ai/30607b77bd04.mp3",
 "Kore|Tôi từng làm hướng dẫn viên cho một công ty lữ hành nhỏ, chuyên đón khách nói tiếng Anh và tiếng Pháp.":"../../am-ai/043aaf88114e.mp3",

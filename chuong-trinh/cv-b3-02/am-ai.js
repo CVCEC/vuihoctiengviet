@@ -10,6 +10,7 @@ var AM_AI = {"Kore|Chiếc đèn mà bà làm cho tôi rất đẹp.":"../../am-
 "Kore|cây dừa":"../../am-ai/4680de16084e.mp3",
 "Kore|trà":"../../am-ai/15400f38a10a.mp3",
 "Kore|sữa":"../../am-ai/b440bf0873d8.mp3",
+"Kore|Đây là chiếc đèn mà bà làm cho tôi.":"../../am-ai/3c790c4a8ae9.mp3",
 "Kore|Món quà mà tôi nhớ nhất là một hộp bánh dẻo.":"../../am-ai/015d5cbc8286.mp3",
 "Kore|Ngày lễ mà tôi mong nhất là Trung thu.":"../../am-ai/39d77625bf3d.mp3",
 "Kore|Tối nay, chiếc đèn mà chúng tôi làm sẽ sáng nhất.":"../../am-ai/12b100db8784.mp3",

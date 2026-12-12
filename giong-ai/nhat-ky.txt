@@ -18,3 +18,23 @@
 0.50  bên trái ngân hàng  |  Bình cháy ngân hàng
 0.91  Kevin: Khoảng bốn mươi lăm phút đi xe máy, giờ cao điểm thì hơn một tiếng.  |  cây vinh, khoảng 45 phút đi xe máy, giờ cao điểm thì hơn 1 tiếng.
 0.75  Minh ơi, mẹ đây.  |  Minh ơi, mẹ đầy!
+0.67  ba cái cốc  |  Ba cải cốc
+1.00  Chị ấy dạy ở một trường học.  |  chị ấy dạy ở một trường học.
+0.89  Phía tây, mặt trời đỏ rực như hòn lửa.  |  Phía Tây, mặt trời đỏ rực như hòn lừa.
+0.20  Nam: nờ, a, mờ, Nam.  |  Năm Nở A Mở Năm
+1.00  Cho tôi hai quả cam nhé.  |  Cho tôi 2 quả cam nhé!
+1.00  Tôi giặt quần áo rồi, nhưng chưa phơi.  |  Tôi giặt quần áo rồi, nhưng chưa phơi.
+1.00  Nhiều gia đình Việt ở nước ngoài gọi điện, nhắn tin cho ông bà mỗi tuần.  |  nhiều gia đình Việt ở nước ngoài gọi điện, nhắn tin cho ông bà mỗi tuần.
+1.00  Quý khách đi tàu SE19 xin vui lòng chờ ở phòng đợi tầng hai.  |  Quý khách đi tàu SE19 xin vui lòng chờ ở phòng đợi tầng 2.
+0.86  Một ký nho giá chín mươi nghìn.  |  Một kí nho, giá 90 nghìn
+1.00  Anh ấy là bác sĩ. Anh ấy làm việc ở bệnh viện.  |  Anh ấy là bác sĩ. Anh ấy làm việc ở bệnh viện.
+1.00  Trong cuộc họp, anh Quân cho rằng khu phố cần thêm chỗ đỗ xe.  |  Trong cuộc họp, anh quân cho rằng khu phố cần thêm chỗ đỗ xe.
+1.00  Trước khi đến, bạn nhắn cho mình một tin để mình xuống đón.  |  Trước khi đến, bạn nhắn cho mình một tin để mình xuống đón.
+1.00  Dưa hấu nặng hơn bưởi.  |  Dưa hấu nặng hơn bưởi
+1.00  miếng đầu tiên  |  miếng đầu tiên
+0.67  quán cà phê  |  Quẩn cà phê
+1.00  Đây là chiếc đèn mà bà làm cho tôi.  |  Đây là chiếc đèn mà bà làm cho tôi
+0.90  Hôm nay tôi học: chào hỏi, khen, nhận lời mời và cảm ơn đúng phép lịch sự khi đến chơi nhà.  |  Hôm nay tôi học, chào hỏi, khen, nhận lời mời và cảm ơn đúng phép lịch sụ khi đến chôi nhà.
+0.67  Chị rẽ trái ở ngã tư.  |  chị dãy trái ở ngã Tu.
+1.00  Chính kinh nghiệm này đã giúp tôi tự tin hơn.  |  chính kinh nghiệm này đã giúp tôi tự tin hơn.
+0.92  Tuy anh Nam mệt nhưng anh vẫn nấu cơm cho cả nhà.  |  Tuy anh Nam mịt, nhưng anh vẫn nấu cơm cho cả nhà.

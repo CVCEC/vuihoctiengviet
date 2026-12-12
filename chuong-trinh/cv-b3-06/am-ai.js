@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Hai bác vẫn khoẻ chứ ạ?":"../../am-ai/2ecc61c56f72.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: chào hỏi, khen, nhận lời mời và cảm ơn đúng phép lịch sự khi đến chơi nhà.":"../../am-ai/3c7924978954.mp3",
+"Kore|Hai bác vẫn khoẻ chứ ạ?":"../../am-ai/2ecc61c56f72.mp3",
 "Kore|Cháu vào nhà đi, đừng đứng ngoài cửa nữa.":"../../am-ai/0492b7c4241f.mp3",
 "Kore|mời vào nhà":"../../am-ai/23980ac43de2.mp3",
 "Kore|mời ăn cơm":"../../am-ai/1f5f4b842d65.mp3",

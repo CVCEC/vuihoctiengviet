@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Tuy tôi rất bận nhưng tôi vẫn giúp đồng nghiệp.":"../../am-ai/2f99357594b3.mp3",
 "Kore|trời mưa":"../../am-ai/22e33c788ce1.mp3",
+"Kore|Tuy anh Nam mệt nhưng anh vẫn nấu cơm cho cả nhà.":"../../am-ai/3ca4c9c2bc8c.mp3",
 "Kore|đi ngủ":"../../am-ai/793519eb9eb1.mp3",
 "Kore|xem ti vi":"../../am-ai/2bb6313a3d14.mp3",
 "Kore|nấu cơm":"../../am-ai/799301d0576d.mp3",

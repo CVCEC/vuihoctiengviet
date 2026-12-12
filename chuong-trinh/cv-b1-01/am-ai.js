@@ -8,6 +8,7 @@ var AM_AI = {"Kore|Tôi muốn mua hai quả cam.":"../../am-ai/110bf0f517a4.mp3
 "Kore|Cho tôi năm quả trứng nhé.":"../../am-ai/361c99bbf204.mp3",
 "Kore|bốn quả trứng":"../../am-ai/18266100f91a.mp3",
 "Kore|năm quả trứng":"../../am-ai/2f06663af429.mp3",
+"Kore|ba cái cốc":"../../am-ai/3a7098ba7f35.mp3",
 "Kore|ba cái đĩa":"../../am-ai/158126ce2686.mp3",
 "Kore|Mẹ tôi muốn mua một con gà.":"../../am-ai/33338a569ee4.mp3",
 "Kore|một con cá":"../../am-ai/2617d98370bc.mp3",
@@ -21,4 +22,5 @@ var AM_AI = {"Kore|Tôi muốn mua hai quả cam.":"../../am-ai/110bf0f517a4.mp3
 "Kore|Chị cần sáu quả trứng và một chai sữa.":"../../am-ai/3201f2fa0ae8.mp3",
 "Kore|Chị muốn mua hai quả xoài, em chọn xoài chín nhé.":"../../am-ai/2c6c98ff5504.mp3",
 "Kore|Bé Na thích ăn chuối, em mua cho bé năm quả chuối nhé.":"../../am-ai/2109d192c4d3.mp3",
-"Kore|Ở chợ, người ta mua hoa quả theo cân hoặc theo quả.":"../../am-ai/23c6b120f63b.mp3"};
+"Kore|Ở chợ, người ta mua hoa quả theo cân hoặc theo quả.":"../../am-ai/23c6b120f63b.mp3",
+"Kore|Cho tôi hai quả cam nhé.":"../../am-ai/3b41d5684425.mp3"};

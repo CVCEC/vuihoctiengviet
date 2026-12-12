@@ -4,6 +4,7 @@ var AM_AI = {"Kore|Đề nghị các hộ gia đình nộp hồ sơ trước ng�
 "Kore|Trời dần tối, những ngọn đèn dầu lần lượt thắp lên.":"../../am-ai/00017f54c3b9.mp3",
 "Kore|Vì nhà nghèo, nên chị phải nghỉ học từ năm mười hai tuổi.":"../../am-ai/06f5266a7b00.mp3",
 "Kore|Cô giáo cho biết rằng ngày mai lớp sẽ đi thăm bảo tàng.":"../../am-ai/03648e4aecbc.mp3",
+"Kore|Phía tây, mặt trời đỏ rực như hòn lửa.":"../../am-ai/3ac4c8ef5d26.mp3",
 "Kore|Mùa đông năm ấy, tôi nhận được một gói quà từ quê gửi sang Canada.":"../../am-ai/0f15cd18e09a.mp3",
 "Kore|Kèm theo là mảnh giấy với nét chữ run run của mẹ.":"../../am-ai/0513548e183c.mp3",
 "Kore|“Con ơi, bên ấy lạnh lắm phải không? Mẹ đan vội, chắc không đẹp bằng áo ngoài cửa hàng.”":"../../am-ai/158375ead0c7.mp3",

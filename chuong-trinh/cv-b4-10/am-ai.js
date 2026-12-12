@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Tôi hoàn toàn đồng ý với chị Hằng.":"../../am-ai/0dddabcc2adb.mp3",
 "Kore|Vườn hoa không những đẹp mà còn là chỗ cho trẻ em chơi.":"../../am-ai/2c19d5b1c6c7.mp3",
+"Kore|Trong cuộc họp, anh Quân cho rằng khu phố cần thêm chỗ đỗ xe.":"../../am-ai/3baf30770c9c.mp3",
 "Kore|Như vậy, cả hai bên đều có lí do hợp lí.":"../../am-ai/155506590995.mp3",
 "Kore|đồng ý":"../../am-ai/29426b713500.mp3",
 "Kore|Hay là mình làm thử ba tháng rồi họp lại?":"../../am-ai/1fe2b16725c6.mp3",
