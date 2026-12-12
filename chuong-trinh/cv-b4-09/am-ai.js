@@ -5,6 +5,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết bài rõ ràng, chi tiết, giả
 "Kore|Đi xe đạp tốt cho sức khoẻ. Chẳng hạn, đạp xe ba mươi phút mỗi ngày giúp tim khoẻ hơn.":"../../am-ai/071234b919c1.mp3",
 "Kore|Thứ nhất, người học tiết kiệm được thời gian đi lại.":"../../am-ai/00165594fa99.mp3",
 "Kore|luận điểm":"../../am-ai/05327113c093.mp3",
+"Kore|dẫn chứng":"../../am-ai/3dbaca3eeb0e.mp3",
 "Kore|phản bác":"../../am-ai/2153a9b18fc6.mp3",
 "Kore|Tóm lại, vườn rau trường học mang lại nhiều lợi ích.":"../../am-ai/1ea2e6dd5dad.mp3",
 "Kore|Chẳng hạn, tôi vừa đi làm vừa học, tối nào rảnh thì tôi học.":"../../am-ai/2add1a519d97.mp3",

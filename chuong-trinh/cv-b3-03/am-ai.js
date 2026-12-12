@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|đi chăn trâu":"../../am-ai/154703e86282.mp3",
+"Kore|ngồi may áo":"../../am-ai/3ce6e04d63f8.mp3",
 "Kore|nấu cơm":"../../am-ai/799301d0576d.mp3",
 "Kore|giỏ tép":"../../am-ai/20a1c3e145b9.mp3",
 "Kore|chiếc hài":"../../am-ai/29c646a50b33.mp3",

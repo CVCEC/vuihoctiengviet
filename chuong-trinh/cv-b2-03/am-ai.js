@@ -16,6 +16,7 @@ var AM_AI = {"Kore|Tôi uống cà phê trước khi đi làm.":"../../am-ai/2f6
 "Kore|Chào các bạn, tôi là Tuấn, tôi làm kỹ sư ở Đà Nẵng.":"../../am-ai/1df49accbb8f.mp3",
 "Kore|Sau khi tắm, tôi ăn sáng với vợ và con gái.":"../../am-ai/28a94ef5007e.mp3",
 "Kore|Tôi đi ngủ lúc mười một giờ.":"../../am-ai/0cc2ae7d08d6.mp3",
+"Kore|Tôi thường thức dậy lúc sáu giờ rưỡi.":"../../am-ai/3e04dc3764ec.mp3",
 "Kore|Nhiều người Việt uống cà phê trước khi đi làm.":"../../am-ai/5c74f73446c9.mp3",
 "Kore|Họ ngồi ghế nhựa thấp bên vỉa hè, trò chuyện với bạn bè.":"../../am-ai/2bf7b3c493b2.mp3",
 "Kore|Cho tôi một ly cà phê sữa đá.":"../../am-ai/551f00fcedc1.mp3"};

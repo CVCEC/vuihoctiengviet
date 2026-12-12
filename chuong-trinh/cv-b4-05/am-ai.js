@@ -4,6 +4,7 @@ var AM_AI = {"Kore|Chị Lan nói rằng chị ấy sắp chuyển nhà.":"../..
 "Kore|thời tiết":"../../am-ai/22e73c2deec5.mp3",
 "Kore|Đội bóng đá nữ của thành phố vừa thắng trận chung kết.":"../../am-ai/38e02d1c9283.mp3",
 "Kore|Hội hoa xuân sẽ mở cửa miễn phí trong năm ngày trước Tết.":"../../am-ai/103343b49c04.mp3",
+"Kore|sức khoẻ":"../../am-ai/3e20c6144691.mp3",
 "Kore|Các bác sĩ khuyên người cao tuổi và trẻ nhỏ nên mặc ấm, hạn chế ra ngoài vào sáng sớm.":"../../am-ai/16f71f7ce073.mp3",
 "Kore|Tin thứ ba: Thư viện thành phố vừa mở thêm một phòng đọc dành cho người nước ngoài học tiếng Việt.":"../../am-ai/1faff2a47cdb.mp3",
 "Kore|Ở nhiều khu phố Việt Nam, sáng sớm hay chiều tối từng có loa phường đọc thông báo.":"../../am-ai/1ed31b46e3ac.mp3",

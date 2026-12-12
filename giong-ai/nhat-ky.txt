@@ -38,3 +38,23 @@
 0.67  Chị rẽ trái ở ngã tư.  |  chị dãy trái ở ngã Tu.
 1.00  Chính kinh nghiệm này đã giúp tôi tự tin hơn.  |  chính kinh nghiệm này đã giúp tôi tự tin hơn.
 0.92  Tuy anh Nam mệt nhưng anh vẫn nấu cơm cho cả nhà.  |  Tuy anh Nam mịt, nhưng anh vẫn nấu cơm cho cả nhà.
+0.94  Câu sáu chữ và câu tám chữ cứ thế nối tiếp nhau, như lời ru của bà.  |  Câu 6 chữ và câu 8 chữ cứ thế nối tiếp nhau như lời du của bà.
+0.67  muốn cái khác  |  muốn cãi khác
+1.00  họ và tên  |  Họ và tên
+0.33  ngồi may áo  |  Ngồi mây ảo
+1.00  bảo mật  |  Bảo mật
+1.00  ba triệu đồng  |  3 triệu đồng
+0.00  giông  |  Dông
+1.00  cái kéo  |  Cái kéo
+0.94  Sau mười năm thử nghiệm, nhóm đã tạo ra giống lúa mới, đúng là nước chảy đá mòn.  |  Sau 10 năm thử nghiệm, nhóm đã tạo ra giống lúa mới, đúng là nước chảy đá mon.
+1.00  Tôi không phải là bác sĩ.  |  Tôi không phải là bác sĩ.
+1.00  bị mưa ướt  |  bị mưa ướt
+0.50  mất ví  |  Mất V?
+1.00  Lần sau cháu lại đến chơi nhé!  |  Lần sau cháu lại đến chơi nhé!
+1.00  dẫn chứng  |  Dẫn chứng
+1.00  hai cân  |  hai cân
+1.00  Tôi là người Úc.  |  Tôi là người Úc
+1.00  Hôm nay tôi học: nói và viết vài câu về công việc: làm nghề gì, làm ở đâu, có thích không.  |  Hôm nay tôi học, nói và viết vài câu về công việc, làm nghề gì, làm ở đâu, có thích không.
+1.00  Tuy bà đã già nhưng bà vẫn rất khoẻ.  |  Tuy bà đã già, nhưng bà vẫn rất khỏe.
+1.00  Tôi thường thức dậy lúc sáu giờ rưỡi.  |  Tôi thường thức dậy lúc 6 giờ rưỡi.
+1.00  sức khoẻ  |  Sức khỏe

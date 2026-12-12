@@ -2,6 +2,7 @@
 var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá tiền, giờ giấc, số lượng bằng “mấy” và “bao nhiêu”.":"../../am-ai/3901a7b969ed.mp3",
 "Kore|Bây giờ là mấy giờ? – Bảy giờ rưỡi.":"../../am-ai/241b7728d531.mp3",
 "Kore|Bây giờ là bảy giờ.":"../../am-ai/17de6277f35b.mp3",
+"Kore|ba triệu đồng":"../../am-ai/3d257ec2dafa.mp3",
 "Kore|một vé":"../../am-ai/151810f59e3d.mp3",
 "Kore|Siêu thị mở cửa lúc tám giờ sáng.":"../../am-ai/39c8a7df646d.mp3",
 "Kore|Cái áo này bao nhiêu tiền?":"../../am-ai/316bbc6dfdf6.mp3",

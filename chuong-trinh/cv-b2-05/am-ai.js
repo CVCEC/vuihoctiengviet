@@ -13,6 +13,7 @@ var AM_AI = {"Kore|Bây giờ trời đang mưa.":"../../am-ai/39710ea67511.mp3"
 "Kore|5 độ":"../../am-ai/67e01cf0e434.mp3",
 "Kore|15 độ":"../../am-ai/6796843a388a.mp3",
 "Kore|53 độ":"../../am-ai/368cb37ce945.mp3",
+"Kore|giông":"../../am-ai/3d2c03c7c902.mp3",
 "Kore|Ở Hà Nội, trời nhiều mây, sáng sớm có sương mù nhẹ.":"../../am-ai/2a521eb901ae.mp3",
 "Kore|Thành phố Hồ Chí Minh nóng nhất cả nước, ba mươi bốn độ.":"../../am-ai/14d0286656ec.mp3",
 "Kore|Buổi chiều ở đây sẽ có mưa rào và giông.":"../../am-ai/1b483f5f7ec8.mp3",

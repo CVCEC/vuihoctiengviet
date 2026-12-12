@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|trời nắng":"../../am-ai/390201e37ad1.mp3",
 "Kore|Chị ấy bị mất ví trên xe buýt, nhưng có người trả lại.":"../../am-ai/029edb98d466.mp3",
+"Kore|mất ví":"../../am-ai/3d88a016d578.mp3",
 "Kore|mua bánh mì":"../../am-ai/1b190073afa0.mp3",
 "Kore|đi leo núi":"../../am-ai/21d1f8419bab.mp3",
 "Kore|trời mưa":"../../am-ai/22e33c788ce1.mp3",
@@ -12,6 +13,7 @@ var AM_AI = {"Kore|trời nắng":"../../am-ai/390201e37ad1.mp3",
 "Kore|Ao sen gió thoảng, la đà khói rơm.":"../../am-ai/1a4c9479fed6.mp3",
 "Kore|Cả nhà vui vẻ mâm cơm sum vầy.":"../../am-ai/33a7f31cd107.mp3",
 "Kore|Các bạn có nhận ra không?":"../../am-ai/28ce61823e4e.mp3",
+"Kore|Câu sáu chữ và câu tám chữ cứ thế nối tiếp nhau, như lời ru của bà.":"../../am-ai/3cc38a7440ec.mp3",
 "Kore|Tuy ở xa nhưng lúc nào người con cũng hướng về gia đình.":"../../am-ai/20f5107d05b3.mp3",
 "Kore|Lục bát: một câu sáu chữ, một câu tám chữ, nối tiếp nhau.":"../../am-ai/1ab3bfc7a3b9.mp3",
 "Kore|Nhiều câu ca dao và Truyện Kiều của Nguyễn Du đều viết bằng thể thơ này.":"../../am-ai/26937b6f76c3.mp3"};

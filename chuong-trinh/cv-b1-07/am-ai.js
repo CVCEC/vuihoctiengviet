@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: nói và viết vài câu về công việc: làm nghề gì, làm ở đâu, có thích không.":"../../am-ai/3dfb588820ad.mp3",
+"Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
 "Kore|ngân hàng":"../../am-ai/2ddda892e9e1.mp3",
 "Kore|làm ở nhà":"../../am-ai/0a99d38f3d9d.mp3",
 "Kore|người giao hàng":"../../am-ai/1c14f00c4768.mp3",

@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|y tá":"../../am-ai/210708a006b3.mp3",
+var AM_AI = {"Kore|Tôi không phải là bác sĩ.":"../../am-ai/3d799016e0ca.mp3",
+"Kore|y tá":"../../am-ai/210708a006b3.mp3",
 "Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
 "Kore|Chị ấy là giáo viên.":"../../am-ai/1219c98cb0f6.mp3",
 "Kore|lái xe":"../../am-ai/1072cbe1912f.mp3",

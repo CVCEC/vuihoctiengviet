@@ -5,6 +5,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: chào hỏi, khen, nhận lời mời v�
 "Kore|mời vào nhà":"../../am-ai/23980ac43de2.mp3",
 "Kore|mời ăn cơm":"../../am-ai/1f5f4b842d65.mp3",
 "Kore|mời ăn hoa quả":"../../am-ai/068b0d7daff4.mp3",
+"Kore|Lần sau cháu lại đến chơi nhé!":"../../am-ai/3db1e8af1bfe.mp3",
 "Kore|Cháu ngồi đi!":"../../am-ai/2563a3f6b8ed.mp3",
 "Kore|Tôi mua một giỏ hoa quả nhỏ làm quà, vì chị Lan dặn không cần quà to.":"../../am-ai/272567e8a452.mp3",
 "Kore|Tôi đáp: “Dạ, không mệt ạ. Hai bác khoẻ chứ ạ?”":"../../am-ai/108bdd3a964d.mp3",
