@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Chúc cả nhà an khang thịnh vượng.":"../../am-ai/211a3e5236f6.mp3",
+var AM_AI = {"Kore|Con chúc ông bà sống lâu trăm tuổi.":"../../am-ai/39f47d66221c.mp3",
+"Kore|Chúc cả nhà an khang thịnh vượng.":"../../am-ai/211a3e5236f6.mp3",
 "Kore|sống lâu trăm tuổi":"../../am-ai/3231fda4591b.mp3",
 "Kore|Chúc em học hành tấn tới.":"../../am-ai/0e2f7f33941a.mp3",
 "Kore|Năm mới, chúc cả nhà an khang thịnh vượng.":"../../am-ai/384a2c091333.mp3",

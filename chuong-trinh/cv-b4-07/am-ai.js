@@ -11,5 +11,6 @@ var AM_AI = {"Kore|Mặt hồ lấp lánh dưới nắng sớm.":"../../am-ai/13
 "Kore|nồi cơm":"../../am-ai/1ad14688c447.mp3",
 "Kore|Hồi bác còn nhỏ, làng mình cứ năm ngày lại có một phiên chợ.":"../../am-ai/2f3d609a1f14.mp3",
 "Kore|Từ lúc trời còn tờ mờ, người các làng bên đã lũ lượt kéo về.":"../../am-ai/07207b7bc13f.mp3",
+"Kore|Tiếng gánh hàng kẽo kẹt, tiếng chào mời ríu rít, tiếng gà vịt quang quác.":"../../am-ai/39b0bd2607e1.mp3",
 "Kore|Mẹ bác thường bán mấy rổ trứng gà, rồi mua cân thịt, ít mắm muối mang về.":"../../am-ai/3654e461b426.mp3",
 "Kore|Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.":"../../am-ai/0a9f56bf1cc4.mp3"};

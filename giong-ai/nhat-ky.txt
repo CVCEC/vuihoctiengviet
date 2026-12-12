@@ -1,84 +1,20 @@
-1.00  Tôi là giáo viên. Tôi không phải là học sinh.  |  Tôi là giáo viên Tôi không phải là học sinh
-0.80  Xoài cát bốn mươi lăm nghìn một ký, ngọt lắm.  |  xoài cát 45.000 1 kỳ ngọt lắm
-1.00  Miền Bắc nói “điều hoà”, miền Nam nói “máy lạnh”.  |  miền Bắc nói Điều Hòa, miền Nam nói Máy Lạnh
-1.00  Mẹ tôi muốn mua một con gà.  |  Mẹ tôi muốn mua một con gà
-0.67  Chị làm việc ở phòng nào?  |  chị làm việc ở phong náo.
-1.00  năm 1902  |  năm 1902.
-1.00  Hôm qua ông nhận được tin nhắn của con rồi.  |  Hôm qua, ông nhận được tin nhắn của con rồi.
-1.00  Cảm ơn chị. Chúng tôi sẽ liên hệ lại với chị trong vòng một tuần.  |  Cảm ơn chị. Chúng tôi sẽ liên hệ lại với chị trong vòng một tuần.
-1.00  Ăn xong, mình đi dạo quanh hồ một chút.  |  ăn xong mình đi dạo quanh hồ một chút
-0.88  Cả nhà vui vẻ mâm cơm sum vầy.  |  Cả nhà vui vẻ, mâm cơm xung vầy.
-1.00  Chào các bạn, đây là chương trình Sống xanh mỗi tuần.  |  Chào các bạn, đây là chương trình Sống Xanh mỗi tuần.
-1.00  Lớp tiếng Việt của tôi học qua mạng vào mỗi tối thứ ba.  |  lớp tiếng Việt của tôi học qua mạng vào mỗi tối thứ ba.
-0.00  ghê  |  V
-0.00  viết  |  Việt
-1.00  Đây là phòng khách. Phòng khách rộng và sáng lắm.  |  Đây là phòng khách, phòng khách rộng và sáng lắm
-0.94  Tuy nhiên, chỉ 15% đọc mỗi ngày, phần lớn trong số này là người đã nghỉ hưu.  |  Tuy nhiên, chỉ 15% đọc mỗi ngày, phần lớn trong số này là người đã nghỉ hu.
-1.00  Chiều nay mình đi uống cà phê nhé!  |  Chiều nay mình đi uống cà phê nhé!
-1.00  Tôi rất thích bức tranh này.  |  Tôi rất thích bức tranh này.
-1.00  Người Việt dùng cả lịch dương và lịch âm; Tết tính theo lịch âm.  |  Người Việt dùng cả lịch dương và lịch âm. Tết tính theo lịch âm.
-1.00  Sophie: Đúng thế. Tết vừa rồi, tôi còn được hàng xóm mời gói bánh chưng nữa đấy.  |  Sophie! Đúng thế, Tết vừa rồi tôi còn được hàng xóm mời gói bánh chưng nữa đấy!
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-1.00  Cảm ơn bạn đã đến dự tiệc. Đây là món quà đẹp nhất mình nhận được hôm nay.  |  Cảm ơn bạn đã đến dự tiệc. Đây là món quà đẹp nhất mình nhận được hôm nay.
-1.00  Nếu anh đồng ý, anh vui lòng gửi email xác nhận cho tôi trước năm giờ chiều thứ Sáu.  |  Nếu anh đồng ý, anh vui lòng gửi email xác nhận cho tôi trước 5 giờ chiều thứ 6.
-0.92  Mỗi giọng vùng miền đều đẹp; chữ viết thì cả nước dùng chung.  |  Mỗi dọng vùng miền đều đẹp Chữ viết thì cả nước dùng chung
-0.50  bị ốm  |  bị ổn?
-1.00  À, còn bạn thực tập sinh mà chị nhận tuần trước thì sao?  |  À, còn bạn thực tập sinh mà chị nhận tuần trước thì sao?
-0.00  hỏi  |  Hói!
-1.00  Em gọi lại cho chị nhé. Cảm ơn em.  |  Em gọi lại cho chị nhé! Cảm ơn em!
-0.75  Bạn sống ở đâu?  |  Bạn súng ở đâu?
-1.00  Còn chị, số điện thoại là gì ạ?  |  Còn chị, số điện thoại là gì ạ?
-0.75  Tôi là người Anh.  |  Tôi là Nguyễn Anh
-1.00  Văn Miếu được xây dựng vào năm 1070.  |  Văn Miếu được xây dựng vào năm 1070.
-0.00  chi  |  Chí
-1.00  không hiểu  |  không hiểu."
-0.90  Chị sẽ đợi em lúc ba giờ chiều ở quán cà phê Hoa Sữa, trên tầng hai, gần Hồ Gươm.  |  Chị sẽ đợi em lúc 3 giờ chiều ở quán cà phê Hoa Sữa trên tường 2 gần Hồ Gương.
-1.00  Mình muốn ăn một bát phở bò, không hành.  |  Mình muốn ăn một bát phở bò, không hành
-1.00  Nước non nặng một lời thề, Nước đi đi mãi không về cùng non.  |  Nước non nặng một lời thề Nước đi, đi mãi, không về cùng non
-0.78  Cô gái mặc áo dài đỏ là dì Nga.  |  Cô gái mặc áo giày đỏ là gì nga?
-1.00  Cuộc họp vào thứ Tư tuần này.  |  Cuộc họp vào thứ tư tuần này.
-1.00  Tôi hiểu ý anh, nhưng tôi nghĩ chúng ta nên thử ở một cửa hàng trước.  |  Tôi hiểu ý anh, nhưng tôi nghĩ chúng ta nên thử ở một cửa hàng trước.
-1.00  Bầu ơi thương lấy bí cùng, tuy rằng khác giống nhưng chung một giàn.  |  Bầu ơi, thương lấy bí cùng. Tuy rằng khác giống, nhưng chung một giàn.
-0.93  Đèn ông sao có năm cánh, làm bằng nan tre và giấy bóng kính.  |  Đèn ông sao có 5 cánh, làm bằng nan che và giấy bóng kính.
-1.00  Cho tôi năm quả trứng nhé.  |  Cho tôi 5 quả trứng nhé!
-1.00  Chiếc ghế dài màu xanh này con mới mua.  |  Chiếc ghế dài màu xanh này con mới mua.
-1.00  Mẹ bác thường bán mấy rổ trứng gà, rồi mua cân thịt, ít mắm muối mang về.  |  Mẹ bác thường bán mấy rổ trứng gà, rồi mua cân thịt, ít mắm muối mang về.
-1.00  53 độ  |  53 độ
-0.94  Công ty chúng tôi xin trân trọng thông báo: hồ sơ của Ông đã được tiếp nhận.  |  Công ty chúng tôi xin chân trọng thông báo, hồ sơ của ông đã được tiếp nhận.
-1.00  Chị là giáo viên à?  |  Chị là giáo viên à?
-1.00  Cô ấy nói rằng mỗi dân tộc có trang phục và phong tục riêng.  |  Cô ấy nói rằng mỗi dân tộc có trang phục và phong tục riêng.
-1.00  Chị Mai luôn xem dự báo thời tiết trước khi đi làm để biết có cần mang ô không.  |  Chị Mai luôn xem dự báo thời tiết trước khi đi làm để biết có cần mang ô không.
-1.00  Căn hộ này có một phòng ngủ và một phòng khách.  |  căn hộ này có một phòng ngủ và một phòng khách.
-1.00  một tiếng sau  |  một tiếng sau.
-1.00  Vịnh Hạ Long nổi tiếng với hàng nghìn đảo đá vôi.  |  Vịnh Hạ Long nổi tiếng với hàng nghìn đảo đá vôi.
-1.00  Bác sĩ bảo tôi nên uống nhiều nước.  |  Bác sĩ bảo tôi nên uống nhiều nước.
-0.74  ben gạch dưới le a còng vidu chấm vê nờ.  |  Ben, gạch dưới, le a, cọng vidu, chấm vn
-0.00  rẽ trái  |  dễ cháy
-1.00  Tôi làm việc ở một công ty du lịch nhỏ ở Đà Nẵng.  |  Tôi làm việc ở một công ty du lịch nhỏ ở Đà Nẵng.
-0.89  Chị muốn hẹn em gặp nhau để bàn thêm.  |  Chị muốn hẹn em gặp nhau để bán thêm.
-1.00  Em cảm ơn chị ạ.  |  Em cảm ơn chị ạ.
-1.00  Thế à?  |  Thế à?
-1.00  Tôi làm việc ở một công ty.  |  tôi làm việc ở một công ty.
-1.00  Con ơi, bà đây.  |  Con ơi, bà đây!
-1.00  Hôm nay tôi học: hẹn ngày giờ và nói việc đã làm, đang làm, sẽ làm.  |  Hôm nay tôi học, hẹn ngày giờ và nói việc đã làm, đang làm, sẽ làm
-1.00  Theo tôi, chính gia đình là nơi đầu tiên dạy tiếng mẹ đẻ.  |  Theo tôi, chính gia đình là nơi đầu tiên dạy tiếng mẹ đẻ.
-1.00  nghỉ ở nhà  |  nghỉ ở nhà
-1.00  Năm nay dì không về ăn Tết cùng cả nhà được, dì nhớ mọi người lắm.  |  Năm nay, dì không về ăn tết cùng cả nhà được. Dì nhớ mọi người lắm.
-1.00  người già  |  Người già
-0.93  Ga Hà Nội chúc quý khách một chuyến đi an toàn và vui vẻ.  |  Gà Hà Nội chúc quý khách một chuyến đi an toàn và vui vẻ.
-0.33  thẻ thư viện  |  Thể thư Việt
-0.89  Con chó nhỏ kia là của con gái tôi.  |  con chó nhỏ kia là của con gái tui.
-1.00  Năm mới, chúc cả nhà an khang thịnh vượng.  |  Năm mới, chúc cả nhà an khang thịnh vượng.
-0.93  Tuấn: Lịch sự theo kiểu khác mà. Mỗi nơi có một phong tục riêng.  |  Tuấn, lịch sự theo kiểu khác mà, mỗi nơi có một phong tụ riêng.
-1.00  Nếu lỡ tàu thì quý khách có thể đổi sang chuyến sau.  |  Nếu lỡ tàu thì quý khách có thể đổi sang chuyến sau.
-1.00  Cuộc họp bắt đầu lúc mấy giờ? – Mười giờ.  |  Cuộc họp bắt đầu lúc mấy giờ? Mười giờ.
-0.92  Xin chào chị Sara, đây là phòng khám nha khoa Nụ Cười.  |  Xin chào chị Sara, đây là phòng khám nhà khoa nụ cười
-0.90  Một ly cà phê đen giá hai mươi nghìn đồng.  |  một ly cà phê đen giá 20.000 đồng.
-1.00  ngày mười lăm tháng sáu  |  ngày 15 tháng 6.
-1.00  Sau khi tan học, em đi học bơi.  |  Sau khi tan học, em đi học bơi
-0.92  Đội bóng đá nữ của thành phố vừa thắng trận chung kết.  |  Đội bóng đá nữ của thành phố vừa thắng trận trung kết.
-1.00  Sáng nay, anh Peter đến văn phòng muộn.  |  Sáng nay, anh Peter đến văn phòng muộn.
-1.00  Anh ấy rất thích bóng đá. Tuần sau anh ấy đi xem trận chung kết.  |  Anh ấy rất thích bóng đá, tuần sau anh ấy đi xem trận chung kết
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
-Lô 20 câu – Gemini không trả tiếng: không có tiếng trả về: {"candidates": [{"finishReason": "SAFETY", "index": 0, "finishMessage": "The audio stream could not be completed. Please retry your reque
+1.00  Tiền Việt Nam là đồng. Giá thường nói bằng nghìn: hai mươi nghìn, một trăm nghìn.  |  Tiền Việt Nam là đồng giá thường nói bằng nghìn 20 nghìn 100 nghìn
+1.00  Hôm nay tôi học: hỏi giá tiền, giờ giấc, số lượng bằng “mấy” và “bao nhiêu”.  |  Hôm nay tôi học, hỏi giá tiền, giờ giấc, số lượng, bằng mấy và bao nhiêu
+0.50  trời nắng  |  Chơi nắng
+0.00  me  |  MÊ
+1.00  Cái bàn này là bàn làm việc của tôi.  |  Cái bàn này là bàn làm việc của tôi.
+0.92  Người Việt thường bỏ giày dép ở cửa trước khi vào nhà.  |  Người Việt thường bỏ giấy dép ở cửa trước khi vào nhà.
+0.89  Mật khẩu wifi của quán ở trên bàn ạ.  |  Mật khẩu wifi của quán ở trên bàn nạ.
+0.80  Tiếng gánh hàng kẽo kẹt, tiếng chào mời ríu rít, tiếng gà vịt quang quác.  |  Tiếng gánh hàng kẽo kẹp Tiếng chào mời díu rít Tiếng gà vịt quăng quác
+1.00  Họ chỉ cưỡi ngựa xem hoa thôi.  |  Họ chỉ cưỡi ngựa xem hoa thôi.
+0.80  Chuyến đi mà chúng tôi đặt thuận buồm xuôi gió.  |  Chuyến đi mà chúng tôi đặn, thuận buồm sui gió.
+1.00  Siêu thị mở cửa lúc tám giờ sáng.  |  siêu thị mở cửa lúc 8 giờ sáng.
+1.00  Ngày lễ mà tôi mong nhất là Trung thu.  |  Ngày lễ mà tôi mong nhất là Trung Thu.
+0.33  Cố đô Huế  |  Của Đô Hủy
+0.75  Con chúc ông bà sống lâu trăm tuổi.  |  Còn chúc ông bà sống lâu chăm tuổi.
+1.00  Tôi đi công tác từ thứ Ba đến thứ Năm.  |  Tôi đi công tác từ thứ 3 đến thứ 5.
+1.00  Nếu còn phòng thì tôi đặt hai đêm.  |  Nếu còn phòng thì tôi đặt hai đêm
+0.78  Đó là chiếc xe máy của anh trai tôi.  |  Đổ là chiếc xe máy của anh trai tui
+0.50  bên trái ngân hàng  |  Bình cháy ngân hàng
+0.91  Kevin: Khoảng bốn mươi lăm phút đi xe máy, giờ cao điểm thì hơn một tiếng.  |  cây vinh, khoảng 45 phút đi xe máy, giờ cao điểm thì hơn 1 tiếng.
+0.75  Minh ơi, mẹ đây.  |  Minh ơi, mẹ đầy!

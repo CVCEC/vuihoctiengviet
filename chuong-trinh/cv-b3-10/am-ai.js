@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Chị ấy bị mất ví trên xe buýt, nhưng có người trả lại.":"../../am-ai/029edb98d466.mp3",
+var AM_AI = {"Kore|trời nắng":"../../am-ai/390201e37ad1.mp3",
+"Kore|Chị ấy bị mất ví trên xe buýt, nhưng có người trả lại.":"../../am-ai/029edb98d466.mp3",
 "Kore|mua bánh mì":"../../am-ai/1b190073afa0.mp3",
 "Kore|đi leo núi":"../../am-ai/21d1f8419bab.mp3",
 "Kore|trời mưa":"../../am-ai/22e33c788ce1.mp3",

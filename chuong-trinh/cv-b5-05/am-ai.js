@@ -3,6 +3,7 @@ var AM_AI = {"Kore|Phố cổ Hội An được UNESCO công nhận là Di sản
 "Kore|Vào đêm 14 âm lịch hằng tháng, nhiều con phố tắt đèn điện và thắp đèn lồng.":"../../am-ai/2302cecaa366.mp3",
 "Kore|Nhiều ngôi nhà cổ vẫn được bảo tồn gần như nguyên vẹn.":"../../am-ai/1bc5f8535060.mp3",
 "Kore|Hội An":"../../am-ai/0db330e0fec0.mp3",
+"Kore|Cố đô Huế":"../../am-ai/39df4b74a284.mp3",
 "Kore|Tràng An":"../../am-ai/272f6f3f010c.mp3",
 "Kore|Hoàng thành Thăng Long":"../../am-ai/2b7dba874e8e.mp3",
 "Kore|Phong Nha – Kẻ Bàng":"../../am-ai/14d1edc8e212.mp3",

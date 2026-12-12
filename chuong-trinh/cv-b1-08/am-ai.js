@@ -12,4 +12,6 @@ var AM_AI = {"Kore|Căn hộ này có hai phòng ngủ.":"../../am-ai/1fd316d539
 "Kore|Đây là phòng khách. Phòng khách rộng và sáng lắm.":"../../am-ai/33fc7693d974.mp3",
 "Kore|Chiếc ghế dài màu xanh này con mới mua.":"../../am-ai/3645524cf01f.mp3",
 "Kore|Căn hộ này có một phòng ngủ và một phòng khách.":"../../am-ai/36d1b9d6b401.mp3",
+"Kore|Cái bàn này là bàn làm việc của tôi.":"../../am-ai/395620d86292.mp3",
+"Kore|Người Việt thường bỏ giày dép ở cửa trước khi vào nhà.":"../../am-ai/395d09571b34.mp3",
 "Kore|Mời anh chị vào nhà ạ.":"../../am-ai/2228a4c6cd2f.mp3"};

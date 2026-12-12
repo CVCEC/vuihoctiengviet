@@ -10,6 +10,7 @@ var AM_AI = {"Kore|Xin lỗi, cho tôi hỏi bưu điện ở đâu ạ?":"../..
 "Kore|Con mèo đang ngủ dưới gầm bàn.":"../../am-ai/0d5e730d2a8f.mp3",
 "Kore|dưới gầm bàn":"../../am-ai/2335776251be.mp3",
 "Kore|bên phải ngân hàng":"../../am-ai/30333d877a26.mp3",
+"Kore|bên trái ngân hàng":"../../am-ai/3a32bcfb1935.mp3",
 "Kore|qua cầu rồi rẽ trái":"../../am-ai/021610051df5.mp3",
 "Kore|qua cầu rồi rẽ phải":"../../am-ai/06b89e6dce86.mp3",
 "Kore|rẽ phải rồi qua cầu":"../../am-ai/0f4aa198d443.mp3",
