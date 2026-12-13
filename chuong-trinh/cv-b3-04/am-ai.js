@@ -48,6 +48,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: kể về một chuyến đi và giải 
 "Kore|Con trai tôi thích nhất là được ngồi xuồng đi hái bông súng.":"../../am-ai/f036549fe898.mp3",
 "Kore|Bà ngoại nấu canh chua cá lóc, vì biết tôi thích món này từ nhỏ.":"../../am-ai/43640ce2a0e0.mp3",
 "Kore|Buổi chiều, cả nhà ra vườn hái xoài, hái ổi.":"../../am-ai/09e0082dc144.mp3",
+"Kore|Tối đến, trời mát, ông ngoại kể chuyện ngày xưa cho các cháu nghe.":"../../am-ai/fb2806ff4fd3.mp3",
 "Kore|Chúng tôi định ở lại một tuần, nhưng chỉ ở được bốn ngày.":"../../am-ai/5e2db29598f5.mp3",
 "Kore|Vì công ty có việc gấp nên tôi phải về sớm.":"../../am-ai/cab64c38721f.mp3",
 "Kore|Đó là chuyến đi mà cả nhà tôi nhớ mãi.":"../../am-ai/c95998658f48.mp3",

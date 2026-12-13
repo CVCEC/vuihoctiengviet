@@ -5,6 +5,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi và nói thứ, ngày, tháng, gi�
 "Kore|Tôi hẹn gặp bác sĩ lúc chín giờ sáng thứ Hai.":"../../am-ai/2fc396ea9eed.mp3",
 "Kore|Hôm nay là thứ Hai.":"../../am-ai/a067ce87c889.mp3",
 "Kore|thứ Hai":"../../am-ai/457180229bd6.mp3",
+"Kore|thứ Ba":"../../am-ai/fe7b49227398.mp3",
 "Kore|Chủ nhật":"../../am-ai/14e7f3559ae8.mp3",
 "Kore|Tôi hẹn gặp bác sĩ lúc chín giờ.":"../../am-ai/c7908b7e1971.mp3",
 "Kore|năm giờ":"../../am-ai/917a6a06c7f4.mp3",

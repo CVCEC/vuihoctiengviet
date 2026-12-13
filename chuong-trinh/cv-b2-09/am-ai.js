@@ -44,6 +44,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: nói điều mình thích, không thích
 "Kore|Tôi không thích chơi điện tử, vì chơi lâu bị mỏi mắt.":"../../am-ai/afea946ec474.mp3",
 "Kore|Anh ấy rất thích bóng đá. Tuần sau anh ấy sẽ đi xem trận chung kết.":"../../am-ai/f4ae0563c44d.mp3",
 "Kore|Anh ấy rất thích bóng đá. Tuần sau anh ấy đi xem trận chung kết.":"../../am-ai/38e9adf453d4.mp3",
+"Kore|Xin chào mọi người, tôi tên là Daniel, tôi đến từ Canada.":"../../am-ai/fd99efbd5d6a.mp3",
 "Kore|Tôi học tiếng Việt được sáu tháng rồi.":"../../am-ai/b4c451a77c55.mp3",
 "Kore|Lúc rảnh, tôi thích nấu món ăn Việt Nam, nhất là phở và gỏi cuốn.":"../../am-ai/a26127ca47f9.mp3",
 "Kore|Tôi cũng thích chơi thể thao.":"../../am-ai/13ce5bd0a15e.mp3",

@@ -29,6 +29,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi và nói tên, quốc tịch, nơi
 "Kore|Đây là ai? – Đây là chị Sara.":"../../am-ai/a334b73301a0.mp3",
 "Kore|Bạn sống ở đâu? – Tôi sống ở Hà Nội.":"../../am-ai/8ac292866145.mp3",
 "Kore|Anh là người nước nào? – Tôi là người Úc.":"../../am-ai/d5b2d934b0c9.mp3",
+"Kore|Chị làm việc ở đâu? – Tôi làm việc ở ngân hàng.":"../../am-ai/fe9df5258b51.mp3",
 "Kore|Anh nói tiếng gì? – Tôi nói tiếng Anh và tiếng Pháp.":"../../am-ai/e701376908f0.mp3",
 "Kore|Ai là anh Ben? – Tôi là Ben ạ.":"../../am-ai/706a57ae4088.mp3",
 "Kore|Anh tên là gì?":"../../am-ai/b2468fb1386e.mp3",

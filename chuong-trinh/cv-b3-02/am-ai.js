@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Chiếc đèn mà bà làm cho tôi rất đẹp.":"../../am-ai/155c6356e531.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: so sánh hai ngày lễ và kể về một đồ vật mình nhớ.":"../../am-ai/f8b5506e91e1.mp3",
+"Kore|Chiếc đèn mà bà làm cho tôi rất đẹp.":"../../am-ai/155c6356e531.mp3",
 "Kore|Trung thu là ngày lễ mà trẻ em mong nhất.":"../../am-ai/16f28e2da5c7.mp3",
 "Kore|Cái bánh mà tôi thích là bánh dẻo.":"../../am-ai/8c5527c1636a.mp3",
 "Kore|Đây là chiếc đèn ông sao mà bà làm cho tôi.":"../../am-ai/e061fe759fbb.mp3",
@@ -33,6 +34,7 @@ var AM_AI = {"Kore|Chiếc đèn mà bà làm cho tôi rất đẹp.":"../../am-
 "Kore|Đây là chiếc đèn mà bà làm cho tôi.":"../../am-ai/3c790c4a8ae9.mp3",
 "Kore|Mẹ mua hai cái bánh nướng ở tiệm quen.":"../../am-ai/9e7bc6973498.mp3",
 "Kore|Món quà mà tôi nhớ nhất là một hộp bánh dẻo.":"../../am-ai/015d5cbc8286.mp3",
+"Kore|Con gái tôi làm một chiếc đèn hình con thỏ.":"../../am-ai/fb2d607a770b.mp3",
 "Kore|Người mà kể chuyện chú Cuội cho tôi nghe là bà nội.":"../../am-ai/560b68b478a7.mp3",
 "Kore|Trên mâm cỗ có một quả bưởi to và mấy quả hồng.":"../../am-ai/ed44e2d2554d.mp3",
 "Kore|Trên mâm cỗ có một trái bưởi to và mấy quả hồng.":"../../am-ai/bd2b3da8f150.mp3",
@@ -60,6 +62,7 @@ var AM_AI = {"Kore|Chiếc đèn mà bà làm cho tôi rất đẹp.":"../../am-
 "Kore|Ngày lễ mà tôi thích nhất là Trung thu.":"../../am-ai/dc903daff064.mp3",
 "Kore|Hồi nhỏ, tôi đón Trung thu ở nhà ông bà.":"../../am-ai/5b16393f6a2d.mp3",
 "Kore|Tôi nhớ nhất chiếc đèn ông sao mà ông làm cho tôi.":"../../am-ai/410998f4e354.mp3",
+"Kore|Trung thu giống Rằm tháng Giêng ở chỗ cả hai đều là ngày rằm.":"../../am-ai/fb0dc5aff8cb.mp3",
 "Kore|Còn Rằm tháng Giêng thì khác: nhà tôi không rước đèn, mà đi thăm họ hàng.":"../../am-ai/434b3a534de8.mp3",
 "Kore|Đèn ông sao có năm cánh, làm bằng nan tre và giấy bóng kính.":"../../am-ai/35ff76219b6f.mp3",
 "Kore|Đêm rằm tháng Tám, trẻ em cầm đèn ông sao rước quanh xóm.":"../../am-ai/1008a1ed7322.mp3",

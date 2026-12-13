@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: đọc, tóm tắt bài giới thiệu lịch sử và thuyết minh ngắn về một mốc lịch sử.":"../../am-ai/004558b9a658.mp3",
 "Kore|Văn Miếu được xây dựng vào năm 1070, dưới triều Lý.":"../../am-ai/058fddc37058.mp3",
+"Kore|Kinh thành Huế do vua Gia Long cho khởi công năm 1805.":"../../am-ai/ffc4dea7c86d.mp3",
 "Kore|Năm 2010, Hoàng thành Thăng Long được UNESCO công nhận là Di sản Văn hoá Thế giới.":"../../am-ai/d121ab2615be.mp3",
 "Kore|Lý Thái Tổ ban Chiếu dời đô, chuyển kinh đô từ Hoa Lư về Thăng Long.":"../../am-ai/4df66dba392f.mp3",
 "Kore|năm 1010":"../../am-ai/411f98d21859.mp3",

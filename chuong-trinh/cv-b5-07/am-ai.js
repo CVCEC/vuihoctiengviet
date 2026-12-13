@@ -20,6 +20,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: nhịp, vần, cảm xúc trong thơ l�
 "Kore|biết ơn cha mẹ":"../../am-ai/61f92c4a2784.mp3",
 "Kore|nhớ quê":"../../am-ai/ba892ec619ac.mp3",
 "Kore|đoàn kết":"../../am-ai/9caf25c484b2.mp3",
+"Kore|quý hạt gạo":"../../am-ai/fa047570859c.mp3",
 "Kore|xót xa số phận":"../../am-ai/c9b576d02b31.mp3",
 "Kore|ngợi ca vẻ đẹp":"../../am-ai/715eea1586f5.mp3",
 "Kore|Trong đầm gì đẹp bằng sen, lá xanh bông trắng lại chen nhị vàng.":"../../am-ai/d9eff9b704f6.mp3",
@@ -37,5 +38,6 @@ var AM_AI = {"Kore|Hôm nay tôi học: nhịp, vần, cảm xúc trong thơ l�
 "Kore|Đỉnh cao của thơ lục bát là Truyện Kiều của đại thi hào Nguyễn Du, dài 3254 câu.":"../../am-ai/156b6fd3d112.mp3",
 "Kore|Đến cả những người không biết chữ ngày xưa cũng thuộc lòng nhiều đoạn Truyện Kiều.":"../../am-ai/4315cd76bbbd.mp3",
 "Kore|Trong các dịp lễ Tết, hội làng, người ta còn ngâm thơ lục bát, giọng ngâm ngân dài, tha thiết.":"../../am-ai/7c9d034aefbc.mp3",
+"Kore|Cuối chương trình, mời các bạn tự sáng tác một cặp lục bát về quê hương của mình và gửi về cho chúng tôi.":"../../am-ai/f94e568ffd42.mp3",
 "Kore|Ngâm thơ là đọc thơ ngân nga, kéo dài theo làn điệu, thường nghe trong ngày Tết, ngày hội.":"../../am-ai/6880601e0dc0.mp3",
 "Kore|Truyện Kiều của Nguyễn Du có 3254 câu, phần lớn người Việt thuộc ít nhất vài câu.":"../../am-ai/42ff40ca7de4.mp3"};

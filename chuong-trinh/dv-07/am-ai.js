@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: viết vài câu kể chuyện cuối tuần, đúng d, gi, r.":"../../am-ai/a9065d062d46.mp3",
 "Kore|Chủ nhật, cả nhà dọn dẹp nhà cửa.":"../../am-ai/904de59a737f.mp3",
+"Kore|Bố đi rửa xe, mẹ giặt đồ.":"../../am-ai/fe015e3788db.mp3",
 "Kore|Buổi chiều, tôi đi dạo với em.":"../../am-ai/b6a70ae2ed3e.mp3",
 "Kore|dậy sớm":"../../am-ai/c4acffefb6cc.mp3",
 "Kore|giặt đồ":"../../am-ai/74491f7a4ea3.mp3",
@@ -25,8 +26,10 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết vài câu kể chuyện cuối tu
 "Kore|Sáng thứ bảy, mình dậy lúc bảy giờ để đi bơi với bố.":"../../am-ai/88ba3f47ada5.mp3",
 "Kore|Về nhà, mình giúp mẹ giặt đồ và dọn phòng.":"../../am-ai/d9d64864a158.mp3",
 "Kore|Buổi chiều trời có gió mát, cả nhà đi dạo ở bờ sông.":"../../am-ai/deab7b9891fc.mp3",
+"Kore|Em gái mình mang theo bánh mì cho vịt ăn.":"../../am-ai/fb616075b0f8.mp3",
 "Kore|Tối thứ bảy, cả nhà đi xem phim hoạt hình ở rạp gần nhà.":"../../am-ai/9bb1c97220d3.mp3",
 "Kore|Sáng chủ nhật, mình với bố rửa xe, rồi ra vườn hái rau.":"../../am-ai/bb9cffd67228.mp3",
+"Kore|Trưa, bà nấu canh rau dền với cá rô, ngon lắm.":"../../am-ai/ffac7f8509a4.mp3",
 "Kore|Còn cuối tuần của các bạn thế nào?":"../../am-ai/4f6bf50b530f.mp3",
 "Kore|Ở giọng miền Bắc, d, gi, r thường đọc giống nhau; ở nhiều giọng miền Nam, d và gi giống nhau còn r khác.":"../../am-ai/2e5406e336cf.mp3",
 "Kore|Giọng nào cũng đúng. Viết đúng là nhờ nhớ từ: rửa tay, giặt đồ, đi dạo.":"../../am-ai/11666a53db4b.mp3",

@@ -5,6 +5,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đọc to và hiểu lời chúc trên t
 "Kore|Chúc cả nhà an khang thịnh vượng.":"../../am-ai/211a3e5236f6.mp3",
 "Kore|an khang":"../../am-ai/823a7e8ffb0e.mp3",
 "Kore|thịnh vượng":"../../am-ai/b4c3ab5e9d54.mp3",
+"Kore|mạnh khoẻ":"../../am-ai/fd9c7d91402c.mp3",
 "Kore|lì xì":"../../am-ai/4875fd54ed98.mp3",
 "Kore|bánh chưng":"../../am-ai/cd1773ab1b2d.mp3",
 "Kore|sống lâu trăm tuổi":"../../am-ai/3231fda4591b.mp3",

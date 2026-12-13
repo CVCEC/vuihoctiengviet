@@ -48,4 +48,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: thuyết trình ngắn và trả lời c
 "Kore|Tóm lại, bánh mì là món ăn nhỏ nhưng mang nhiều nét văn hoá. Xin cảm ơn mọi người đã lắng nghe.":"../../am-ai/53e734453b6a.mp3",
 "Kore|Hội Lim ở Bắc Ninh diễn ra vào đầu xuân, nổi tiếng với những làn điệu quan họ.":"../../am-ai/c621e73c751f.mp3",
 "Kore|Liền anh, liền chị hát đối đáp: một bên hát hỏi, một bên hát đáp, như một cuộc trò chuyện có vần.":"../../am-ai/c3d7d73163e5.mp3",
-"Kore|Dân ca quan họ Bắc Ninh được UNESCO ghi danh là di sản văn hoá phi vật thể năm 2009.":"../../am-ai/2a31e77e3933.mp3"};
+"Kore|Dân ca quan họ Bắc Ninh được UNESCO ghi danh là di sản văn hoá phi vật thể năm 2009.":"../../am-ai/2a31e77e3933.mp3",
+"Kore|Người ơi người ở đừng về.":"../../am-ai/fb41695e7c38.mp3"};

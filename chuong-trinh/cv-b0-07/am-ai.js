@@ -6,6 +6,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi lại cho chắc bằng “à” v
 "Kore|Chị là giáo viên à?":"../../am-ai/36baf74a6dca.mp3",
 "Kore|Chị là giáo viên ạ.":"../../am-ai/a1d1ebc75a92.mp3",
 "Kore|Chị là giáo viên.":"../../am-ai/f6a7617e2c6a.mp3",
+"Kore|Bà ấy là bác sĩ ạ.":"../../am-ai/fdd086cadf3f.mp3",
 "Kore|Bà ấy là bác sĩ à?":"../../am-ai/9d0270650d75.mp3",
 "Kore|Bà ấy là bác sĩ.":"../../am-ai/d9fc680da07e.mp3",
 "Kore|Anh là người Úc à?":"../../am-ai/96fe375c7c38.mp3",

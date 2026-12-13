@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Bà ngoại ngồi trên ghế.":"../../am-ai/0646b11a7f0b.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: viết tên gọi người trong nhà, đúng g, gh, ng, ngh.":"../../am-ai/fe3529d73567.mp3",
+"Kore|Bà ngoại ngồi trên ghế.":"../../am-ai/0646b11a7f0b.mp3",
 "Kore|Em gái tôi hay nghe nhạc.":"../../am-ai/4e116ebde2a3.mp3",
 "Kore|Chú Nghĩa là em trai của bố.":"../../am-ai/597279d491ec.mp3",
 "Kore|ông ngoại":"../../am-ai/f981aea15dfe.mp3",
@@ -8,6 +9,7 @@ var AM_AI = {"Kore|Bà ngoại ngồi trên ghế.":"../../am-ai/0646b11a7f0b.mp
 "Kore|ghê":"../../am-ai/33ce088d3c43.mp3",
 "Kore|em gái":"../../am-ai/e9fbf7e8849b.mp3",
 "Kore|nghe":"../../am-ai/531a150fc0b4.mp3",
+"Kore|nghé":"../../am-ai/fd73d66f24cb.mp3",
 "Kore|nghỉ":"../../am-ai/30701f00fe93.mp3",
 "Kore|nghĩ":"../../am-ai/b2bc336b920a.mp3",
 "Kore|gọi điện":"../../am-ai/ada8af224c6a.mp3",
@@ -19,6 +21,7 @@ var AM_AI = {"Kore|Bà ngoại ngồi trên ghế.":"../../am-ai/0646b11a7f0b.mp
 "Kore|Dì Nga gọi điện cho mẹ mỗi tối.":"../../am-ai/80834e28e9c8.mp3",
 "Kore|Ông thích nghe nhạc cũ.":"../../am-ai/dd4469e49993.mp3",
 "Kore|Ông ngoại đang nghỉ trưa.":"../../am-ai/abbc8af736a2.mp3",
+"Kore|Em gái tôi tên là Nghi.":"../../am-ai/fecbbb34f4b9.mp3",
 "Kore|Bà ngồi trên ghế ngoài sân.":"../../am-ai/9957676cb44b.mp3",
 "Kore|Con gọi điện cho dì Nga nhé.":"../../am-ai/d53ab709ab7c.mp3",
 "Kore|Chú Nghĩa hay kể chuyện vui.":"../../am-ai/9bc7a0d51d52.mp3",

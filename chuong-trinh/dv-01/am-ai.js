@@ -9,6 +9,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết những câu mình đã biết n�
 "Kore|kéo":"../../am-ai/7a433e5ae6a6.mp3",
 "Kore|quà":"../../am-ai/6f030c90fcca.mp3",
 "Kore|kem":"../../am-ai/54f3db3dd855.mp3",
+"Kore|cô":"../../am-ai/feda3e8f822c.mp3",
 "Kore|co":"../../am-ai/735562af17e2.mp3",
 "Kore|quê":"../../am-ai/907f9ebcc0da.mp3",
 "Kore|quế":"../../am-ai/5e863c59564a.mp3",

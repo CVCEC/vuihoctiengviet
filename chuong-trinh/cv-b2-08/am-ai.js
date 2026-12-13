@@ -25,6 +25,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: nói mình bị đau ở đâu và nghe 
 "Kore|hắt hơi":"../../am-ai/f771b53b7062.mp3",
 "Kore|sốt":"../../am-ai/ea01826443f2.mp3",
 "Kore|Bác sĩ dặn: chị nên uống nhiều nước ấm.":"../../am-ai/bc2251e7036f.mp3",
+"Kore|ăn kem":"../../am-ai/fe93bb2f0e3e.mp3",
 "Kore|uống cà phê":"../../am-ai/cffef5cb534d.mp3",
 "Kore|Mỗi ngày uống thuốc hai lần, sáng và tối.":"../../am-ai/521deddd2e10.mp3",
 "Kore|sáng và trưa":"../../am-ai/7a149acbd2bc.mp3",
@@ -50,4 +51,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: nói mình bị đau ở đâu và nghe 
 "Kore|Mỗi tối chị nên đo nhiệt độ một lần và ghi lại.":"../../am-ai/78d851fdce8e.mp3",
 "Kore|Chị đã có giấy xin nghỉ làm chưa? Tôi viết cho chị luôn nhé.":"../../am-ai/d173fadd7ac6.mp3",
 "Kore|Khi trong nhà có người ốm, người Việt hay nấu cháo hành.":"../../am-ai/4bf3cd579212.mp3",
-"Kore|Cháo nóng thêm hành, tiêu, vừa ấm người vừa dễ ăn.":"../../am-ai/f0da45f8ecc1.mp3"};
+"Kore|Cháo nóng thêm hành, tiêu, vừa ấm người vừa dễ ăn.":"../../am-ai/f0da45f8ecc1.mp3",
+"Kore|Ăn cháo cho mau khoẻ nhé!":"../../am-ai/ffc512c497c2.mp3"};

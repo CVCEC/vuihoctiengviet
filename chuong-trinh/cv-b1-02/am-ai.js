@@ -15,6 +15,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: giới thiệu gia đình và nói đồ
 "Kore|cái ba lô":"../../am-ai/5e2f0e655093.mp3",
 "Kore|cái kính":"../../am-ai/1aea3bc8069d.mp3",
 "Kore|cái túi":"../../am-ai/aa959cc43f2d.mp3",
+"Kore|Con mèo kia là của em gái tôi.":"../../am-ai/fc5ba6e99cf9.mp3",
 "Kore|con mèo":"../../am-ai/dc85554cdd72.mp3",
 "Kore|con chó":"../../am-ai/f7d69a942369.mp3",
 "Kore|con thỏ":"../../am-ai/22382cc4586e.mp3",

@@ -15,6 +15,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết tin nhắn lễ phép cho ông b�
 "Kore|Mấy giờ ông bà ngủ ạ?":"../../am-ai/d888cc499f6f.mp3",
 "Kore|Vâng, con ghé ạ.":"../../am-ai/d2aee8ec67bc.mp3",
 "Kore|Bà có khoẻ không ạ?":"../../am-ai/9e0668c49bb3.mp3",
+"Kore|Ông ơi, con nhớ ông lắm!":"../../am-ai/fb587bf5c0c5.mp3",
 "Kore|Bà ăn tối chưa ạ? Con vừa ăn xong.":"../../am-ai/b23a9011402b.mp3",
 "Kore|Con chúc bà ngủ ngon! Mai con gọi cho bà ạ.":"../../am-ai/0bcb8e6006b6.mp3",
 "Kore|Dạ, con ra ngay ạ!":"../../am-ai/9e7301621d74.mp3",

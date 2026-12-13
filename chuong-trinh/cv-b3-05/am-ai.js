@@ -14,6 +14,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt vé, đặt phòng và xử lý t
 "Kore|xe buýt":"../../am-ai/5d63e34940d1.mp3",
 "Kore|Nếu lỡ chuyến xe buýt cuối thì chúng ta gọi taxi nhé.":"../../am-ai/7289cdc1272d.mp3",
 "Kore|xe đạp":"../../am-ai/0e6e9968a1e7.mp3",
+"Kore|Nếu ngày mai trời đẹp thì chúng ta thuê thuyền đi vịnh Hạ Long.":"../../am-ai/f858978879c9.mp3",
 "Kore|cáp treo":"../../am-ai/c0fe708e596c.mp3",
 "Kore|thuyền":"../../am-ai/b546c985611e.mp3",
 "Kore|Nếu không còn vé giường nằm thì tôi mua vé ghế mềm.":"../../am-ai/990fd4d5b3e8.mp3",
@@ -49,4 +50,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt vé, đặt phòng và xử lý t
 "Kore|Nếu quý khách cần giúp đỡ thì xin liên hệ nhân viên mặc áo xanh ở cửa ra vào.":"../../am-ai/4655221ce75d.mp3",
 "Kore|Ga Hà Nội chúc quý khách một chuyến đi an toàn và vui vẻ.":"../../am-ai/3839401b7457.mp3",
 "Kore|Tàu Thống Nhất chạy từ Hà Nội đến Thành phố Hồ Chí Minh, đường dài hơn 1.700 km.":"../../am-ai/9210185870b4.mp3",
-"Kore|Đi tàu, bạn ngắm được đèo Hải Vân, biển miền Trung và những cánh đồng lúa.":"../../am-ai/403bfc077836.mp3"};
+"Kore|Đi tàu, bạn ngắm được đèo Hải Vân, biển miền Trung và những cánh đồng lúa.":"../../am-ai/403bfc077836.mp3",
+"Kore|Nếu có thời gian thì tôi sẽ đi tàu từ Bắc vào Nam.":"../../am-ai/fb92f3023d50.mp3"};

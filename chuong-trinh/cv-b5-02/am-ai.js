@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: giới thiệu bản thân khi phỏng vấn, nêu điểm mạnh kèm dẫn chứng.":"../../am-ai/a42ce90503eb.mp3",
+"Kore|Chính kinh nghiệm bán hàng đã dạy tôi cách lắng nghe khách.":"../../am-ai/f8a00c9aa004.mp3",
 "Kore|Đây chính là lý do tôi nộp đơn vào vị trí này.":"../../am-ai/d6174f135235.mp3",
 "Kore|Đến cả những khách hàng khó tính nhất cũng hài lòng với nhóm tôi.":"../../am-ai/f6f2dc3c33b1.mp3",
 "Kore|Tôi tin rằng chính ba năm làm ở khách sạn đã giúp tôi bình tĩnh trước áp lực.":"../../am-ai/677b1632e26e.mp3",
@@ -25,6 +26,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: giới thiệu bản thân khi phỏng v
 "Kore|Tôi dễ bắt chuyện với người lạ, nên khách hàng mới thường tìm đến tôi.":"../../am-ai/6c76fadd14a7.mp3",
 "Kore|Chính kinh nghiệm này đã giúp tôi tự tin hơn.":"../../am-ai/3c8d9aca9261.mp3",
 "Kore|Đây chính là lý do tôi nộp đơn.":"../../am-ai/932700fc6ec2.mp3",
+"Kore|Đến cả khách khó tính cũng hài lòng với chúng tôi.":"../../am-ai/fe7a0dc363e9.mp3",
 "Kore|Tôi đã từng quản lý một nhóm mười người.":"../../am-ai/b4c9ee0c06fa.mp3",
 "Kore|Thế mạnh của tôi chính là sự kiên nhẫn.":"../../am-ai/863782f61cf2.mp3",
 "Kore|Đến cả ngày nghỉ, anh ấy cũng đọc tài liệu.":"../../am-ai/9e1cb0eb6c90.mp3",

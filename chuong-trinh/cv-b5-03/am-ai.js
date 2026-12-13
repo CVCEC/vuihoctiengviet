@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Tôi đồng ý về mục tiêu. Tuy nhiên, thời hạn ba tuần hơi gấp.":"../../am-ai/407bdec5a11b.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: đồng ý, phản bác lịch sự và viết bản tóm tắt cuộc họp có lập luận nhiều chiều.":"../../am-ai/f87f21079dd5.mp3",
+"Kore|Tôi đồng ý về mục tiêu. Tuy nhiên, thời hạn ba tuần hơi gấp.":"../../am-ai/407bdec5a11b.mp3",
 "Kore|Quảng cáo trên mạng rẻ; mặt khác, nó giúp tiếp cận khách hàng trẻ.":"../../am-ai/b8855fd79afe.mp3",
 "Kore|Ngân sách có hạn, do đó chúng ta nên làm từng bước.":"../../am-ai/cc8358d9a79c.mp3",
 "Kore|Kế hoạch của chị rất chi tiết. Tuy nhiên, tôi lo rằng thời hạn hai tuần là quá ngắn.":"../../am-ai/1ec610961b43.mp3",
@@ -21,6 +22,7 @@ var AM_AI = {"Kore|Tôi đồng ý về mục tiêu. Tuy nhiên, thời hạn ba
 "Kore|đồng ý":"../../am-ai/29426b713500.mp3",
 "Kore|phản bác":"../../am-ai/2153a9b18fc6.mp3",
 "Kore|phân vân":"../../am-ai/dc484eb9e901.mp3",
+"Kore|Ý tưởng thì hay, nhưng tôi e rằng chúng ta chưa đủ người để làm.":"../../am-ai/fac789ca100b.mp3",
 "Kore|Để tôi suy nghĩ thêm, tôi chưa chắc phương án nào tốt hơn.":"../../am-ai/e36b79895e0b.mp3",
 "Kore|Tôi rất hiểu mong muốn của nhóm. Tuy nhiên, thời điểm này có lẽ chưa thích hợp.":"../../am-ai/ddf2d3bc112b.mp3",
 "Kore|Chị nói rất đúng, đây chính là điều tôi cũng muốn đề xuất.":"../../am-ai/b813120d82b6.mp3",

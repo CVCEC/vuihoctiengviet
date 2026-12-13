@@ -42,6 +42,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở c
 "Kore|Hàng này rẻ nhất chợ.":"../../am-ai/a54dcc29ae1a.mp3",
 "Kore|Cam có ngọt bằng quýt không?":"../../am-ai/5add23b73630.mp3",
 "Kore|Dưa hấu nặng hơn bưởi.":"../../am-ai/3bc13f3879e5.mp3",
+"Kore|Sạp này đông nhất chợ.":"../../am-ai/fe930b7f99c0.mp3",
 "Kore|Chuối rẻ bằng ổi.":"../../am-ai/5a9e42f4615f.mp3",
 "Kore|Hàng này có tươi hơn hàng kia không?":"../../am-ai/8c3253ff7cb9.mp3",
 "Kore|Em ơi, vào xem hàng đi em, trái cây mới về sáng nay nè!":"../../am-ai/32d8fe6d4dd3.mp3",

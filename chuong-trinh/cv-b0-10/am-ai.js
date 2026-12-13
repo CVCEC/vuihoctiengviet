@@ -3,6 +3,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: chào, giới thiệu mình và hỏi ch
 "Kore|Chào chị ạ, tôi là Sara.":"../../am-ai/98cf48f5120d.mp3",
 "Kore|Anh là người Huế à?":"../../am-ai/f44511575dfd.mp3",
 "Kore|Tôi không phải là quản lý.":"../../am-ai/29fa906f00c0.mp3",
+"Kore|Tôi là kế toán.":"../../am-ai/f987c88e68e4.mp3",
 "Kore|kế toán":"../../am-ai/12bf05dc73a4.mp3",
 "Kore|kỹ sư":"../../am-ai/7ea2d57d0596.mp3",
 "Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",

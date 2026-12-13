@@ -34,6 +34,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: chào hỏi, khen, nhận lời mời v�
 "Kore|Mời hai bác ăn cơm ạ.":"../../am-ai/b643fdbef72e.mp3",
 "Kore|Chủ nhật vừa rồi, tôi được chị Lan mời đến nhà bố mẹ chị ở Hà Nội chơi.":"../../am-ai/3f826115a432.mp3",
 "Kore|Tôi mua một giỏ hoa quả nhỏ làm quà, vì chị Lan dặn không cần quà to.":"../../am-ai/272567e8a452.mp3",
+"Kore|Đến cửa, tôi cởi giày rồi chào: “Cháu chào hai bác ạ.”":"../../am-ai/fed2bb3eb33b.mp3",
 "Kore|Bác trai cười: “Chào cháu, cháu vào nhà đi! Đi đường xa có mệt không?”":"../../am-ai/64eeb983b589.mp3",
 "Kore|Tôi đáp: “Dạ, không mệt ạ. Hai bác khoẻ chứ ạ?”":"../../am-ai/108bdd3a964d.mp3",
 "Kore|Bác gái mời tôi uống trà và nói: “Cháu đừng khách sáo nhé, cứ tự nhiên như ở nhà.”":"../../am-ai/5dc0ab73aaa5.mp3",

@@ -30,6 +30,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: kể lại một truyện ngắn bằng 
 "Kore|đám cưới":"../../am-ai/e0ed33692787.mp3",
 "Kore|đánh nhau":"../../am-ai/656701150344.mp3",
 "Kore|nước dâng":"../../am-ai/2314d786ba47.mp3",
+"Kore|Người em buồn vì cây khế bị chim ăn gần hết.":"../../am-ai/f8791bd3687d.mp3",
 "Kore|Cô Tấm được Bụt giúp nên có quần áo đẹp đi xem hội.":"../../am-ai/62e5588b83a8.mp3",
 "Kore|Hôm qua tôi được cô giáo khen vì kể chuyện hay.":"../../am-ai/961a64610c54.mp3",
 "Kore|Chiếc ví của anh ấy bị mất trên xe buýt.":"../../am-ai/93f0a2b2527c.mp3",

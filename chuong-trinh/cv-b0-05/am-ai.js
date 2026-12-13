@@ -24,6 +24,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đếm từ 0 đến 100 và đọc số
 "Kore|một trăm":"../../am-ai/23884ef79959.mp3",
 "Kore|mười":"../../am-ai/792ab76de961.mp3",
 "Kore|một":"../../am-ai/7e5166adc45d.mp3",
+"Kore|Mười bốn, mười lăm, mười sáu.":"../../am-ai/f933ce4b7daa.mp3",
 "Kore|Hai mươi, hai mươi mốt, hai mươi hai.":"../../am-ai/a95f2c347755.mp3",
 "Kore|Hai mươi, hai mươi một, hai mươi hai.":"../../am-ai/268809bebad4.mp3",
 "Kore|Ba mươi, bốn mươi, năm mươi.":"../../am-ai/6f477c17c40b.mp3",

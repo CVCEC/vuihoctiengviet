@@ -39,6 +39,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đọc hiểu một truyện ngắn kho�
 "Kore|Năm nay, Mai xin bà dạy cách làm.":"../../am-ai/e9dcc18ae273.mp3",
 "Kore|Bà đưa cho Mai một nải chuối chín, bảo bóc vỏ rồi cắt lát mỏng.":"../../am-ai/21d2cba71a12.mp3",
 "Kore|Hai bà cháu đổ bột vào khuôn, cho vào lò nướng.":"../../am-ai/ca7bf34f91fe.mp3",
+"Kore|Trong lúc chờ, bà kể ngày xưa ở quê không có lò, bà nướng bánh trên bếp than.":"../../am-ai/f9d689ba97f7.mp3",
 "Kore|Mai cắt bánh mời bà miếng đầu tiên.":"../../am-ai/973b93bb992a.mp3",
 "Kore|Bánh chuối nướng là món quà quê quen thuộc, nhất là ở miền Nam.":"../../am-ai/29a86effa194.mp3",
 "Kore|Nhiều món ăn gia đình được truyền từ bà, mẹ sang con cháu qua những lần nấu cùng nhau.":"../../am-ai/2bb23869f195.mp3",

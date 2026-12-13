@@ -3,6 +3,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi và trả lời câu “có … kh
 "Kore|Anh có xe máy không? – Có, tôi có.":"../../am-ai/717a20891934.mp3",
 "Kore|Chị có thích cà phê không? – Không, tôi không thích.":"../../am-ai/bb137ef5334c.mp3",
 "Kore|Phòng này có điều hoà không? – Có ạ.":"../../am-ai/58459c5b12a9.mp3",
+"Kore|Anh có xe máy không? – Có, tôi có xe máy.":"../../am-ai/f99227c23511.mp3",
 "Kore|xe máy":"../../am-ai/7ed7c2468578.mp3",
 "Kore|xe đạp":"../../am-ai/0e6e9968a1e7.mp3",
 "Kore|ô tô":"../../am-ai/3fee1f65097a.mp3",

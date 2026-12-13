@@ -16,6 +16,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: miêu tả cảnh vật, âm thanh cho s
 "Kore|Cuối tuần, phố đi bộ đông vui, nhộn nhịp.":"../../am-ai/0e05daf3025f.mp3",
 "Kore|Từ trong bếp, mùi bánh bay ra thoang thoảng.":"../../am-ai/49e36c05fa8e.mp3",
 "Kore|Nước chảy róc rách bên chân cầu tre.":"../../am-ai/5e8fb5090ff6.mp3",
+"Kore|suối, nước chảy":"../../am-ai/fbc86de59087.mp3",
 "Kore|đèn lồng":"../../am-ai/2a280ad26e58.mp3",
 "Kore|phiên chợ":"../../am-ai/55dbf4dec445.mp3",
 "Kore|Đèn lồng lung linh dọc hai bờ sông Hoài.":"../../am-ai/52d814496c81.mp3",

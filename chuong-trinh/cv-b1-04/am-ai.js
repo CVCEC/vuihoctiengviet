@@ -22,6 +22,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá tiền, giờ giấc, số l�
 "Kore|Một ly cà phê sữa giá hai mươi lăm nghìn.":"../../am-ai/8b56f29c75f1.mp3",
 "Kore|hai mươi lăm nghìn":"../../am-ai/6aa18433fca3.mp3",
 "Kore|mười lăm nghìn":"../../am-ai/ee6d7d8199fa.mp3",
+"Kore|năm mươi hai nghìn":"../../am-ai/f91d0bd9a8bb.mp3",
 "Kore|Con gái tôi năm nay sáu tuổi.":"../../am-ai/772c4ea3b187.mp3",
 "Kore|bảy tuổi":"../../am-ai/763c90cb138f.mp3",
 "Kore|chín tuổi":"../../am-ai/8613922ee597.mp3",
@@ -44,6 +45,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá tiền, giờ giấc, số l�
 "Kore|Cho tôi hai vé đi Huế nhé.":"../../am-ai/baba8ea2a445.mp3",
 "Kore|Một ly trà đá bao nhiêu tiền?":"../../am-ai/496f7b19cc8a.mp3",
 "Kore|Hôm nay là thứ mấy?":"../../am-ai/1d697e4fc0ae.mp3",
+"Kore|Xin chào quý khách, đây là phòng vé của bến xe Sao Mai.":"../../am-ai/fe81fb7a3e22.mp3",
 "Kore|Mỗi ngày có bốn chuyến xe đi Hạ Long.":"../../am-ai/db1423a8b97f.mp3",
 "Kore|Xe chạy lúc sáu giờ sáng, tám giờ rưỡi, mười một giờ và hai giờ chiều.":"../../am-ai/d25fcf05870e.mp3",
 "Kore|Đi Hạ Long mất khoảng ba tiếng.":"../../am-ai/606c6c76e036.mp3",
@@ -59,4 +61,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá tiền, giờ giấc, số l�
 "Kore|Cho tôi hai vé chuyến tám giờ rưỡi nhé.":"../../am-ai/6ef8c38560f6.mp3",
 "Kore|Cảm ơn chị.":"../../am-ai/7f6c03478f89.mp3",
 "Kore|Tiền Việt Nam là đồng. Giá thường nói bằng nghìn: hai mươi nghìn, một trăm nghìn.":"../../am-ai/38ee7d3e4b7d.mp3",
+"Kore|Miền Bắc nói “nghìn”, miền Nam nói “ngàn”.":"../../am-ai/fac9b8967ecf.mp3",
 "Kore|Cái này bao nhiêu tiền ạ?":"../../am-ai/ae991a112d6e.mp3"};

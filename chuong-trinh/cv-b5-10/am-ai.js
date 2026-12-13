@@ -14,6 +14,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: bàn luận một vấn đề bằng ti�
 "Kore|Theo tôi, chính gia đình là nơi đầu tiên dạy tiếng mẹ đẻ.":"../../am-ai/37e7b563f25f.mp3",
 "Kore|Tuy nhiên, có ý kiến cho rằng cộng đồng cũng rất quan trọng.":"../../am-ai/98c854eed319.mp3",
 "Kore|Lớp học cuối tuần được hội người Việt tổ chức từ năm 1985.":"../../am-ai/0977260aa9ba.mp3",
+"Kore|Đến cả những người mới học cũng tham gia buổi đọc thơ.":"../../am-ai/ffff14baf963.mp3",
 "Kore|Do đó, tôi đề xuất mở thêm câu lạc bộ đọc sách.":"../../am-ai/d2c8636d2c64.mp3",
 "Kore|Giữ tiếng cần kiên nhẫn, đúng là mưa dầm thấm lâu.":"../../am-ai/b6851b9a7b33.mp3",
 "Kore|Kính gửi Ban điều hành, tôi trân trọng đề nghị mở thêm một lớp tiếng Việt buổi tối.":"../../am-ai/087068e1e0d6.mp3",

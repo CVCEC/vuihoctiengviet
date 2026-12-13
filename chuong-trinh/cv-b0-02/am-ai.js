@@ -1,6 +1,8 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: nghe sáu thanh và đánh vần tên của mình.":"../../am-ai/143cb83292ee.mp3",
+"Kore|Tên tôi là Lan: lờ, a, nờ, Lan.":"../../am-ai/f89f7dd6aecb.mp3",
 "Kore|Hà: hờ, a, ha, huyền, Hà.":"../../am-ai/9886b46a06bc.mp3",
+"Kore|Dạ, em tên là Mai ạ.":"../../am-ai/faa94995c288.mp3",
 "Kore|cà":"../../am-ai/5d470255ee88.mp3",
 "Kore|ca":"../../am-ai/f1e07156d6bf.mp3",
 "Kore|cá":"../../am-ai/ced9ee0b7369.mp3",
@@ -32,6 +34,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: nghe sáu thanh và đánh vần tên c�
 "Kore|Chữ “mã” có dấu ngã.":"../../am-ai/6fd32d463836.mp3",
 "Kore|Tên tôi là Lan.":"../../am-ai/b44ff2660957.mp3",
 "Kore|Dạ, tôi tên là Nam ạ.":"../../am-ai/61e6e61b1bc1.mp3",
+"Kore|Chữ này có dấu sắc.":"../../am-ai/fd9153f5e1e5.mp3",
 "Kore|Tôi đánh vần tên tôi.":"../../am-ai/839ea66e74ca.mp3",
 "Kore|Dạ, vâng ạ.":"../../am-ai/b5af7572e18a.mp3",
 "Kore|Em chào cô ạ.":"../../am-ai/1f2f4c8fa083.mp3",
@@ -50,4 +53,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: nghe sáu thanh và đánh vần tên c�
 "Kore|Chị Lan đánh vần: lờ, a, nờ, Lan.":"../../am-ai/7e20334a7106.mp3",
 "Kore|Các bạn giỏi lắm!":"../../am-ai/50e2cc6d94a9.mp3",
 "Kore|Tiếng Việt có sáu thanh. Đổi thanh là đổi nghĩa.":"../../am-ai/9808b5022f95.mp3",
+"Kore|Ma, mà, má, mả, mã, mạ là sáu từ khác nhau.":"../../am-ai/fca29f177ba7.mp3",
 "Kore|Bà Ba bán bánh bò.":"../../am-ai/be50f1bbc112.mp3"};

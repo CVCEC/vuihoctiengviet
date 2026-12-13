@@ -42,6 +42,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đọc bài báo và nêu lợi, hại c
 "Kore|Anh Dũng: Không, cấm thì không được.":"../../am-ai/9a1c19c4e77b.mp3",
 "Kore|Gia đình tôi đã thống nhất là không dùng điện thoại trong bữa cơm và sau mười giờ tối.":"../../am-ai/bbe6b5b9ac89.mp3",
 "Kore|Chị Mai: Tôi đồng ý với anh Dũng, quan trọng là biết dùng có giới hạn.":"../../am-ai/ac7892153cfa.mp3",
+"Kore|Mạng xã hội giống như con dao, dùng đúng thì có ích, dùng sai thì có hại.":"../../am-ai/fc18dcd22f6b.mp3",
 "Kore|Phóng viên: Xin cảm ơn hai anh chị đã chia sẻ.":"../../am-ai/598066448c57.mp3",
 "Kore|Chữ Quốc ngữ viết bằng chữ cái La-tinh, có thêm dấu thanh và các chữ ă, â, đ, ê, ô, ơ, ư.":"../../am-ai/afc2afb3a2bc.mp3",
 "Kore|Từ trang giấy viết tay, ngày nay chữ Quốc ngữ có mặt trên bàn phím điện thoại và máy tính.":"../../am-ai/79419ccc78f4.mp3",

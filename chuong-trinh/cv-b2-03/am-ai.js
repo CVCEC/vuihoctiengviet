@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Tôi uống cà phê trước khi đi làm.":"../../am-ai/2f6d75688081.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: kể một ngày của mình theo thứ tự.":"../../am-ai/fd37e63eb640.mp3",
+"Kore|Tôi uống cà phê trước khi đi làm.":"../../am-ai/2f6d75688081.mp3",
 "Kore|Sau khi ăn tối, tôi đọc sách.":"../../am-ai/6dd841668459.mp3",
 "Kore|Tôi thường tắm trước khi đi ngủ.":"../../am-ai/593d7665f079.mp3",
 "Kore|Tôi đánh răng trước khi ăn sáng.":"../../am-ai/8cc07ed4d9b4.mp3",
@@ -47,6 +48,7 @@ var AM_AI = {"Kore|Tôi uống cà phê trước khi đi làm.":"../../am-ai/2f6
 "Kore|Bảy giờ rưỡi, tôi đưa con đến trường rồi đi làm.":"../../am-ai/c61a9a71d193.mp3",
 "Kore|Buổi trưa tôi ăn cơm ở gần công ty, sau đó nghỉ khoảng hai mươi phút.":"../../am-ai/f82cc14806ff.mp3",
 "Kore|Tôi tan làm lúc năm giờ chiều.":"../../am-ai/5f98c721c722.mp3",
+"Kore|Trước khi về nhà, tôi thường ghé chợ mua rau và hoa quả.":"../../am-ai/fbf87229dbc8.mp3",
 "Kore|Sau khi ăn tối, cả nhà cùng xem ti vi hoặc đi dạo.":"../../am-ai/c4c1b6c77b02.mp3",
 "Kore|Trước khi đi ngủ, tôi đọc sách khoảng nửa tiếng.":"../../am-ai/89061a01d618.mp3",
 "Kore|Tôi đi ngủ lúc mười một giờ.":"../../am-ai/0cc2ae7d08d6.mp3",
