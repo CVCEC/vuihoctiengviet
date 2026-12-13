@@ -1,6 +1,6 @@
-# Cài đặt cho lần chạy giọng đọc AI (robot chỉ chạy tay – xem tools/giong_ai.py)
-# Robot giọng AI đã tắt chạy tự động từ 13-12-2026 (CVCEC: không tạo thêm giọng AI; giọng chuẩn do người thật thu).
-# Đổi sang giọng nhân bản Vbee: thêm dòng MAY=vbee (cần secret VBEE_APP_ID, VBEE_TOKEN).
-GIONG_VUNG=bac
-LO=20
-TOI_DA_LUOT=30
+# Cài đặt cho robot giọng đọc VieNeu-TTS (tools/giong_vieneu.py, .github/workflows/giong-ai.yml) – CVCEC 13-12-2026.
+# Mọi câu của Chương trình CVCEC là câu bài → giọng "Ngọc Huyền" (không có lời Trâu Con trong góc này).
+# Khoá câu vẫn là "Kore|câu" (CV.GIONG) để giữ tên tệp am-ai/<mã>.mp3; chỉ ghi đè tiếng.
+TEN_GOC=Tiếng Việt theo bậc – Chương trình CVCEC
+THU_MUC=am-ai
+# Lượt thay đã chạy xong (13-12-2026), dòng TAO_LAI=1 đã xoá.

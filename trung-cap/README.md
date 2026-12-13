@@ -14,7 +14,7 @@ Phần thứ ba của Lộ trình 15+, cạnh Vui học tiếng Việt Quyển 1
 - Mọi văn bản đọc, hội thoại, bài mẫu do CVCEC tự viết; không chép slide hay văn bản có tác giả trong tài liệu tập huấn.
 - Mã bài gửi lên cổng: `tc-bNN` (Bậc 3–4), `cc-bNN` (Bậc 5). Khi được duyệt, thêm nhãn vào `TTV_LO_TRINH.nhanBai.vuihoc` (mau-chung) và tên dễ đọc vào `TEN_LUAT` của `lo-trinh/index.html` (cổng).
 - Sao lưu trên máy: khoá mới `vhtv:tc:<mã bài>`. Bài viết không được lưu.
-- Âm thanh: `TTV.phat({ tep, chu })`; tệp đặt ở `bai-NN/audio/`. Khi bài được duyệt, thêm câu vào danh sách của robot giọng đọc AI (giọng Kore).
+- Âm thanh: `TTV.phat({ tep, chu })`; tệp đặt ở `bai-NN/audio/`. Khi bài được duyệt, thêm câu vào danh sách của robot giọng đọc VieNeu-TTS (giọng Ngọc Huyền).
 - Lời hướng dẫn tiếng Anh giảm dần: Bậc 3 chỉ có nút EN ở phần Từ ngữ; Bậc 4–5 không có tiếng Anh.
 
 ## Khung bài đề xuất (28 bài)
