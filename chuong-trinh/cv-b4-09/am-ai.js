@@ -1,9 +1,11 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: viết bài rõ ràng, chi tiết, giải thích quan điểm của mình.":"../../am-ai/2e0a661ea948.mp3",
 "Kore|Chẳng hạn, một người đọc mỗi ngày có thể đọc hết hơn mười cuốn sách một năm.":"../../am-ai/0069afde2a81.mp3",
+"Kore|Có người cho rằng đọc sách tốn thời gian. Tuy nhiên, hai mươi phút không phải là nhiều.":"../../am-ai/c6f785187232.mp3",
 "Kore|Đường phố ngày càng đông xe. Theo tôi, thành phố nên có thêm làn đường cho xe đạp.":"../../am-ai/104bab95b460.mp3",
 "Kore|Đi xe đạp tốt cho sức khoẻ. Chẳng hạn, đạp xe ba mươi phút mỗi ngày giúp tim khoẻ hơn.":"../../am-ai/071234b919c1.mp3",
 "Kore|Có người cho rằng đi xe đạp vào mùa hè rất nóng. Tuy nhiên, nếu trồng thêm cây hai bên đường thì vấn đề này sẽ giảm.":"../../am-ai/4f4a94ceb626.mp3",
+"Kore|Thứ nhất, xe đạp tốt cho sức khoẻ. Thứ hai, xe đạp giúp giảm tắc đường.":"../../am-ai/bee10f8bd696.mp3",
 "Kore|Xe đạp có nhiều lợi ích cho người dân và thành phố. Vì vậy, chính quyền nên đầu tư cho làn xe đạp.":"../../am-ai/4cf151a7ef79.mp3",
 "Kore|Theo tôi, học trực tuyến rất tiện lợi.":"../../am-ai/a44213403e6b.mp3",
 "Kore|Thứ nhất, người học tiết kiệm được thời gian đi lại.":"../../am-ai/00165594fa99.mp3",
@@ -18,6 +20,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết bài rõ ràng, chi tiết, giả
 "Kore|Có người nói vườn rau tốn công. Tuy nhiên, học sinh học được nhiều điều.":"../../am-ai/5235cef0d2f3.mp3",
 "Kore|Tóm lại, vườn rau trường học mang lại nhiều lợi ích.":"../../am-ai/1ea2e6dd5dad.mp3",
 "Kore|Theo tôi, ai cũng nên biết bơi.":"../../am-ai/8afdc8665607.mp3",
+"Kore|Người dẫn: Hôm nay chúng ta bàn về chủ đề: học trực tuyến hay học ở lớp tốt hơn? Mời anh Hùng.":"../../am-ai/c9268a6e4eb1.mp3",
 "Kore|Hùng: Theo tôi, học trực tuyến tốt hơn. Thứ nhất, người học không mất thời gian đi lại.":"../../am-ai/91a9a1be292f.mp3",
 "Kore|Ở thành phố lớn, nhiều người mất cả tiếng đồng hồ mỗi ngày vì tắc đường.":"../../am-ai/72594160a119.mp3",
 "Kore|Thứ hai, học trực tuyến không những rẻ hơn mà còn cho phép xem lại bài giảng nhiều lần.":"../../am-ai/6b46ffc1a8de.mp3",
@@ -25,7 +28,10 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết bài rõ ràng, chi tiết, giả
 "Kore|Người dẫn: Cảm ơn anh Hùng. Còn chị Emma thì sao?":"../../am-ai/1a1f1e717d67.mp3",
 "Kore|Emma: Tôi hiểu ý anh Hùng. Tuy nhiên, tôi cho rằng học ở lớp vẫn hiệu quả hơn, nhất là khi học ngoại ngữ.":"../../am-ai/1f0f620057df.mp3",
 "Kore|Khi tôi phát âm sai, cô giáo sửa ngay, nhìn khẩu hình là tôi hiểu.":"../../am-ai/452532c77acb.mp3",
+"Kore|Giờ ra chơi, chúng tôi còn trò chuyện bằng tiếng Việt với nhau, rất vui và tự nhiên.":"../../am-ai/cc6b086f35e5.mp3",
 "Kore|Ngoài ra, đến lớp giúp tôi giữ kỷ luật. Ở nhà, tôi dễ bị điện thoại làm mất tập trung.":"../../am-ai/69a293028dc4.mp3",
+"Kore|Có người nói đến lớp tốn thời gian. Nhưng với tôi, thời gian đi lại là lúc tôi nghe lại bài.":"../../am-ai/c0ce319abe13.mp3",
 "Kore|Người dẫn: Hai ý kiến đều có lí. Có lẽ học kết hợp, vừa trực tuyến vừa ở lớp, là cách hay nhất.":"../../am-ai/6eca478be049.mp3",
 "Kore|Văn Miếu ở Hà Nội được xây năm 1070; năm 1076, Quốc Tử Giám được lập, được xem là trường đại học đầu tiên của Việt Nam.":"../../am-ai/9b52b2ac4c5b.mp3",
-"Kore|Trong Văn Miếu có 82 tấm bia khắc tên những người đỗ tiến sĩ ngày xưa, đặt trên lưng rùa đá.":"../../am-ai/8215e8fa1feb.mp3"};
+"Kore|Trong Văn Miếu có 82 tấm bia khắc tên những người đỗ tiến sĩ ngày xưa, đặt trên lưng rùa đá.":"../../am-ai/8215e8fa1feb.mp3",
+"Kore|Mùa thi, nhiều học sinh đến đây cầu may và tìm cảm hứng học tập.":"../../am-ai/c510a8bedf51.mp3"};

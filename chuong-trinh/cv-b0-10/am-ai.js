@@ -31,6 +31,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: chào, giới thiệu mình và hỏi ch
 "Kore|Chị làm việc ở phòng nào?":"../../am-ai/3341b32a8eea.mp3",
 "Kore|Rất vui được làm việc với anh.":"../../am-ai/7613a0570bc8.mp3",
 "Kore|Phòng họp ở đâu ạ?":"../../am-ai/00d944e72d7f.mp3",
+"Kore|Chào cả phòng.":"../../am-ai/bf8c6548a574.mp3",
 "Kore|Hôm nay phòng mình có một đồng nghiệp mới.":"../../am-ai/6e27d526cf80.mp3",
 "Kore|Đây là anh Daniel.":"../../am-ai/134c5a824843.mp3",
 "Kore|Anh Daniel là người Úc.":"../../am-ai/408e64ac610b.mp3",

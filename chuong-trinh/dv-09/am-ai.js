@@ -1,5 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Mình vừa có một kỳ nghỉ rất vui.":"../../am-ai/16d3fef0c414.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: viết một bức thư ngắn 5–6 câu cho một người bạn.":"../../am-ai/bc452d83ea5e.mp3",
+"Kore|Thảo thân mến, dạo này bạn có khoẻ không?":"../../am-ai/beffed01f16f.mp3",
+"Kore|Mình vừa có một kỳ nghỉ rất vui.":"../../am-ai/16d3fef0c414.mp3",
 "Kore|Mong sớm nhận được thư của bạn.":"../../am-ai/a5086dd4139b.mp3",
 "Kore|dạo này":"../../am-ai/9682780f8566.mp3",
 "Kore|kỳ nghỉ":"../../am-ai/8e551949684e.mp3",
@@ -11,6 +13,7 @@ var AM_AI = {"Kore|Mình vừa có một kỳ nghỉ rất vui.":"../../am-ai/16
 "Kore|Thảo thân mến,":"../../am-ai/24b70a40de1d.mp3",
 "Kore|Mình xin lỗi vì lâu rồi mới viết thư cho bạn.":"../../am-ai/2036161dcbaa.mp3",
 "Kore|Tháng trước, mình đã vào đội bóng rổ của trường.":"../../am-ai/1d956a1fcf0a.mp3",
+"Kore|Tháng trước, mình vào đội bóng rổ của trường.":"../../am-ai/d01bb7c8ccfe.mp3",
 "Kore|Bạn nhớ kể cho mình nghe về trường mới nhé.":"../../am-ai/9a8ee280310e.mp3",
 "Kore|Mình mong sớm nhận được thư của bạn.":"../../am-ai/6c209865d904.mp3",
 "Kore|Bạn thân của Thảo,":"../../am-ai/251ffcc68dcc.mp3",

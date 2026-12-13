@@ -6,6 +6,9 @@ var AM_AI = {"Kore|Hôm nay tôi học: nghĩa thường gặp của một số 
 "Kore|Công cha như núi Thái Sơn.":"../../am-ai/16014bbbc8f0.mp3",
 "Kore|núi":"../../am-ai/42d9b95680bf.mp3",
 "Kore|biển":"../../am-ai/43815def114e.mp3",
+"Kore|cây":"../../am-ai/c409d68fc184.mp3",
+"Kore|Nghĩa mẹ như nước trong nguồn chảy ra.":"../../am-ai/c69b689c08ff.mp3",
+"Kore|lửa":"../../am-ai/d62630484d65.mp3",
 "Kore|nước nguồn":"../../am-ai/12287ff964fa.mp3",
 "Kore|mắt":"../../am-ai/509e9ef44911.mp3",
 "Kore|tay chân":"../../am-ai/b7720c2781d9.mp3",
@@ -20,6 +23,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: nghĩa thường gặp của một số 
 "Kore|láng giềng":"../../am-ai/4c5b73a6b4df.mp3",
 "Kore|trường học":"../../am-ai/989980952fd0.mp3",
 "Kore|cửa hàng":"../../am-ai/25f7dfd0c349.mp3",
+"Kore|Núi Thái Sơn rất cao, nên người xưa so công cha với núi.":"../../am-ai/c2f735527462.mp3",
 "Kore|Vì vợ chồng đồng lòng nên việc khó đến đâu cũng làm được.":"../../am-ai/6f0a53a45ca8.mp3",
 "Kore|Tôi rất thích câu “Ăn quả nhớ kẻ trồng cây” vì nó nhắc tôi biết ơn thầy cô.":"../../am-ai/9cbba0711aba.mp3",
 "Kore|Vì tay chân cùng một cơ thể nên anh em phải giúp nhau.":"../../am-ai/8b568ec8b284.mp3",
@@ -36,4 +40,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: nghĩa thường gặp của một số 
 "Kore|Câu này không có nghĩa là bán anh em thật.":"../../am-ai/57d54eedc2e2.mp3",
 "Kore|Nó muốn nói khi cần giúp gấp, hàng xóm ở gần giúp được nhanh hơn người thân ở xa.":"../../am-ai/7dc1b8b5a0c8.mp3",
 "Kore|Về nhà, các bạn thử hỏi người thân xem họ thích câu nào nhất nhé.":"../../am-ai/4961ce09c4b3.mp3",
-"Kore|Câu ca dao đầy đủ có bốn dòng, nhắc con cái nhớ ơn cha mẹ.":"../../am-ai/67b243555e15.mp3"};
+"Kore|Câu ca dao đầy đủ có bốn dòng, nhắc con cái nhớ ơn cha mẹ.":"../../am-ai/67b243555e15.mp3",
+"Kore|Nhiều bà, nhiều mẹ dùng câu ca dao này để hát ru con.":"../../am-ai/c1a09205a2ec.mp3"};

@@ -1,7 +1,9 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: bàn luận một vấn đề bằng tiếng Việt, có dẫn chứng và phản biện.":"../../am-ai/09fed732a15b.mp3",
+"Kore|Tuy nhiên, có ý kiến cho rằng nhà trường và cộng đồng cũng đóng vai trò quan trọng.":"../../am-ai/c180485157d3.mp3",
 "Kore|Mở đầu buổi toạ đàm: Kính thưa quý vị đại biểu, tôi xin phát biểu ý kiến.":"../../am-ai/2df0a4f94387.mp3",
 "Kore|Lớp tiếng Việt đầu tiên của hội được mở vào năm 1985.":"../../am-ai/7b8fdf3b1b3b.mp3",
+"Kore|Theo cô Thu, chính gia đình là nơi đầu tiên dạy trẻ nói tiếng Việt.":"../../am-ai/c1558d2fb973.mp3",
 "Kore|Bài hát dễ thuộc: đến cả người mới học vài tháng cũng hát được bài dân ca này.":"../../am-ai/10620f4883ca.mp3",
 "Kore|Nhiều bạn trẻ nghe hiểu tiếng Việt khá tốt. Tuy nhiên, không ít bạn vẫn ngại nói.":"../../am-ai/a96c5ab8a3f6.mp3",
 "Kore|Giữ tiếng cần thời gian và sự kiên nhẫn, đúng là mưa dầm thấm lâu.":"../../am-ai/0042e04945a4.mp3",
@@ -10,6 +12,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: bàn luận một vấn đề bằng ti�
 "Kore|Theo tôi, chính gia đình là nơi đầu tiên dạy tiếng mẹ đẻ.":"../../am-ai/37e7b563f25f.mp3",
 "Kore|Tuy nhiên, có ý kiến cho rằng cộng đồng cũng rất quan trọng.":"../../am-ai/98c854eed319.mp3",
 "Kore|Lớp học cuối tuần được hội người Việt tổ chức từ năm 1985.":"../../am-ai/0977260aa9ba.mp3",
+"Kore|Do đó, tôi đề xuất mở thêm câu lạc bộ đọc sách.":"../../am-ai/d2c8636d2c64.mp3",
 "Kore|Giữ tiếng cần kiên nhẫn, đúng là mưa dầm thấm lâu.":"../../am-ai/b6851b9a7b33.mp3",
 "Kore|Kính gửi Ban điều hành, tôi trân trọng đề nghị mở thêm một lớp tiếng Việt buổi tối.":"../../am-ai/087068e1e0d6.mp3",
 "Kore|xưng hô trang trọng":"../../am-ai/814e12a7a5d8.mp3",
@@ -18,6 +21,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: bàn luận một vấn đề bằng ti�
 "Kore|Ngôi trường được xây dựng vào năm 1908 và do người dân trong làng góp tiền.":"../../am-ai/a09bbd8d0ded.mp3",
 "Kore|nhấn mạnh":"../../am-ai/02b0d22ac9a0.mp3",
 "Kore|bị động trang trọng":"../../am-ai/8051b4fba5cf.mp3",
+"Kore|Chính những buổi kể chuyện trước giờ ngủ đã giúp tôi yêu tiếng Việt.":"../../am-ai/cb53b42e83ab.mp3",
 "Kore|văn viết":"../../am-ai/2d1158d4fc7f.mp3",
 "Kore|Học trực tuyến tiết kiệm thời gian. Mặt khác, người học có thể nghe lại bài nhiều lần.":"../../am-ai/9986bb8b7e05.mp3",
 "Kore|Sau mười năm, câu lạc bộ đã thay da đổi thịt, từ năm hội viên lên hơn hai trăm.":"../../am-ai/61f0e3b29681.mp3",
@@ -33,7 +37,10 @@ var AM_AI = {"Kore|Hôm nay tôi học: bàn luận một vấn đề bằng ti�
 "Kore|Do đó, anh đề xuất các câu lạc bộ trò chuyện, nơi mọi người được nói thoải mái mà không bị chê cười.":"../../am-ai/1d97e88b2cc6.mp3",
 "Kore|Khách mời thứ ba là chị Hạnh, một phụ huynh có hai con đang học tiểu học.":"../../am-ai/19962aab71f5.mp3",
 "Kore|Chị Hạnh thừa nhận rằng con chị thích xem phim bằng tiếng Anh hơn, nên giữ tiếng không hề dễ.":"../../am-ai/5854d7c41d44.mp3",
+"Kore|Mặt khác, chị thấy các con rất hào hứng khi được nấu món Việt và hát bài hát Việt cùng bạn bè.":"../../am-ai/d43b12e0232a.mp3",
 "Kore|Cả ba khách mời đều đồng ý rằng tiếng Việt cần được học qua niềm vui và văn hoá, chứ không chỉ qua sách vở.":"../../am-ai/aefe234f79ba.mp3",
+"Kore|Xin cảm ơn ba vị khách mời và cảm ơn quý thính giả đã đồng hành cùng chương trình.":"../../am-ai/c480dba77f52.mp3",
 "Kore|Tuy nhiên, có ý kiến cho rằng học qua bài hát không giúp người học viết đúng chính tả.":"../../am-ai/424280856672.mp3",
 "Kore|Tôi đồng ý một phần, vì vậy các buổi sinh hoạt nên kết hợp hát, đọc và viết.":"../../am-ai/29487debe296.mp3",
-"Kore|Do đó, tôi đề xuất mỗi tháng tổ chức một buổi văn hoá Việt, đúng là mưa dầm thấm lâu.":"../../am-ai/afe18763c7f5.mp3"};
+"Kore|Do đó, tôi đề xuất mỗi tháng tổ chức một buổi văn hoá Việt, đúng là mưa dầm thấm lâu.":"../../am-ai/afe18763c7f5.mp3",
+"Kore|Chúc mừng các bạn đã hoàn thành Bậc 5 của Chương trình CVCEC – tham chiếu Khung năng lực tiếng Việt, không phải chứng chỉ.":"../../am-ai/c80ba624f84d.mp3"};

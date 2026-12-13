@@ -2,6 +2,7 @@
 var AM_AI = {"Kore|Hôm nay tôi học: nghe sáu thanh và đánh vần tên của mình.":"../../am-ai/143cb83292ee.mp3",
 "Kore|Hà: hờ, a, ha, huyền, Hà.":"../../am-ai/9886b46a06bc.mp3",
 "Kore|cà":"../../am-ai/5d470255ee88.mp3",
+"Kore|cá":"../../am-ai/ced9ee0b7369.mp3",
 "Kore|bố":"../../am-ai/6f862f6f4a27.mp3",
 "Kore|bô":"../../am-ai/96fb8b704512.mp3",
 "Kore|phở":"../../am-ai/20cfeb8f3d8e.mp3",
@@ -36,9 +37,12 @@ var AM_AI = {"Kore|Hôm nay tôi học: nghe sáu thanh và đánh vần tên c�
 "Kore|Thanh huyền: mà. Giọng đi xuống.":"../../am-ai/b6290a6383d7.mp3",
 "Kore|Thanh sắc: má. Giọng đi lên.":"../../am-ai/31682573d8e1.mp3",
 "Kore|Thanh hỏi: mả. Giọng xuống rồi lên.":"../../am-ai/05f40f9a0d00.mp3",
+"Kore|Thanh ngã: mã. Giọng lên, gãy ở giữa.":"../../am-ai/d160ea13d540.mp3",
 "Kore|Thanh nặng: mạ. Giọng thấp và nặng.":"../../am-ai/a12ae25e50eb.mp3",
 "Kore|Bây giờ chúng ta đánh vần tên.":"../../am-ai/1975fcff66df.mp3",
+"Kore|Tên cô là Hà: hờ, a, ha, huyền, Hà.":"../../am-ai/d73339567af8.mp3",
 "Kore|Anh Tom đánh vần":"../../am-ai/1f6fab0d068e.mp3",
 "Kore|Chị Lan đánh vần: lờ, a, nờ, Lan.":"../../am-ai/7e20334a7106.mp3",
 "Kore|Các bạn giỏi lắm!":"../../am-ai/50e2cc6d94a9.mp3",
-"Kore|Tiếng Việt có sáu thanh. Đổi thanh là đổi nghĩa.":"../../am-ai/9808b5022f95.mp3"};
+"Kore|Tiếng Việt có sáu thanh. Đổi thanh là đổi nghĩa.":"../../am-ai/9808b5022f95.mp3",
+"Kore|Bà Ba bán bánh bò.":"../../am-ai/be50f1bbc112.mp3"};

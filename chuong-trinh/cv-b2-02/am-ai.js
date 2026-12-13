@@ -11,6 +11,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở c
 "Kore|Cam bốn mươi nghìn một cân.":"../../am-ai/0207b411adb5.mp3",
 "Kore|14.000 đồng":"../../am-ai/b429e630f053.mp3",
 "Kore|40.000 đồng":"../../am-ai/37ca94a2abeb.mp3",
+"Kore|Ở sạp này, xoài rẻ nhất.":"../../am-ai/bfe9c23a1fe7.mp3",
 "Kore|nho":"../../am-ai/63ce2b7372f3.mp3",
 "Kore|dứa":"../../am-ai/1c1fabfeff08.mp3",
 "Kore|Chị ơi, cho em hai cân cam.":"../../am-ai/a9d7609af5bc.mp3",
@@ -20,6 +21,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở c
 "Kore|19.000 đồng":"../../am-ai/9d1b9b9b0031.mp3",
 "Kore|900.000 đồng":"../../am-ai/6413a125fc76.mp3",
 "Kore|90.000 đồng":"../../am-ai/41fd2c1db766.mp3",
+"Kore|Quả dưa hấu to nhất sạp.":"../../am-ai/c65823d3c840.mp3",
 "Kore|chanh":"../../am-ai/8dfa6e9a4da6.mp3",
 "Kore|lê":"../../am-ai/b74a998fa14e.mp3",
 "Kore|Cho em nửa cân thịt bò.":"../../am-ai/18337db7b52d.mp3",
@@ -46,6 +48,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá, so sánh và mua đồ ở c
 "Kore|Bơ hôm nay hết rồi em, mai mới có.":"../../am-ai/92b7824c8bbd.mp3",
 "Kore|Em mua hai ký cam thì chị bớt cho năm nghìn.":"../../am-ai/6b1a5a0d1a18.mp3",
 "Kore|Hôm nay chợ đông, em mua sớm thì hàng còn tươi.":"../../am-ai/2f1a10c98450.mp3",
+"Kore|Em lấy gì, chị lựa cho trái ngon nhất nha!":"../../am-ai/bd14bf80aa71.mp3",
 "Kore|Chợ nổi Cái Răng ở Cần Thơ họp trên sông từ sáng sớm.":"../../am-ai/a1013960eba5.mp3",
 "Kore|Mỗi ghe treo hàng lên “cây bẹo” để khách nhìn từ xa.":"../../am-ai/68499d5a9cb0.mp3",
 "Kore|Chị ơi, xoài bao nhiêu tiền một ký?":"../../am-ai/8c5b70527b2c.mp3"};

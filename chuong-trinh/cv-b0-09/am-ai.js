@@ -16,6 +16,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: những câu thường dùng trong lớp
 "Kore|viết":"../../am-ai/33d772384cfd.mp3",
 "Kore|nói":"../../am-ai/2eff296847fa.mp3",
 "Kore|Các bạn viết vào vở.":"../../am-ai/27ffd1ffc29c.mp3",
+"Kore|đọc":"../../am-ai/d24a08010cdc.mp3",
 "Kore|“Thank you” tiếng Việt là gì ạ?":"../../am-ai/1baddb3b1144.mp3",
 "Kore|Xin lỗi cô, em không hiểu ạ.":"../../am-ai/25baf7f39fa9.mp3",
 "Kore|Cô ơi, “ăn” tiếng Anh là gì ạ?":"../../am-ai/6d5c63af81c0.mp3",
@@ -29,7 +30,9 @@ var AM_AI = {"Kore|Hôm nay tôi học: những câu thường dùng trong lớp
 "Kore|Các bạn có thể nói: Xin cô nói chậm lại ạ.":"../../am-ai/71ee667a85e5.mp3",
 "Kore|Hoặc: Xin cô nhắc lại ạ.":"../../am-ai/68101b945eee.mp3",
 "Kore|Có từ mới, các bạn hỏi: Từ này nghĩa là gì ạ?":"../../am-ai/5f53ff5577f3.mp3",
+"Kore|Sau đó, các bạn viết năm câu vào vở.":"../../am-ai/c47ef8525f38.mp3",
 "Kore|Cuối giờ, chúng ta nghỉ mười phút.":"../../am-ai/2ab5a502fb7a.mp3",
 "Kore|Bây giờ, chúng ta bắt đầu nhé.":"../../am-ai/82fca4194eb7.mp3",
+"Kore|“Hẹn” nghĩa là gì ạ?":"../../am-ai/d31a2be1d4ff.mp3",
 "Kore|Trong lớp, người học gọi thầy giáo là “thầy”, cô giáo là “cô”, và xưng “em”, cả khi đã lớn tuổi.":"../../am-ai/8d4af7dd18e1.mp3",
 "Kore|Ngày 20 tháng 11 là Ngày Nhà giáo Việt Nam: học trò tặng hoa, chúc thầy cô.":"../../am-ai/409c3f25c5ad.mp3"};
