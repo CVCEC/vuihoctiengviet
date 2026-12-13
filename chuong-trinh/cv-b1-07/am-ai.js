@@ -1,9 +1,13 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: nói và viết vài câu về công việc: làm nghề gì, làm ở đâu, có thích không.":"../../am-ai/3dfb588820ad.mp3",
 "Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
+"Kore|Chị ấy làm ở bệnh viện.":"../../am-ai/48e8ba914051.mp3",
+"Kore|bệnh viện":"../../am-ai/4b9ec60482ee.mp3",
 "Kore|ngân hàng":"../../am-ai/2ddda892e9e1.mp3",
 "Kore|làm ở nhà":"../../am-ai/0a99d38f3d9d.mp3",
 "Kore|người giao hàng":"../../am-ai/1c14f00c4768.mp3",
+"Kore|không thích":"../../am-ai/49f949404d70.mp3",
+"Kore|bình thường":"../../am-ai/457bb37ce235.mp3",
 "Kore|nghỉ ở nhà":"../../am-ai/37fa0406e304.mp3",
 "Kore|đi làm":"../../am-ai/256b44caf30f.mp3",
 "Kore|Tôi rất thích nấu ăn. Tôi là đầu bếp.":"../../am-ai/20ed376f56c4.mp3",
@@ -11,5 +15,6 @@ var AM_AI = {"Kore|Hôm nay tôi học: nói và viết vài câu về công vi�
 "Kore|Tôi làm việc ở một công ty.":"../../am-ai/378f0feb42df.mp3",
 "Kore|Tôi rất thích đồng nghiệp của tôi.":"../../am-ai/140111b1f7f4.mp3",
 "Kore|Tôi làm việc ở một công ty du lịch nhỏ ở Đà Nẵng.":"../../am-ai/3754e9c7b7fe.mp3",
+"Kore|Tôi rất thích công việc này, vì tôi thích gặp người mới.":"../../am-ai/58424764b204.mp3",
 "Kore|Còn các bạn? Các bạn làm nghề gì? Các bạn có thích công việc của mình không?":"../../am-ai/2a1ccbcd5c23.mp3",
 "Kore|Anh làm nghề gì ạ?":"../../am-ai/2cffe91de05c.mp3"};

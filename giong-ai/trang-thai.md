@@ -1,8 +1,8 @@
 # Giọng đọc – trạng thái (Tiếng Việt theo bậc – Chương trình CVCEC)
 
 - Giọng: VieNeu-TTS v3 Turbo (gói vieneu 3.8.7, CPU/ONNX) · CVCEC duyệt 13-12-2026 · Hải Đăng cho lời Trâu Con, Ngọc Huyền cho bài; tạm dùng tới khi có giọng người thu
-- Lần chạy gần nhất: 2026-12-13 15:35 UTC
-- Đã có tiếng VieNeu: **886 / 3560** câu (Hải Đăng 0, Ngọc Huyền 886); lần này thêm/thay 886
+- Lần chạy gần nhất: 2026-12-13 15:47 UTC
+- Đã có tiếng VieNeu: **1321 / 3560** câu (Hải Đăng 0, Ngọc Huyền 1321); lần này thêm/thay 1321
 - Câu không đọc bằng VieNeu: bo.txt 0
 - Tệp có sẵn chưa ghi sổ (giữ nguyên, không ghi đè): 0
 - Tệp cần nghe kỹ (vieneu-kiem-tra.tsv): 0

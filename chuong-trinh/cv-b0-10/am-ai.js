@@ -3,6 +3,9 @@ var AM_AI = {"Kore|Tôi không phải là quản lý.":"../../am-ai/29fa906f00c0
 "Kore|kế toán":"../../am-ai/12bf05dc73a4.mp3",
 "Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
 "Kore|hai mươi":"../../am-ai/0bf8003e3a00.mp3",
+"Kore|Nhật":"../../am-ai/441509b3a784.mp3",
+"Kore|Thái Lan":"../../am-ai/52a6632bed3a.mp3",
+"Kore|Anh là người Úc ạ.":"../../am-ai/459f8a627bed.mp3",
 "Kore|Anh là người Úc.":"../../am-ai/017fdc4bc917.mp3",
 "Kore|Anh là quản lý à?":"../../am-ai/099c77754777.mp3",
 "Kore|Em cảm ơn chị ạ.":"../../am-ai/3770680e2151.mp3",
@@ -16,5 +19,8 @@ var AM_AI = {"Kore|Tôi không phải là quản lý.":"../../am-ai/29fa906f00c0
 "Kore|Đây là anh Daniel.":"../../am-ai/134c5a824843.mp3",
 "Kore|Anh Daniel là người Úc.":"../../am-ai/408e64ac610b.mp3",
 "Kore|Số điện thoại: không một hai, sáu sáu sáu, tám tám chín chín.":"../../am-ai/075b1666d967.mp3",
+"Kore|Bàn làm việc của anh Daniel ở tầng mười, gần cửa sổ.":"../../am-ai/44abd2d13258.mp3",
 "Kore|Mọi người chào anh Daniel nhé.":"../../am-ai/1738412a699d.mp3",
+"Kore|Ngày đầu đi làm, người Việt hay chào từng người và tự giới thiệu ngắn.":"../../am-ai/47883d7cd662.mp3",
+"Kore|Ở công ty, đồng nghiệp gọi nhau anh, chị, em theo tuổi; gọi người lớn tuổi hơn là anh, chị kèm tên.":"../../am-ai/588e5cf202fd.mp3",
 "Kore|Rất vui được làm việc với mọi người.":"../../am-ai/40336582e54f.mp3"};

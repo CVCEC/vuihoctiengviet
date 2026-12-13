@@ -14,6 +14,9 @@ var AM_AI = {"Kore|Hôm nay tôi học: bàn luận một vấn đề bằng ti�
 "Kore|Kính thưa quý thính giả, chào mừng quý vị đến với chương trình bàn tròn hôm nay.":"../../am-ai/0facd7de0ef9.mp3",
 "Kore|Chủ đề của chúng ta là làm thế nào để giữ gìn và lan toả tiếng Việt ở nước ngoài.":"../../am-ai/13e469c393d1.mp3",
 "Kore|Khách mời thứ hai là anh David, một kỹ sư người Canada đã học tiếng Việt được bốn năm.":"../../am-ai/2d5810635346.mp3",
+"Kore|Anh kể rằng đến cả những đồng nghiệp chưa từng đến Việt Nam cũng xin anh dạy vài câu chào hỏi.":"../../am-ai/421d092fc722.mp3",
 "Kore|Do đó, anh đề xuất các câu lạc bộ trò chuyện, nơi mọi người được nói thoải mái mà không bị chê cười.":"../../am-ai/1d97e88b2cc6.mp3",
 "Kore|Khách mời thứ ba là chị Hạnh, một phụ huynh có hai con đang học tiểu học.":"../../am-ai/19962aab71f5.mp3",
+"Kore|Chị Hạnh thừa nhận rằng con chị thích xem phim bằng tiếng Anh hơn, nên giữ tiếng không hề dễ.":"../../am-ai/5854d7c41d44.mp3",
+"Kore|Tuy nhiên, có ý kiến cho rằng học qua bài hát không giúp người học viết đúng chính tả.":"../../am-ai/424280856672.mp3",
 "Kore|Tôi đồng ý một phần, vì vậy các buổi sinh hoạt nên kết hợp hát, đọc và viết.":"../../am-ai/29487debe296.mp3"};

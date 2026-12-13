@@ -5,12 +5,16 @@ var AM_AI = {"Kore|Hôm nay tôi học: chào hỏi, khen, nhận lời mời v�
 "Kore|mời vào nhà":"../../am-ai/23980ac43de2.mp3",
 "Kore|mời ăn cơm":"../../am-ai/1f5f4b842d65.mp3",
 "Kore|mời ăn hoa quả":"../../am-ai/068b0d7daff4.mp3",
+"Kore|Chậu lan nhà bác đẹp quá nhỉ!":"../../am-ai/4272c88e1d89.mp3",
 "Kore|để túi":"../../am-ai/402d8f723e99.mp3",
 "Kore|Lần sau cháu lại đến chơi nhé!":"../../am-ai/3db1e8af1bfe.mp3",
 "Kore|Cháu có ăn được mắm tôm không? – Dạ, cháu ăn được chứ ạ!":"../../am-ai/4052ee65df13.mp3",
 "Kore|Cháu ngồi đi!":"../../am-ai/2563a3f6b8ed.mp3",
+"Kore|Cháu đừng khách sáo nhé!":"../../am-ai/4a8992c49a99.mp3",
 "Kore|Chủ nhật vừa rồi, tôi được chị Lan mời đến nhà bố mẹ chị ở Hà Nội chơi.":"../../am-ai/3f826115a432.mp3",
 "Kore|Tôi mua một giỏ hoa quả nhỏ làm quà, vì chị Lan dặn không cần quà to.":"../../am-ai/272567e8a452.mp3",
 "Kore|Tôi đáp: “Dạ, không mệt ạ. Hai bác khoẻ chứ ạ?”":"../../am-ai/108bdd3a964d.mp3",
+"Kore|Bác gái mời tôi uống trà và nói: “Cháu đừng khách sáo nhé, cứ tự nhiên như ở nhà.”":"../../am-ai/5dc0ab73aaa5.mp3",
 "Kore|Nhìn chậu lan ngoài ban công, tôi khen: “Hoa lan đẹp quá bác nhỉ!”":"../../am-ai/072fa4e07fcc.mp3",
-"Kore|Bác tự làm món nem này ư? Ngon quá ạ!":"../../am-ai/1c818d40db50.mp3"};
+"Kore|Bác tự làm món nem này ư? Ngon quá ạ!":"../../am-ai/1c818d40db50.mp3",
+"Kore|Cháu mời hai bác ăn cơm ạ.":"../../am-ai/50546f572730.mp3"};

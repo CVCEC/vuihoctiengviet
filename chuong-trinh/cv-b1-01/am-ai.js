@@ -13,6 +13,7 @@ var AM_AI = {"Kore|Tôi muốn mua hai quả cam.":"../../am-ai/110bf0f517a4.mp3
 "Kore|Mẹ tôi muốn mua một con gà.":"../../am-ai/33338a569ee4.mp3",
 "Kore|một con cá":"../../am-ai/2617d98370bc.mp3",
 "Kore|một con vịt":"../../am-ai/13c68c034285.mp3",
+"Kore|Chị ấy có một con mèo rất đẹp.":"../../am-ai/53e9cea2bcda.mp3",
 "Kore|Tôi rất thích ăn xoài. Ngày nào tôi cũng ăn.":"../../am-ai/0debec6e8039.mp3",
 "Kore|Chiều nay chúng mình đi chợ nhé! – Ừ, đi thôi.":"../../am-ai/0b1a38001912.mp3",
 "Kore|Tôi muốn mua ba quả xoài.":"../../am-ai/17e9efa17e28.mp3",
@@ -22,5 +23,7 @@ var AM_AI = {"Kore|Tôi muốn mua hai quả cam.":"../../am-ai/110bf0f517a4.mp3
 "Kore|Chị cần sáu quả trứng và một chai sữa.":"../../am-ai/3201f2fa0ae8.mp3",
 "Kore|Chị muốn mua hai quả xoài, em chọn xoài chín nhé.":"../../am-ai/2c6c98ff5504.mp3",
 "Kore|Bé Na thích ăn chuối, em mua cho bé năm quả chuối nhé.":"../../am-ai/2109d192c4d3.mp3",
+"Kore|Cảm ơn em nhiều!":"../../am-ai/4c2890850e65.mp3",
 "Kore|Ở chợ, người ta mua hoa quả theo cân hoặc theo quả.":"../../am-ai/23c6b120f63b.mp3",
+"Kore|Miền Bắc nói “quả cam”, miền Nam nói “trái cam”.":"../../am-ai/58e2fc4a29c3.mp3",
 "Kore|Cho tôi hai quả cam nhé.":"../../am-ai/3b41d5684425.mp3"};

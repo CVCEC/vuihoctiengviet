@@ -1,6 +1,9 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Vì rừng bị chặt nên lũ lụt xảy ra thường xuyên hơn.":"../../am-ai/28620b3818e1.mp3",
+var AM_AI = {"Kore|Càng nhiều xe máy, không khí càng ô nhiễm.":"../../am-ai/5b885e40585a.mp3",
+"Kore|Vì rừng bị chặt nên lũ lụt xảy ra thường xuyên hơn.":"../../am-ai/28620b3818e1.mp3",
+"Kore|Dùng túi ni-lông càng nhiều, rác thải nhựa càng tăng.":"../../am-ai/5abc1c3d8125.mp3",
 "Kore|Vì nhà máy xả nước thải ra sông nên cá chết rất nhiều.":"../../am-ai/01479ac3ec3b.mp3",
+"Kore|Ô nhiễm không khí kéo dài dẫn đến nhiều người bị bệnh về phổi.":"../../am-ai/56a355b34fa1.mp3",
 "Kore|Nước biển càng ấm, bão càng mạnh.":"../../am-ai/0e3c88e7958c.mp3",
 "Kore|trồng cây":"../../am-ai/257d34c2a6bd.mp3",
 "Kore|Ống khói nhà máy nhả khói đen suốt ngày đêm.":"../../am-ai/03369c1c5de0.mp3",
@@ -10,5 +13,9 @@ var AM_AI = {"Kore|Vì rừng bị chặt nên lũ lụt xảy ra thường xuy�
 "Kore|khói bụi":"../../am-ai/0ea524ed6dd8.mp3",
 "Kore|Chào các bạn, đây là chương trình Sống xanh mỗi tuần.":"../../am-ai/33b7ec5427f5.mp3",
 "Kore|Sáng Chủ nhật vừa rồi, chúng tôi có mặt ở một bãi biển nhỏ tại miền Trung.":"../../am-ai/40d0c06f0559.mp3",
+"Kore|Chỉ trong ba tiếng, họ thu được hơn một tấn rác, phần lớn là chai nhựa, túi ni-lông và lưới đánh cá cũ.":"../../am-ai/44be96da7659.mp3",
 "Kore|Sau buổi nhặt rác, ban tổ chức đặt thêm thùng rác phân loại và bảng nhắc khách mang rác về.":"../../am-ai/1eec67a3b446.mp3",
-"Kore|Ở nhiều thành phố Việt Nam, người dân hẹn nhau dọn rác, trồng cây vào sáng Chủ nhật.":"../../am-ai/23ca7c4b9c32.mp3"};
+"Kore|Khu tôi sống mấy năm nay có thêm nhiều chung cư mới.":"../../am-ai/4e4f75e44126.mp3",
+"Kore|Điều đó dẫn đến việc trẻ em ít có chỗ chơi ngoài trời.":"../../am-ai/5ca637c41bed.mp3",
+"Kore|Ở nhiều thành phố Việt Nam, người dân hẹn nhau dọn rác, trồng cây vào sáng Chủ nhật.":"../../am-ai/23ca7c4b9c32.mp3",
+"Kore|Càng nhiều người cùng làm, biển càng sạch!":"../../am-ai/51e8af999b04.mp3"};

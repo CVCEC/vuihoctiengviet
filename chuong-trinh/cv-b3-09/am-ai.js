@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Tuy tôi rất bận nhưng tôi vẫn giúp đồng nghiệp.":"../../am-ai/2f99357594b3.mp3",
+"Kore|ở nhà":"../../am-ai/5b6dbfc5710b.mp3",
 "Kore|trời mưa":"../../am-ai/22e33c788ce1.mp3",
 "Kore|Tuy anh Nam mệt nhưng anh vẫn nấu cơm cho cả nhà.":"../../am-ai/3ca4c9c2bc8c.mp3",
 "Kore|đi ngủ":"../../am-ai/793519eb9eb1.mp3",
@@ -9,10 +10,16 @@ var AM_AI = {"Kore|Tuy tôi rất bận nhưng tôi vẫn giúp đồng nghiệp
 "Kore|khóc":"../../am-ai/200e5d4df505.mp3",
 "Kore|tắt máy":"../../am-ai/21efa5592f64.mp3",
 "Kore|Tuy không đồng ý nhưng chị ấy vẫn lắng nghe ý kiến của tôi.":"../../am-ai/089deecc8c58.mp3",
+"Kore|Tuy đã bảy mươi tuổi nhưng bà tôi vẫn đi bộ mỗi sáng.":"../../am-ai/44ac69c073a1.mp3",
 "Kore|nghỉ ngơi":"../../am-ai/69382d4fe0f4.mp3",
 "Kore|sinh nhật":"../../am-ai/1b944470da66.mp3",
+"Kore|Theo tôi, chúng ta nên đến đúng giờ.":"../../am-ai/53ae8f2d60e9.mp3",
 "Kore|Tuy bạn ấy còn trẻ nhưng bạn ấy làm việc rất cẩn thận.":"../../am-ai/0b235cd8230b.mp3",
+"Kore|Tôi đồng ý với anh, nhưng tôi cũng có một ý khác.":"../../am-ai/4328714b8859.mp3",
+"Kore|Tuy tôi rất bận nhưng tôi vẫn giúp bạn.":"../../am-ai/5699a68b9a99.mp3",
 "Kore|Tuy bà đã già nhưng bà vẫn rất khoẻ.":"../../am-ai/3dfe5c389fd9.mp3",
 "Kore|“Tôi nghĩ khác một chút. Tuy giúp nhau là tốt nhưng không nên lúc nào cũng nhận lời.":"../../am-ai/089bd02687f4.mp3",
 "Kore|Bây giờ, khi bận, tôi nói thật và hẹn giúp vào lúc khác.”":"../../am-ai/211a3956a18a.mp3",
-"Kore|Còn theo quý vị thì sao? Xin gửi ý kiến cho chương trình qua email theobanthisao@vidu.vn.":"../../am-ai/3e6176f6d5ba.mp3"};
+"Kore|Còn theo quý vị thì sao? Xin gửi ý kiến cho chương trình qua email theobanthisao@vidu.vn.":"../../am-ai/3e6176f6d5ba.mp3",
+"Kore|Tiên học lễ, hậu học văn: trước học cách cư xử, sau học chữ.":"../../am-ai/439f1a740672.mp3",
+"Kore|Câu này thường được viết trên tường lớp học ở Việt Nam.":"../../am-ai/4852da03ad92.mp3"};

@@ -3,6 +3,7 @@ var AM_AI = {"Kore|Mười, mười một, mười lăm.":"../../am-ai/40381dd29
 "Kore|Hai mươi mốt, hai mươi tư, hai mươi lăm.":"../../am-ai/2191373d0855.mp3",
 "Kore|Số điện thoại là gì ạ?":"../../am-ai/2380dae487df.mp3",
 "Kore|năm mươi":"../../am-ai/405084b649fa.mp3",
+"Kore|năm mươi lăm":"../../am-ai/518717aeebb1.mp3",
 "Kore|hai mươi":"../../am-ai/0bf8003e3a00.mp3",
 "Kore|ba mươi tư":"../../am-ai/26c4e08c2c90.mp3",
 "Kore|ba mươi":"../../am-ai/0339a9a818d3.mp3",
@@ -10,5 +11,9 @@ var AM_AI = {"Kore|Mười, mười một, mười lăm.":"../../am-ai/40381dd29
 "Kore|một trăm":"../../am-ai/23884ef79959.mp3",
 "Kore|Hai mươi, hai mươi một, hai mươi hai.":"../../am-ai/268809bebad4.mp3",
 "Kore|Số điện thoại là gì ạ? – Không một hai, ba bốn năm, sáu bảy tám chín.":"../../am-ai/25d204fba789.mp3",
+"Kore|Bà ấy bảy mươi lăm tuổi.":"../../am-ai/51ed40eb6b74.mp3",
 "Kore|Không một hai, bốn năm sáu, ba không tám không.":"../../am-ai/0a1798f1ec77.mp3",
-"Kore|Còn chị, số điện thoại là gì ạ?":"../../am-ai/3523eb473030.mp3"};
+"Kore|Số di động của tôi là: Không một hai, chín chín tám, bảy bảy năm năm.":"../../am-ai/43d41ffdd221.mp3",
+"Kore|Cảm ơn anh.":"../../am-ai/54a1392c9aae.mp3",
+"Kore|Còn chị, số điện thoại là gì ạ?":"../../am-ai/3523eb473030.mp3",
+"Kore|Số điện thoại đọc từng số, theo nhóm; số 0 đọc là “không”.":"../../am-ai/4934e0ccd2bb.mp3"};

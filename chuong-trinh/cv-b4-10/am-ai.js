@@ -2,11 +2,17 @@
 var AM_AI = {"Kore|Tôi hoàn toàn đồng ý với chị Hằng.":"../../am-ai/0dddabcc2adb.mp3",
 "Kore|Vườn hoa không những đẹp mà còn là chỗ cho trẻ em chơi.":"../../am-ai/2c19d5b1c6c7.mp3",
 "Kore|Trong cuộc họp, anh Quân cho rằng khu phố cần thêm chỗ đỗ xe.":"../../am-ai/3baf30770c9c.mp3",
+"Kore|Tôi hoàn toàn đồng ý với bác Tư.":"../../am-ai/522e41f4db00.mp3",
 "Kore|Như vậy, cả hai bên đều có lí do hợp lí.":"../../am-ai/155506590995.mp3",
 "Kore|đồng ý":"../../am-ai/29426b713500.mp3",
+"Kore|phản đối lịch sự":"../../am-ai/4cfb5d3dd4f5.mp3",
 "Kore|Hay là mình làm thử ba tháng rồi họp lại?":"../../am-ai/1fe2b16725c6.mp3",
+"Kore|Như vậy, anh Quân muốn bãi đỗ xe, còn chị Hằng muốn vườn hoa.":"../../am-ai/526e0e422126.mp3",
 "Kore|Không đúng! Anh nói sai hoàn toàn!":"../../am-ai/14bb4e216fb1.mp3",
 "Kore|Xe cứu thương, xe cứu hoả mà cần vào thì rất khó đấy.":"../../am-ai/0714823a79d4.mp3",
+"Kore|Chị Hằng: Tôi hiểu ý anh Quân, nhưng tôi nghĩ hơi khác một chút.":"../../am-ai/46b8713e5068.mp3",
 "Kore|Khu phố mình không có một chỗ nào cho trẻ con chơi cả.":"../../am-ai/120bc14bb342.mp3",
+"Kore|Bác Tư: Bác nghe hai cháu nói đều có lí cả. Khu đất cũng khá rộng cơ.":"../../am-ai/50a7b924062d.mp3",
 "Kore|Hay là chia đôi: một nửa làm chỗ đỗ xe, một nửa trồng cây và đặt vài chiếc ghế đá, được không?":"../../am-ai/4084434ce1ba.mp3",
-"Kore|Trong tranh luận cũng vậy: lắng nghe nhau thì sẽ tìm ra cách hay nhất.":"../../am-ai/2bccc1dd98bb.mp3"};
+"Kore|Trong tranh luận cũng vậy: lắng nghe nhau thì sẽ tìm ra cách hay nhất.":"../../am-ai/2bccc1dd98bb.mp3",
+"Kore|Một cây làm chẳng nên non. Ba cây chụm lại nên hòn núi cao.":"../../am-ai/4a71ec2e2c01.mp3"};
