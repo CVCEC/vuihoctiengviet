@@ -1,10 +1,14 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Hôm nay là thứ mấy? – Thứ Năm.":"../../am-ai/65981bb1955b.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: hỏi và nói thứ, ngày, tháng, giờ để hẹn gặp hoặc đổi lịch hẹn.":"../../am-ai/a888fe8c41ea.mp3",
+"Kore|Hôm nay là thứ mấy? – Thứ Năm.":"../../am-ai/65981bb1955b.mp3",
+"Kore|Hôm nay là ngày mấy? – Ngày mười hai tháng ba.":"../../am-ai/add081ee76ca.mp3",
 "Kore|Tôi hẹn gặp bác sĩ lúc chín giờ sáng thứ Hai.":"../../am-ai/2fc396ea9eed.mp3",
+"Kore|Hôm nay là thứ Hai.":"../../am-ai/a067ce87c889.mp3",
 "Kore|thứ Hai":"../../am-ai/457180229bd6.mp3",
 "Kore|Chủ nhật":"../../am-ai/14e7f3559ae8.mp3",
 "Kore|năm giờ":"../../am-ai/917a6a06c7f4.mp3",
 "Kore|mười hai giờ":"../../am-ai/65349664133e.mp3",
+"Kore|Sinh nhật tôi là ngày mười lăm tháng tám.":"../../am-ai/afcb31d21426.mp3",
 "Kore|ngày mười lăm tháng tám":"../../am-ai/2232c5b4bb6d.mp3",
 "Kore|ngày năm tháng tám":"../../am-ai/98ec98b130f3.mp3",
 "Kore|ngày mười lăm tháng sáu":"../../am-ai/38c8096860a1.mp3",
@@ -32,6 +36,7 @@ var AM_AI = {"Kore|Hôm nay là thứ mấy? – Thứ Năm.":"../../am-ai/65981
 "Kore|Chị đổi lịch sang thứ Sáu, ngày mười lăm, lúc hai giờ chiều được không ạ?":"../../am-ai/4c261d80fbef.mp3",
 "Kore|Thứ Sáu chị bận thì chị đến vào thứ Hai tuần sau cũng được.":"../../am-ai/60047b3f0dd8.mp3",
 "Kore|Chủ nhật phòng khám nghỉ.":"../../am-ai/0e24898eb3b6.mp3",
+"Kore|Chị nhớ đến sớm mười phút nhé.":"../../am-ai/b03a539853f2.mp3",
 "Kore|Cảm ơn chị.":"../../am-ai/7f6c03478f89.mp3",
 "Kore|Người Việt dùng cả lịch dương và lịch âm; Tết tính theo lịch âm.":"../../am-ai/34591b366a87.mp3",
 "Kore|Hôm nay là thứ mấy?":"../../am-ai/1d697e4fc0ae.mp3"};

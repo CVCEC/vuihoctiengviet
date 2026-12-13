@@ -1,5 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Chủ nhật, cả nhà dọn dẹp nhà cửa.":"../../am-ai/904de59a737f.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: viết vài câu kể chuyện cuối tuần, đúng d, gi, r.":"../../am-ai/a9065d062d46.mp3",
+"Kore|Chủ nhật, cả nhà dọn dẹp nhà cửa.":"../../am-ai/904de59a737f.mp3",
+"Kore|Buổi chiều, tôi đi dạo với em.":"../../am-ai/b6a70ae2ed3e.mp3",
 "Kore|giặt đồ":"../../am-ai/74491f7a4ea3.mp3",
 "Kore|rửa xe":"../../am-ai/0efb9c40347a.mp3",
 "Kore|đi dạo":"../../am-ai/82d1ec7f5c4c.mp3",
@@ -7,6 +9,8 @@ var AM_AI = {"Kore|Chủ nhật, cả nhà dọn dẹp nhà cửa.":"../../am-ai
 "Kore|gia đình":"../../am-ai/83b496ef8109.mp3",
 "Kore|Thứ bảy, tôi dậy lúc tám giờ.":"../../am-ai/88539c2111c1.mp3",
 "Kore|Tối thứ bảy, chúng tôi đi xem phim ở rạp.":"../../am-ai/8d1e96b7e740.mp3",
+"Kore|Buổi chiều, cả nhà đi dạo ở công viên.":"../../am-ai/ba6e7ba98b6f.mp3",
+"Kore|Chủ nhật là ngày của gia đình.":"../../am-ai/b1a8e0237a03.mp3",
 "Kore|Cuối tuần của tôi rất vui.":"../../am-ai/5bb3dbfd05ca.mp3",
 "Kore|Chào các bạn, mình là Duy.":"../../am-ai/18d00cd5cf1f.mp3",
 "Kore|Cuối tuần vừa rồi của mình khá bận nhưng vui.":"../../am-ai/629020118def.mp3",

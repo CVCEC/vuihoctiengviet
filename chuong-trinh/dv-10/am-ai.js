@@ -1,13 +1,16 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: viết một đoạn nhật ký và tự soát chính tả.":"../../am-ai/00680037b6e0.mp3",
+"Kore|Hôm nay trời mưa từ sáng.":"../../am-ai/a416e26e3905.mp3",
 "Kore|Buổi chiều, tôi giúp mẹ dọn nhà.":"../../am-ai/6c4bd71b77c3.mp3",
 "Kore|Tối đến, cả nhà cùng xem phim.":"../../am-ai/00e05cbe06d4.mp3",
 "Kore|cái kéo":"../../am-ai/3d3301effe72.mp3",
 "Kore|nghỉ ngơi":"../../am-ai/69382d4fe0f4.mp3",
 "Kore|trời mưa":"../../am-ai/22e33c788ce1.mp3",
 "Kore|xem phim":"../../am-ai/56c565fb33cc.mp3",
+"Kore|giúp mẹ":"../../am-ai/b495d9a2042f.mp3",
 "Kore|Hôm nay tôi dậy muộn vì là ngày nghỉ.":"../../am-ai/3e2288aa27bd.mp3",
 "Kore|Ăn sáng xong, tôi rửa bát đĩa giúp bố.":"../../am-ai/2e8f2cfbb27c.mp3",
+"Kore|Bà tôi nói: “Dạo này bà khoẻ nhiều rồi.”":"../../am-ai/ba82ad3305b2.mp3",
 "Kore|Buổi chiều, trời mưa nên tôi ở nhà đọc sách.":"../../am-ai/2b20df476da5.mp3",
 "Kore|Tối đến, cả nhà cùng xem một bộ phim rất hay.":"../../am-ai/4970cff8f34c.mp3",
 "Kore|Trước khi đi ngủ, tôi soát lại những gì đã viết.":"../../am-ai/93a6368397a3.mp3",
@@ -15,6 +18,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết một đoạn nhật ký và tự
 "Kore|Buổi trưa, tôi giúp mẹ nấu cơm.":"../../am-ai/7dbcea9b605a.mp3",
 "Kore|Trời mưa nên tôi ở nhà.":"../../am-ai/0c1d6a990a82.mp3",
 "Kore|Tôi đọc một truyện ngắn rất hay.":"../../am-ai/785798e6a7bf.mp3",
+"Kore|Tôi soát chính tả rồi đi ngủ.":"../../am-ai/9efa61c5fec0.mp3",
 "Kore|Thứ Bảy.":"../../am-ai/6d36d02c05d0.mp3",
 "Kore|Hôm nay tôi dậy sớm vì cả nhà định đi chợ phiên.":"../../am-ai/41548c169063.mp3",
 "Kore|Nhưng trời mưa to từ sáng, nên chúng tôi ở nhà.":"../../am-ai/99c3d0aa1579.mp3",
@@ -25,4 +29,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết một đoạn nhật ký và tự
 "Kore|Hai đứa ngồi nói chuyện đến lúc trời tối.":"../../am-ai/74f195dcc855.mp3",
 "Kore|Tối nay tôi viết nhật ký bằng tiếng Việt, rồi đọc lại để soát chính tả.":"../../am-ai/22aab941b055.mp3",
 "Kore|Tôi sửa được ba chữ sai: “trời”, “giữ” và “nghỉ”.":"../../am-ai/4a240835b344.mp3",
-"Kore|Mỗi giọng vùng miền đều đẹp; chữ viết thì cả nước dùng chung.":"../../am-ai/349f88e171b4.mp3"};
+"Kore|Viết vài dòng nhật ký mỗi ngày bằng tiếng Việt giúp tay quen chữ, mắt quen dấu.":"../../am-ai/aab57ff01f58.mp3",
+"Kore|Chữ nào chưa chắc, hãy nghĩ đến nghĩa của từ hoặc một từ quen đi cùng: trời mưa, giúp đỡ, nghỉ ngơi.":"../../am-ai/9f105ac562d7.mp3",
+"Kore|Mỗi giọng vùng miền đều đẹp; chữ viết thì cả nước dùng chung.":"../../am-ai/349f88e171b4.mp3",
+"Kore|Hôm nay tôi đã viết được một trang nhật ký.":"../../am-ai/a9d4331949b8.mp3"};

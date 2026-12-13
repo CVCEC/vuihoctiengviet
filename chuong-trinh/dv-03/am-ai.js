@@ -5,6 +5,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt dấu thanh trên chữ theo các
 "Kore|bá":"../../am-ai/08fef5919eac.mp3",
 "Kore|mẹ":"../../am-ai/1fc00bd8c119.mp3",
 "Kore|mè":"../../am-ai/5fbb39b1925b.mp3",
+"Kore|mé":"../../am-ai/a562e947c26d.mp3",
 "Kore|sữa":"../../am-ai/b440bf0873d8.mp3",
 "Kore|sửa":"../../am-ai/55782b7b4add.mp3",
 "Kore|sứa":"../../am-ai/6b616462f5ca.mp3",
@@ -14,7 +15,9 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt dấu thanh trên chữ theo các
 "Kore|người":"../../am-ai/4802ec6513ff.mp3",
 "Kore|nước":"../../am-ai/20317dd8a1ee.mp3",
 "Kore|Mẹ pha cho em một ly (cốc) sữa.":"../../am-ai/3f4c71abc083.mp3",
+"Kore|Cuối tuần, cả nhà đi thuỷ cung.":"../../am-ai/ae0a2c512d1d.mp3",
 "Kore|Cuối tuần, cả nhà đi thủy cung.":"../../am-ai/5f601a8d7af0.mp3",
+"Kore|Ông bà sống rất hòa thuận.":"../../am-ai/aaf4690c6c54.mp3",
 "Kore|Con muốn ăn cơm mẹ nấu.":"../../am-ai/9bc8a2f61a3d.mp3",
 "Kore|Dạo này ông có khoẻ không ạ?":"../../am-ai/4983ea3edbaf.mp3",
 "Kore|Em uống một ly sữa.":"../../am-ai/8e95b433d4d3.mp3",
@@ -27,4 +30,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt dấu thanh trên chữ theo các
 "Kore|Con sứa trong suốt, bơi chậm lắm, nhìn như cái ô nhỏ.":"../../am-ai/92c1d32b2ba6.mp3",
 "Kore|Bố bảo tháng sau sẽ đưa ông bà đi cùng.":"../../am-ai/88be99c4f6d1.mp3",
 "Kore|Ông bà vẫn khoẻ, nhưng ông đi bộ hơi chậm, nên mình sẽ mượn xe lăn ở cửa.":"../../am-ai/8e8bb6dd1c36.mp3",
-"Kore|Tiếng Việt có sáu thanh. Đổi dấu là đổi nghĩa: mua, múa, mùa.":"../../am-ai/8b063322f45f.mp3"};
+"Kore|Nhắn lại cho anh nhé!":"../../am-ai/b885c41fd600.mp3",
+"Kore|Tiếng Việt có sáu thanh. Đổi dấu là đổi nghĩa: mua, múa, mùa.":"../../am-ai/8b063322f45f.mp3",
+"Kore|Kiểu bỏ dấu cũ (hòa, khỏe, thủy) vẫn gặp trong sách báo. Hai kiểu đọc giống nhau.":"../../am-ai/9fc01dd0b24e.mp3",
+"Kore|Bà có khoẻ không ạ?":"../../am-ai/9e0668c49bb3.mp3"};

@@ -8,8 +8,11 @@ var AM_AI = {"Kore|Hôm nay tôi học: đánh vần tên và đọc địa ch�
 "Kore|nam a còng vidu chấm vê nờ":"../../am-ai/606dcd62a2fc.mp3",
 "Kore|mai chấm hoa a còng vidu chấm vê nờ":"../../am-ai/0175a8417daf.mp3",
 "Kore|ben gạch dưới le a còng vidu chấm vê nờ":"../../am-ai/4ee0a4f2d591.mp3",
+"Kore|Email là nam a còng vidu chấm vê nờ.":"../../am-ai/a68311f6395d.mp3",
 "Kore|ben gạch dưới le a còng vidu chấm vê nờ.":"../../am-ai/3731c71f2013.mp3",
 "Kore|Chị tên là gì? – Tôi tên là Hoa: hờ, o, a.":"../../am-ai/9ba46e0fd6aa.mp3",
+"Kore|Xin lỗi, chị đánh vần lại giúp tôi ạ.":"../../am-ai/a11d5bdd3d6c.mp3",
+"Kore|Tên tôi là Ben.":"../../am-ai/a93d7d372d70.mp3",
 "Kore|Email là ben a còng vidu chấm vê nờ.":"../../am-ai/2b1d49997d62.mp3",
 "Kore|Chị ấy tên là Mai.":"../../am-ai/8ff7cc16e5af.mp3",
 "Kore|Đây là email công ty.":"../../am-ai/8efecd18f7d0.mp3",
@@ -23,5 +26,6 @@ var AM_AI = {"Kore|Hôm nay tôi học: đánh vần tên và đọc địa ch�
 "Kore|Lớp tiếng Việt bắt đầu thứ Hai, lúc sáu giờ tối.":"../../am-ai/84abd3d9633d.mp3",
 "Kore|Thông tin không đúng thì chị gọi lại cho tôi ạ.":"../../am-ai/1131272476b6.mp3",
 "Kore|Cảm ơn chị.":"../../am-ai/7f6c03478f89.mp3",
+"Kore|Người Việt đọc @ là “a còng”, dấu chấm là “chấm”: anna a còng vidu chấm vê nờ.":"../../am-ai/9fc583eff01f.mp3",
 "Kore|Khi đánh vần, dấu thanh đọc sau cùng: hờ, a, ha, huyền, Hà.":"../../am-ai/7961ca25616a.mp3",
 "Kore|Hờ, a, ha, huyền, Hà.":"../../am-ai/162c1db81155.mp3"};

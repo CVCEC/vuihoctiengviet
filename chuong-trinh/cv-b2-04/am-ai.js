@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: hẹn ngày giờ và nói việc đã làm, đang làm, sẽ làm.":"../../am-ai/37de68f79678.mp3",
 "Kore|Hôm qua tôi đã gọi cho chị Mai.":"../../am-ai/08885b72bc8d.mp3",
+"Kore|Bây giờ anh ấy đang ăn trưa.":"../../am-ai/9da469e88a6c.mp3",
 "Kore|Thứ bảy này chúng ta sẽ đi xem phim.":"../../am-ai/71aa2cabad42.mp3",
 "Kore|Mình gặp nhau lúc bảy giờ tối nhé.":"../../am-ai/6a091bb85f4c.mp3",
 "Kore|7 giờ sáng":"../../am-ai/97fae83668b4.mp3",
@@ -9,6 +10,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hẹn ngày giờ và nói việc đã l
 "Kore|thứ năm":"../../am-ai/4e5b3350becd.mp3",
 "Kore|thứ bảy":"../../am-ai/99ba2a168e3b.mp3",
 "Kore|Chúng ta hẹn nhau ngày mười lăm tháng ba.":"../../am-ai/94e9f8a25b81.mp3",
+"Kore|ngày 15 tháng 3":"../../am-ai/9e9dfbd51729.mp3",
 "Kore|ngày 5 tháng 3":"../../am-ai/2902b3ac0e21.mp3",
 "Kore|ngày 15 tháng 4":"../../am-ai/809304b799c6.mp3",
 "Kore|Chủ nhật này chúng ta gặp nhau lúc chín giờ sáng nhé.":"../../am-ai/74587e5fdc0e.mp3",
@@ -19,6 +21,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hẹn ngày giờ và nói việc đã l
 "Kore|quán cà phê":"../../am-ai/3c17993aca87.mp3",
 "Kore|Cuộc họp đổi sang thứ tư tuần sau.":"../../am-ai/902d516f196e.mp3",
 "Kore|Hẹn gặp anh lúc hai giờ rưỡi chiều.":"../../am-ai/77e403feb1c9.mp3",
+"Kore|2 giờ chiều":"../../am-ai/b7ed6a4b2bb0.mp3",
 "Kore|12 giờ 30 trưa":"../../am-ai/07e1092dfffc.mp3",
 "Kore|2 giờ 30 chiều":"../../am-ai/5cabe86d008d.mp3",
 "Kore|Hôm qua tôi gặp anh Nam ở quán cà phê.":"../../am-ai/54b393ac6884.mp3",
@@ -34,6 +37,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hẹn ngày giờ và nói việc đã l
 "Kore|Tôi đã đặt bàn lúc bảy giờ.":"../../am-ai/94ef0f9900a2.mp3",
 "Kore|Bây giờ chị ấy đang họp với khách.":"../../am-ai/8086f81a3484.mp3",
 "Kore|Thứ hai tới tôi sẽ bay ra Hà Nội.":"../../am-ai/16bdc5690171.mp3",
+"Kore|Chào Mai, chị Hà đây.":"../../am-ai/b97e8e69e723.mp3",
 "Kore|Chị gọi mà em không nghe máy, chắc em đang họp.":"../../am-ai/870dfee58c3a.mp3",
 "Kore|Tuần trước chị đã nói chuyện với em về lớp tiếng Việt cho nhóm bạn người Canada.":"../../am-ai/12570bf53478.mp3",
 "Kore|Bây giờ chị đang tìm chỗ học.":"../../am-ai/80ba493cc8f7.mp3",
@@ -42,5 +46,6 @@ var AM_AI = {"Kore|Hôm nay tôi học: hẹn ngày giờ và nói việc đã l
 "Kore|Chị sẽ đợi em lúc ba giờ chiều ở quán cà phê Hoa Sữa, trên tầng hai, gần Hồ Gươm.":"../../am-ai/356726cb5cd1.mp3",
 "Kore|Em nhớ mang theo lịch học của lớp cũ để chị xem nhé.":"../../am-ai/8f8463d510f3.mp3",
 "Kore|Nếu em không đến được thì nhắn cho chị trước tối thứ năm.":"../../am-ai/48dc5fd64639.mp3",
+"Kore|Người Việt dùng cả lịch dương và lịch âm.":"../../am-ai/ba2943cc2dd6.mp3",
 "Kore|Vào mùng một và ngày rằm âm lịch, nhiều nhà thắp hương.":"../../am-ai/17d7d6f2e0bc.mp3",
 "Kore|Hẹn gặp nhau vào mùng hai Tết nhé!":"../../am-ai/0800d6c78988.mp3"};

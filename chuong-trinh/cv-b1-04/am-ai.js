@@ -1,9 +1,11 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá tiền, giờ giấc, số lượng bằng “mấy” và “bao nhiêu”.":"../../am-ai/3901a7b969ed.mp3",
+"Kore|Vé này bao nhiêu tiền? – Tám mươi nghìn đồng.":"../../am-ai/a6c66a07be2f.mp3",
 "Kore|Bây giờ là mấy giờ? – Bảy giờ rưỡi.":"../../am-ai/241b7728d531.mp3",
 "Kore|Bây giờ là bảy giờ.":"../../am-ai/17de6277f35b.mp3",
 "Kore|bảy giờ":"../../am-ai/721462c4f354.mp3",
 "Kore|ba giờ":"../../am-ai/80a439d13a96.mp3",
+"Kore|Vé tàu giá ba trăm nghìn đồng.":"../../am-ai/ba8960988e2e.mp3",
 "Kore|ba mươi nghìn đồng":"../../am-ai/97cc8d6a3515.mp3",
 "Kore|ba triệu đồng":"../../am-ai/3d257ec2dafa.mp3",
 "Kore|Xe chạy lúc chín giờ rưỡi.":"../../am-ai/818f81f05cc6.mp3",
@@ -19,6 +21,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá tiền, giờ giấc, số l�
 "Kore|sáu tuổi":"../../am-ai/91657d9f859c.mp3",
 "Kore|Siêu thị mở cửa lúc tám giờ sáng.":"../../am-ai/39c8a7df646d.mp3",
 "Kore|bốn giờ chiều":"../../am-ai/6a9f95cf0a95.mp3",
+"Kore|Bây giờ là mấy giờ?":"../../am-ai/9dbd2bce3e68.mp3",
 "Kore|Cái áo này bao nhiêu tiền?":"../../am-ai/316bbc6dfdf6.mp3",
 "Kore|Con chị năm nay mấy tuổi? – Cháu bốn tuổi.":"../../am-ai/589e2ffbdd4c.mp3",
 "Kore|Con chị năm nay bao nhiêu tuổi? – Cháu bốn tuổi.":"../../am-ai/1aafd75dfee9.mp3",
@@ -29,6 +32,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá tiền, giờ giấc, số l�
 "Kore|Vé này bao nhiêu tiền?":"../../am-ai/9052d161ca7a.mp3",
 "Kore|Anh mua mấy vé?":"../../am-ai/6239ea7ffd24.mp3",
 "Kore|Xe chạy lúc mấy giờ?":"../../am-ai/580e6c5b2adf.mp3",
+"Kore|Cho tôi hai vé đi Huế nhé.":"../../am-ai/baba8ea2a445.mp3",
 "Kore|Một ly trà đá bao nhiêu tiền?":"../../am-ai/496f7b19cc8a.mp3",
 "Kore|Hôm nay là thứ mấy?":"../../am-ai/1d697e4fc0ae.mp3",
 "Kore|Đi Hạ Long mất khoảng ba tiếng.":"../../am-ai/606c6c76e036.mp3",
@@ -41,4 +45,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi giá tiền, giờ giấc, số l�
 "Kore|Chào chị, xe đi Hạ Long chạy lúc mấy giờ ạ?":"../../am-ai/43495a41ef59.mp3",
 "Kore|Cho tôi hai vé chuyến tám giờ rưỡi nhé.":"../../am-ai/6ef8c38560f6.mp3",
 "Kore|Cảm ơn chị.":"../../am-ai/7f6c03478f89.mp3",
-"Kore|Tiền Việt Nam là đồng. Giá thường nói bằng nghìn: hai mươi nghìn, một trăm nghìn.":"../../am-ai/38ee7d3e4b7d.mp3"};
+"Kore|Tiền Việt Nam là đồng. Giá thường nói bằng nghìn: hai mươi nghìn, một trăm nghìn.":"../../am-ai/38ee7d3e4b7d.mp3",
+"Kore|Cái này bao nhiêu tiền ạ?":"../../am-ai/ae991a112d6e.mp3"};

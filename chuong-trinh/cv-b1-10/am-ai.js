@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Nghề nghiệp của tôi là y tá.":"../../am-ai/5c8eb6e95bdf.mp3",
+var AM_AI = {"Kore|Tên của chị là gì? – Tên tôi là Anna Lee.":"../../am-ai/ae59c0087e2f.mp3",
+"Kore|Nghề nghiệp của tôi là y tá.":"../../am-ai/5c8eb6e95bdf.mp3",
 "Kore|Xin anh cho biết họ và tên.":"../../am-ai/62212b635d66.mp3",
 "Kore|họ và tên":"../../am-ai/3cd066b2be17.mp3",
 "Kore|số điện thoại":"../../am-ai/9860cf572e3a.mp3",
@@ -13,7 +14,10 @@ var AM_AI = {"Kore|Nghề nghiệp của tôi là y tá.":"../../am-ai/5c8eb6e95
 "Kore|kỹ sư":"../../am-ai/7ea2d57d0596.mp3",
 "Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
 "Kore|người Canada":"../../am-ai/8c1ed22cabb0.mp3",
+"Kore|người Mỹ":"../../am-ai/b69c563485bc.mp3",
 "Kore|dán ảnh":"../../am-ai/7749ba4267d9.mp3",
+"Kore|ghi số điện thoại":"../../am-ai/b5d44bcd1691.mp3",
+"Kore|ký tên":"../../am-ai/aa5c19277376.mp3",
 "Kore|Đây là thẻ thư viện của anh.":"../../am-ai/5509205124a4.mp3",
 "Kore|thẻ thư viện":"../../am-ai/3839b83eb7bc.mp3",
 "Kore|quyển sách":"../../am-ai/66ca2e166850.mp3",
@@ -30,4 +34,5 @@ var AM_AI = {"Kore|Nghề nghiệp của tôi là y tá.":"../../am-ai/5c8eb6e95
 "Kore|Chị ký tên ở cuối phiếu nhé. Đây là thẻ thư viện của chị.":"../../am-ai/7563243d5cb4.mp3",
 "Kore|Tên tôi là Tom Smith, Smith là họ.":"../../am-ai/67e92b81bbb4.mp3",
 "Kore|Tôi là người Úc.":"../../am-ai/3df65ba06de3.mp3",
-"Kore|Tôi ký tên ở đâu ạ?":"../../am-ai/7cc75507a9d5.mp3"};
+"Kore|Tôi ký tên ở đâu ạ?":"../../am-ai/7cc75507a9d5.mp3",
+"Kore|Tên người Việt thường có ba phần: họ, tên đệm, tên. Ví dụ: Nguyễn Thị Mai.":"../../am-ai/acfb4a51b5a8.mp3"};
