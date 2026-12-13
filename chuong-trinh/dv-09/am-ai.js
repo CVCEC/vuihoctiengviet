@@ -11,6 +11,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết một bức thư ngắn 5–6 câ
 "Kore|sinh nhật":"../../am-ai/1b944470da66.mp3",
 "Kore|gửi thư":"../../am-ai/ced600a26cc2.mp3",
 "Kore|Thảo thân mến,":"../../am-ai/24b70a40de1d.mp3",
+"Kore|Dạo này bạn có khoẻ không?":"../../am-ai/df0442085ca6.mp3",
 "Kore|Mình xin lỗi vì lâu rồi mới viết thư cho bạn.":"../../am-ai/2036161dcbaa.mp3",
 "Kore|Tháng trước, mình đã vào đội bóng rổ của trường.":"../../am-ai/1d956a1fcf0a.mp3",
 "Kore|Tháng trước, mình vào đội bóng rổ của trường.":"../../am-ai/d01bb7c8ccfe.mp3",
@@ -20,10 +21,12 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết một bức thư ngắn 5–6 câ
 "Kore|Cả nhà mình đi biển ba ngày.":"../../am-ai/78c2114cdb73.mp3",
 "Kore|Ở đó, mình học lặn với bố.":"../../am-ai/a76443310146.mp3",
 "Kore|Mình gửi bạn mấy tấm ảnh.":"../../am-ai/83bb717101b4.mp3",
+"Kore|Chúc bạn học tốt!":"../../am-ai/efeedf5f6481.mp3",
 "Kore|Chào bạn,":"../../am-ai/4c21fe418be3.mp3",
 "Kore|Mình là Thảo đây. Lâu rồi bạn chưa viết thư cho mình đấy nhé!":"../../am-ai/01c4d807bb88.mp3",
 "Kore|Ở Đà Nẵng bây giờ đang mùa mưa, ngày nào cũng mưa to.":"../../am-ai/a0f60bfc92cf.mp3",
 "Kore|Tuần trước, trường mình tổ chức hội chợ ẩm thực.":"../../am-ai/187ee4012779.mp3",
+"Kore|Lớp mình bán bánh xèo và nước mía, được nhiều người khen lắm.":"../../am-ai/ee3b5a5bf049.mp3",
 "Kore|Mình phụ trách thu tiền, mệt nhưng vui.":"../../am-ai/4c1ae8225c01.mp3",
 "Kore|Tháng sau, mình bắt đầu học thêm tiếng Anh vào buổi tối.":"../../am-ai/9cd1be38de89.mp3",
 "Kore|Mình hơi lo vì nói còn chậm.":"../../am-ai/67af7436f972.mp3",
@@ -32,4 +35,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết một bức thư ngắn 5–6 câ
 "Kore|Mong thư bạn!":"../../am-ai/0acfa41ba953.mp3",
 "Kore|Bạn thân của bạn, Thảo.":"../../am-ai/b15f60d9b6d9.mp3",
 "Kore|Viết thư cho bạn bằng tiếng Việt là cách luyện chữ rất tốt: mỗi bức thư là một đoạn văn.":"../../am-ai/82ff1b2b6e73.mp3",
-"Kore|Thư thân mật thường mở đầu bằng “… thân mến,” và kết thúc bằng lời chúc.":"../../am-ai/177f556f36d4.mp3"};
+"Kore|Thư thân mật thường mở đầu bằng “… thân mến,” và kết thúc bằng lời chúc.":"../../am-ai/177f556f36d4.mp3",
+"Kore|Mong sớm nhận được thư của bạn!":"../../am-ai/db8e87dd2bf7.mp3"};

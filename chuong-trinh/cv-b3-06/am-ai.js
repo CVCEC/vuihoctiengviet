@@ -1,6 +1,8 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: chào hỏi, khen, nhận lời mời và cảm ơn đúng phép lịch sự khi đến chơi nhà.":"../../am-ai/3c7924978954.mp3",
+"Kore|Nhà bác đẹp quá nhỉ!":"../../am-ai/e03032fedd2b.mp3",
 "Kore|Hai bác vẫn khoẻ chứ ạ?":"../../am-ai/2ecc61c56f72.mp3",
+"Kore|Bác tự trồng hết ư?":"../../am-ai/e3e90e64b3f0.mp3",
 "Kore|Cháu vào nhà đi, đừng đứng ngoài cửa nữa.":"../../am-ai/0492b7c4241f.mp3",
 "Kore|mời vào nhà":"../../am-ai/23980ac43de2.mp3",
 "Kore|mời uống trà":"../../am-ai/cca138b1168d.mp3",
@@ -9,7 +11,9 @@ var AM_AI = {"Kore|Hôm nay tôi học: chào hỏi, khen, nhận lời mời v�
 "Kore|mời ăn cơm":"../../am-ai/1f5f4b842d65.mp3",
 "Kore|mời ăn hoa quả":"../../am-ai/068b0d7daff4.mp3",
 "Kore|Chậu lan nhà bác đẹp quá nhỉ!":"../../am-ai/4272c88e1d89.mp3",
+"Kore|khen con chó":"../../am-ai/f4957b9b58ba.mp3",
 "Kore|khen hoa":"../../am-ai/7aa349a5b300.mp3",
+"Kore|khen món ăn":"../../am-ai/d9e2af58eff6.mp3",
 "Kore|Món nem này ngon quá bác nhỉ!":"../../am-ai/60045fe22e20.mp3",
 "Kore|khen nhà":"../../am-ai/7c57452a3aeb.mp3",
 "Kore|Cháu xin phép về ạ. Lần sau cháu lại đến chơi nhé.":"../../am-ai/637ec10f7a89.mp3",
@@ -22,6 +26,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: chào hỏi, khen, nhận lời mời v�
 "Kore|Lâu rồi không gặp, bác vẫn khoẻ chứ ạ?":"../../am-ai/941cacf6148e.mp3",
 "Kore|Cháu ngồi đi, đừng đứng thế.":"../../am-ai/cf04fe4417d9.mp3",
 "Kore|Cháu đừng khách sáo nhé, cứ tự nhiên.":"../../am-ai/82940311447e.mp3",
+"Kore|Bác tự trồng hết chỗ rau này ư?":"../../am-ai/dbd4b47a715c.mp3",
 "Kore|Lần sau cháu lại đến chơi nhé!":"../../am-ai/3db1e8af1bfe.mp3",
 "Kore|Cháu có ăn được mắm tôm không? – Dạ, cháu ăn được chứ ạ!":"../../am-ai/4052ee65df13.mp3",
 "Kore|Cháu ngồi đi!":"../../am-ai/2563a3f6b8ed.mp3",
@@ -45,4 +50,5 @@ var AM_AI = {"Kore|Hôm nay tôi học: chào hỏi, khen, nhận lời mời v�
 "Kore|Cháu mời hai bác ăn cơm ạ.":"../../am-ai/50546f572730.mp3",
 "Kore|Cháu cảm ơn hai bác. Cháu xin phép về ạ.":"../../am-ai/982e2c594d07.mp3",
 "Kore|Khách đến nhà, người Việt thường mời một chén trà nóng.":"../../am-ai/689e1541d091.mp3",
-"Kore|Nhận chén trà bằng hai tay là cách tỏ lòng kính trọng người lớn.":"../../am-ai/cbc847a8de7f.mp3"};
+"Kore|Nhận chén trà bằng hai tay là cách tỏ lòng kính trọng người lớn.":"../../am-ai/cbc847a8de7f.mp3",
+"Kore|Trà ngon quá bác nhỉ!":"../../am-ai/f26dafce4d3a.mp3"};

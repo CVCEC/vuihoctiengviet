@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: đặt dấu thanh trên chữ theo cách bỏ dấu kiểu mới.":"../../am-ai/044c467cecdc.mp3",
 "Kore|Bà ơi, bà có khoẻ không ạ?":"../../am-ai/02f2f84d23c4.mp3",
+"Kore|Ông bà sống rất hoà thuận.":"../../am-ai/e6574ab73ed1.mp3",
 "Kore|Em tôi thích đi thuỷ cung.":"../../am-ai/c160aa223184.mp3",
 "Kore|bà":"../../am-ai/08c453c6e960.mp3",
 "Kore|ba":"../../am-ai/cb8604829c9f.mp3",
@@ -21,8 +22,10 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt dấu thanh trên chữ theo các
 "Kore|Cuối tuần, cả nhà đi thuỷ cung.":"../../am-ai/ae0a2c512d1d.mp3",
 "Kore|Cuối tuần, cả nhà đi thủy cung.":"../../am-ai/5f601a8d7af0.mp3",
 "Kore|Ông bà sống rất hòa thuận.":"../../am-ai/aaf4690c6c54.mp3",
+"Kore|Nhà bác Tư có năm người.":"../../am-ai/e1b51df67ab7.mp3",
 "Kore|Con muốn ăn cơm mẹ nấu.":"../../am-ai/9bc8a2f61a3d.mp3",
 "Kore|Dạo này ông có khoẻ không ạ?":"../../am-ai/4983ea3edbaf.mp3",
+"Kore|Bố sửa xe đạp cho con.":"../../am-ai/e6fc9d92af3e.mp3",
 "Kore|Em uống một ly sữa.":"../../am-ai/8e95b433d4d3.mp3",
 "Kore|Cả nhà đi thuỷ cung cuối tuần này.":"../../am-ai/86a74af7e4cb.mp3",
 "Kore|Mọi người đều muốn nghe bà kể chuyện.":"../../am-ai/9461c551abdf.mp3",

@@ -42,6 +42,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: hỏi đường và nghe lời chỉ đ�
 "Kore|Nhà hàng ở trên tầng năm, chị đi thang máy lên nhé.":"../../am-ai/86a5d775e59f.mp3",
 "Kore|Cho tôi hỏi, quầy đổi tiền ở tầng mấy ạ? – Ở tầng một, gần cửa ra.":"../../am-ai/4f3e8be9bbbe.mp3",
 "Kore|Bưu điện à? Cũng gần đây thôi, cháu đi bộ khoảng mười phút.":"../../am-ai/c39fd403b32d.mp3",
+"Kore|Cháu đi thẳng đường này, qua hai ngã tư.":"../../am-ai/ebb0a7e08419.mp3",
 "Kore|Đến ngã tư thứ ba, có một ngân hàng lớn ở góc đường, cháu rẽ phải.":"../../am-ai/9e394d8f6897.mp3",
 "Kore|Đi thêm khoảng một trăm mét, cháu sẽ thấy một cái chợ ở bên trái.":"../../am-ai/18b97f9fb81d.mp3",
 "Kore|Bưu điện ở ngay đối diện chợ, bên tay phải, cạnh hiệu thuốc.":"../../am-ai/af085cdcea0a.mp3",

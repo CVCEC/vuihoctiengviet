@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: rủ, mời, đề nghị bằng “nhé”, “đi” và dặn nhẹ bằng “đừng”.":"../../am-ai/45892f32b788.mp3",
+"Kore|Tối nay mình đi xem phim nhé!":"../../am-ai/dff1a82b812a.mp3",
 "Kore|Phim hay lắm, anh xem đi!":"../../am-ai/5c5cafe2e4bd.mp3",
 "Kore|Đừng lo, tôi đến đúng giờ.":"../../am-ai/a1153659bf5d.mp3",
 "Kore|xem phim":"../../am-ai/56c565fb33cc.mp3",
@@ -37,8 +38,10 @@ var AM_AI = {"Kore|Hôm nay tôi học: rủ, mời, đề nghị bằng “nhé
 "Kore|Đừng quên mang ô nhé.":"../../am-ai/30c1ea7c1467.mp3",
 "Kore|Mời chị uống trà ạ.":"../../am-ai/cc0e7bc32d17.mp3",
 "Kore|Không sao, anh đừng lo.":"../../am-ai/875ae1951a3e.mp3",
+"Kore|Chủ nhật chúng ta leo núi nhé!":"../../am-ai/e80dde4a85ca.mp3",
 "Kore|Anh đừng đến muộn nhé!":"../../am-ai/a29c0773216a.mp3",
 "Kore|A lô, Minh à? Tuấn đây.":"../../am-ai/ba23ca274698.mp3",
+"Kore|Thứ Bảy này cậu có rảnh không?":"../../am-ai/ed83818dbb6e.mp3",
 "Kore|Nhóm mình đi ăn lẩu ở quán Bếp Nhà nhé.":"../../am-ai/13ffec195558.mp3",
 "Kore|Quán ở gần hồ, đi xe máy khoảng mười lăm phút.":"../../am-ai/542f77517c48.mp3",
 "Kore|Mình hẹn nhau lúc sáu giờ tối ở cửa quán nhé.":"../../am-ai/702a461fcf94.mp3",

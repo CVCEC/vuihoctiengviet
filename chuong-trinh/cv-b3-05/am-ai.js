@@ -1,6 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: đặt vé, đặt phòng và xử lý tình huống khi đi lại.":"../../am-ai/68c5b6bd136e.mp3",
 "Kore|Nếu chị đặt phòng sớm thì giá sẽ rẻ hơn.":"../../am-ai/16a3351033c0.mp3",
+"Kore|Nếu lỡ tàu thì anh đổi sang chuyến sau nhé.":"../../am-ai/dd5e301e027c.mp3",
 "Kore|Chị gọi cho tôi nếu cần giúp đỡ.":"../../am-ai/61fb95623718.mp3",
 "Kore|Nếu muốn ngắm cảnh dọc đường thì anh nên đi tàu hoả.":"../../am-ai/c60da2d92e0c.mp3",
 "Kore|tàu hoả":"../../am-ai/ba559a14be1d.mp3",
@@ -24,6 +25,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt vé, đặt phòng và xử lý t
 "Kore|Ngày mai, nếu trời mưa thì chúng ta đi bảo tàng.":"../../am-ai/9c809dbadacb.mp3",
 "Kore|Nếu chị đặt phòng trước một tuần thì chị được giảm giá mười phần trăm.":"../../am-ai/428187d16bf5.mp3",
 "Kore|Nếu anh muốn ngắm cảnh thì anh nên đi tàu ban ngày.":"../../am-ai/a6a52e7c1091.mp3",
+"Kore|Chị gọi cho tôi nếu chị cần đổi vé nhé.":"../../am-ai/f0b8f1f29660.mp3",
 "Kore|Nếu lỡ tàu thì quý khách có thể đổi sang chuyến sau.":"../../am-ai/3866db8b077b.mp3",
 "Kore|Nếu khách sạn còn phòng trống thì tôi muốn đặt hai đêm.":"../../am-ai/7174bfbc4327.mp3",
 "Kore|Anh nên mang áo ấm nếu anh lên Sa Pa vào tháng mười hai.":"../../am-ai/5715c3cfd256.mp3",
@@ -34,6 +36,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt vé, đặt phòng và xử lý t
 "Kore|Nếu đặt sớm thì vé rẻ hơn.":"../../am-ai/0fa1c07d7ab7.mp3",
 "Kore|Anh nên đi tàu nếu muốn ngắm cảnh.":"../../am-ai/4b68add7693a.mp3",
 "Kore|Kính thưa quý khách, ga Hà Nội xin thông báo.":"../../am-ai/d6f0dc23095e.mp3",
+"Kore|Tàu SE1 đi Thành phố Hồ Chí Minh sẽ khởi hành lúc mười chín giờ ba mươi phút.":"../../am-ai/f15ffb778956.mp3",
 "Kore|Đoàn tàu đang đón khách ở đường số ba.":"../../am-ai/550536a22732.mp3",
 "Kore|Quý khách có vé tàu SE1 xin mời ra sân ga, lên đúng toa ghi trên vé.":"../../am-ai/a3d64508ce71.mp3",
 "Kore|Tàu dừng ở các ga Vinh, Huế, Đà Nẵng, Nha Trang trước khi vào ga Sài Gòn.":"../../am-ai/32f457585424.mp3",
