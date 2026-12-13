@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Không tìm thấy trang – Tiếng Việt theo bậc</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://mau.cvcec.org/v1/cvcec-chung.css">
+<style>body{margin:0;font-family:var(--ttv-phong,system-ui,sans-serif);background:var(--ttv-kem,#FFF8EC);color:var(--ttv-chu,#003060)}main{max-width:560px;margin:40px auto;padding:0 16px}.the{background:#fff;border-radius:24px;padding:20px 22px;display:flex;gap:14px;align-items:flex-start}.the img{flex:none;width:84px;height:auto}a.nut{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--ttv-chu,#003060);color:#fff;text-decoration:none;font-weight:700}.cp{margin-top:24px;font-size:13px;opacity:.6}@media(max-width:420px){.the{flex-direction:column}}</style>
+</head>
+<body>
+<!-- 13-12-2026 (CVCEC): trang không còn (ví dụ bài của sách "Vui học tiếng Việt" đã gỡ). Chuyển về trang góc, cùng tab. -->
+<main>
+  <div class="the">
+    <img src="https://mau.cvcec.org/assets/trau-wave.png" alt="" width="84" height="94">
+    <div>
+      <p>Mình không tìm thấy trang này. Các bạn về danh sách bài của Tiếng Việt theo bậc nhé!</p>
+      <p lang="en">I can’t find this page. Let’s go back to the lesson list of Vietnamese by level.</p>
+      <p><a class="nut" id="ve" href="/">Về danh sách bài · Lesson list</a></p>
+    </div>
+  </div>
+  <p class="cp">Copyrighted by CVCEC Trường Tiếng Việt Của Em 2026</p>
+</main>
+<script>
+(function () {
+  // Bài cũ của Quyển 1 → Bậc 0, Quyển 2 → Bậc 1 (Chương trình CVCEC)
+  var p = location.pathname, dich = /^\/quyen-1(\/|$)/.test(p) ? '/#bac-0' : /^\/quyen-2(\/|$)/.test(p) ? '/#bac-1' : '';
+  if (dich) { document.getElementById('ve').href = dich; location.replace(dich); }
+})();
+</script>
+</body>
+</html>

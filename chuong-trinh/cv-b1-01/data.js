@@ -1,5 +1,5 @@
 /* Chương trình CVCEC · Bậc 1 cho người lớn · Bài 1 (cv-b1-01) – bài mẫu Đợt D, CVCEC duyệt 03-12-2026.
-   Tuyến "Bậc 0–1 cho người lớn" (CHUONG-TRINH-CVCEC.md): tình huống đời sống, công việc; lựa chọn khác cho Quyển 1–2.
+   Tuyến "Bậc 0–1 cho người lớn" (CHUONG-TRINH-CVCEC.md): tình huống đời sống, công việc.
    Chủ điểm: mua-ban (mua đồ ở chợ, siêu thị). Ngữ pháp vui Bậc 1 (xếp lại 03-12-2026):
      muốn / thích / cần + động từ (np-b1-muon-thich-can) · loại từ cơ bản: số + cái / con / quả / quyển / chiếc + danh từ
      (np-b1-loai-tu) · "nhé" – đề nghị, rủ (np-b1-nhe-di-dung, làm quen).

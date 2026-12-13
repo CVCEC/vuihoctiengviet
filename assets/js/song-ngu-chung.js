@@ -8,17 +8,14 @@
 
   N.them({
     /* ----- trang bài: khung, thẻ, phần ----- */
-    'Vui học tiếng Việt ·': '⟪Vui học tiếng Việt⟫ ·',
     'Từ ngữ': 'Words', 'Hội thoại': 'Dialogue', 'Tiếng Việt vui': 'Fun with Vietnamese', 'Học chữ': 'Letters',
     'Ôn tập': 'Review', 'Luyện đọc': 'Reading', 'Luyện viết': 'Writing', 'Ôn tập và học chữ': 'Review and letters',
     'Mở rộng 15+': 'Extension 15+', 'Vòng 1': 'Round 1', 'Vòng 2': 'Round 2',
     'bạn trả lời': 'your partner answers', 'người trả lời': 'the person answering',
     'Gia đình': 'Family', 'Thiên nhiên': 'Nature', 'Trường lớp': 'School', 'Cộng đồng': 'Community',
     'Giúp cha mẹ': 'Helping parents',
-    'Xem trang sách': 'See the book page', 'Trang sách': 'Book page', 'Đóng': 'Close',
     'Nghe tên bài': 'Listen to the lesson title', 'Nghe yêu cầu': 'Listen to the instruction', 'Sao hoàn thành': 'Star earned',
     'Danh sách bài': 'Lesson list',
-    'Một số câu trong bài tập này được đọc bằng giọng AI (Google Gemini), vì sách không có file thu âm.': 'Some sentences in this activity are read by an AI voice (Google Gemini) because the book has no recording for them.',
     'Phần mở rộng cho người học từ 15 tuổi (Lộ trình theo khung năng lực): nghe hội thoại, viết, chính tả, ngữ pháp. Sao của phần này không tính vào việc mở bài sau.': 'Extra practice for learners aged 15+ (Proficiency Pathway): listening to dialogues, writing, spelling and grammar. Stars in this part do not count towards unlocking the next lesson.',
     'Chưa có file âm thanh cho phần này': 'There is no audio file for this part yet',
     'Bố mẹ / giáo viên mở khoá': 'Parent / teacher unlock', 'Bài này chưa mở': 'This lesson is still locked',
@@ -182,47 +179,49 @@
 
     /* ----- trang chủ ----- */
     'Về Trường': 'Back to school',
-    'Nguyễn Minh Thuyết, Nguyễn Khánh Hà (đồng chủ biên), Hoàng Hoà Bình, Phùng Thị Thanh Lâm': '⟪Nguyễn Minh Thuyết, Nguyễn Khánh Hà⟫ (co-editors), ⟪Hoàng Hoà Bình, Phùng Thị Thanh Lâm⟫',
-    'Sách': 'Book', 'Tác giả': 'Authors', 'Nhà xuất bản': 'Publisher',
-    'Nhà xuất bản Đại học Sư phạm TP. Hồ Chí Minh': 'Ho Chi Minh City University of Education Publishing House',
     'Bản tương tác do Trường Tiếng Việt Của Em (CVCEC) thực hiện': 'Interactive version made by ⟪Trường Tiếng Việt Của Em⟫ (CVCEC)',
     'Nghe – nói và làm quen mặt chữ': 'Listening & speaking, first letters',
-    'Tổng quan & Mục tiêu khoá học': 'Overview & course goals', 'Bạn đồng hành trong sách': 'Friends in the book',
-    'Hướng dẫn cho Cha mẹ & Giáo viên': 'Guide for parents & teachers', 'Vui học tiếng Việt – Trường Tiếng Việt Của Em': 'Vui học tiếng Việt – Trường Tiếng Việt Của Em', 'Chọn quyển': 'Choose a book', 'Danh sách bài học': 'Lesson list',
-    'Nghe – nói, làm quen mặt chữ · 20 bài': 'Listening & speaking, first letters · 20 lessons',
-    'Luyện nói, bắt đầu đọc – viết · 20 bài': 'Speaking, starting to read & write · 20 lessons',
-    'Nâng cao': 'Advanced', 'Vui học nâng cao · Bậc 3–5 · CVCEC biên soạn': 'Advanced · Levels 3–5 · written by CVCEC',
     'Nghe – nói, làm quen mặt chữ': 'Listening & speaking, first letters', 'Luyện nói, bắt đầu đọc – viết': 'Speaking, starting to read & write',
     'Bậc 3–5: nghe, đọc hiểu, viết văn, làm vè': 'Levels 3–5: listening, reading, writing, folk verse',
     'Học thử Bài 1': 'Try Lesson 1', 'Chọn bài học': 'Choose a lesson', 'Đăng nhập để học trọn bộ': 'Sign in to study the full course',
     'Xem thêm': 'Show more', 'Sắp có': 'Coming soon', 'Đang soạn': 'In preparation', 'Bắt đầu học': 'Start learning', 'Học thử': 'Free trial',
     'Đăng nhập để học': 'Sign in to study', 'Đăng nhập để học tiếp': 'Sign in to continue', 'Tạo tài khoản': 'Create an account',
     'Bậc 3 · Trung cấp': 'Level 3 · Intermediate',
-    /* Chương trình CVCEC (CVCEC duyệt 30-11-2026): Quyển 1 = Bậc 0, Quyển 2 = Bậc 1, Bậc 2–5 do CVCEC soạn */
-    'Quyển 1 · Bậc 0': 'Book 1 · Level 0', 'Quyển 2 · Bậc 1': 'Book 2 · Level 1', 'Chương trình CVCEC · Bậc 2–5': 'CVCEC Programme · Levels 2–5',
     'CVCEC biên soạn · 40 bài': 'Written by CVCEC · 40 lessons', 'Bài do CVCEC biên soạn': 'Lessons written by CVCEC',
     'Bậc 2 · Sơ cấp': 'Level 2 · Elementary', 'Bậc 4 · Trung cấp': 'Level 4 · Intermediate', 'Bậc 5 · Cao cấp': 'Level 5 · Advanced',
     /* Đợt D (03-12-2026): bài xếp bậc, bài mẫu Bậc 0–1 cho người lớn, tuyến Đọc – viết */
     'Làm bài xếp bậc': 'Placement check', 'Chưa biết bắt đầu từ đâu? 18 câu ngắn, khoảng 5–8 phút.': 'Not sure where to start? 18 short questions, about 5–8 minutes.',
     'Bậc 0–1 cho người lớn (bài mẫu)': 'Levels 0–1 for adults (sample lessons)',
     'Đọc – viết cho người đã nói được (bài mẫu)': 'Reading & writing for speakers (sample lesson)',
-    'Bài mẫu cho người lớn mới bắt đầu, chờ CVCEC duyệt. Quyển 1 và Quyển 2 vẫn là lựa chọn khác cho Bậc 0–1.': 'Sample lessons for adult beginners, awaiting CVCEC approval. Books 1 and 2 remain another option for Levels 0–1.',
     'Cho người học từ 13 tuổi đã nghe, nói được tiếng Việt ở nhà và muốn học đọc, viết. Bài mẫu, chờ CVCEC duyệt.': 'For learners aged 13+ who already understand and speak Vietnamese at home and want to learn to read and write. Sample lesson, awaiting CVCEC approval.',
     'Xin chào, tôi là…': 'Hello, I’m…', 'Tôi muốn mua…': 'I’d like to buy…', 'Từ tiếng nói đến chữ viết': 'From speaking to writing',
-    'Vui học tiếng Việt – Quyển 1, 2': '⟪Vui học tiếng Việt⟫ – Books 1, 2',
     'Tham chiếu Bậc 2–5 của Khung năng lực tiếng Việt dùng cho người nước ngoài (TT 17/2015/TT-BGDĐT). Đây là bài học, không phải chứng chỉ.': 'With reference to Levels 2–5 of the Vietnamese Language Proficiency Framework for Foreigners (Circular 17/2015/TT-BGDĐT). These are lessons, not a certificate.',
-    'Vui học nâng cao dành cho người học từ 15 tuổi đã học xong Quyển 1–2: luyện nghe, đọc hiểu, ngữ pháp, viết văn và làm thơ, vè, tham chiếu Bậc 3–5 của Khung năng lực tiếng Việt. Bài do Trường Tiếng Việt Của Em biên soạn.': 'The Advanced course is for learners aged 15+ who have finished Books 1–2: listening, reading comprehension, grammar, writing, and composing poems and folk verse, with reference to Levels 3–5 of the Vietnamese Language Proficiency Framework. Lessons are written by ⟪Trường Tiếng Việt Của Em⟫.'
+    /* 13-12-2026 (CVCEC): góc đổi tên "Tiếng Việt theo bậc – Chương trình CVCEC"; sách Quyển 1–2 đã gỡ */
+    'Tiếng Việt theo bậc – Chương trình CVCEC – Trường Tiếng Việt Của Em': 'Vietnamese by level – CVCEC programme – ⟪Trường Tiếng Việt Của Em⟫',
+    'Chương trình CVCEC · Trường Tiếng Việt Của Em': 'CVCEC programme · ⟪Trường Tiếng Việt Của Em⟫',
+    '← Tiếng Việt theo bậc': '← Vietnamese by level', 'Chọn bậc': 'Choose a level',
+    'Bậc 0 – 1': 'Levels 0 – 1', 'Bậc 2 – 5': 'Levels 2 – 5', 'Đọc – viết': 'Reading & writing',
+    'Làm quen, sơ cấp': 'Getting started, elementary', 'Sơ cấp đến cao cấp': 'Elementary to advanced', 'Cho người đã nói được': 'For people who already speak',
+    'Bắt đầu Bậc 0': 'Start Level 0', 'Bậc 0 · Làm quen': 'Level 0 · Getting started', 'Bậc 1 · Sơ cấp': 'Level 1 · Elementary',
+    'Bài học do Trường Tiếng Việt Của Em (CVCEC) biên soạn': 'Lessons written by ⟪Trường Tiếng Việt Của Em⟫ (CVCEC)',
+    'Bài học do Trường Tiếng Việt Của Em (CVCEC) biên soạn.': 'Lessons written by ⟪Trường Tiếng Việt Của Em⟫ (CVCEC).',
+    'Tham chiếu Bậc 0–5 của Khung năng lực tiếng Việt dùng cho người nước ngoài (TT 17/2015/TT-BGDĐT). Đây là bài học, không phải chứng chỉ.': 'With reference to Levels 0–5 of the Vietnamese Language Proficiency Framework for Foreigners (Circular 17/2015/TT-BGDĐT). These are lessons, not a certificate.',
+    'Cho người lớn mới bắt đầu: chào hỏi, thanh điệu, chữ cái, số; tình huống đời sống, công việc.': 'For adult beginners: greetings, tones, the alphabet, numbers; everyday and work situations.',
+    'Mua bán, gia đình, giờ giấc, sở thích: câu ngắn trong đời sống hằng ngày.': 'Shopping, family, time, hobbies: short sentences for everyday life.',
+    'Cho người học từ 13 tuổi đã nghe, nói được tiếng Việt ở nhà và muốn học đọc, viết.': 'For learners aged 13+ who already understand and speak Vietnamese at home and want to learn to read and write.',
+    'Đọc – viết cho người đã nói được': 'Reading & writing for speakers',
+    'Bài xếp bậc – Tiếng Việt theo bậc (Lộ trình 15+)': 'Placement check – Vietnamese by level (15+ Pathway)',
+    'Chương trình CVCEC · Bậc 3 · Bài 1': 'CVCEC programme · Level 3 · Lesson 1',
+    'Đóng': 'Close', 'Danh sách bài học': 'Lesson list', 'Chương trình CVCEC · Bậc 2–5': 'CVCEC Programme · Levels 2–5',
+    'Mọi bài Bậc 0': 'All Level 0 lessons', 'Mọi bài Bậc 1': 'All Level 1 lessons',
   });
 
   const M = (re, f) => N.mau(re, f), MT = (re, f) => N.mauThuoc(re, f);
   const vi = s => '⟪' + s + '⟫';
 
   /* ----- trang bài ----- */
-  M(/^Bài (\d+): (.+) – Vui học tiếng Việt (\d)$/, m => 'Lesson ' + m[1] + ': ' + m[2] + ' – Vui học tiếng Việt ' + m[3]);
-  M(/^Quyển (\d) · Bài (\d+)$/, 'Book $1 · Lesson $2');
+  M(/^Bài (\d+): (.+) – Tiếng Việt theo bậc \(Bậc (\d)\)$/, m => 'Lesson ' + m[1] + ': ' + m[2] + ' – Vietnamese by level (Level ' + m[3] + ')');
   M(/^Bài (\d+): (.+) – Chương trình CVCEC \(Bậc (\d)\)$/, m => 'Lesson ' + m[1] + ': ' + m[2] + ' – CVCEC Programme (Level ' + m[3] + ')');
-  M(/^Bài (\d+): (.+) – Vui học nâng cao \(Bậc (\d)\)$/, m => 'Lesson ' + m[1] + ': ' + m[2] + ' – Vui học tiếng Việt Advanced (Level ' + m[3] + ')');
-  M(/^Quyển (\d)$/, 'Book $1');
   M(/^Chủ đề: (.+?)(?: · Chữ: (.+))?$/, (m, d) => 'Topic: ' + d(m[1]) + (m[2] ? ' · Letters: ' + vi(m[2]) : ''));
   M(/^\(Dạng bài “(.+)” đang được xây dựng\)$/, '(Activity type “$1” is under construction)');
   M(/^Tiếp: (.+)$/, (m, d) => 'Next: ' + d(m[1]));
@@ -231,7 +230,6 @@
   M(/^Đã mở Bài (\d+): (.+)$/, m => 'Lesson ' + m[1] + ' unlocked: ' + vi(m[2]));
   M(/^Em giỏi lắm! Bài (\d+) sắp có\.$/, 'Great job! Lesson $1 is coming soon.');
   M(/^Nhận đủ (\d+) sao để mở Bài (\d+)\.$/, 'Collect all $1 stars to unlock Lesson $2.');
-  M(/^Trang (\d+) trong sách$/, 'Page $1 of the book');
   M(/^Em hãy học xong Bài (\d+) – (.+) và nhận đủ sao để mở bài này nhé\.$/, m => 'Finish Lesson ' + m[1] + ' – ' + vi(m[2]) + ' and collect all its stars to unlock this lesson.');
   M(/^Bài (\d+): em đã có (\d+)\/(\d+) sao$/, 'Lesson $1: you have $2/$3 stars');
   M(/^Em chưa học Bài (\d+)\.$/, 'You have not studied Lesson $1 yet.');
@@ -302,7 +300,6 @@
   M(/^(.+) không xưng “(.+)” với (.+)\. Thử lại nhé!$/, m => vi(m[1]) + ' does not say “' + m[2] + '” to ' + vi(m[3]) + '. Try again!');
   M(/^(.+) xưng là:$/, m => vi(m[1]) + ' says “I” as:');
 
-  M(/^Theo sách (.+)$/, m => 'Adapted from ' + vi(m[1]));
 
   /* ----- Mở rộng 15+ ----- */
   M(/^Thử lại nhé! Chú ý dấu thanh(, viết hoa)? và dấu câu\.$/, m => 'Try again! Check the tone marks' + (m[1] ? ', capital letters' : '') + ' and punctuation.');
@@ -341,7 +338,7 @@
   M(/^đóng vai (.+)\.$/, m => 'play the roles of ' + vi(m[1].replace(/ và /g, ', ')) + '.');
   M(/^Trò chơi: (.+)$/, (m, d) => { const x = d(m[1]); return /^⟪/.test(x) && !/\?⟫$/.test(x) ? null : 'Game: ' + x; });
 
-  /* ----- Vui học nâng cao (trung-cap/tc.js) ----- */
+  /* ----- bài Bậc 3 · Bài 1 "Tết ở nhà em" (trung-cap/tc.js) ----- */
   N.them({
     '↻ Làm lại': '↻ Try again', '🔊 Nghe cả bài': '🔊 Play all', 'Hiện lời hội thoại': 'Show the script', 'Ẩn lời hội thoại': 'Hide the script',
     'Nhắm mắt, nhớ lại một ngày Tết (hoặc một ngày lễ) mà bạn biết:': 'Close your eyes and remember a Tết (or another festival) you know:',
@@ -375,7 +372,6 @@
   M(/^Chữ: (.+)$/, m => 'Letters: ' + vi(m[1]));
   M(/^(.+) · bài mẫu – chờ CVCEC duyệt$/, (m, d) => d(m[1]) + ' · sample lesson – awaiting CVCEC approval');
   M(/^(.+) · bài mẫu$/, (m, d) => d(m[1]) + ' · sample lesson');
-  M(/^Quyển (\d) · (.+)$/, (m, d) => 'Book ' + m[1] + ' · ' + d(m[2]));
   // cuối cùng: lời khen kèm giải thích riêng của bài
   M(/^Đúng rồi! (.+)$/, (m, d) => 'Correct! ' + d(m[1]));
 })();

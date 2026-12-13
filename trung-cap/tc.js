@@ -1,4 +1,4 @@
-/* Bộ máy bài "Vui học nâng cao" (Bậc 3–5) của Lộ trình 15+ – do CVCEC biên soạn (không lấy bài của các góc Làng học tập).
+/* Bộ máy bài "Tết ở nhà em" (tc-b01, Chương trình CVCEC Bậc 3; trước gọi là "Vui học nâng cao") của Lộ trình 15+ – do CVCEC biên soạn (không lấy bài của các góc Làng học tập).
    Mỗi trang bài khai báo const BAI_HOC đầu script rồi gọi TC.chay(BAI_HOC).
    Khuôn bài (duyệt 26-11-2026, theo tài liệu tập huấn giáo viên của trường):
      Khởi động → Nghe → Từ ngữ (cần hiểu / cần dùng được) → Đọc hiểu (4 mức câu hỏi) → Ngữ pháp → Viết (bài mẫu, thang 0–3)

@@ -3,13 +3,11 @@ name: Giọng đọc AI
 # Đọc những câu sách không có file thu âm: Google Gemini (tools/giong_ai.py) hoặc giọng nhân bản Vbee (tools/giong_vbee.py, MAY=vbee trong chay.txt).
 # Chạy khi giong-ai/chay.txt thay đổi, khi bấm tay, và mỗi ngày một lần để làm tiếp phần còn lại
 # (gói miễn phí chỉ có vài lượt gọi mỗi ngày).
+# 13-12-2026 (CVCEC): giọng chuẩn của trường do người thật thu trực tiếp; KHÔNG tạo thêm giọng AI.
+# Đã tắt chạy tự động (mỗi ngày, khi sửa chay.txt). Tệp giọng AI đã có giữ tạm tới khi có bản thu thay thế.
+# Chỉ còn chạy tay (workflow_dispatch) – không chạy khi CVCEC chưa đồng ý bằng văn bản.
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['giong-ai/chay.txt', 'giong-ai/bo.txt']
-  schedule:
-    - cron: '23 9 * * *'
 
 permissions:
   contents: write

@@ -1,4 +1,4 @@
-# Vui học tiếng Việt – bản tương tác của CVCEC (vuihoctiengviet.cvcec.org)
+# Tiếng Việt theo bậc – Chương trình CVCEC (vuihoctiengviet.cvcec.org)
 # Không đưa ảnh lên kết quả tìm kiếm hình ảnh; không cho công cụ AI thu thập dữ liệu.
 
 User-agent: Googlebot-Image
@@ -77,7 +77,6 @@ User-agent: AI2Bot
 Disallow: /
 
 User-agent: *
-Disallow: /nguon-am-thanh/
 Disallow: /am-ai/
 Disallow: /giong-ai/
 Disallow: /*.mp3$

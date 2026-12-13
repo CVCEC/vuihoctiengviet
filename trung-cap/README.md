@@ -1,4 +1,6 @@
-# Vui học nâng cao (Bậc 3–5) · CVCEC biên soạn
+# Bài tc-b01 (trước gọi là "Vui học nâng cao") · CVCEC biên soạn
+
+> **13-12-2026 (CVCEC):** sách *Vui học tiếng Việt* Quyển 1–2 đã gỡ; góc đổi tên "Tiếng Việt theo bậc – Chương trình CVCEC". Phần dưới là lịch sử soạn bài.
 
 > **Cập nhật 30-11-2026:** phần này nay thuộc **Chương trình CVCEC · Bậc 2–5** (xem `../CHUONG-TRINH-CVCEC.md`, khung đó thay cho bảng 28 bài dưới đây). Bài `bai-01` (mã `tc-b01`) là Bậc 3 · Bài 1 của chương trình, giữ mã và đường dẫn.
 
