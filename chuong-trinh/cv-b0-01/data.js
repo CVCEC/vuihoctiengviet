@@ -1,5 +1,5 @@
 /* Chương trình CVCEC · Bậc 0 cho người lớn · Bài 1 (cv-b0-01) – bài mẫu Đợt D, CVCEC duyệt 03-12-2026.
-   Tuyến "Bậc 0–1 cho người lớn" (CHUONG-TRINH-CVCEC.md): tình huống đời sống, công việc; lựa chọn khác cho Quyển 1–2.
+   Tuyến "Bậc 0–1 cho người lớn" (CHUONG-TRINH-CVCEC.md): tình huống đời sống, công việc.
    Chủ điểm: chao-hoi (Chào hỏi, lời lễ phép). Ngữ pháp vui Bậc 0: là (Tôi tên là…) · xưng hô theo quan hệ · ạ (lễ phép).
    Bậc 0 làm quen chữ và thanh: trò 1 nghe – chọn tiếng đúng (6 thanh, dấu thanh hiện trên chữ "a" làm tranh).
    Cách đọc đưa bằng âm thanh (nút loa) và lời tả giọng (lên, xuống…); không IPA, không ghi cách đọc dưới chữ (quy tắc 5).

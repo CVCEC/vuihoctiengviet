@@ -1,4 +1,5 @@
-/* Giọng đọc AI cho những câu sách không có file thu âm.
+/* Giọng đọc AI cho những câu chưa có tệp thu âm.
+   13-12-2026: sách Quyển 1–2 đã gỡ; tệp này chỉ còn dùng cho công cụ tools/thieu_tieng.js (G.khoa: khoá 'giọng|câu' của AM_AI).
    - Duyệt dữ liệu bài (BAI_HOC), tìm chỗ có chữ mà chưa có tiếng.
    - Trên trang: nếu bài có AM_AI (quyen-x/bai-yy/am-ai.js: { 'giọng|câu': '../../am-ai/xxx.mp3' }) thì gắn vào,
      và đánh dấu bài tập có dùng giọng AI (ex._ai) để hiện nhãn "Giọng đọc AI".

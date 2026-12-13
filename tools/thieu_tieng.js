@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 /* Giọng đọc AI – liệt kê câu thiếu tiếng và gắn file đã tạo vào bài.
-   node tools/thieu_tieng.js            → viết giong-ai/can-doc.tsv (mọi câu chưa có file thu âm của NXB)
-   node tools/thieu_tieng.js --gan      → với các file đã có trong am-ai/, viết quyen-x/bai-yy/am-ai.js
+   node tools/thieu_tieng.js            → viết giong-ai/can-doc.tsv (mọi câu của bài Chương trình CVCEC chuong-trinh/…)
+   node tools/thieu_tieng.js --gan      → với các file đã có trong am-ai/, viết chuong-trinh/<bài>/am-ai.js
                                            và trang nghe thử giong-ai/index.html
-   Mỗi câu (theo giọng + chữ) chỉ tạo một lần, dùng chung cho mọi bài: am-ai/<ma>.mp3 */
+   Mỗi câu (theo giọng + chữ) chỉ tạo một lần, dùng chung cho mọi bài: am-ai/<ma>.mp3
+   13-12-2026 (CVCEC): sách "Vui học tiếng Việt" Quyển 1–2 đã gỡ (bỏ phần đọc quyen-N/). Từ nay giọng chuẩn của trường do người thật thu;
+   không tạo thêm giọng AI – can-doc.tsv dùng làm danh sách câu cần thu âm. Tệp giọng AI đã có giữ tạm tới khi có bản thu thay thế. */
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm'), crypto = require('crypto');
 const ROOT = path.resolve(__dirname, '..');
@@ -16,15 +18,7 @@ function docBai(f) {
   vm.runInContext(fs.readFileSync(f, 'utf8') + '\n;this.__D = BAI_HOC;', ctx);
   return ctx.__D;
 }
-const dsBai = [];
-for (const q of ['quyen-1', 'quyen-2']) {
-  const d = path.join(ROOT, q);
-  if (!fs.existsSync(d)) continue;
-  for (const b of fs.readdirSync(d).sort()) {
-    const f = path.join(d, b, 'data.js');
-    if (fs.existsSync(f)) dsBai.push({ thuMuc: path.join(d, b), ten: q + '/' + b, D: docBai(f) });
-  }
-}
+const dsBai = []; // (trước 13-12-2026: bài của sách quyen-1/, quyen-2/ – đã gỡ)
 
 const cau = new Map(); // khoá → { ma, giong, chu, bai:Set }
 for (const b of dsBai) {
@@ -81,7 +75,7 @@ if (fs.existsSync(fNguon)) fs.readFileSync(fNguon, 'utf8').split('\n').slice(1).
 const mayCua = m => may[m] || 'gemini';
 const fGhi = path.join(OUT, 'ghi-chu.txt');   // lời ghi chú cho câu đọc bằng giọng nhân bản (Vbee)
 const GHI_VBEE = fs.existsSync(fGhi) ? fs.readFileSync(fGhi, 'utf8').trim()
-  : 'Một số câu trong bài tập này được đọc bằng giọng cô giáo CVCEC, tạo bằng AI (Vbee), vì sách không có file thu âm.';
+  : 'Một số câu trong bài tập này được đọc bằng giọng cô giáo CVCEC, tạo bằng AI (Vbee).';
 const tat = new Set(); // câu bố mẹ / giáo viên bảo bỏ (giong-ai/bo.txt, mỗi dòng một mã)
 const fBo = path.join(OUT, 'bo.txt');
 if (fs.existsSync(fBo)) fs.readFileSync(fBo, 'utf8').split(/\s+/).filter(Boolean).forEach(m => tat.add(m));
@@ -128,7 +122,7 @@ const daCo = [...cau.values()].filter(coFile);
 const soCan = daCo.filter(c => khac(c.ma) === 'can').length, soNhe = daCo.filter(c => khac(c.ma) === 'nhe').length;
 const html = `<!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nghe thử giọng đọc AI – Vui học tiếng Việt</title><meta name="robots" content="noindex, noimageindex, noai, noimageai">
+<title>Nghe thử giọng đọc AI – Tiếng Việt theo bậc</title><meta name="robots" content="noindex, noimageindex, noai, noimageai">
 <link rel="stylesheet" href="../assets/css/site.css">
 <style>
 body{background:var(--bg,#F4F0EA)}
@@ -147,7 +141,7 @@ body{background:var(--bg,#F4F0EA)}
 .gw .loc{margin:10px 0}
 </style></head><body><div class="gw">
 <h1>Nghe thử giọng đọc AI</h1>
-<p class="note">Đây là những câu trong sách không có file thu âm của Nhà xuất bản, được đọc bằng giọng AI (Google Gemini). Trên trang bài học, các bài tập có giọng AI mang nhãn «Giọng đọc AI».<br>
+<p class="note">Đây là những câu của Chương trình CVCEC đang tạm đọc bằng giọng AI (Google Gemini), giữ tới khi có bản thu giọng người thật thay thế (CVCEC 13-12-2026: không tạo thêm giọng AI).<br>
 Đã có <b>${tong}</b> chỗ dùng giọng AI trong <b>${nhom.length}</b> bài. Máy (Whisper) nghe lại từng câu: <b>${soCan}</b> câu viền cam (khác nhiều – nên nghe kỹ), <b>${soNhe}</b> câu viền vàng (khác một chữ, thường là dấu thanh – nghe lại xem máy đọc sai hay máy nghe nhầm).<br>
 Câu nào đọc sai: ghi lại <b>mã</b> (chữ số nhỏ bên phải) và gửi cho người phụ trách, câu đó sẽ được bỏ hoặc đọc lại.</p>
 <label class="loc"><input type="checkbox" id="chiCan"> Chỉ hiện câu viền cam / vàng</label>

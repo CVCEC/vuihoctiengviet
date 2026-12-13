@@ -1,12 +1,14 @@
 # Chương trình CVCEC · Bậc 2–5 (khung chương trình) · thêm Bậc 0–1 cho người lớn, tuyến Đọc – viết và bài xếp bậc (Đợt D)
 
-**CVCEC duyệt hướng ngày 30-11-2026.** Trong Lộ trình cho người học từ 15 tuổi:
+**CVCEC duyệt hướng ngày 30-11-2026; cập nhật 13-12-2026.** Trong Lộ trình cho người học từ 15 tuổi (góc "Tiếng Việt theo bậc – Chương trình CVCEC", id `vuihoc`):
 
 | Phần | Bậc | Nội dung |
 |---|---|---|
-| Quyển 1 · Bậc 0 | 0 – Làm quen | Sách *Vui học tiếng Việt* Quyển 1 (20 bài, `quyen-1/`) |
-| Quyển 2 · Bậc 1 | 1 – Sơ cấp | Sách *Vui học tiếng Việt* Quyển 2 (20 bài, `quyen-2/`) |
+| **Chương trình CVCEC** · Bậc 0–1 | 0 – Làm quen, 1 – Sơ cấp | Bài CVCEC tự soạn cho người lớn: `cv-b0-01…10`, `cv-b1-01…12` (`chuong-trinh/`) |
 | **Chương trình CVCEC** · Bậc 2–5 | 2–5 | **Bài do Trường Tiếng Việt Của Em tự soạn**, đặt ngay trong kho này (`chuong-trinh/`, và bài cũ `trung-cap/bai-01`) |
+| Tuyến Đọc – viết | – | `dv-01…10`, cho người từ 13 tuổi đã nói được |
+
+> **13-12-2026 (CVCEC):** sách *Vui học tiếng Việt* Quyển 1–2 (trước dùng cho Bậc 0–1, `quyen-1/`, `quyen-2/`) đã gỡ hẳn khỏi trang vì chỉ được tác giả cho phép bằng lời. Các chỗ nhắc tới Quyển 1–2 bên dưới là lịch sử soạn bài.
 
 - Chương trình **tham chiếu** Khung năng lực tiếng Việt dùng cho người nước ngoài (6 bậc, ban hành kèm Thông tư 17/2015/TT-BGDĐT). Chỉ ghi "tham chiếu"; không ghi "đạt chuẩn", không gọi là chứng chỉ.
 - Mỗi bậc **10 chủ điểm (10 bài)**, tổng **40 bài**. Mỗi bài đặt trên một chủ điểm và các câu "Mình làm được…" của `TTV_LO_TRINH` (`mau-chung/v1/ttv-lo-trinh.js`). Cột "đối chiếu" ghi câu gốc theo dạng `B2 · Nói 1` (bậc · kỹ năng · thứ tự câu trong `lam_duoc`).
@@ -99,7 +101,7 @@ Câu đã có từ chỉ thời gian (hôm qua, tuần trước, ngày mai, tu�
 
 ### Bậc 0–1 cho người lớn (bài mẫu CVCEC duyệt 03-12-2026)
 
-Cho người học từ 15 tuổi mới bắt đầu: tình huống đời sống, công việc; người học xưng "tôi". **Quyển 1–2 vẫn giữ**, là lựa chọn khác cho Bậc 0–1 (sách dạy theo chủ đề gia đình, trường học). Mã bài `cv-b0-NN`, `cv-b1-NN`. Bài theo khuôn dày của Bậc 2: 3 trò × 6–8 lượt, một đoạn nghe 60–90 giây (Bậc 0: 80–140 tiếng; Bậc 1: 100–180 tiếng) với 3–4 câu hỏi, một nhiệm vụ Nói hoặc Viết, câu mục tiêu "Tôi làm được…", song ngữ đầy đủ (`nutEn`: nút EN bật nghĩa tiếng Anh của mọi câu, lượt, câu hỏi; ở English luôn hiện). Bậc 0: trò nghe – chọn; cách đọc đưa bằng âm thanh (nút loa) và lời tả giọng (lên, xuống, ngang…), không IPA, không ghi cách đọc dưới chữ. **Ngoại lệ – đánh vần tên (CVCEC 03-12-2026: "theo IPA chuẩn quốc tế")**: tên Việt vẫn đánh vần theo âm (lờ, a, nờ – Lan; quy tắc 5); tên nước ngoài đánh vần bằng tên chữ cái quốc tế như tiếng Anh (T, O, M – Tom), giọng đọc tiếng Anh cho chuỗi chữ cái (cv.js tự tách chuỗi chữ hoa cách nhau bằng dấu phẩy, đọc bằng `TTV.giong.doc(chu, { ngonNgu: 'en' })`). IPA chỉ dùng cho tên chữ cái quốc tế khi đánh vần tên nước ngoài, và chỉ ở phần giải thích (Ghi nhớ `mau.ghiNho`, `ghiChu` sau khi đúng, gợi ý, nghĩa tiếng Anh), ví dụ T /tiː/, O /oʊ/, M /ɛm/; chữ không có trong bảng chữ cái tiếng Việt: F /ɛf/, J /dʒeɪ/, W /ˈdʌbəl.juː/, Z /zɛd/ (Canada, Anh; Mỹ: /ziː/). Các phần khác vẫn không IPA; `tools/kiem-cv.js` báo lỗi nếu IPA lọt vào câu đọc to.
+Cho người học từ 15 tuổi mới bắt đầu: tình huống đời sống, công việc; người học xưng "tôi". Quyển 1–2 từng là lựa chọn khác cho Bậc 0–1 (đã gỡ 13-12-2026) (sách dạy theo chủ đề gia đình, trường học). Mã bài `cv-b0-NN`, `cv-b1-NN`. Bài theo khuôn dày của Bậc 2: 3 trò × 6–8 lượt, một đoạn nghe 60–90 giây (Bậc 0: 80–140 tiếng; Bậc 1: 100–180 tiếng) với 3–4 câu hỏi, một nhiệm vụ Nói hoặc Viết, câu mục tiêu "Tôi làm được…", song ngữ đầy đủ (`nutEn`: nút EN bật nghĩa tiếng Anh của mọi câu, lượt, câu hỏi; ở English luôn hiện). Bậc 0: trò nghe – chọn; cách đọc đưa bằng âm thanh (nút loa) và lời tả giọng (lên, xuống, ngang…), không IPA, không ghi cách đọc dưới chữ. **Ngoại lệ – đánh vần tên (CVCEC 03-12-2026: "theo IPA chuẩn quốc tế")**: tên Việt vẫn đánh vần theo âm (lờ, a, nờ – Lan; quy tắc 5); tên nước ngoài đánh vần bằng tên chữ cái quốc tế như tiếng Anh (T, O, M – Tom), giọng đọc tiếng Anh cho chuỗi chữ cái (cv.js tự tách chuỗi chữ hoa cách nhau bằng dấu phẩy, đọc bằng `TTV.giong.doc(chu, { ngonNgu: 'en' })`). IPA chỉ dùng cho tên chữ cái quốc tế khi đánh vần tên nước ngoài, và chỉ ở phần giải thích (Ghi nhớ `mau.ghiNho`, `ghiChu` sau khi đúng, gợi ý, nghĩa tiếng Anh), ví dụ T /tiː/, O /oʊ/, M /ɛm/; chữ không có trong bảng chữ cái tiếng Việt: F /ɛf/, J /dʒeɪ/, W /ˈdʌbəl.juː/, Z /zɛd/ (Canada, Anh; Mỹ: /ziː/). Các phần khác vẫn không IPA; `tools/kiem-cv.js` báo lỗi nếu IPA lọt vào câu đọc to.
 
 **Bậc 0 (10 chủ điểm)** – **đã làm đủ 10 bài** (Đợt E, 03-12-2026; theo khuôn bài mẫu cv-b0-01; nối nhau bằng nút "Bài tiếp", cv-b0-10 nối sang cv-b1-01). Nhiệm vụ xen kẽ: bài lẻ **Nói**, bài chẵn **Viết**.
 
@@ -177,9 +179,9 @@ Cho người học **từ 13 tuổi** đã nghe, nói được tiếng Việt �
 - Câu Nghe: nghe một câu (TTV.phat), chọn tranh; chữ tiếng Việt không hiện. Câu Đọc: đọc câu rồi chọn nghĩa (tranh; ở English kèm chữ tiếng Anh), hoặc điền từ. Nút "Tôi chưa biết" tính là sai. Không báo đúng/sai từng câu.
 - Chấm (`xep-bac.js`, hàm `XB.cham`): bậc gợi ý = số bậc liên tiếp từ Bậc 0 đạt ngưỡng (Bậc 0 ≥ 4/5, Bậc 1 ≥ 4/5, Bậc 2 ≥ 3/4, Bậc 3 ≥ 3/4). Chưa qua Bậc 0 → Bậc 0; qua Bậc 0 → Bậc 1; qua Bậc 0–1 → Bậc 2; qua Bậc 0–2 → Bậc 3 trở lên.
 - Nhánh "nghe tốt, đọc yếu": câu Nghe đúng ≥ 70%, câu Đọc đúng ≤ 50%, chênh ít nhất 30 điểm phần trăm → gợi ý tuyến Đọc – viết (dv-01), kèm đường dẫn theo bậc chung.
-- Kết quả: bậc gợi ý, lý do ngắn, đường dẫn (Bậc 0 → cv-b0-01 và Quyển 1; Bậc 1 → cv-b1-01 và Quyển 2; Bậc 2 → cv-b2-01; Bậc 3 → tc-b01; dv → dv-01), số câu đúng phần Nghe và Đọc, và dòng "Đây chỉ là gợi ý, các bạn có thể chọn bậc khác." / "This is only a suggestion – you can choose a different level."
+- Kết quả: bậc gợi ý, lý do ngắn, đường dẫn (Bậc 0 → cv-b0-01 và danh sách Bậc 0; Bậc 1 → cv-b1-01 và danh sách Bậc 1 – trước 13-12-2026 là Quyển 1, Quyển 2; Bậc 2 → cv-b2-01; Bậc 3 → tc-b01; dv → dv-01), số câu đúng phần Nghe và Đọc, và dòng "Đây chỉ là gợi ý, các bạn có thể chọn bậc khác." / "This is only a suggestion – you can choose a different level."
 - Riêng tư: câu trả lời chỉ nằm trong bộ nhớ trang, không lưu, không gửi. Một khoá mới `vuihoc:xep-bac` = `b0` | `b1` | `b2` | `b3` | `dv` (bậc gợi ý gần nhất) để nhắc lại lần sau. Không gọi `TTV.ghiKetQua`.
-- Trang chủ: nút "Làm bài xếp bậc" / "Placement check" ngay dưới ba ô chọn quyển.
+- Trang chủ: nút "Làm bài xếp bậc" / "Placement check" ngay trên danh sách bài.
 - `tools/kiem-cv.js` thử 5 hồ sơ trả lời (chưa biết gì → b0; chỉ đúng Bậc 0 → b1; nghe tốt đọc yếu → dv; khá → b2; giỏi → b3).
 
 

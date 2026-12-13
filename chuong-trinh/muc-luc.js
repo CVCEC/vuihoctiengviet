@@ -1,10 +1,11 @@
-/* Mục lục "Chương trình CVCEC" (Bậc 2–5) – Lộ trình 15+ của Vui học tiếng Việt (CVCEC duyệt 30-11-2026).
-   Quyển 1 = Bậc 0, Quyển 2 = Bậc 1; từ Bậc 2 đến Bậc 5 là bài do CVCEC tự soạn. Khung chi tiết: CHUONG-TRINH-CVCEC.md.
+/* Mục lục "Chương trình CVCEC" – góc "Tiếng Việt theo bậc" (id vuihoc) của Lộ trình 15+ (CVCEC duyệt 30-11-2026).
+   13-12-2026 (CVCEC): sách "Vui học tiếng Việt" Quyển 1–2 đã gỡ; Bậc 0–5 đều là bài CVCEC tự soạn. Khung chi tiết: CHUONG-TRINH-CVCEC.md.
+   CV_MUC_LUC: Bậc 2–5; Bậc 0–1 nằm ở CV_MUC_LUC_THEM (nhóm nguoi-lon).
    Mỗi bài: { ma, bac, so, chuDiem, vi, en, href? (bài đã có), mau? (bài mẫu) }.
    Bậc 3 · Bài 1 là bài "Tết ở nhà em" đã có ở trung-cap/bai-01 (giữ mã tc-b01 và đường dẫn cũ).
    Đợt D (03-12-2026, CVCEC duyệt theo bình duyệt chuyên môn):
-     – CV_MUC_LUC_THEM: hai nhóm bài (bài mẫu CVCEC duyệt 03-12-2026) – "Bậc 0–1 cho người lớn" (cv-b0-NN, cv-b1-NN; Quyển 1–2 vẫn giữ,
-       là lựa chọn khác cho Bậc 0–1) và tuyến "Đọc – viết cho người đã nói được" (dv-NN, từ 13 tuổi). Mỗi bài thêm
+     – CV_MUC_LUC_THEM: hai nhóm bài (bài mẫu CVCEC duyệt 03-12-2026) – "Bậc 0–1 cho người lớn" (cv-b0-NN, cv-b1-NN; từ 13-12-2026 là
+       bài duy nhất của Bậc 0–1) và tuyến "Đọc – viết cho người đã nói được" (dv-NN, từ 13 tuổi). Mỗi bài thêm
        trangThai ('mau-cho-duyet' | 'dang-soan') và nhanSo (nhãn ô số trên trang chủ). Chỉ bài mẫu đã có href.
      – CV_NGU_PHAP_VUI: tuyến "Ngữ pháp vui" xếp lại theo thứ tự học tự nhiên, 6 điểm mỗi bậc (bảng đầy đủ và lý do đổi:
        CHUONG-TRINH-CVCEC.md). bai = bài đang luyện điểm đó (nếu có). */

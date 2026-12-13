@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Tạo giọng đọc AI (Google Gemini) cho những câu sách không có file thu âm. Chạy trên GitHub Actions.
+"""Tạo giọng đọc AI (Google Gemini) cho câu chưa có tệp thu âm. Chạy trên GitHub Actions.
+13-12-2026 (CVCEC): KHÔNG tạo thêm giọng AI – giọng chuẩn do người thật thu; công cụ giữ lại để tham khảo, robot chỉ chạy tay.
 
 Đọc giong-ai/can-doc.tsv (tools/thieu_tieng.js tạo ra) → am-ai/<mã>.mp3.
 Mỗi lượt gọi đọc một lô nhiều câu (gói miễn phí chỉ có vài lượt mỗi ngày), nghỉ giữa các câu,
@@ -12,7 +13,7 @@ Biến môi trường:
   TOI_DA_LUOT      số lượt gọi tối đa trong lần chạy này (mặc định 400)
   PHUT             thời gian chạy tối đa, phút (mặc định 300)
   MODEL            tên mô hình (tuỳ chọn; mặc định thử lần lượt các mô hình đọc của Gemini)
-  CHI_BAI          chỉ làm câu của những bài này, ví dụ "quyen-1/bai-01,quyen-1/bai-02" (để chạy thử)
+  CHI_BAI          chỉ làm câu của những bài này, ví dụ "chuong-trinh/cv-b0-01" (để chạy thử)
 """
 import base64, datetime, difflib, json, os, pathlib, re, subprocess, sys, tempfile, time, unicodedata
 import requests
@@ -312,7 +313,7 @@ def luu(tom_tat):
     (OUT / 'nhat-ky.txt').write_text('\n'.join(NK[-600:]) + '\n', encoding='utf-8')
     subprocess.run(['node', 'tools/thieu_tieng.js', '--gan'], cwd=ROOT, check=True)
     subprocess.run([sys.executable, 'tools/tao_trang.py'], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
-    subprocess.run(['git', 'add', 'am-ai', 'giong-ai', 'quyen-1', 'quyen-2', 'chuong-trinh'], cwd=ROOT, check=True)
+    subprocess.run(['git', 'add', 'am-ai', 'giong-ai', 'chuong-trinh'], cwd=ROOT, check=True)
     if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=ROOT).returncode == 0:
         return
     subprocess.run(['git', 'commit', '-q', '-m', 'Giọng đọc AI: thêm câu cho các bài'], cwd=ROOT, check=True)

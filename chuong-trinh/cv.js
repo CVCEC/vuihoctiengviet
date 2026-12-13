@@ -1,4 +1,4 @@
-/* Bộ máy bài "Chương trình CVCEC" (Bậc 2–5) – Lộ trình 15+ của Vui học tiếng Việt (CVCEC duyệt 30-11-2026).
+/* Bộ máy bài "Chương trình CVCEC" (Bậc 0–5, tuyến dv) – góc "Tiếng Việt theo bậc" (id vuihoc) của Lộ trình 15+ (CVCEC duyệt 30-11-2026).
    Mỗi trang bài nạp data.js (const BAI_HOC = {…}) rồi gọi CV.chay(BAI_HOC). Khuôn trang và nút lấy từ ../trung-cap/tc.css.
    Vòng học 5 bước (gamification ít chữ, CVCEC duyệt 29-11-2026):
      1. Nghe câu mục tiêu "Hôm nay tôi học: …" / EN "Today’s lesson: …" (nút loa; CVCEC 04-12-2026 bỏ "Tôi làm được…")
