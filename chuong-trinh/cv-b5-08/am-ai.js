@@ -1,5 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Nhờ kiên trì mười năm, nhóm nghiên cứu đã thành công, đúng là nước chảy đá mòn.":"../../am-ai/5a914d85a384.mp3",
+"Kore|Chỉ sau vài năm, thị trấn nhỏ đã thay da đổi thịt.":"../../am-ai/9b0b1e46ad83.mp3",
+"Kore|Thay vì nói vòng vo tam quốc, anh ấy nên đi thẳng vào vấn đề.":"../../am-ai/8dbca153fab3.mp3",
 "Kore|Sau mười năm thử nghiệm, nhóm đã tạo ra giống lúa mới, đúng là nước chảy đá mòn.":"../../am-ai/3d52d7fddfff.mp3",
 "Kore|Bà con nơi đây làm lụng một nắng hai sương để có mùa lúa bội thu.":"../../am-ai/2b859c0c14ea.mp3",
 "Kore|Chỉ sau năm năm, khu phố ven sông đã thay da đổi thịt.":"../../am-ai/32fcfab3e4d2.mp3",
@@ -9,6 +11,7 @@ var AM_AI = {"Kore|Nhờ kiên trì mười năm, nhóm nghiên cứu đã thàn
 "Kore|Theo phóng sự, nhiều nông dân vẫn làm việc một nắng hai sương trên đồng ruộng.":"../../am-ai/6843b053d64c.mp3",
 "Kore|Ban đầu, dự án thuận buồm xuôi gió, nhưng sau đó gặp nhiều khó khăn.":"../../am-ai/14772c4be4c0.mp3",
 "Kore|Lúc đầu ai cũng chê, nhưng anh vẫn tập mỗi ngày, đúng là nước chảy đá mòn.":"../../am-ai/490e1e30fa8d.mp3",
+"Kore|nhớ ơn người giúp mình":"../../am-ai/7f391baae2f5.mp3",
 "Kore|việc gấp mới lo":"../../am-ai/4c58e59c7861.mp3",
 "Kore|Kế hoạch được công bố rầm rộ, rồi bỏ dở giữa chừng, thật là đầu voi đuôi chuột.":"../../am-ai/62fd9ee14f43.mp3",
 "Kore|đầu to tát, cuối bỏ dở":"../../am-ai/240fe489df75.mp3",
@@ -27,4 +30,6 @@ var AM_AI = {"Kore|Nhờ kiên trì mười năm, nhóm nghiên cứu đã thàn
 "Kore|Thưa quý thính giả, khu vườn cộng đồng ở phố tôi được mở cách đây ba năm.":"../../am-ai/6b289c4044c5.mp3",
 "Kore|Lúc đầu chỉ có vài gia đình tham gia, nhiều người nghĩ dự án sẽ đầu voi đuôi chuột.":"../../am-ai/71ec698cc137.mp3",
 "Kore|Đến nay, khu đất trống đã thay da đổi thịt, trẻ em và người già đều thích đến chơi.":"../../am-ai/5acf2ecdebaf.mp3",
-"Kore|Thành ngữ, tục ngữ là kho kinh nghiệm sống mà ông bà truyền lại qua nhiều thế hệ.":"../../am-ai/4b73b365b5f5.mp3"};
+"Kore|Theo tôi, muốn giữ được khu vườn, cả phố phải cùng chung tay, vì một cây làm chẳng nên non.":"../../am-ai/9790ebf2b929.mp3",
+"Kore|Thành ngữ, tục ngữ là kho kinh nghiệm sống mà ông bà truyền lại qua nhiều thế hệ.":"../../am-ai/4b73b365b5f5.mp3",
+"Kore|Nước chảy đá mòn.":"../../am-ai/90997e2a4088.mp3"};

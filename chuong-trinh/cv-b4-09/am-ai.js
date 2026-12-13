@@ -15,6 +15,8 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết bài rõ ràng, chi tiết, giả
 "Kore|phản bác":"../../am-ai/2153a9b18fc6.mp3",
 "Kore|Có người nói vườn rau tốn công. Tuy nhiên, học sinh học được nhiều điều.":"../../am-ai/5235cef0d2f3.mp3",
 "Kore|Tóm lại, vườn rau trường học mang lại nhiều lợi ích.":"../../am-ai/1ea2e6dd5dad.mp3",
+"Kore|Theo tôi, ai cũng nên biết bơi.":"../../am-ai/8afdc8665607.mp3",
+"Kore|Hùng: Theo tôi, học trực tuyến tốt hơn. Thứ nhất, người học không mất thời gian đi lại.":"../../am-ai/91a9a1be292f.mp3",
 "Kore|Ở thành phố lớn, nhiều người mất cả tiếng đồng hồ mỗi ngày vì tắc đường.":"../../am-ai/72594160a119.mp3",
 "Kore|Thứ hai, học trực tuyến không những rẻ hơn mà còn cho phép xem lại bài giảng nhiều lần.":"../../am-ai/6b46ffc1a8de.mp3",
 "Kore|Chẳng hạn, tôi vừa đi làm vừa học, tối nào rảnh thì tôi học.":"../../am-ai/2add1a519d97.mp3",
@@ -22,4 +24,6 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết bài rõ ràng, chi tiết, giả
 "Kore|Emma: Tôi hiểu ý anh Hùng. Tuy nhiên, tôi cho rằng học ở lớp vẫn hiệu quả hơn, nhất là khi học ngoại ngữ.":"../../am-ai/1f0f620057df.mp3",
 "Kore|Khi tôi phát âm sai, cô giáo sửa ngay, nhìn khẩu hình là tôi hiểu.":"../../am-ai/452532c77acb.mp3",
 "Kore|Ngoài ra, đến lớp giúp tôi giữ kỷ luật. Ở nhà, tôi dễ bị điện thoại làm mất tập trung.":"../../am-ai/69a293028dc4.mp3",
-"Kore|Người dẫn: Hai ý kiến đều có lí. Có lẽ học kết hợp, vừa trực tuyến vừa ở lớp, là cách hay nhất.":"../../am-ai/6eca478be049.mp3"};
+"Kore|Người dẫn: Hai ý kiến đều có lí. Có lẽ học kết hợp, vừa trực tuyến vừa ở lớp, là cách hay nhất.":"../../am-ai/6eca478be049.mp3",
+"Kore|Văn Miếu ở Hà Nội được xây năm 1070; năm 1076, Quốc Tử Giám được lập, được xem là trường đại học đầu tiên của Việt Nam.":"../../am-ai/9b52b2ac4c5b.mp3",
+"Kore|Trong Văn Miếu có 82 tấm bia khắc tên những người đỗ tiến sĩ ngày xưa, đặt trên lưng rùa đá.":"../../am-ai/8215e8fa1feb.mp3"};

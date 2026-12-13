@@ -15,8 +15,16 @@ var AM_AI = {"Kore|Hôm nay tôi học: đặt dấu thanh trên chữ theo các
 "Kore|nước":"../../am-ai/20317dd8a1ee.mp3",
 "Kore|Mẹ pha cho em một ly (cốc) sữa.":"../../am-ai/3f4c71abc083.mp3",
 "Kore|Cuối tuần, cả nhà đi thủy cung.":"../../am-ai/5f601a8d7af0.mp3",
+"Kore|Con muốn ăn cơm mẹ nấu.":"../../am-ai/9bc8a2f61a3d.mp3",
 "Kore|Dạo này ông có khoẻ không ạ?":"../../am-ai/4983ea3edbaf.mp3",
+"Kore|Em uống một ly sữa.":"../../am-ai/8e95b433d4d3.mp3",
+"Kore|Cả nhà đi thuỷ cung cuối tuần này.":"../../am-ai/86a74af7e4cb.mp3",
+"Kore|Mọi người đều muốn nghe bà kể chuyện.":"../../am-ai/9461c551abdf.mp3",
 "Kore|Chị tôi vẽ tranh rất đẹp.":"../../am-ai/7234e0259fdd.mp3",
 "Kore|Chào em, anh Khoa đây.":"../../am-ai/1ff1b876b69b.mp3",
 "Kore|Chủ nhật vừa rồi, nhà anh đi thuỷ cung.":"../../am-ai/752b60bc2038.mp3",
-"Kore|Ở đó có rất nhiều cá, có cả rùa biển và sứa.":"../../am-ai/7c299b13a099.mp3"};
+"Kore|Ở đó có rất nhiều cá, có cả rùa biển và sứa.":"../../am-ai/7c299b13a099.mp3",
+"Kore|Con sứa trong suốt, bơi chậm lắm, nhìn như cái ô nhỏ.":"../../am-ai/92c1d32b2ba6.mp3",
+"Kore|Bố bảo tháng sau sẽ đưa ông bà đi cùng.":"../../am-ai/88be99c4f6d1.mp3",
+"Kore|Ông bà vẫn khoẻ, nhưng ông đi bộ hơi chậm, nên mình sẽ mượn xe lăn ở cửa.":"../../am-ai/8e8bb6dd1c36.mp3",
+"Kore|Tiếng Việt có sáu thanh. Đổi dấu là đổi nghĩa: mua, múa, mùa.":"../../am-ai/8b063322f45f.mp3"};

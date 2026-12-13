@@ -1,420 +1,3 @@
-950/3560 Ngọc Huyền 3.59s -17dB | Căn cứ kết quả cuộc họp, Ban giám đốc quyết định khen thưởng ba nhân viên.
-951/3560 Ngọc Huyền 3.18s -18dB | Cô nói: “Có, xoài này ngọt lắm, sáu mươi nghìn một cân.”
-952/3560 Ngọc Huyền 0.57s -20dB | tờ báo
-953/3560 Ngọc Huyền 2.86s -18dB | Bàn làm việc của anh Daniel ở tầng mười, gần cửa sổ.
-954/3560 Ngọc Huyền 2.51s -18dB | Tuy đã bảy mươi tuổi nhưng bà tôi vẫn đi bộ mỗi sáng.
-955/3560 Ngọc Huyền 5.57s -18dB | Chỉ trong ba tiếng, họ thu được hơn một tấn rác, phần lớn là chai nhựa, túi ni-lông và lướ
-956/3560 Ngọc Huyền 2.38s -18dB | Chị có khoẻ không? – Cảm ơn anh, tôi khoẻ.
-957/3560 Ngọc Huyền 2.26s -18dB | Ở chợ có một chiếc túi vải màu xanh rất đẹp.
-958/3560 Ngọc Huyền 0.71s -19dB | rau xào
-959/3560 Ngọc Huyền 0.57s -19dB | nước lọc
-960/3560 Ngọc Huyền 1.46s -18dB | Vì nhớ bà nên con viết thư.
-961/3560 Ngọc Huyền 3.51s -18dB | Khi tôi phát âm sai, cô giáo sửa ngay, nhìn khẩu hình là tôi hiểu.
-962/3560 Ngọc Huyền 1.55s -18dB | Người đứng cạnh bố là mẹ tôi.
-963/3560 Ngọc Huyền 0.71s -20dB | Chào các bạn.
-964/3560 Ngọc Huyền 2.66s -18dB | Anh có biết nói tiếng Việt không? – Có, một chút.
-965/3560 Ngọc Huyền 3.16s -18dB | Mặt khác, học trực tuyến giúp người học tiết kiệm thời gian đi lại.
-966/3560 Ngọc Huyền 0.54s -19dB | thứ Hai
-967/3560 Ngọc Huyền 3.25s -18dB | Người em may một cái túi nhỏ và được chim đưa ra đảo xa lấy vàng.
-968/3560 Ngọc Huyền 4.64s -18dB | Trước Trung thu một tuần, bà tôi làm cho tôi một chiếc đèn ông sao bằng tre và giấy bóng k
-969/3560 Ngọc Huyền 1.40s -18dB | bình thường
-970/3560 Ngọc Huyền 2.24s -18dB | Tôi thích bơi hơn chạy, vì bơi mát hơn.
-971/3560 Ngọc Huyền 2.27s -18dB | Tàu chạy lúc mấy giờ? – Lúc mười giờ tối.
-972/3560 Ngọc Huyền 3.93s -18dB | Hôm nay tôi học: rủ, mời, đề nghị bằng “nhé”, “đi” và dặn nhẹ bằng “đừng”.
-973/3560 Ngọc Huyền 0.86s -18dB | đi thuyền buồm
-974/3560 Ngọc Huyền 0.96s -19dB | Anh là người Úc ạ.
-975/3560 Ngọc Huyền 2.99s -18dB | Nước non nặng một lời thề, nước đi đi mãi không về cùng non.
-976/3560 Ngọc Huyền 0.61s -18dB | lời thoại
-977/3560 Ngọc Huyền 3.33s -18dB | Quả dưa hấu này to bằng quả bí đỏ kia. Hai quả to như nhau.
-978/3560 Ngọc Huyền 0.56s -19dB | đi chợ
-979/3560 Ngọc Huyền 1.01s -18dB | chuyến bay bị hoãn
-980/3560 Ngọc Huyền 4.16s -18dB | Nếu quý khách cần giúp đỡ thì xin liên hệ nhân viên mặc áo xanh ở cửa ra vào.
-981/3560 Ngọc Huyền 0.55s -18dB | cây dừa
-982/3560 Ngọc Huyền 3.21s -18dB | Chị Hằng: Tôi hiểu ý anh Quân, nhưng tôi nghĩ hơi khác một chút.
-983/3560 Ngọc Huyền 0.90s -19dB | hai ly mang về
-984/3560 Ngọc Huyền 1.29s -19dB | Xin cô nói chậm lại ạ.
-985/3560 Ngọc Huyền 2.96s -18dB | Kết quả khảo sát cho thấy phần lớn học viên học vào buổi tối.
-986/3560 Ngọc Huyền 0.45s -19dB | Tom.
-987/3560 Ngọc Huyền 2.98s -18dB | Hôm nay tôi học: đọc hiểu một truyện ngắn khoảng một trăm tiếng.
-988/3560 Ngọc Huyền 2.24s -18dB | Lan: lờ, a, nờ.
-989/3560 Ngọc Huyền 0.88s -19dB | chỗ để ô tô
-990/3560 Ngọc Huyền 3.41s -18dB | Ngày đầu đi làm, người Việt hay chào từng người và tự giới thiệu ngắn.
-991/3560 Ngọc Huyền 3.26s -18dB | Trên mỗi tấm bia có khắc tên những người đỗ tiến sĩ trong một khoa thi.
-992/3560 Ngọc Huyền 4.89s -18dB | Vợ mình là người Canada, con mình nói cả hai thứ tiếng, nên cả nhà học nhau từng chút một.
-993/3560 Ngọc Huyền 0.47s -19dB | khen
-994/3560 Ngọc Huyền 2.19s -18dB | Anh bị sốt cao. Anh cần đi khám ngay.
-995/3560 Ngọc Huyền 4.83s -18dB | Năm ngoái, nhiều công ty cùng ngành có gian hàng ở hội chợ này và đón rất đông khách tham 
-996/3560 Ngọc Huyền 2.82s -18dB | Hôm nay tôi học: kể lại một truyện ngắn bằng lời của mình.
-997/3560 Ngọc Huyền 0.46s -18dB | người
-998/3560 Ngọc Huyền 2.93s -18dB | Chuyến bay thuận buồm xuôi gió, chúng tôi đến sớm mười phút.
-999/3560 Ngọc Huyền 1.45s -18dB | Người em được chim đưa ra đảo.
-1000/3560 Ngọc Huyền 3.83s -18dB | Mai thi rồi, tối nay cậu ấy mới mở sách, đúng là nước đến chân mới nhảy.
-1001/3560 Ngọc Huyền 2.65s -18dB | Câu này thường được viết trên tường lớp học ở Việt Nam.
-1002/3560 Ngọc Huyền 0.65s -19dB | lì xì
-1003/3560 Ngọc Huyền 1.85s -18dB | Hôm nay là thứ mấy? – Thứ Sáu.
-1004/3560 Ngọc Huyền 1.89s -18dB | Cháu bé này là con gái của chúng tôi.
-1005/3560 Ngọc Huyền 2.99s -18dB | Nếu em không đến được thì nhắn cho chị trước tối thứ năm.
-1006/3560 Ngọc Huyền 2.42s -18dB | Đây là chị Lan à? – Không, đây là chị Hoa.
-1007/3560 Ngọc Huyền 1.21s -18dB | Chị ấy làm ở bệnh viện.
-1008/3560 Ngọc Huyền 3.95s -18dB | Lúc đầu ai cũng chê, nhưng anh vẫn tập mỗi ngày, đúng là nước chảy đá mòn.
-1009/3560 Ngọc Huyền 1.66s -18dB | Trạm xe buýt ở dưới chân cầu.
-1010/3560 Ngọc Huyền 3.24s -18dB | Bạn thực tập sinh mà chị nhận mới chân ướt chân ráo đến công ty.
-1011/3560 Ngọc Huyền 3.37s -18dB | Số điện thoại đọc từng số, theo nhóm; số 0 đọc là “không”.
-1012/3560 Ngọc Huyền 2.75s -18dB | Bà kể chuyện chú Cuội ngồi dưới gốc cây đa trên cung trăng.
-1013/3560 Ngọc Huyền 2.33s -19dB | Chủ nhật tuần sau, chúng tôi đi Hội An.
-1014/3560 Ngọc Huyền 3.37s -18dB | Về nhà, các bạn thử hỏi người thân xem họ thích câu nào nhất nhé.
-1015/3560 Ngọc Huyền 1.49s -18dB | Một ly trà đá bao nhiêu tiền?
-1016/3560 Ngọc Huyền 2.58s -18dB | Tối đến, cả nhà cùng xem một bộ phim rất hay.
-1017/3560 Ngọc Huyền 0.76s -19dB | chiếc ô tô
-1018/3560 Ngọc Huyền 4.82s -17dB | Cuối cùng, đọc sách giúp ta viết tốt hơn. Tóm lại, đọc sách mỗi ngày mang lại nhiều lợi íc
-1019/3560 Ngọc Huyền 0.65s -19dB | nước dừa
-1020/3560 Ngọc Huyền 1.50s -18dB | Dạo này ông có khoẻ không ạ?
-1021/3560 Ngọc Huyền 1.19s -18dB | Anh là người Đà Nẵng à?
-1022/3560 Ngọc Huyền 2.44s -18dB | Xin lỗi, cho tôi hỏi phố Hàng Mã ở đâu ạ?
-1023/3560 Ngọc Huyền 2.64s -18dB | Nếu đi dạo trong phố cổ thì đi bộ là tiện nhất.
-1024/3560 Ngọc Huyền 1.57s -18dB | Sinh nhật của chị là ngày mấy?
-1025/3560 Ngọc Huyền 2.42s -18dB | Cuối cùng, vì sao chúng ta nên đến chợ nổi?
-1026/3560 Ngọc Huyền 3.03s -18dB | Cam sành ba mươi nghìn một ký, rẻ hơn xoài mà nhiều nước.
-1027/3560 Ngọc Huyền 0.83s -19dB | sâu ăn lá
-1028/3560 Ngọc Huyền 2.11s -18dB | Từ trong bếp, mùi bánh bay ra thoang thoảng.
-1029/3560 Ngọc Huyền 0.52s -19dB | không thích
-1030/3560 Ngọc Huyền 0.95s -18dB | căn hộ trung tâm
-1031/3560 Ngọc Huyền 1.80s -18dB | Phim này hay lắm, anh xem đi!
-1032/3560 Ngọc Huyền 2.63s -18dB | Tôi sửa được ba chữ sai: “trời”, “giữ” và “nghỉ”.
-1033/3560 Ngọc Huyền 2.82s -18dB | Ngày mai chị có đi làm không? – Không, mai là Chủ nhật.
-1034/3560 Ngọc Huyền 0.75s -19dB | mất điện thoại
-1035/3560 Ngọc Huyền 2.98s -18dB | Một cây làm chẳng nên non. Ba cây chụm lại nên hòn núi cao.
-1036/3560 Ngọc Huyền 1.39s -19dB | đọc sách
-1037/3560 Ngọc Huyền 2.43s -18dB | Xin lỗi, cho tôi nói thêm một ý được không?
-1038/3560 Ngọc Huyền 1.15s -18dB | Cháu đừng khách sáo nhé!
-1039/3560 Ngọc Huyền 1.43s -18dB | Bình không phải là kỹ sư.
-1040/3560 Ngọc Huyền 3.44s -18dB | Kinh thành Huế được vua Gia Long cho khởi công năm 1805.
-1041/3560 Ngọc Huyền 1.93s -18dB | Chị Lan kể chị đã xem múa rối nước.
-1042/3560 Ngọc Huyền 1.39s -18dB | Bố đã sửa cái quạt rồi.
-1043/3560 Ngọc Huyền 1.66s -18dB | Anh nên đi tàu nếu muốn ngắm cảnh.
-1044/3560 Ngọc Huyền 0.82s -19dB | đi xe máy
-1045/3560 Ngọc Huyền 3.84s -18dB | Thành ngữ, tục ngữ là kho kinh nghiệm sống mà ông bà truyền lại qua nhiều thế hệ.
-1046/3560 Ngọc Huyền 1.41s -18dB | bệnh viện
-1047/3560 Ngọc Huyền 1.15s -18dB | Anh ấy là người Mỹ.
-1048/3560 Ngọc Huyền 1.87s -19dB | Dạ, con cảm ơn bà nhiều ạ.
-1049/3560 Ngọc Huyền 1.45s -18dB | Gia đình tôi có năm người.
-1050/3560 Ngọc Huyền 1.44s -18dB | Bức ảnh mà ông gửi rất đẹp.
-1051/3560 Ngọc Huyền 2.68s -18dB | Quý khách nên đến bến xe trước giờ xe chạy mười lăm phút.
-1052/3560 Ngọc Huyền 2.78s -18dB | Khi trong nhà có người ốm, người Việt hay nấu cháo hành.
-1053/3560 Ngọc Huyền 2.08s -18dB | Mình phụ trách thu tiền, mệt nhưng vui.
-1054/3560 Ngọc Huyền 0.57s -20dB | Chào bạn,
-1055/3560 Ngọc Huyền 3.43s -18dB | Chị đổi lịch sang thứ Sáu, ngày mười lăm, lúc hai giờ chiều được không ạ?
-1056/3560 Ngọc Huyền 0.95s -18dB | Cảm ơn em nhiều!
-1057/3560 Ngọc Huyền 0.92s -18dB | nhiều hơn mong đợi
-1058/3560 Ngọc Huyền 0.92s -19dB | việc gấp mới lo
-1059/3560 Ngọc Huyền 0.73s -19dB | láng giềng
-1060/3560 Ngọc Huyền 0.82s -18dB | mang kính râm
-1061/3560 Ngọc Huyền 2.34s -19dB | Tóm lại, mỗi ngày đọc hai mươi phút là đủ.
-1062/3560 Ngọc Huyền 4.03s -18dB | Hơn nữa, công ty mình có nhiều tour về làng nghề, đây chính là mảng tôi say mê nhất.
-1063/3560 Ngọc Huyền 5.04s -18dB | Xe đạp có nhiều lợi ích cho người dân và thành phố. Vì vậy, chính quyền nên đầu tư cho làn
-1064/3560 Ngọc Huyền 1.43s -18dB | Đi thẳng, rồi rẽ phải.
-1065/3560 Ngọc Huyền 0.92s -19dB | phản đối lịch sự
-1066/3560 Ngọc Huyền 2.27s -18dB | Anh đi làm bằng gì? – Tôi đi xe máy.
-1067/3560 Ngọc Huyền 2.74s -18dB | Tối nay nhà mình ăn hải sản nhé: tôm, cua, mực.
-1068/3560 Ngọc Huyền 2.00s -18dB | Tuần trước chúng tôi đã đi Đà Lạt ba ngày.
-1069/3560 Ngọc Huyền 2.57s -18dB | Hôm ấy, vì trời mưa to nên chúng tôi hoãn chuyến đi.
-1070/3560 Ngọc Huyền 2.33s -18dB | Xin lỗi, đây là phiếu đăng ký của ai?
-1071/3560 Ngọc Huyền 2.30s -18dB | Tên tôi là Anna Lee. Anna là tên, Lee là họ.
-1072/3560 Ngọc Huyền 2.25s -18dB | Ngày mai tôi gửi lịch họp cho chị qua email.
-1073/3560 Ngọc Huyền 0.95s -19dB | Chị làm nghề gì ạ?
-1074/3560 Ngọc Huyền 1.40s -18dB | “Cảm ơn” tiếng Anh là gì ạ?
-1075/3560 Ngọc Huyền 1.76s -18dB | Chị ăn thử đi, ngon lắm đấy!
-1076/3560 Ngọc Huyền 3.49s -18dB | Lý Thái Tổ ban Chiếu dời đô, chuyển kinh đô từ Hoa Lư về Thăng Long.
-1077/3560 Ngọc Huyền 1.42s -18dB | Em gái tôi hay nghe nhạc.
-1078/3560 Ngọc Huyền 2.85s -18dB | Em mới chân ướt chân ráo đến Hà Nội, chưa biết đường.
-1079/3560 Ngọc Huyền 1.60s -18dB | Chị Lan nói: Không có gì.
-1080/3560 Ngọc Huyền 0.61s -19dB | phòng trọ
-1081/3560 Ngọc Huyền 2.71s -18dB | Khu tôi sống mấy năm nay có thêm nhiều chung cư mới.
-1082/3560 Ngọc Huyền 0.59s -19dB | thứ năm
-1083/3560 Ngọc Huyền 1.06s -18dB | Quê ngoại ở Cần Thơ.
-1084/3560 Ngọc Huyền 0.85s -19dB | không có con
-1085/3560 Ngọc Huyền 3.53s -18dB | Hôm nay tôi học: nói điều mình thích, không thích và lý do ngắn.
-1086/3560 Ngọc Huyền 1.49s -18dB | Ông kể chuyện cho con nghe nhé.
-1087/3560 Ngọc Huyền 2.33s -18dB | ben gạch dưới le a còng vidu chấm vê nờ
-1088/3560 Ngọc Huyền 1.99s -18dB | Vì Tết sắp đến nên cả nhà dọn dẹp.
-1089/3560 Ngọc Huyền 0.62s -19dB | trên ghế
-1090/3560 Ngọc Huyền 0.56s -19dB | đi bơi
-1091/3560 Ngọc Huyền 1.88s -18dB | Nhiều lễ hội truyền thống đang được phục dựng.
-1092/3560 Ngọc Huyền 3.74s -18dB | Cho tôi hỏi, quầy đổi tiền ở tầng mấy ạ? – Ở tầng một, gần cửa ra.
-1093/3560 Ngọc Huyền 6.27s -18dB | Có người cho rằng đi xe đạp vào mùa hè rất nóng. Tuy nhiên, nếu trồng thêm cây hai bên đườ
-1094/3560 Ngọc Huyền 1.67s -18dB | Nếu cần gì thì gọi cho mẹ nhé.
-1095/3560 Ngọc Huyền 1.69s -18dB | Còn cuối tuần của các bạn thế nào?
-1096/3560 Ngọc Huyền 3.04s -18dB | Chúc anh chị năm mới an khang thịnh vượng, công việc thuận lợi.
-1097/3560 Ngọc Huyền 3.69s -18dB | À, em Lan làm bài tập chưa? Nếu em chưa làm thì con nhắc em nhé.
-1098/3560 Ngọc Huyền 3.20s -18dB | Tuần trước con được sếp khen, vì dự án mà con làm xong sớm.
-1099/3560 Ngọc Huyền 3.57s -18dB | Nắng lên, mặt ao lấp lánh, gió thổi rì rào trong tán lá đa.
-1100/3560 Ngọc Huyền 2.34s -18dB | Người anh bị rơi xuống biển, vì quá tham lam.
-1101/3560 Ngọc Huyền 1.57s -18dB | Bãi gửi xe ở dưới tầng hầm.
-1102/3560 Ngọc Huyền 0.60s -19dB | xe khách
-1103/3560 Ngọc Huyền 1.41s -18dB | Cháu mời hai bác ăn cơm ạ.
-1104/3560 Ngọc Huyền 2.99s -18dB | Hôm nay tôi học: đọc to và hiểu lời chúc trên thiệp Tết.
-1105/3560 Ngọc Huyền 1.23s -18dB | thương nhớ, chờ đợi
-1106/3560 Ngọc Huyền 0.36s -19dB | mắt
-1107/3560 Ngọc Huyền 4.06s -18dB | Bác Tư: Bác nghe hai cháu nói đều có lí cả. Khu đất cũng khá rộng cơ.
-1108/3560 Ngọc Huyền 3.27s -18dB | Người em chỉ được một túp lều nhỏ và một cây khế ở góc vườn.
-1109/3560 Ngọc Huyền 3.53s -18dB | Ở cổ áo, mẹ khâu thêm một miếng vải nhỏ, thêu hai chữ: “Bình an”.
-1110/3560 Ngọc Huyền 1.01s -18dB | Bà cho con kẹo.
-1111/3560 Ngọc Huyền 2.39s -18dB | Các bạn hiểu không? – Dạ, em hiểu rồi ạ.
-1112/3560 Ngọc Huyền 0.93s -18dB | Các bạn giỏi lắm!
-1113/3560 Ngọc Huyền 3.18s -18dB | Ai ơi bưng bát cơm đầy, dẻo thơm một hạt đắng cay muôn phần.
-1114/3560 Ngọc Huyền 0.84s -18dB | ngôi nhà vắng
-1115/3560 Ngọc Huyền 1.70s -18dB | Nhớ hàng cau, nhớ giàn hoa,
-1116/3560 Ngọc Huyền 0.72s -19dB | năm mươi lăm
-1117/3560 Ngọc Huyền 0.67s -20dB | gió to
-1118/3560 Ngọc Huyền 0.66s -19dB | hai vé
-1119/3560 Ngọc Huyền 4.23s -18dB | Xin chào thầy và các bạn. Hôm nay tôi xin giới thiệu về chợ nổi Cái Răng ở Cần Thơ.
-1120/3560 Ngọc Huyền 1.23s -18dB | Hiệu thuốc có xa không ạ?
-1121/3560 Ngọc Huyền 2.02s -18dB | Càng nhiều người cùng làm, biển càng sạch!
-1122/3560 Ngọc Huyền 1.27s -18dB | Bà ấy bảy mươi lăm tuổi.
-1123/3560 Ngọc Huyền 1.54s -18dB | Độ ẩm cao, trời oi bức.
-1124/3560 Ngọc Huyền 0.61s -19dB | ngoại ngữ
-1125/3560 Ngọc Huyền 4.41s -18dB | Kevin: Linh ơi, mình đang phân vân giữa hai chỗ thuê, bạn cho mình ý kiến với.
-1126/3560 Ngọc Huyền 1.15s -18dB | Nhà hàng đó ở đâu?
-1127/3560 Ngọc Huyền 2.55s -18dB | Mỗi ngày uống thuốc hai lần, sáng và tối.
-1128/3560 Ngọc Huyền 0.90s -18dB | Đây là anh Tom.
-1129/3560 Ngọc Huyền 1.28s -18dB | Tôi là giáo viên tiếng Việt.
-1130/3560 Ngọc Huyền 1.65s -18dB | Tôi hoàn toàn đồng ý với bác Tư.
-1131/3560 Ngọc Huyền 3.62s -18dB | Có người nói vườn rau tốn công. Tuy nhiên, học sinh học được nhiều điều.
-1132/3560 Ngọc Huyền 3.36s -18dB | Như vậy, anh Quân muốn bãi đỗ xe, còn chị Hằng muốn vườn hoa.
-1133/3560 Ngọc Huyền 0.51s -19dB | cái ô
-1134/3560 Ngọc Huyền 2.39s -18dB | Cái túi kia là của tôi. Mình về nhà nhé!
-1135/3560 Ngọc Huyền 0.57s -20dB | Thái Lan
-1136/3560 Ngọc Huyền 1.15s -19dB | Anh ấy là đầu bếp.
-1137/3560 Ngọc Huyền 0.78s -19dB | Cảm ơn ông.
-1138/3560 Ngọc Huyền 3.48s -18dB | Khảo sát được thực hiện trong tháng Mười, với tổng cộng hai trăm người tham gia.
-1139/3560 Ngọc Huyền 2.38s -18dB | Chiếc đèn mà bà làm cho tôi là chiếc đèn đẹp nhất!
-1140/3560 Ngọc Huyền 1.95s -18dB | Chị sinh tháng mấy? – Tháng mười một.
-1141/3560 Ngọc Huyền 1.93s -18dB | Đèn lồng lung linh dọc hai bờ sông Hoài.
-1142/3560 Ngọc Huyền 1.84s -18dB | bị điểm kém
-1143/3560 Ngọc Huyền 3.12s -18dB | Chiều tạnh mưa, tôi đạp xe sang nhà bạn Giang để trả quyển truyện.
-1144/3560 Ngọc Huyền 0.49s -19dB | nghe
-1145/3560 Ngọc Huyền 3.48s -18dB | Mỗi dân tộc có tiếng nói, trang phục, phong tục và lễ hội riêng.
-1146/3560 Ngọc Huyền 0.63s -19dB | xem vội
-1147/3560 Ngọc Huyền 0.46s -19dB | chì
-1148/3560 Ngọc Huyền 0.52s -19dB | Ấn Độ
-1149/3560 Ngọc Huyền 1.20s -18dB | Cái mũ này là của tôi.
-1150/3560 Ngọc Huyền 1.97s -18dB | Theo tôi, chúng ta nên đến đúng giờ.
-1151/3560 Ngọc Huyền 0.60s -19dB | giường nằm
-1152/3560 Ngọc Huyền 2.63s -18dB | Chào chị. Chị muốn làm thẻ thư viện phải không ạ?
-1153/3560 Ngọc Huyền 3.80s -18dB | Lúc đầu, anh coi thường chiếc áo, vì cho rằng áo ở cửa hàng tốt hơn.
-1154/3560 Ngọc Huyền 5.04s -18dB | Tóm lại, bánh mì là món ăn nhỏ nhưng mang nhiều nét văn hoá. Xin cảm ơn mọi người đã lắng 
-1155/3560 Ngọc Huyền 1.69s -18dB | Chị ấy có một con mèo rất đẹp.
-1156/3560 Ngọc Huyền 0.63s -19dB | địa chỉ
-1157/3560 Ngọc Huyền 2.98s -18dB | Xin anh đi thẳng vào vấn đề, đừng nói vòng vo tam quốc.
-1158/3560 Ngọc Huyền 2.56s -18dB | Tiệc sinh nhật ở nhà hàng Hoa Sen, trên tầng hai.
-1159/3560 Ngọc Huyền 2.57s -18dB | Quán ở gần hồ, đi xe máy khoảng mười lăm phút.
-1160/3560 Ngọc Huyền 0.68s -19dB | đi xe đạp
-1161/3560 Ngọc Huyền 0.90s -19dB | sáng và tối
-1162/3560 Ngọc Huyền 1.71s -18dB | Vì nhớ bà nên con viết thư này.
-1163/3560 Ngọc Huyền 0.59s -19dB | lời kể
-1164/3560 Ngọc Huyền 0.82s -19dB | hai cân cam
-1165/3560 Ngọc Huyền 0.76s -19dB | Cảm ơn anh.
-1166/3560 Ngọc Huyền 3.00s -18dB | Tôi muốn đi nhanh, luồn được vào phố nhỏ, gửi xe dễ.
-1167/3560 Ngọc Huyền 0.64s -19dB | ba vé
-1168/3560 Ngọc Huyền 2.10s -18dB | Hôm qua tôi gặp anh Nam ở quán cà phê.
-1169/3560 Ngọc Huyền 0.83s -18dB | mười giờ rưỡi
-1170/3560 Ngọc Huyền 2.26s -18dB | Cái trống mà các bạn nhỏ đánh nghe rất vui tai.
-1171/3560 Ngọc Huyền 2.66s -18dB | Nếu cháu đi xe buýt thì xuống ở bến trước cửa chợ.
-1172/3560 Ngọc Huyền 0.56s -19dB | thứ Năm
-1173/3560 Ngọc Huyền 1.70s -18dB | Chúc gia đình bạn năm mới an khang.
-1174/3560 Ngọc Huyền 0.41s -18dB | kem
-1175/3560 Ngọc Huyền 3.29s -18dB | Văn phòng mới của công ty ở gần ga, em đi bộ khoảng mười phút.
-1176/3560 Ngọc Huyền 1.91s -18dB | Đoàn tàu đang đón khách ở đường số ba.
-1177/3560 Ngọc Huyền 1.50s -18dB | Đây là thẻ thư viện của anh.
-1178/3560 Ngọc Huyền 1.77s -18dB | Cho tôi một ly cà phê sữa đá.
-1179/3560 Ngọc Huyền 0.59s -19dB | hai người
-1180/3560 Ngọc Huyền 0.96s -18dB | Anh uống thuốc chưa?
-1181/3560 Ngọc Huyền 3.61s -18dB | Khu di tích ở trung tâm Hà Nội, từng là nơi làm việc của nhiều triều vua.
-1182/3560 Ngọc Huyền 1.87s -18dB | Gió bấc thổi rì rào qua rặng tre.
-1183/3560 Ngọc Huyền 0.53s -19dB | sửa
-1184/3560 Ngọc Huyền 1.09s -18dB | hát karaoke
-1185/3560 Ngọc Huyền 3.87s -18dB | Xin cảm ơn quý thính giả đã lắng nghe, hẹn gặp lại trong chương trình tuần sau.
-1186/3560 Ngọc Huyền 0.63s -19dB | trăng rằm
-1187/3560 Ngọc Huyền 0.56s -19dB | kể chuyện
-1188/3560 Ngọc Huyền 1.55s -18dB | Hiệu thuốc ở bên cạnh ngân hàng.
-1189/3560 Ngọc Huyền 2.13s -18dB | Cậu làm kỹ sư, hay đi công tác xa.
-1190/3560 Ngọc Huyền 0.60s -19dB | phiên chợ
-1191/3560 Ngọc Huyền 0.72s -18dB | trong bệnh viện
-1192/3560 Ngọc Huyền 2.61s -18dB | Người mà kể chuyện chú Cuội cho tôi nghe là bà nội.
-1193/3560 Ngọc Huyền 0.94s -18dB | Con nhớ bà lắm.
-1194/3560 Ngọc Huyền 2.55s -18dB | Cô bé thưa với bà rằng cô sẽ lên thành phố.
-1195/3560 Ngọc Huyền 3.75s -18dB | Đây là phòng ngủ của con. Phòng có một chiếc giường và một cái tủ quần áo.
-1196/3560 Ngọc Huyền 1.92s -18dB | Sau khi tan làm, chị ấy đi chợ.
-1197/3560 Ngọc Huyền 2.12s -18dB | Con viết có “ạ” đầy đủ, bà thích lắm.
-1198/3560 Ngọc Huyền 2.92s -18dB | Hà ơi, tối nay đi ăn bún chả không? Nhắn mình nhé!
-1199/3560 Ngọc Huyền 0.96s -18dB | Cảm ơn bạn nhiều!
-1200/3560 Ngọc Huyền 0.56s -19dB | thứ Bảy
-1201/3560 Ngọc Huyền 1.05s -19dB | Xoài rẻ hơn nho.
-1202/3560 Ngọc Huyền 0.66s -20dB | chiếc giường
-1203/3560 Ngọc Huyền 1.93s -18dB | Tuy tôi rất bận nhưng tôi vẫn giúp bạn.
-1204/3560 Ngọc Huyền 2.83s -18dB | Ô nhiễm không khí kéo dài dẫn đến nhiều người bị bệnh về phổi.
-1205/3560 Ngọc Huyền 0.94s -18dB | Anh sống ở đâu?
-1206/3560 Ngọc Huyền 3.34s -18dB | Bài thơ tên là “Thư gửi bà”, kể về một người con sống xa quê.
-1207/3560 Ngọc Huyền 3.54s -18dB | Kết quả khảo sát cho thấy phần lớn người tham gia hài lòng với dịch vụ.
-1208/3560 Ngọc Huyền 0.71s -19dB | xem phim
-1209/3560 Ngọc Huyền 3.40s -18dB | Tôi thích đi bộ hơn đi xe đạp, vì đi bộ chậm và thư thả hơn.
-1210/3560 Ngọc Huyền 2.31s -18dB | Ngô Quyền đánh thắng quân Nam Hán trên sông Bạch Đằng.
-1211/3560 Ngọc Huyền 1.38s -18dB | Con được sếp khen tuần trước.
-1212/3560 Ngọc Huyền 2.19s -18dB | Trước khi ăn, người nhỏ tuổi mời người lớn.
-1213/3560 Ngọc Huyền 0.77s -19dB | ở khách sạn
-1214/3560 Ngọc Huyền 4.95s -18dB | Như một nghệ nhân nói với chúng tôi: một cây làm chẳng nên non, ba cây chụm lại nên hòn nú
-1215/3560 Ngọc Huyền 2.73s -20dB | Anh nên mang áo ấm nếu anh lên Sa Pa vào tháng mười hai.
-1216/3560 Ngọc Huyền 0.45s -18dB | Mỹ
-1217/3560 Ngọc Huyền 3.05s -18dB | Nhà tôi năm người, hay về quê, cần chỗ để nhiều đồ.
-1218/3560 Ngọc Huyền 1.95s -18dB | Những điều mà tôi nhắc như nước đổ đầu vịt.
-1219/3560 Ngọc Huyền 2.41s -18dB | A lô, chị Hà đây. Em đến ga rồi à?
-1220/3560 Ngọc Huyền 1.08s -18dB | Còn đây là bà Lan.
-1221/3560 Ngọc Huyền 3.31s -18dB | “Anh” là nước Anh, cũng là “anh” – người nam lớn hơn bạn một chút.
-1222/3560 Ngọc Huyền 2.13s -18dB | Anh ấy đọc truyện cho con trước khi con ngủ.
-1223/3560 Ngọc Huyền 2.76s -18dB | Chúc mừng bạn tốt nghiệp! Chúc bạn sớm tìm được việc tốt.
-1224/3560 Ngọc Huyền 0.62s -19dB | cảng biển
-1225/3560 Ngọc Huyền 3.63s -18dB | Nếu quý khách mang theo hành lý lớn thì xin gửi ở toa hành lý cuối tàu.
-1226/3560 Ngọc Huyền 1.95s -18dB | Bác sĩ bảo tôi nên nghỉ ngơi vài ngày.
-1227/3560 Ngọc Huyền 1.95s -18dB | Câu này không có nghĩa là bán anh em thật.
-1228/3560 Ngọc Huyền 2.04s -18dB | Em chỉ biết nói vài câu tiếng Việt thôi.
-1229/3560 Ngọc Huyền 0.41s -18dB | la
-1230/3560 Ngọc Huyền 0.95s -19dB | Xin chào các bạn.
-1231/3560 Ngọc Huyền 1.23s -18dB | Xe chạy lúc mấy giờ?
-1232/3560 Ngọc Huyền 6.02s -18dB | Bà Lê Thu Hà, giám đốc thư viện, cho biết phòng đọc có hơn hai nghìn đầu sách, mở cửa miễn
-1233/3560 Ngọc Huyền 0.54s -19dB | căn nhà
-1234/3560 Ngọc Huyền 2.13s -18dB | Tôi phải về sớm vì công ty có việc gấp.
-1235/3560 Ngọc Huyền 2.78s -18dB | Tôi rất thích công việc này, vì tôi thích gặp người mới.
-1236/3560 Ngọc Huyền 1.93s -18dB | Phòng này có điều hoà không? – Có ạ.
-1237/3560 Ngọc Huyền 1.48s -18dB | Nghề nghiệp của tôi là kỹ sư.
-1238/3560 Ngọc Huyền 0.63s -19dB | thể thao
-1239/3560 Ngọc Huyền 4.67s -17dB | Chị Hạnh thừa nhận rằng con chị thích xem phim bằng tiếng Anh hơn, nên giữ tiếng không hề 
-1240/3560 Ngọc Huyền 3.46s -18dB | Thông báo: Ngày 8 tháng 3, công ty tặng hoa cho toàn thể phụ nữ.
-1241/3560 Ngọc Huyền 1.33s -18dB | Tôi đi xe buýt đến chợ.
-1242/3560 Ngọc Huyền 5.29s -17dB | Ở công ty, đồng nghiệp gọi nhau anh, chị, em theo tuổi; gọi người lớn tuổi hơn là anh, chị
-1243/3560 Ngọc Huyền 4.84s -18dB | Ngoài ra, bánh mì rất rẻ và có ở khắp nơi, từ xe bánh mì trên vỉa hè đến cửa hàng lớn.
-1244/3560 Ngọc Huyền 2.19s -18dB | Con chị năm nay mấy tuổi? – Cháu bốn tuổi.
-1245/3560 Ngọc Huyền 3.16s -18dB | Kevin: Bạn nói đúng. Nhưng mình thích trồng rau, nuôi mèo.
-1246/3560 Ngọc Huyền 3.90s -18dB | Ngân sách năm nay giảm mười phần trăm. Do đó, chúng ta phải bớt một hội chợ.
-1247/3560 Ngọc Huyền 1.71s -18dB | Đây là địa chỉ email của tôi.
-1248/3560 Ngọc Huyền 2.15s -18dB | Nho thì đắt hơn, tám mươi nghìn một ký.
-1249/3560 Ngọc Huyền 2.41s -19dB | Miền Bắc nói “quả cam”, miền Nam nói “trái cam”.
-1250/3560 Ngọc Huyền 2.90s -18dB | Email: sara chấm kim a còng vidu chấm vê nờ.
-1251/3560 Ngọc Huyền 3.26s -18dB | Bức “Đám cưới chuột” vẽ đàn chuột rước dâu và mang quà biếu mèo.
-1252/3560 Ngọc Huyền 2.40s -18dB | Hơn nữa, học viên có thể xem lại bài giảng.
-1253/3560 Ngọc Huyền 2.47s -18dB | Do đó, nhóm đề xuất mở thêm lớp cuối tuần.
-1254/3560 Ngọc Huyền 0.71s -18dB | Anh đi thẳng.
-1255/3560 Ngọc Huyền 1.45s -18dB | Tôi thường tắm trước khi đi ngủ.
-1256/3560 Ngọc Huyền 1.50s -18dB | Chú Nghĩa là em trai của bố.
-1257/3560 Ngọc Huyền 2.64s -18dB | Phóng viên: Xin cảm ơn hai anh chị đã chia sẻ.
-1258/3560 Ngọc Huyền 2.38s -18dB | Hay quá! Chị có đi tham quan được nhiều không?
-1259/3560 Ngọc Huyền 1.81s -18dB | Ông chúc con học giỏi, ngủ ngon!
-1260/3560 Ngọc Huyền 2.51s -19dB | Anh Dũng: Thật lòng mà nói, tôi hơi lo.
-1261/3560 Ngọc Huyền 2.03s -18dB | Tôi thường uống một cốc nước sau khi thức dậy.
-1262/3560 Ngọc Huyền 1.60s -18dB | Nếu lỡ tàu thì anh đổi vé nhé.
-1263/3560 Ngọc Huyền 1.62s -18dB | Bà đưa cho Mai một nải chuối.
-1264/3560 Ngọc Huyền 0.63s -19dB | hiểu rồi
-1265/3560 Ngọc Huyền 1.00s -18dB | Bình là sinh viên.
-1266/3560 Ngọc Huyền 2.19s -18dB | Phóng viên: Còn anh Dũng, anh nghĩ sao?
-1267/3560 Ngọc Huyền 2.86s -18dB | Bà dặn: “Đừng cho nhiều đường quá, chuối đã ngọt rồi.”
-1268/3560 Ngọc Huyền 1.39s -19dB | bánh ngọt
-1269/3560 Ngọc Huyền 2.87s -18dB | Lúc ấy tôi chỉ cười thôi, chẳng biết trả lời thế nào.
-1270/3560 Ngọc Huyền 4.05s -18dB | Nhờ kiên trì mười năm, nhóm nghiên cứu đã thành công, đúng là nước chảy đá mòn.
-1271/3560 Ngọc Huyền 1.07s -18dB | Chuối rẻ bằng ổi.
-1272/3560 Ngọc Huyền 2.68s -18dB | Dùng túi ni-lông càng nhiều, rác thải nhựa càng tăng.
-1273/3560 Ngọc Huyền 4.35s -18dB | Đến nay, khu đất trống đã thay da đổi thịt, trẻ em và người già đều thích đến chơi.
-1274/3560 Ngọc Huyền 1.36s -18dB | Cam có ngọt bằng quýt không?
-1275/3560 Ngọc Huyền 1.45s -18dB | Bạn rửa bát chưa?
-1276/3560 Ngọc Huyền 2.53s -18dB | Ở Hà Nội, tháng một là tháng lạnh nhất trong năm.
-1277/3560 Ngọc Huyền 2.70s -18dB | Mẹ đang ở cơ quan, khoảng sáu giờ mẹ mới về.
-1278/3560 Ngọc Huyền 3.69s -18dB | Rồi tiếng thứ tám của câu bát lại vần với tiếng cuối của câu lục tiếp theo.
-1279/3560 Ngọc Huyền 2.22s -18dB | Hồi nhỏ, tôi đón Trung thu ở nhà ông bà.
-1280/3560 Ngọc Huyền 4.47s -18dB | Theo tôi, chợ nổi không những là nơi mua bán mà còn là nét văn hoá sông nước của miền Tây.
-1281/3560 Ngọc Huyền 4.41s -18dB | Thứ nhất, mỗi tháng câu lạc bộ sẽ giới thiệu ba cuốn sách, kèm một bài tóm tắt ngắn.
-1282/3560 Ngọc Huyền 0.88s -19dB | học trực tuyến
-1283/3560 Ngọc Huyền 1.91s -18dB | Không có gì, cháu đi cẩn thận nhé!
-1284/3560 Ngọc Huyền 0.58s -19dB | ở nhà
-1285/3560 Ngọc Huyền 2.23s -18dB | Càng nhiều xe máy, không khí càng ô nhiễm.
-1286/3560 Ngọc Huyền 2.75s -18dB | Tôi muốn được gặp chính người phụ trách tuyển dụng để hỏi thêm.
-1287/3560 Ngọc Huyền 3.25s -18dB | Nhà hàng có món lẩu rất ngon, mình đã đặt bàn cho mười người rồi.
-1288/3560 Ngọc Huyền 1.15s -18dB | Ngày mai trời sẽ lạnh.
-1289/3560 Ngọc Huyền 0.59s -20dB | giá cả
-1290/3560 Ngọc Huyền 1.33s -18dB | Cuối tuần của tôi rất vui.
-1291/3560 Ngọc Huyền 3.78s -18dB | Do đó, nhóm đề xuất kết hợp học trực tuyến với một buổi gặp mặt mỗi tháng.
-1292/3560 Ngọc Huyền 3.77s -18dB | Những tấm bia này đã được UNESCO ghi danh là Di sản tư liệu thế giới.
-1293/3560 Ngọc Huyền 1.07s -19dB | Chị sống ở Huế à?
-1294/3560 Ngọc Huyền 5.00s -18dB | Vịnh Hạ Long được UNESCO công nhận là Di sản Thiên nhiên Thế giới năm 1994.
-1295/3560 Ngọc Huyền 1.45s -18dB | Cây khế bị chim ăn gần hết.
-1296/3560 Ngọc Huyền 1.79s -19dB | Phim hay lắm, anh xem đi!
-1297/3560 Ngọc Huyền 2.02s -18dB | Nhiều người Việt uống cà phê trước khi đi làm.
-1298/3560 Ngọc Huyền 0.61s -19dB | taxi
-1299/3560 Ngọc Huyền 2.20s -18dB | Trời tối dần, đèn dầu lần lượt thắp lên.
-1300/3560 Ngọc Huyền 1.08s -17dB | Tên: Sara
-1301/3560 Ngọc Huyền 1.52s -18dB | Nghề nghiệp của tôi là y tá.
-1302/3560 Ngọc Huyền 1.59s -18dB | Đến ngã tư, chị rẽ phải.
-1303/3560 Ngọc Huyền 2.73s -18dB | Điều đó dẫn đến việc trẻ em ít có chỗ chơi ngoài trời.
-1304/3560 Ngọc Huyền 1.11s -19dB | 2 giờ 30 chiều
-1305/3560 Ngọc Huyền 4.40s -17dB | Chào chị Emma, mời chị ngồi. Trước hết, chị hãy giới thiệu đôi nét về bản thân.
-1306/3560 Ngọc Huyền 1.01s -18dB | Táo đắt hơn chuối.
-1307/3560 Ngọc Huyền 1.78s -18dB | Thanh ngang: ma. Giọng đều.
-1308/3560 Ngọc Huyền 2.85s -18dB | Bạn có thích trà không? – Không, tôi thích cà phê.
-1309/3560 Ngọc Huyền 2.06s -18dB | Đi thẳng, đến ngã tư thì rẽ trái.
-1310/3560 Ngọc Huyền 0.88s -18dB | rạp chiếu phim
-1311/3560 Ngọc Huyền 3.29s -18dB | Em nên họp cả nhóm, nhắc lại mục tiêu mà mọi người đã thống nhất.
-1312/3560 Ngọc Huyền 4.55s -18dB | Trước mặt chúng ta là Chùa Cầu, tương truyền do thương nhân Nhật Bản xây dựng vào thế kỷ m
-1313/3560 Ngọc Huyền 3.56s -18dB | Người Việt gọi thầy giáo là “thầy”, cô giáo là “cô”, cả khi đã lớn.
-1314/3560 Ngọc Huyền 0.43s -19dB | cà
-1315/3560 Ngọc Huyền 2.49s -18dB | Mai trộn chuối với bột, đường và nước cốt dừa.
-1316/3560 Ngọc Huyền 0.61s -19dB | xe buýt
-1317/3560 Ngọc Huyền 4.24s -18dB | Nhiều người cho rằng kế hoạch ấy sẽ đầu voi đuôi chuột, vì lớp học không có kinh phí.
-1318/3560 Ngọc Huyền 1.26s -19dB | Dạ, con nghe rồi ạ.
-1319/3560 Ngọc Huyền 3.27s -18dB | Bây giờ là giờ nghỉ trưa, mười lăm phút nữa bưu điện mới mở cửa.
-1320/3560 Ngọc Huyền 4.26s -18dB | Bác gái mời tôi uống trà và nói: “Cháu đừng khách sáo nhé, cứ tự nhiên như ở nhà.”
-1321/3560 Ngọc Huyền 5.71s -18dB | Chị Lan: Được, tôi thấy đây là phương án hợp lý nhất. Do đó, chúng ta thống nhất chọn cách
-1322/3560 Ngọc Huyền 1.76s -18dB | Tôi nói dối: “Vừa lắm mẹ ạ.”
-1323/3560 Ngọc Huyền 2.93s -18dB | Chúng tôi định ở lại một tuần, nhưng chỉ ở được bốn ngày.
-1324/3560 Ngọc Huyền 0.74s -19dB | cái ba lô
-1325/3560 Ngọc Huyền 3.67s -18dB | Căn hộ không những gần công ty mà còn gần hồ, sáng nào cũng đi bộ được.
-1326/3560 Ngọc Huyền 1.19s -19dB | Các bạn mở sách ra.
-1327/3560 Ngọc Huyền 2.02s -18dB | Anh Nam cần một cái bàn chải đánh răng mới.
-1328/3560 Ngọc Huyền 3.37s -18dB | Xin lỗi, nhà vệ sinh ở đâu ạ? – Ở cuối hành lang, bên trái.
-1329/3560 Ngọc Huyền 0.89s -18dB | ngày một tháng mười
-1330/3560 Ngọc Huyền 3.58s -18dB | Vì dân số tăng nhanh nên đường phố lúc nào cũng tắc, không khí cũng bẩn hơn.
-1331/3560 Ngọc Huyền 2.15s -18dB | Gió thổi rì rào trên cánh đồng lúa chín.
-1332/3560 Ngọc Huyền 1.29s -18dB | Tôi bị sốt từ tối qua.
-1333/3560 Ngọc Huyền 0.45s -18dB | quế
-1334/3560 Ngọc Huyền 1.93s -18dB | Nước chảy róc rách bên chân cầu tre.
-1335/3560 Ngọc Huyền 0.56s -19dB | nước ngọt
-1336/3560 Ngọc Huyền 4.51s -18dB | Bà Giám đốc đã đọc email của anh và rất quan tâm đến kế hoạch hợp tác mà anh trình bày.
-1337/3560 Ngọc Huyền 2.98s -18dB | Chị cần nghỉ ngơi ở nhà hai, ba ngày và uống nhiều nước ấm.
-1338/3560 Ngọc Huyền 1.95s -18dB | Tôi không thích bơi, tôi thích leo núi.
-1339/3560 Ngọc Huyền 0.65s -19dB | mới đến
-1340/3560 Ngọc Huyền 2.43s -18dB | Tuy mệt nhưng bố vẫn đưa cả nhà đi xem pháo hoa.
-1341/3560 Ngọc Huyền 3.28s -18dB | Thư mời: Trân trọng kính mời ông bà đến dự lễ khai mạc triển lãm.
-1342/3560 Ngọc Huyền 3.62s -18dB | Còn bé nhỏ nhất, ngồi trên ghế đẩu, là em Nghi, con gái của dì.
-1343/3560 Ngọc Huyền 2.93s -18dB | Nhà ở ngoại ô rộng hơn; tuy nhiên, đi làm xa hơn.
-1344/3560 Ngọc Huyền 1.73s -18dB | Em chỉ ở Hà Nội một năm thôi.
-1345/3560 Ngọc Huyền 2.83s -18dB | Có từ mới, các bạn hỏi: Từ này nghĩa là gì ạ?
-1346/3560 Ngọc Huyền 2.38s -18dB | Tôi đưa khách đi thăm Hội An, Huế và Bà Nà.
-1347/3560 Ngọc Huyền 1.82s -18dB | Cuối tuần, cả nhà đi thủy cung.
-1348/3560 Ngọc Huyền 1.42s -18dB | Chị ấy là người Canada.
-1349/3560 Ngọc Huyền 0.42s -18dB | ngủ
-1350/3560 Ngọc Huyền 1.59s -18dB | Tôi tan làm lúc năm giờ chiều.
-1351/3560 Ngọc Huyền 0.45s -19dB | rau
-1352/3560 Ngọc Huyền 0.49s -19dB | mè
-1353/3560 Ngọc Huyền 2.77s -18dB | Có lần cháu tin một tin giả và chia sẻ cho cả lớp.
-1354/3560 Ngọc Huyền 2.21s -18dB | Vì đường đông nên chúng tôi đi mất bốn tiếng.
-1355/3560 Ngọc Huyền 1.50s -18dB | Món nem này ngon quá bác nhỉ!
-1356/3560 Ngọc Huyền 3.08s -18dB | Thứ Sáu chị bận thì chị đến vào thứ Hai tuần sau cũng được.
-1357/3560 Ngọc Huyền 0.92s -18dB | Chúc mừng năm mới!
-1358/3560 Ngọc Huyền 4.12s -18dB | Số người học trực tuyến tăng mạnh. Tuy nhiên, tỉ lệ hoàn thành khoá học vẫn còn thấp.
-1359/3560 Ngọc Huyền 1.53s -18dB | Đi Hạ Long mất khoảng ba tiếng.
-1360/3560 Ngọc Huyền 1.76s -18dB | nam a còng vidu chấm vê nờ
-1361/3560 Ngọc Huyền 3.28s -18dB | Câu hỏi hôm nay là: có nên luôn nhận lời khi đồng nghiệp nhờ giúp không?
-1362/3560 Ngọc Huyền 1.42s -18dB | Chị ấy cần mua một cái ô.
-1363/3560 Ngọc Huyền 1.93s -18dB | Mưa thường kéo dài khoảng một tiếng rồi tạnh.
-1364/3560 Ngọc Huyền 2.66s -18dB | Nhớ đừng cho nhiều nước quá, lần trước cơm hơi nhão.
-1365/3560 Ngọc Huyền 1.94s -18dB | Tôi cần mua rau và thịt cho bữa tối.
-1366/3560 Ngọc Huyền 0.60s -19dB | mười hai
 1367/3560 Ngọc Huyền 0.57s -20dB | gấp sách
 1368/3560 Ngọc Huyền 1.59s -18dB | Cuối tuần, Hoa thích đi bơi.
 1369/3560 Ngọc Huyền 1.92s -18dB | Hôm nay là thứ mấy? – Thứ Tư.
@@ -798,3 +381,420 @@
 1747/3560 Ngọc Huyền 1.10s -18dB | Tôi thích ăn dưa hấu.
 1748/3560 Ngọc Huyền 2.34s -18dB | Vé máy bay càng đặt sớm, giá càng rẻ.
 1749/3560 Ngọc Huyền 4.89s -18dB | Chào anh Daniel, tôi là Phương, thư ký của bà Lê Thanh Hương, Giám đốc Công ty Sen Việt.
+1750/3560 Ngọc Huyền 1.84s -18dB | Buổi trưa, tôi giúp mẹ nấu cơm.
+1751/3560 Ngọc Huyền 3.95s -18dB | Nó muốn nói khi cần giúp gấp, hàng xóm ở gần giúp được nhanh hơn người thân ở xa.
+1752/3560 Ngọc Huyền 0.57s -19dB | mười lăm
+1753/3560 Ngọc Huyền 3.31s -18dB | Chị không nên ăn đồ lạnh, không uống nước đá, và đừng tắm nước lạnh.
+1754/3560 Ngọc Huyền 2.51s -18dB | Chị Lan đánh vần: lờ, a, nờ, Lan.
+1755/3560 Ngọc Huyền 0.79s -19dB | trên tầng ba
+1756/3560 Ngọc Huyền 0.38s -14dB | một
+1757/3560 Ngọc Huyền 0.75s -18dB | con cá chép
+1758/3560 Ngọc Huyền 1.34s -18dB | Phòng này có điều hoà không?
+1759/3560 Ngọc Huyền 3.53s -18dB | Nhiều tên nước trong tiếng Việt rất ngắn: Pháp, Đức, Mỹ, Anh, Úc.
+1760/3560 Ngọc Huyền 3.25s -18dB | Bản tin xin tạm dừng ở đây. Chúc quý vị một ngày tốt lành.
+1761/3560 Ngọc Huyền 0.60s -19dB | kỹ sư
+1762/3560 Ngọc Huyền 0.63s -19dB | xe máy
+1763/3560 Ngọc Huyền 0.63s -19dB | đau răng
+1764/3560 Ngọc Huyền 3.70s -18dB | Tôi rất xúc động trước nhân vật người mẹ, vì bà yêu con mà không cần nói ra.
+1765/3560 Ngọc Huyền 2.30s -18dB | Du khách được đề nghị không chạm tay vào hiện vật.
+1766/3560 Ngọc Huyền 4.73s -18dB | Bà Giám đốc cũng nhờ tôi xin anh gửi trước bản kế hoạch chi tiết, để bà đọc kỹ trước buổi 
+1767/3560 Ngọc Huyền 2.88s -18dB | Ông bà ngoại tôi đã ngoài tám mươi tuổi nhưng vẫn rất khoẻ.
+1768/3560 Ngọc Huyền 1.15s -18dB | nhớ ơn người giúp mình
+1769/3560 Ngọc Huyền 1.96s -18dB | Hôm nay mẹ họp nên về muộn hơn mọi ngày.
+1770/3560 Ngọc Huyền 1.66s -18dB | Xoài này bao nhiêu tiền một cân ạ?
+1771/3560 Ngọc Huyền 0.74s -19dB | Cảm ơn chị.
+1772/3560 Ngọc Huyền 1.52s -18dB | Chúc hai bạn trăm năm hạnh phúc!
+1773/3560 Ngọc Huyền 0.49s -19dB | ban
+1774/3560 Ngọc Huyền 2.08s -18dB | Giờ khởi hành mới là hai mươi giờ mười lăm phút.
+1775/3560 Ngọc Huyền 2.23s -18dB | Một cân cam giá bao nhiêu? – Bốn mươi nghìn.
+1776/3560 Ngọc Huyền 3.19s -18dB | Tuy đi xe máy nhanh hơn nhưng đi xe buýt an toàn và rẻ hơn.
+1777/3560 Ngọc Huyền 1.80s -18dB | Anh ấy tập thể dục sau khi thức dậy.
+1778/3560 Ngọc Huyền 3.58s -18dB | Bà đi ngủ lúc chín giờ. Nhớ gọi điện cho bà trước khi bà đi ngủ nhé!
+1779/3560 Ngọc Huyền 1.23s -18dB | Rất vui được gặp chị.
+1780/3560 Ngọc Huyền 1.95s -18dB | Anh Daniel nói được một chút tiếng Việt.
+1781/3560 Ngọc Huyền 2.38s -18dB | Chị ơi, tôi muốn mua một chiếc áo dài màu đỏ.
+1782/3560 Ngọc Huyền 5.24s -18dB | Kính chào quý khách, hôm nay chúng ta đến thăm Văn Miếu – Quốc Tử Giám, một di tích nổi ti
+1783/3560 Ngọc Huyền 2.68s -18dB | Bà nấu canh chua cá lóc vì biết tôi thích món này.
+1784/3560 Ngọc Huyền 0.99s -18dB | bị động trang trọng
+1785/3560 Ngọc Huyền 4.84s -18dB | Bài thuyết trình của tôi có ba phần: chợ nổi là gì, cách mua bán, và vì sao nên đến đó.
+1786/3560 Ngọc Huyền 1.77s -18dB | Dì Nga gọi điện cho mẹ mỗi tối.
+1787/3560 Ngọc Huyền 1.66s -18dB | Bây giờ chị ấy đang họp với khách.
+1788/3560 Ngọc Huyền 0.57s -20dB | đau họng
+1789/3560 Ngọc Huyền 1.14s -18dB | ngày 15 tháng 4
+1790/3560 Ngọc Huyền 0.63s -19dB | ba giờ
+1791/3560 Ngọc Huyền 2.01s -18dB | Bãi biển đầy chai nhựa và túi ni-lông.
+1792/3560 Ngọc Huyền 1.52s -18dB | Bây giờ chị đang tìm chỗ học.
+1793/3560 Ngọc Huyền 4.31s -18dB | Tóm lại, học trực tuyến có nhiều ưu điểm nhưng cần được tổ chức hợp lý để đạt hiệu quả.
+1794/3560 Ngọc Huyền 0.61s -19dB | tóm ý
+1795/3560 Ngọc Huyền 3.04s -18dB | Theo anh, khách du lịch càng đông, rác trên bãi càng nhiều.
+1796/3560 Ngọc Huyền 1.02s -19dB | xưng hô trang trọng
+1797/3560 Ngọc Huyền 1.53s -18dB | Xe chạy lúc chín giờ rưỡi.
+1798/3560 Ngọc Huyền 2.62s -18dB | Bố tôi là kỹ sư, năm nay bố sáu mươi tuổi.
+1799/3560 Ngọc Huyền 3.95s -18dB | Mẹ mình còn bảo mình nói chuyện với người lớn thẳng quá, thiếu chữ “dạ”, chữ “ạ”.
+1800/3560 Ngọc Huyền 2.56s -18dB | Sách của anh ở trên bàn, cạnh cái máy tính.
+1801/3560 Ngọc Huyền 3.95s -18dB | Hôm nay tôi học: viết những câu mình đã biết nói, đúng c, k, q.
+1802/3560 Ngọc Huyền 4.91s -18dB | Trong Văn Miếu có 82 tấm bia khắc tên những người đỗ tiến sĩ ngày xưa, đặt trên lưng rùa đ
+1803/3560 Ngọc Huyền 3.09s -18dB | Cảm ơn con. Tối nay cả nhà ăn cơm lúc bảy giờ rưỡi.
+1804/3560 Ngọc Huyền 1.37s -18dB | Em uống sữa trước khi ngủ.
+1805/3560 Ngọc Huyền 0.63s -19dB | an khang
+1806/3560 Ngọc Huyền 1.89s -18dB | Vì nhớ bà nên tối nay con viết thư.
+1807/3560 Ngọc Huyền 1.17s -18dB | Mời bố mẹ ăn cơm.
+1808/3560 Ngọc Huyền 4.06s -18dB | Tôi muốn mua hai cân, nhưng chị Mai nói: “Đừng mua nhiều quá nhé, nhà mình ít người.”
+1809/3560 Ngọc Huyền 1.99s -18dB | Cháu đừng khách sáo nhé, cứ tự nhiên.
+1810/3560 Ngọc Huyền 1.98s -18dB | Anh tên là gì? – Tôi tên là Minh.
+1811/3560 Ngọc Huyền 0.59s -20dB | đi dạo
+1812/3560 Ngọc Huyền 1.03s -18dB | làm ở văn phòng
+1813/3560 Ngọc Huyền 1.25s -18dB | Chìa khoá ở trong túi.
+1814/3560 Ngọc Huyền 1.78s -18dB | Bây giờ, chúng ta bắt đầu nhé.
+1815/3560 Ngọc Huyền 4.51s -17dB | Viết thư cho bạn bằng tiếng Việt là cách luyện chữ rất tốt: mỗi bức thư là một đoạn văn.
+1816/3560 Ngọc Huyền 3.25s -18dB | Ngồi trước màn hình lâu không những mỏi mắt mà còn dễ bị đau lưng.
+1817/3560 Ngọc Huyền 2.00s -18dB | Cuối tuần, anh Nam thích đi xem phim.
+1818/3560 Ngọc Huyền 1.36s -18dB | Em đã cho mèo ăn chưa?
+1819/3560 Ngọc Huyền 1.16s -18dB | Tôi đánh vần tên tôi.
+1820/3560 Ngọc Huyền 3.28s -18dB | Nhiều người nước ngoài sống ở Việt Nam cũng may áo dài để mặc dịp Tết.
+1821/3560 Ngọc Huyền 4.36s -18dB | Ngày Tết, người lớn mừng tuổi (lì xì) cho trẻ em một phong bao đỏ, kèm lời chúc.
+1822/3560 Ngọc Huyền 0.57s -19dB | gia đình
+1823/3560 Ngọc Huyền 0.82s -19dB | trồng cây cam
+1824/3560 Ngọc Huyền 1.28s -18dB | Mình gửi bạn mấy tấm ảnh.
+1825/3560 Ngọc Huyền 1.43s -18dB | Tôi bị đau bụng từ tối qua.
+1826/3560 Ngọc Huyền 3.66s -18dB | Ở chỗ làm, người Việt thường gọi đồng nghiệp là anh, chị, em theo tuổi.
+1827/3560 Ngọc Huyền 1.26s -18dB | Anh gọi lại cho tôi ạ.
+1828/3560 Ngọc Huyền 0.67s -19dB | cắt chuối
+1829/3560 Ngọc Huyền 0.81s -19dB | Xin lỗi anh.
+1830/3560 Ngọc Huyền 2.85s -18dB | Tối nay nhà mình ăn đồ biển nhé: tôm, cua, mực.
+1831/3560 Ngọc Huyền 0.63s -19dB | chín mươi
+1832/3560 Ngọc Huyền 1.07s -18dB | mua sắm trực tuyến
+1833/3560 Ngọc Huyền 2.80s -18dB | Lớp tiếng Việt bắt đầu thứ Hai, lúc sáu giờ tối.
+1834/3560 Ngọc Huyền 0.62s -19dB | bốn người
+1835/3560 Ngọc Huyền 3.19s -18dB | Mùa xuân hoa nở ngát hương, ông bà chúc Tết lời thương gửi về.
+1836/3560 Ngọc Huyền 2.29s -18dB | Căn hộ này ở tầng tám, có hai phòng ngủ.
+1837/3560 Ngọc Huyền 2.34s -18dB | Cuối cùng, chúng ta cần trồng thêm cây xanh.
+1838/3560 Ngọc Huyền 5.24s -18dB | Tổ trưởng: Như vậy, chúng ta thống nhất chia đôi khu đất. Tôi sẽ ghi vào biên bản và báo l
+1839/3560 Ngọc Huyền 3.31s -18dB | Hôm nay tôi học: nhận ra và dùng vài thành ngữ quen thuộc trong câu.
+1840/3560 Ngọc Huyền 0.79s -18dB | lái xe buýt
+1841/3560 Ngọc Huyền 1.02s -18dB | Anh là người nước nào?
+1842/3560 Ngọc Huyền 3.82s -18dB | Người Việt gọi nhau theo vai trong gia đình: ông, bà, cô, chú, cậu, dì.
+1843/3560 Ngọc Huyền 3.04s -18dB | Khoa thi đầu tiên được tổ chức vào năm 1075.
+1844/3560 Ngọc Huyền 2.37s -18dB | Đêm phố cổ, Hội An lung linh ánh đèn lồng.
+1845/3560 Ngọc Huyền 0.69s -19dB | chín tuổi
+1846/3560 Ngọc Huyền 1.83s -18dB | Các bạn thử đọc to lại từng câu nhé.
+1847/3560 Ngọc Huyền 5.36s -18dB | Năm 1999, phố cổ Hội An được UNESCO công nhận là Di sản Văn hoá Thế giới.
+1848/3560 Ngọc Huyền 2.80s -18dB | Cháu không những ngủ muộn mà còn ít nói chuyện với gia đình.
+1849/3560 Ngọc Huyền 4.33s -17dB | Cô nói rằng mỗi tối chỉ cần mười lăm phút đọc sách cùng con, đúng là mưa dầm thấm lâu.
+1850/3560 Ngọc Huyền 1.35s -18dB | Anh cần mua mấy quyển sách?
+1851/3560 Ngọc Huyền 1.94s -18dB | Thế mạnh của tôi chính là sự kiên nhẫn.
+1852/3560 Ngọc Huyền 1.31s -19dB | Em không thích chơi điện tử.
+1853/3560 Ngọc Huyền 3.12s -18dB | Mỗi thuyền dựng một cây sào cao, người miền Tây gọi là cây bẹo.
+1854/3560 Ngọc Huyền 0.60s -19dB | đi biển
+1855/3560 Ngọc Huyền 2.03s -18dB | Anh chị muốn uống ở đây hay mang về ạ?
+1856/3560 Ngọc Huyền 4.63s -18dB | Năm ngoái, một cơn bão làm đường đèo bị sạt lở, đoàn khách hai mươi người bị kẹt ở Hội An.
+1857/3560 Ngọc Huyền 3.11s -18dB | Chúc mừng sinh nhật! Chúc bạn tuổi mới khoẻ hơn, vui hơn.
+1858/3560 Ngọc Huyền 2.53s -18dB | Nhà hàng ở trên tầng năm, chị đi thang máy lên nhé.
+1859/3560 Ngọc Huyền 1.62s -18dB | Cả nhà đi thuỷ cung cuối tuần này.
+1860/3560 Ngọc Huyền 2.73s -18dB | Bà Lan không phải là bác sĩ. Bà ấy là y tá.
+1861/3560 Ngọc Huyền 3.32s -18dB | Nhiều nơi có giờ nghỉ trưa khá dài; có người ăn trưa rồi ngủ một chút.
+1862/3560 Ngọc Huyền 0.66s -19dB | xin lỗi
+1863/3560 Ngọc Huyền 2.34s -18dB | Vì trời mưa to nên chuyến bay của chú bị hoãn.
+1864/3560 Ngọc Huyền 2.56s -18dB | Chị gọi mà em không nghe máy, chắc em đang họp.
+1865/3560 Ngọc Huyền 2.85s -18dB | Tôi là kỹ sư. Tôi làm việc ở một công ty máy tính.
+1866/3560 Ngọc Huyền 1.41s -18dB | Không sao, anh đừng lo.
+1867/3560 Ngọc Huyền 1.28s -18dB | Con đã làm bài tập chưa?
+1868/3560 Ngọc Huyền 1.11s -18dB | Tôi sống ở Đà Nẵng.
+1869/3560 Ngọc Huyền 0.81s -19dB | mặc áo ấm
+1870/3560 Ngọc Huyền 1.17s -19dB | Xin cảm ơn quý khách.
+1871/3560 Ngọc Huyền 3.19s -18dB | Phóng viên: Chào chị Mai, mỗi ngày chị dùng mạng xã hội bao lâu?
+1872/3560 Ngọc Huyền 2.86s -18dB | Không, tôi không phải là người Canada. Tôi là người Mỹ.
+1873/3560 Ngọc Huyền 1.20s -18dB | Mời cả nhà ăn cơm ạ.
+1874/3560 Ngọc Huyền 0.62s -19dB | thứ Sáu
+1875/3560 Ngọc Huyền 1.30s -18dB | Chữ này đọc thế nào ạ?
+1876/3560 Ngọc Huyền 1.83s -18dB | Thứ bảy, tôi dậy lúc tám giờ.
+1877/3560 Ngọc Huyền 2.84s -18dB | Tiếng thứ sáu của câu lục vần với tiếng thứ sáu của câu bát.
+1878/3560 Ngọc Huyền 2.77s -18dB | Nếu quán phở đông quá thì bạn mua bún chả cho mình cũng được.
+1879/3560 Ngọc Huyền 2.48s -18dB | Đồ uống mà bà mời khách khi ngắm trăng là trà nóng.
+1880/3560 Ngọc Huyền 2.97s -18dB | Sáng thứ bảy, mình dậy lúc bảy giờ để đi bơi với bố.
+1881/3560 Ngọc Huyền 2.10s -18dB | Bố bảo tháng sau sẽ đưa ông bà đi cùng.
+1882/3560 Ngọc Huyền 3.09s -18dB | Mùa hè tôi thích đạp xe, còn mùa đông tôi thích trượt băng.
+1883/3560 Ngọc Huyền 2.14s -18dB | Em không cần đi taxi đâu, gần lắm.
+1884/3560 Ngọc Huyền 2.42s -18dB | Trước khi đi ngủ, tôi đọc sách khoảng nửa tiếng.
+1885/3560 Ngọc Huyền 2.82s -18dB | Chợ họp dưới gốc đa to đầu làng, cạnh một cái ao nhỏ.
+1886/3560 Ngọc Huyền 1.65s -18dB | Đi qua cầu, rồi rẽ phải.
+1887/3560 Ngọc Huyền 0.46s -18dB | phơ
+1888/3560 Ngọc Huyền 1.86s -18dB | Tôi sống ở Việt Nam ba năm rồi đấy.
+1889/3560 Ngọc Huyền 0.62s -19dB | rửa bát
+1890/3560 Ngọc Huyền 3.39s -18dB | Chiếc đèn mà con tôi làm năm nay hơi méo, nhưng con rất tự hào.
+1891/3560 Ngọc Huyền 3.86s -18dB | Bạn đã nhận được thiệp mời chưa? – Mình nhận được rồi, cảm ơn bạn nhé!
+1892/3560 Ngọc Huyền 2.83s -18dB | Tôi gọi điện về nhà. Mẹ hỏi: “Áo có vừa không con?”
+1893/3560 Ngọc Huyền 1.51s -18dB | Bưu điện ở bên phải ngân hàng.
+1894/3560 Ngọc Huyền 1.96s -18dB | Câu ca dao nhắc con cái nhớ ơn cha mẹ.
+1895/3560 Ngọc Huyền 2.78s -18dB | Trên bàn có đĩa xoài bà gửi, con ăn trước cũng được.
+1896/3560 Ngọc Huyền 1.03s -18dB | Đây là anh Phong.
+1897/3560 Ngọc Huyền 2.09s -18dB | Bạn sống ở đâu? – Tôi sống ở Hà Nội.
+1898/3560 Ngọc Huyền 4.74s -18dB | Hôm nay tôi học: ôn lại cách hỏi giá, mua hàng, rủ bạn và nói về đồ của mình khi đi chợ.
+1899/3560 Ngọc Huyền 1.89s -18dB | Theo tôi, ai cũng nên biết bơi.
+1900/3560 Ngọc Huyền 1.22s -19dB | Các bạn muốn ăn gì ạ?
+1901/3560 Ngọc Huyền 4.36s -18dB | Tiếng Việt có sáu thanh. Đổi dấu là đổi nghĩa: mua, múa, mùa.
+1902/3560 Ngọc Huyền 5.82s -18dB | Chị Hoa: Tôi đồng ý với anh Minh về chi phí. Mặt khác, khách hàng trẻ bây giờ chủ yếu mua 
+1903/3560 Ngọc Huyền 1.47s -18dB | Cảm ơn quý vị đã theo dõi.
+1904/3560 Ngọc Huyền 2.64s -18dB | Vì tay chân cùng một cơ thể nên anh em phải giúp nhau.
+1905/3560 Ngọc Huyền 2.03s -18dB | Một ly cà phê sữa giá hai mươi lăm nghìn.
+1906/3560 Ngọc Huyền 3.53s -18dB | Em hỏi phòng có điều hoà không. Có em nhé, điều hoà còn mới.
+1907/3560 Ngọc Huyền 3.14s -18dB | Nhiều bản khắc gỗ quý đã bị hư hại vì chiến tranh và thời tiết.
+1908/3560 Ngọc Huyền 3.91s -18dB | Bữa cơm Việt thường có cơm, một món mặn, một món rau và một bát (tô) canh.
+1909/3560 Ngọc Huyền 0.61s -19dB | sinh viên
+1910/3560 Ngọc Huyền 4.75s -18dB | Tôi liên hệ ngay với khách sạn, đổi lịch tham quan và tổ chức một buổi học làm đèn lồng ch
+1911/3560 Ngọc Huyền 3.22s -18dB | Dì kính chúc ông bà sống lâu trăm tuổi, lúc nào cũng mạnh khoẻ.
+1912/3560 Ngọc Huyền 2.71s -18dB | Chị ấy không phải là sinh viên, chị ấy là giáo viên.
+1913/3560 Ngọc Huyền 1.72s -18dB | Tiền phòng là ba triệu đồng một tháng.
+1914/3560 Ngọc Huyền 2.93s -18dB | Buổi sáng, tôi giúp bố sửa cái kệ sách bị gãy chân.
+1915/3560 Ngọc Huyền 0.92s -18dB | người Canada
+1916/3560 Ngọc Huyền 1.72s -18dB | Hàng này có tươi hơn hàng kia không?
+1917/3560 Ngọc Huyền 0.44s -21dB | cháo
+1918/3560 Ngọc Huyền 2.56s -18dB | Chị có xoài không? – Có, xoài này ngọt lắm.
+1919/3560 Ngọc Huyền 0.74s -19dB | hai cái cốc
+1920/3560 Ngọc Huyền 1.76s -18dB | Cái bánh mà tôi thích là bánh dẻo.
+1921/3560 Ngọc Huyền 1.13s -23dB | ánh
+1922/3560 Ngọc Huyền 1.78s -18dB | Chị ơi, xoài bao nhiêu tiền một ký?
+1923/3560 Ngọc Huyền 0.89s -18dB | chơi cờ tướng
+1924/3560 Ngọc Huyền 1.94s -18dB | Còn bức tranh kia là quà của chị Hương.
+1925/3560 Ngọc Huyền 2.39s -18dB | Truyện khuyên chúng ta sống hiền lành, không tham lam.
+1926/3560 Ngọc Huyền 1.53s -20dB | ăn bánh
+1927/3560 Ngọc Huyền 1.19s -18dB | Ông thích uống trà nóng.
+1928/3560 Ngọc Huyền 1.54s -18dB | Tôi đánh răng trước khi ăn sáng.
+1929/3560 Ngọc Huyền 2.57s -18dB | Nhiều gia đình Việt ăn cơm cùng nhau quanh một mâm cơm.
+1930/3560 Ngọc Huyền 1.48s -18dB | Con có cha như nhà có nóc.
+1931/3560 Ngọc Huyền 2.25s -18dB | Tối thứ bảy, chúng tôi đi xem phim ở rạp.
+1932/3560 Ngọc Huyền 5.02s -18dB | Trong lớp, người học gọi thầy giáo là “thầy”, cô giáo là “cô”, và xưng “em”, cả khi đã lớn
+1933/3560 Ngọc Huyền 4.24s -18dB | Sách điện tử đứng thứ hai, còn sách nói đang tăng nhanh, nhất là ở nhóm người đi làm.
+1934/3560 Ngọc Huyền 3.60s -18dB | Tranh Đông Hồ được in trên giấy điệp, màu lấy từ cây cỏ và vỏ sò.
+1935/3560 Ngọc Huyền 3.44s -18dB | Tôi gấp chiếc áo cất vào tủ, rồi quên mất nó suốt mấy tuần liền.
+1936/3560 Ngọc Huyền 1.53s -18dB | Chị ấy là y tá ở bệnh viện.
+1937/3560 Ngọc Huyền 1.99s -18dB | Trẻ em dưới hai tuổi không phải mua vé.
+1938/3560 Ngọc Huyền 0.99s -18dB | nửa cân thịt bò
+1939/3560 Ngọc Huyền 3.15s -18dB | Thay vì nói vòng vo tam quốc, anh ấy nên đi thẳng vào vấn đề.
+1940/3560 Ngọc Huyền 3.20s -18dB | Hôm nay tôi học: chào, giới thiệu mình và hỏi chuyện đồng nghiệp mới.
+1941/3560 Ngọc Huyền 2.54s -18dB | Văn phòng công ty ở tầng mười lăm, phòng hai mươi mốt.
+1942/3560 Ngọc Huyền 0.48s -19dB | chanh
+1943/3560 Ngọc Huyền 1.88s -18dB | Rằm tháng Giêng dì sẽ về thăm nhà.
+1944/3560 Ngọc Huyền 3.56s -18dB | Chị Lan về nhà lúc sáu giờ. Sau khi về nhà, chị nấu cơm.
+1945/3560 Ngọc Huyền 0.66s -19dB | mua cam
+1946/3560 Ngọc Huyền 2.14s -18dB | Bác bảo vệ nhắc khách không chụp ảnh có đèn.
+1947/3560 Ngọc Huyền 0.60s -18dB | kỳ nghỉ
+1948/3560 Ngọc Huyền 2.48s -18dB | Hôm nay tôi học: những câu thường dùng trong lớp học.
+1949/3560 Ngọc Huyền 1.60s -19dB | Dạ, con cảm ơn ông ạ.
+1950/3560 Ngọc Huyền 0.70s -19dB | đạp xe
+1951/3560 Ngọc Huyền 1.40s -18dB | Chị nhờ em mua mấy thứ nhé.
+1952/3560 Ngọc Huyền 4.14s -18dB | Ông bà vẫn khoẻ, nhưng ông đi bộ hơi chậm, nên mình sẽ mượn xe lăn ở cửa.
+1953/3560 Ngọc Huyền 0.41s -19dB | a
+1954/3560 Ngọc Huyền 1.17s -18dB | Em uống một ly sữa.
+1955/3560 Ngọc Huyền 1.73s -18dB | Chị ơi, chị có cam không ạ?
+1956/3560 Ngọc Huyền 3.75s -18dB | Anh Minh nói: “Hôm nay tôi nghỉ.” Kể lại: Anh Minh nói hôm đó anh ấy nghỉ.
+1957/3560 Ngọc Huyền 0.84s -19dB | chào ra về
+1958/3560 Ngọc Huyền 2.67s -19dB | Hôm nay tôi học: thuyết trình ngắn và trả lời câu hỏi.
+1959/3560 Ngọc Huyền 1.32s -18dB | Đây là email công ty.
+1960/3560 Ngọc Huyền 3.85s -18dB | Trong gói là một chiếc áo len màu nâu, đan tay, hơi rộng so với người tôi.
+1961/3560 Ngọc Huyền 0.78s -19dB | quần áo đẹp
+1962/3560 Ngọc Huyền 1.50s -18dB | Chị cần uống thuốc sau khi ăn.
+1963/3560 Ngọc Huyền 1.90s -18dB | Buổi sáng, tôi dọn góc học tập.
+1964/3560 Ngọc Huyền 2.82s -18dB | Ở đây có mạng wifi, em không phải trả thêm tiền.
+1965/3560 Ngọc Huyền 4.12s -18dB | Mỗi tháng tiết kiệm được hai triệu tiền nhà, nhưng tiền xăng và thời gian cũng không ít đâ
+1966/3560 Ngọc Huyền 2.61s -18dB | Không phải năm tiếng đâu, bay mất hai mươi tiếng cơ!
+1967/3560 Ngọc Huyền 2.01s -18dB | Một tiếng sau, cả nhà thơm mùi bánh.
+1968/3560 Ngọc Huyền 2.57s -18dB | Em nhớ mang theo lịch học của lớp cũ để chị xem nhé.
+1969/3560 Ngọc Huyền 0.63s -19dB | cái gương
+1970/3560 Ngọc Huyền 4.14s -18dB | Hôm nay tôi học: nghĩa thường gặp của một số ca dao, tục ngữ quen thuộc về gia đình.
+1971/3560 Ngọc Huyền 3.03s -18dB | Hôm nay tôi học: đánh vần tên và đọc địa chỉ email.
+1972/3560 Ngọc Huyền 2.70s -18dB | Chị Thu ơi, chuyến công tác Đà Nẵng của chị thế nào?
+1973/3560 Ngọc Huyền 0.58s -19dB | thân mến
+1974/3560 Ngọc Huyền 2.40s -18dB | Người đeo kính là cậu Nghĩa, em trai của mẹ.
+1975/3560 Ngọc Huyền 1.11s -19dB | Chị ấy tên là Mai.
+1976/3560 Ngọc Huyền 5.55s -18dB | Kinh thành do vua Gia Long cho khởi công vào năm 1805 và được hoàn thành dưới triều vua Mi
+1977/3560 Ngọc Huyền 3.29s -18dB | Bạn ấy mới chân ướt chân ráo đến công ty, nhưng học rất nhanh.
+1978/3560 Ngọc Huyền 2.46s -18dB | Cô ấy còn bảo cuối tuần ở bảo tàng có múa rối nước.
+1979/3560 Ngọc Huyền 1.73s -18dB | Cuộc họp đổi sang thứ tư tuần sau.
+1980/3560 Ngọc Huyền 4.31s -18dB | Ngoài ra, ở chợ còn có thuyền bán hủ tiếu, cà phê cho khách ăn sáng ngay trên sông.
+1981/3560 Ngọc Huyền 2.03s -18dB | Chủ nhật, cả nhà dọn dẹp nhà cửa.
+1982/3560 Ngọc Huyền 1.20s -18dB | Vé này bao nhiêu tiền?
+1983/3560 Ngọc Huyền 1.40s -18dB | Xa quê con ở nơi đây,
+1984/3560 Ngọc Huyền 1.60s -18dB | Con về ôm lấy ông bà mẹ cha.
+1985/3560 Ngọc Huyền 0.86s -19dB | Malaysia
+1986/3560 Ngọc Huyền 0.44s -18dB | quê
+1987/3560 Ngọc Huyền 0.67s -19dB | ra phố
+1988/3560 Ngọc Huyền 1.04s -18dB | Nước chảy đá mòn.
+1989/3560 Ngọc Huyền 3.89s -18dB | Chính tôi là người đề xuất cách trưng bày mới, giúp doanh số tăng hai mươi phần trăm.
+1990/3560 Ngọc Huyền 2.31s -18dB | Ở Việt Nam, hỏi tuổi là chuyện bình thường thôi.
+1991/3560 Ngọc Huyền 0.61s -19dB | mang ô
+1992/3560 Ngọc Huyền 1.85s -18dB | Cái bánh mà tôi thích nhất là bánh dẻo.
+1993/3560 Ngọc Huyền 2.85s -18dB | Con vật mà con gái tôi muốn làm đèn năm nay là con thỏ.
+1994/3560 Ngọc Huyền 3.09s -18dB | Hôm nay tôi học: hỏi và nói tên, quốc tịch, nơi ở.
+1995/3560 Ngọc Huyền 2.89s -18dB | Năm 1010, kinh đô được dời về Thăng Long.
+1996/3560 Ngọc Huyền 3.47s -18dB | Từ sáu giờ sáng, gần hai trăm người dân và sinh viên đã đến nhặt rác.
+1997/3560 Ngọc Huyền 0.74s -19dB | sáu tuổi
+1998/3560 Ngọc Huyền 3.91s -18dB | Mở bài. Trước hết, bài viết trình bày thực trạng đọc sách của thanh niên hiện nay.
+1999/3560 Ngọc Huyền 0.70s -19dB | năm giờ
+2000/3560 Ngọc Huyền 1.48s -18dB | năm 1070
+2001/3560 Ngọc Huyền 2.55s -18dB | Lê Lợi lên ngôi, Nguyễn Trãi viết “Bình Ngô đại cáo”.
+2002/3560 Ngọc Huyền 4.51s -18dB | Hùng: Theo tôi, học trực tuyến tốt hơn. Thứ nhất, người học không mất thời gian đi lại.
+2003/3560 Ngọc Huyền 1.84s -18dB | Đêm nay trời lạnh, chỉ năm độ.
+2004/3560 Ngọc Huyền 2.65s -18dB | Tôi không thích làm thêm giờ. Tôi muốn về nhà sớm.
+2005/3560 Ngọc Huyền 2.57s -18dB | Mẹ chưa đổ rác, túi rác để ở cạnh cửa bếp.
+2006/3560 Ngọc Huyền 2.74s -18dB | Anh ấy rất thích chơi cờ tướng. Tối nào cũng chơi.
+2007/3560 Ngọc Huyền 1.43s -18dB | Hẹn bà Tết đến không xa,
+2008/3560 Ngọc Huyền 0.41s -19dB | không
+2009/3560 Ngọc Huyền 4.89s -18dB | Tàu Thống Nhất chạy từ Hà Nội đến Thành phố Hồ Chí Minh, đường dài hơn 1.700 km.
+2010/3560 Ngọc Huyền 2.12s -18dB | Xe cộ càng nhiều, tiếng ồn càng lớn.
+2011/3560 Ngọc Huyền 2.11s -18dB | Xe máy càng nhiều, không khí càng bẩn.
+2012/3560 Ngọc Huyền 1.28s -18dB | Anh ký tên ở đây nhé.
+2013/3560 Ngọc Huyền 1.33s -18dB | Ông hay kể chuyện ngày xưa.
+2014/3560 Ngọc Huyền 0.68s -19dB | cà rốt
+2015/3560 Ngọc Huyền 2.08s -18dB | Bơ hôm nay hết rồi em, mai mới có.
+2016/3560 Ngọc Huyền 1.85s -18dB | Cho tôi một ly cà phê sữa đá nhé.
+2017/3560 Ngọc Huyền 3.08s -18dB | Con sứa trong suốt, bơi chậm lắm, nhìn như cái ô nhỏ.
+2018/3560 Ngọc Huyền 1.36s -18dB | Quầy vé ở trong nhà ga.
+2019/3560 Ngọc Huyền 0.86s -19dB | cánh đồng lúa
+2020/3560 Ngọc Huyền 3.49s -18dB | Đó là chợ họp ngay trên sông, người mua và người bán đều ngồi trên thuyền.
+2021/3560 Ngọc Huyền 2.27s -18dB | Việc mà tôi lo nhất là bài thuyết trình ngày mai.
+2022/3560 Ngọc Huyền 1.73s -18dB | Đây chính là lý do tôi nộp đơn.
+2023/3560 Ngọc Huyền 2.40s -18dB | Trước khi đi ngủ, tôi soát lại những gì đã viết.
+2024/3560 Ngọc Huyền 2.70s -18dB | Bài thơ vừa buồn vì nhớ, vừa vui vì Tết sắp về.
+2025/3560 Ngọc Huyền 2.09s -18dB | Chú Cuội bị cây đa kéo bay lên cung trăng.
+2026/3560 Ngọc Huyền 2.10s -18dB | Chiếc ví của anh ấy bị mất trên xe buýt.
+2027/3560 Ngọc Huyền 3.12s -18dB | Gần trưa, chợ vãn dần, người về lác đác trên con đường đất.
+2028/3560 Ngọc Huyền 2.58s -18dB | Chẳng hạn, tôi đọc truyện cổ tích để học từ mới.
+2029/3560 Ngọc Huyền 3.66s -18dB | Bếp nhỏ nhưng có đủ đồ: tủ lạnh, bếp ga và một cái bàn ăn.
+2030/3560 Ngọc Huyền 2.15s -18dB | Lâu rồi không gặp, bác vẫn khoẻ chứ ạ?
+2031/3560 Ngọc Huyền 0.85s -18dB | một tuần sau
+2032/3560 Ngọc Huyền 1.66s -18dB | Mọi người đều muốn nghe bà kể chuyện.
+2033/3560 Ngọc Huyền 2.90s -18dB | Chủ nhật này anh có rảnh không? Mình đi cà phê nhé.
+2034/3560 Ngọc Huyền 3.86s -18dB | Bây giờ tôi sống ở Canada, nhưng năm nào tôi cũng làm đèn với con gái.
+2035/3560 Ngọc Huyền 1.80s -18dB | Chị Hoa nói: Không sao đâu em.
+2036/3560 Ngọc Huyền 2.51s -18dB | Em là sinh viên à? – Dạ, em là sinh viên ạ.
+2037/3560 Ngọc Huyền 0.83s -18dB | nước cốt dừa
+2038/3560 Ngọc Huyền 2.02s -18dB | Còn cái xe đạp đỏ đó là của vợ tôi.
+2039/3560 Ngọc Huyền 1.81s -18dB | Chúng ta hẹn nhau ngày mười lăm tháng ba.
+2040/3560 Ngọc Huyền 1.44s -18dB | Tôi đã đặt bàn lúc bảy giờ.
+2041/3560 Ngọc Huyền 1.69s -18dB | Chúng ta gặp nhau vào thứ Bảy nhé.
+2042/3560 Ngọc Huyền 0.60s -19dB | rác nhựa
+2043/3560 Ngọc Huyền 1.35s -18dB | Anh Ben sống ở Đà Nẵng.
+2044/3560 Ngọc Huyền 3.02s -18dB | Biển báo ở sân bay: “Lối ra dành cho hành khách quốc tế.”
+2045/3560 Ngọc Huyền 0.74s -18dB | cởi áo khoác
+2046/3560 Ngọc Huyền 2.09s -18dB | Bán anh em xa, mua láng giềng gần.
+2047/3560 Ngọc Huyền 1.54s -18dB | Anh có rảnh vào Chủ nhật không?
+2048/3560 Ngọc Huyền 4.51s -18dB | Ngày xưa, người ta đến xin chữ ông đồ; nay nhiều nơi vẫn có phố ông đồ mỗi dịp Tết.
+2049/3560 Ngọc Huyền 1.48s -18dB | Chúc ông bà năm mới mạnh khoẻ!
+2050/3560 Ngọc Huyền 3.42s -18dB | Tuy giá hơi đắt nhưng tôi vẫn mua vé tàu, vì đi tàu an toàn.
+2051/3560 Ngọc Huyền 2.67s -18dB | Hôm qua tôi được cô giáo khen vì kể chuyện hay.
+2052/3560 Ngọc Huyền 2.35s -18dB | Chiều nay trời sẽ mưa, nhớ mang áo mưa nhé!
+2053/3560 Ngọc Huyền 1.19s -19dB | rẽ trái rồi đi thẳng
+2054/3560 Ngọc Huyền 0.47s -19dB | lá
+2055/3560 Ngọc Huyền 4.32s -18dB | Hôm nay mình đọc cho các bạn nghe một bài thơ lục bát do CVCEC viết.
+2056/3560 Ngọc Huyền 1.50s -18dB | Kính gửi Quý khách hàng thân thiết,
+2057/3560 Ngọc Huyền 0.84s -18dB | Cảm ơn anh ạ.
+2058/3560 Ngọc Huyền 1.84s -18dB | Hôm nay câu lạc bộ có hai bạn mới.
+2059/3560 Ngọc Huyền 0.63s -19dB | dạo này
+2060/3560 Ngọc Huyền 0.95s -18dB | ngồi dưới gốc cây
+2061/3560 Ngọc Huyền 3.67s -18dB | Còn bạn, sống ở Canada mười năm, về Việt Nam có thấy lạ không?
+2062/3560 Ngọc Huyền 2.32s -18dB | Con nấu cơm trước, mẹ về sẽ nấu thức ăn.
+2063/3560 Ngọc Huyền 0.41s -18dB | bô
+2064/3560 Ngọc Huyền 0.97s -19dB | Anh là người Úc à?
+2065/3560 Ngọc Huyền 1.46s -18dB | Có, tôi có hai con.
+2066/3560 Ngọc Huyền 1.35s -18dB | Tôi rất thích bức tranh kia.
+2067/3560 Ngọc Huyền 1.45s -18dB | Cháu thích ăn canh chua cá.
+2068/3560 Ngọc Huyền 1.76s -18dB | Mai cắt bánh mời bà miếng đầu tiên.
+2069/3560 Ngọc Huyền 2.62s -18dB | Thuốc này cần uống sau khi ăn, không uống lúc đói.
+2070/3560 Ngọc Huyền 3.16s -18dB | Hôm nay tôi học: đếm từ 0 đến 100 và đọc số điện thoại.
+2071/3560 Ngọc Huyền 2.95s -18dB | Tối nay tôi muốn đi ăn lẩu với bạn bè. Bạn đi cùng không?
+2072/3560 Ngọc Huyền 3.55s -18dB | Sở Giao thông cho biết đường Hoa Sữa sẽ trở thành phố đi bộ vào cuối tuần.
+2073/3560 Ngọc Huyền 5.81s -18dB | Lúc đầu, trường chỉ dành cho con em nhà vua và các quan, sau đó mở rộng cho cả những người
+2074/3560 Ngọc Huyền 4.83s -18dB | Theo tôi, muốn giữ được khu vườn, cả phố phải cùng chung tay, vì một cây làm chẳng nên non
+2075/3560 Ngọc Huyền 1.86s -18dB | Chào cô ạ! Con là bạn của Lan.
+2076/3560 Ngọc Huyền 0.87s -19dB | ba mươi nghìn đồng
+2077/3560 Ngọc Huyền 0.91s -18dB | 7 giờ sáng
+2078/3560 Ngọc Huyền 0.81s -19dB | đèn ông sao
+2079/3560 Ngọc Huyền 2.53s -18dB | Tiếng Việt có sáu thanh. Đổi thanh là đổi nghĩa.
+2080/3560 Ngọc Huyền 3.48s -18dB | Lần sau về quê, bác sẽ dẫn cháu đi chợ sớm một lần cho biết.
+2081/3560 Ngọc Huyền 0.74s -18dB | nhà ngoại ô
+2082/3560 Ngọc Huyền 1.10s -18dB | Tên tôi là Anna
+2083/3560 Ngọc Huyền 1.44s -19dB | đọc truyện
+2084/3560 Ngọc Huyền 2.38s -18dB | Cháu cảm ơn hai bác. Cháu xin phép về ạ.
+2085/3560 Ngọc Huyền 3.19s -18dB | Rằm tháng Giêng là ngày rằm mà người Việt gọi là Tết Nguyên tiêu.
+2086/3560 Ngọc Huyền 0.80s -19dB | số điện thoại
+2087/3560 Ngọc Huyền 3.01s -18dB | Hôm nay tôi học: miêu tả cảnh vật, âm thanh cho sống động.
+2088/3560 Ngọc Huyền 1.72s -18dB | Hà: hờ, a, ha, huyền, Hà.
+2089/3560 Ngọc Huyền 0.55s -19dB | trường học
+2090/3560 Ngọc Huyền 4.06s -18dB | Linh: Ừ, chọn chỗ ở là chuyện lớn, cứ cân nhắc kỹ, không phải vội đâu.
+2091/3560 Ngọc Huyền 2.80s -18dB | Tuy nhiên, có ý kiến cho rằng cộng đồng cũng rất quan trọng.
+2092/3560 Ngọc Huyền 1.74s -18dB | Chào chị ạ, tôi là Sara.
+2093/3560 Ngọc Huyền 3.61s -18dB | Tôi hiểu ý anh, nhưng tôi e là bãi đỗ xe sẽ làm khu phố ồn hơn.
+2094/3560 Ngọc Huyền 1.05s -18dB | ngày năm tháng tám
+2095/3560 Ngọc Huyền 1.37s -19dB | Anh là người Canada à?
+2096/3560 Ngọc Huyền 2.63s -18dB | Chị đã xem hai chỗ rồi, nhưng chưa chọn được.
+2097/3560 Ngọc Huyền 2.67s -18dB | Nếu không còn vé giường nằm thì tôi mua vé ghế mềm.
+2098/3560 Ngọc Huyền 2.60s -18dB | Đây chính là lý do tôi muốn làm việc ở công ty này.
+2099/3560 Ngọc Huyền 2.29s -18dB | Chợ Tết đông vui, người mua kẻ bán tấp nập.
+2100/3560 Ngọc Huyền 1.62s -18dB | Cho tôi một bát phở bò tái.
+2101/3560 Ngọc Huyền 3.45s -18dB | Sau đó cô giáo phải giải thích lại cho các bạn, cháu rất xấu hổ.
+2102/3560 Ngọc Huyền 1.45s -18dB | Bà ngồi trên ghế ngoài sân.
+2103/3560 Ngọc Huyền 3.78s -18dB | Tôi tên là Daniel, đã làm kế toán ba năm ở một công ty xuất khẩu cà phê.
+2104/3560 Ngọc Huyền 3.11s -18dB | Văn phòng ở ngay bên cạnh hiệu thuốc, trong một toà nhà màu trắng.
+2105/3560 Ngọc Huyền 2.68s -18dB | Vì trời nóng quá nên cả nhà ngồi dưới gốc cây cho mát.
+2106/3560 Ngọc Huyền 0.60s -19dB | chữ ký
+2107/3560 Ngọc Huyền 0.99s -19dB | Chị sống ở Huế.
+2108/3560 Ngọc Huyền 0.59s -19dB | đề xuất
+2109/3560 Ngọc Huyền 4.30s -17dB | Học trực tuyến tiết kiệm thời gian. Mặt khác, người học có thể nghe lại bài nhiều lần.
+2110/3560 Ngọc Huyền 1.28s -18dB | Mình đi uống trà sữa nhé!
+2111/3560 Ngọc Huyền 1.99s -18dB | Còn người kia là vợ tôi, chị Thu.
+2112/3560 Ngọc Huyền 0.53s -19dB | thứ bảy
+2113/3560 Ngọc Huyền 2.56s -18dB | Nhưng trời mưa to từ sáng, nên chúng tôi ở nhà.
+2114/3560 Ngọc Huyền 3.03s -18dB | Tôi nhắc mãi mà con vẫn quên, đúng là nước đổ đầu vịt.
+2115/3560 Ngọc Huyền 3.95s -17dB | Hôm nay tôi xin trình bày ba ý. Trước hết, đọc sách giúp mở rộng hiểu biết.
+2116/3560 Ngọc Huyền 0.62s -19dB | mở bài
+2117/3560 Ngọc Huyền 1.58s -18dB | Bà kể chuyện ngày xưa ở quê.
+2118/3560 Ngọc Huyền 2.13s -18dB | Anh Dũng: Không, cấm thì không được.
+2119/3560 Ngọc Huyền 1.33s -18dB | Cái túi kia là của tôi.
+2120/3560 Ngọc Huyền 1.75s -18dB | Xin chân thành cảm ơn Quý công ty.
+2121/3560 Ngọc Huyền 3.02s -18dB | Nếu cần đến Đà Nẵng thật nhanh thì chị nên đi máy bay.
+2122/3560 Ngọc Huyền 2.31s -18dB | Căn hộ A rộng hơn, nhưng xa chỗ làm.
+2123/3560 Ngọc Huyền 4.14s -18dB | Chỉ có một chỗ con quên dấu chấm hỏi, nên bà tưởng con kể chứ không phải con hỏi.
+2124/3560 Ngọc Huyền 0.98s -18dB | Indonesia
+2125/3560 Ngọc Huyền 1.80s -18dB | Hè này cả nhà về quê thăm ông bà.
+2126/3560 Ngọc Huyền 1.20s -18dB | Không, tôi không bận.
+2127/3560 Ngọc Huyền 1.97s -18dB | Bạn nhớ kể cho mình nghe về trường mới nhé.
+2128/3560 Ngọc Huyền 2.65s -18dB | Tôi hiểu ý chị, nhưng tôi nghĩ hơi khác một chút.
+2129/3560 Ngọc Huyền 4.03s -18dB | Thiệp mời ghi: tiệc cưới tổ chức ở nhà hàng Sen Vàng, sáu giờ tối chủ nhật.
+2130/3560 Ngọc Huyền 5.70s -18dB | Năm 1993, Quần thể di tích Cố đô Huế được UNESCO công nhận là Di sản Văn hoá Thế giới.
+2131/3560 Ngọc Huyền 2.16s -18dB | Xin lỗi, cho tôi hỏi ga tàu ở đâu ạ?
+2132/3560 Ngọc Huyền 2.84s -18dB | Chỉ sau vài năm, thị trấn nhỏ đã thay da đổi thịt.
+2133/3560 Ngọc Huyền 5.15s -18dB | Trước đó một năm, vào năm 1075, khoa thi đầu tiên để chọn người tài đã được tổ chức.
+2134/3560 Ngọc Huyền 0.42s -19dB | Lào
+2135/3560 Ngọc Huyền 1.48s -18dB | Tôi kê cho chị hai loại thuốc.
+2136/3560 Ngọc Huyền 8.04s -18dB | Văn Miếu ở Hà Nội được xây năm 1070; năm 1076, Quốc Tử Giám được lập, được xem là trường đ
+2137/3560 Ngọc Huyền 3.16s -18dB | Khói bụi của xe cộ là một nguyên nhân chính gây ô nhiễm không khí.
+2138/3560 Ngọc Huyền 2.46s -18dB | Thứ mà cả nhà ngồi ngắm sau bữa cỗ là trăng rằm.
+2139/3560 Ngọc Huyền 2.81s -18dB | Chị tên là gì? – Tôi tên là Hoa: hờ, o, a.
+2140/3560 Ngọc Huyền 2.97s -18dB | Tối thứ bảy, cả nhà đi xem phim hoạt hình ở rạp gần nhà.
+2141/3560 Ngọc Huyền 0.53s -19dB | tan học
+2142/3560 Ngọc Huyền 1.33s -18dB | Chú Nghĩa hay kể chuyện vui.
+2143/3560 Ngọc Huyền 1.36s -18dB | Con muốn ăn cơm mẹ nấu.
+2144/3560 Ngọc Huyền 2.94s -18dB | Trẻ em dưới mười tuổi mua vé nửa giá, sáu mươi nghìn đồng.
+2145/3560 Ngọc Huyền 3.75s -18dB | Cháu muốn gửi lời chúc Tết đến ông bà sớm, vì Tết này cháu không về được.
+2146/3560 Ngọc Huyền 2.89s -18dB | Chúc mừng anh chị có em bé! Chúc bé ngoan, mau lớn.
+2147/3560 Ngọc Huyền 3.34s -18dB | Chị Hoa: Như thế vừa gặp được khách quen, vừa tiếp cận được khách trẻ.
+2148/3560 Ngọc Huyền 0.66s -19dB | gửi quà
+2149/3560 Ngọc Huyền 1.18s -18dB | Bà để dành cho con.
+2150/3560 Ngọc Huyền 2.64s -18dB | Khác nhau một chút thôi, quan trọng là mình hiểu nhau mà.
+2151/3560 Ngọc Huyền 2.16s -18dB | Anh muốn uống gì? – Tôi muốn một cốc trà.
+2152/3560 Ngọc Huyền 2.44s -18dB | Ngày mai, nếu trời mưa thì chúng ta đi bảo tàng.
+2153/3560 Ngọc Huyền 0.37s -18dB | ạ
+2154/3560 Ngọc Huyền 3.56s -18dB | Du khách ngồi thuyền đi qua những hang động và cánh đồng lúa ở Ninh Bình.
+2155/3560 Ngọc Huyền 4.30s -18dB | Nếu dồn hết ngân sách vào hội chợ, chúng ta sẽ không còn tiền để quảng cáo trên mạng.
+2156/3560 Ngọc Huyền 1.43s -18dB | đoàn kết
+2157/3560 Ngọc Huyền 0.46s -19dB | chào
+2158/3560 Ngọc Huyền 3.57s -18dB | Tôi bật cười, vì ở đây áo ấm bán đầy các cửa hàng, giá lại rẻ.
+2159/3560 Ngọc Huyền 3.85s -18dB | Tôi rất thích câu “Ăn quả nhớ kẻ trồng cây” vì nó nhắc tôi biết ơn thầy cô.
+2160/3560 Ngọc Huyền 1.19s -18dB | Ông ấy là người Ấn Độ.
+2161/3560 Ngọc Huyền 2.69s -18dB | Tháng sau, mình bắt đầu học thêm tiếng Anh vào buổi tối.
+2162/3560 Ngọc Huyền 3.36s -18dB | Tôi nghĩ chính khả năng làm việc nhóm là thế mạnh lớn nhất của tôi.
+2163/3560 Ngọc Huyền 0.57s -19dB | hơi trách
+2164/3560 Ngọc Huyền 3.11s -18dB | Tối thứ bảy, phố đi bộ đông người, ồn đến mười một giờ đêm.
+2165/3560 Ngọc Huyền 1.21s -19dB | Bà ấy là bác sĩ à?
+2166/3560 Ngọc Huyền 1.13s -19dB | Chị là người nước nào?

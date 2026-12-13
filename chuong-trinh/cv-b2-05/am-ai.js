@@ -13,6 +13,7 @@ var AM_AI = {"Kore|Bây giờ trời đang mưa.":"../../am-ai/39710ea67511.mp3"
 "Kore|nhiều mây":"../../am-ai/1f3460cf1501.mp3",
 "Kore|Chiều nay có mưa rào và gió mạnh.":"../../am-ai/7b22e5da3990.mp3",
 "Kore|tuyết":"../../am-ai/6915f80416c3.mp3",
+"Kore|Đêm nay trời lạnh, chỉ năm độ.":"../../am-ai/91ae33adc636.mp3",
 "Kore|5 độ":"../../am-ai/67e01cf0e434.mp3",
 "Kore|15 độ":"../../am-ai/6796843a388a.mp3",
 "Kore|53 độ":"../../am-ai/368cb37ce945.mp3",
@@ -23,5 +24,7 @@ var AM_AI = {"Kore|Bây giờ trời đang mưa.":"../../am-ai/39710ea67511.mp3"
 "Kore|Độ ẩm cao, trời oi bức.":"../../am-ai/51eff72fcbbb.mp3",
 "Kore|Buổi chiều ở đây sẽ có mưa rào và giông.":"../../am-ai/1b483f5f7ec8.mp3",
 "Kore|Mưa thường kéo dài khoảng một tiếng rồi tạnh.":"../../am-ai/6081de8366ae.mp3",
+"Kore|Cảm ơn quý vị đã theo dõi.":"../../am-ai/8b5404104fca.mp3",
 "Kore|Ở miền Nam, mùa mưa thường từ tháng năm đến tháng mười một.":"../../am-ai/3515f9aed276.mp3",
-"Kore|Mưa rào hay đến vào buổi chiều, rồi tạnh rất nhanh.":"../../am-ai/2b1dfe1a8691.mp3"};
+"Kore|Mưa rào hay đến vào buổi chiều, rồi tạnh rất nhanh.":"../../am-ai/2b1dfe1a8691.mp3",
+"Kore|Chiều nay trời sẽ mưa, nhớ mang áo mưa nhé!":"../../am-ai/961bd86e9735.mp3"};

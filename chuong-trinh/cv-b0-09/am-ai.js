@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Xin cô nói chậm lại ạ.":"../../am-ai/46cb23f640dc.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: những câu thường dùng trong lớp học.":"../../am-ai/8e5cdc63228c.mp3",
+"Kore|Xin cô nói chậm lại ạ.":"../../am-ai/46cb23f640dc.mp3",
 "Kore|“Cảm ơn” tiếng Anh là gì ạ?":"../../am-ai/4dd8e8038bf9.mp3",
 "Kore|nói chậm lại":"../../am-ai/1d46b86aeadf.mp3",
 "Kore|nhắc lại":"../../am-ai/05cd42e0a27f.mp3",
@@ -19,6 +20,7 @@ var AM_AI = {"Kore|Xin cô nói chậm lại ạ.":"../../am-ai/46cb23f640dc.mp3
 "Kore|Cô ơi, “ăn” tiếng Anh là gì ạ?":"../../am-ai/6d5c63af81c0.mp3",
 "Kore|Các bạn hiểu không? – Dạ, em hiểu rồi ạ.":"../../am-ai/50d5d2b1c3b3.mp3",
 "Kore|“Bàn” tiếng Anh là gì ạ?":"../../am-ai/6b096237f4d4.mp3",
+"Kore|Chữ này đọc thế nào ạ?":"../../am-ai/881eff033982.mp3",
 "Kore|Chào các bạn.":"../../am-ai/45281e88215a.mp3",
 "Kore|Cô đọc chậm, các bạn đọc theo cô.":"../../am-ai/13bdec483765.mp3",
 "Kore|Các bạn không hiểu thì hỏi cô.":"../../am-ai/1089721858bc.mp3",
@@ -26,4 +28,6 @@ var AM_AI = {"Kore|Xin cô nói chậm lại ạ.":"../../am-ai/46cb23f640dc.mp3
 "Kore|Hoặc: Xin cô nhắc lại ạ.":"../../am-ai/68101b945eee.mp3",
 "Kore|Có từ mới, các bạn hỏi: Từ này nghĩa là gì ạ?":"../../am-ai/5f53ff5577f3.mp3",
 "Kore|Cuối giờ, chúng ta nghỉ mười phút.":"../../am-ai/2ab5a502fb7a.mp3",
+"Kore|Bây giờ, chúng ta bắt đầu nhé.":"../../am-ai/82fca4194eb7.mp3",
+"Kore|Trong lớp, người học gọi thầy giáo là “thầy”, cô giáo là “cô”, và xưng “em”, cả khi đã lớn tuổi.":"../../am-ai/8d4af7dd18e1.mp3",
 "Kore|Ngày 20 tháng 11 là Ngày Nhà giáo Việt Nam: học trò tặng hoa, chúc thầy cô.":"../../am-ai/409c3f25c5ad.mp3"};

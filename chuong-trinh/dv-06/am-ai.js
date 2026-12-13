@@ -3,6 +3,7 @@ var AM_AI = {"Kore|Hôm nay tôi học: đọc to và hiểu lời chúc trên t
 "Kore|Chúc mừng năm mới!":"../../am-ai/6016d48928ec.mp3",
 "Kore|Con chúc ông bà sống lâu trăm tuổi.":"../../am-ai/39f47d66221c.mp3",
 "Kore|Chúc cả nhà an khang thịnh vượng.":"../../am-ai/211a3e5236f6.mp3",
+"Kore|an khang":"../../am-ai/823a7e8ffb0e.mp3",
 "Kore|lì xì":"../../am-ai/4875fd54ed98.mp3",
 "Kore|sống lâu trăm tuổi":"../../am-ai/3231fda4591b.mp3",
 "Kore|Chúc em học hành tấn tới.":"../../am-ai/0e2f7f33941a.mp3",
@@ -11,7 +12,10 @@ var AM_AI = {"Kore|Hôm nay tôi học: đọc to và hiểu lời chúc trên t
 "Kore|Chúc bạn một năm vạn sự như ý.":"../../am-ai/069b0cbafe20.mp3",
 "Kore|Thế là một năm nữa lại sắp qua.":"../../am-ai/6b0c7782a718.mp3",
 "Kore|Năm nay dì không về ăn Tết cùng cả nhà được, dì nhớ mọi người lắm.":"../../am-ai/38016c75767e.mp3",
+"Kore|Dì kính chúc ông bà sống lâu trăm tuổi, lúc nào cũng mạnh khoẻ.":"../../am-ai/8bef463cefdd.mp3",
 "Kore|Chúc anh chị năm mới an khang thịnh vượng, công việc thuận lợi.":"../../am-ai/4fa527fb912c.mp3",
 "Kore|Chúc hai cháu học hành tấn tới, ngoan ngoãn, vâng lời ông bà và bố mẹ.":"../../am-ai/400307a760b9.mp3",
 "Kore|Dì gửi kèm mấy bao lì xì nhỏ cho hai cháu.":"../../am-ai/44349ca4b665.mp3",
+"Kore|Rằm tháng Giêng dì sẽ về thăm nhà.":"../../am-ai/8dff01eaf8ca.mp3",
+"Kore|Ngày Tết, người lớn mừng tuổi (lì xì) cho trẻ em một phong bao đỏ, kèm lời chúc.":"../../am-ai/83abaf182cac.mp3",
 "Kore|Thiệp Tết thường có những câu chúc bốn chữ: an khang thịnh vượng, vạn sự như ý.":"../../am-ai/7a759a0e763e.mp3"};
