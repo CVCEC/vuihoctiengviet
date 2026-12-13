@@ -3,4 +3,4 @@
 # Khoá câu vẫn là "Kore|câu" (CV.GIONG) để giữ tên tệp am-ai/<mã>.mp3; chỉ ghi đè tiếng.
 TEN_GOC=Tiếng Việt theo bậc – Chương trình CVCEC
 THU_MUC=am-ai
-TAO_LAI=1
+# Lượt thay đã chạy xong (13-12-2026), dòng TAO_LAI=1 đã xoá.
