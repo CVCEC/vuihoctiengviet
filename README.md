@@ -20,14 +20,14 @@ chuong-trinh/xep-bac/      Bài xếp bậc (18 câu, chỉ gợi ý; khoá vuih
 trung-cap/bai-01/          Bậc 3 · Bài 1 "Tết ở nhà em" (mã tc-b01, giữ đường dẫn)
 quyen-1/, quyen-2/         Chỉ còn trang chuyển hướng (sách đã gỡ)
 assets/js/song-ngu*.js     Song ngữ VI / EN
-am-ai/, giong-ai/          Tệp giọng AI tạm (giữ tới khi có bản thu người thật), danh sách câu cần đọc
+am-ai/, giong-ai/          Tệp giọng VieNeu-TTS tạm (tới khi có bản thu người thật), danh sách câu cần đọc
 tools/kiem-cv.js           Kiểm tra dữ liệu mọi bài (chạy trước khi đẩy)
 tools/thieu_tieng.js       Liệt kê câu cần thu âm, gắn tệp giọng đã có vào am-ai.js
 ```
 
 Không cần tài khoản, không thu thập dữ liệu: các bài cv-…, dv-… không tạo khoá localStorage nào; kết quả gửi qua `TTV.ghiKetQua({ bai: "cv-b2-01", hoatDong, soTroChoi, diem, diemToiDa, sao, thoiGianGiay })` của bộ mẫu chung, cổng ghi vào tài khoản (ngoài cổng hoặc học thử thì không gửi gì).
 
-Giọng đọc (13-12-2026): giọng chuẩn của trường do người thật thu trực tiếp; không tạo thêm giọng AI. Robot `giong-ai.yml` chỉ còn chạy tay. Câu chưa có tệp thì `TTV.phat` tạm đọc bằng giọng máy của thiết bị.
+Giọng đọc (CVCEC 13-12-2026): giọng chuẩn của trường do người thật thu trực tiếp. Tới khi có bản thu, tệp `am-ai/<mã>.mp3` là giọng VieNeu-TTS "Ngọc Huyền" (mọi câu ở đây là câu bài; góc không có lời Trâu Con), tạo bằng robot `giong-ai.yml` → `tools/giong_vieneu.py` (gói vieneu 3.8.7, chạy CPU trên GitHub Actions, không cần khoá API); giọng Gemini Kore cũ đã thay hết. Câu chưa có tệp thì `TTV.phat` tạm đọc bằng giọng máy của thiết bị.
 
 ## Song ngữ VI / EN (29-11-2026)
 - Ngôn ngữ theo bộ mẫu chung (một nguồn sự thật): `TTV.ngonNgu()` và sự kiện `ttv-ngon-ngu` (trong khung của cổng, cổng báo ngôn ngữ cho góc). Không thêm khoá localStorage; trước khi bộ mẫu (defer) chạy xong, trang chỉ đọc khoá `ttv-ngon-ngu` của bộ mẫu.

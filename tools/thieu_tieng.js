@@ -4,8 +4,9 @@
    node tools/thieu_tieng.js --gan      → với các file đã có trong am-ai/, viết chuong-trinh/<bài>/am-ai.js
                                            và trang nghe thử giong-ai/index.html
    Mỗi câu (theo giọng + chữ) chỉ tạo một lần, dùng chung cho mọi bài: am-ai/<ma>.mp3
-   13-12-2026 (CVCEC): sách "Vui học tiếng Việt" Quyển 1–2 đã gỡ (bỏ phần đọc quyen-N/). Từ nay giọng chuẩn của trường do người thật thu;
-   không tạo thêm giọng AI – can-doc.tsv dùng làm danh sách câu cần thu âm. Tệp giọng AI đã có giữ tạm tới khi có bản thu thay thế. */
+   13-12-2026 (CVCEC): sách "Vui học tiếng Việt" Quyển 1–2 đã gỡ (bỏ phần đọc quyen-N/). Giọng chuẩn của trường do người thật thu;
+   tới khi có bản thu, tệp tạm là giọng VieNeu-TTS "Ngọc Huyền" (robot tools/giong_vieneu.py, thay giọng Gemini Kore cũ).
+   Khoá câu vẫn là "Kore|câu" (CV.GIONG) để giữ tên tệp; can-doc.tsv cũng là danh sách câu cần thu âm. */
 'use strict';
 const fs = require('fs'), path = require('path'), vm = require('vm'), crypto = require('crypto');
 const ROOT = path.resolve(__dirname, '..');
@@ -122,7 +123,7 @@ const daCo = [...cau.values()].filter(coFile);
 const soCan = daCo.filter(c => khac(c.ma) === 'can').length, soNhe = daCo.filter(c => khac(c.ma) === 'nhe').length;
 const html = `<!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nghe thử giọng đọc AI – Tiếng Việt theo bậc</title><meta name="robots" content="noindex, noimageindex, noai, noimageai">
+<title>Nghe thử giọng đọc VieNeu – Tiếng Việt theo bậc</title><meta name="robots" content="noindex, noimageindex, noai, noimageai">
 <link rel="stylesheet" href="../assets/css/site.css">
 <style>
 body{background:var(--bg,#F4F0EA)}
@@ -140,12 +141,12 @@ body{background:var(--bg,#F4F0EA)}
 .gw .w{display:block;font-size:14px;color:#A0522D}
 .gw .loc{margin:10px 0}
 </style></head><body><div class="gw">
-<h1>Nghe thử giọng đọc AI</h1>
-<p class="note">Đây là những câu của Chương trình CVCEC đang tạm đọc bằng giọng AI (Google Gemini), giữ tới khi có bản thu giọng người thật thay thế (CVCEC 13-12-2026: không tạo thêm giọng AI).<br>
-Đã có <b>${tong}</b> chỗ dùng giọng AI trong <b>${nhom.length}</b> bài. Máy (Whisper) nghe lại từng câu: <b>${soCan}</b> câu viền cam (khác nhiều – nên nghe kỹ), <b>${soNhe}</b> câu viền vàng (khác một chữ, thường là dấu thanh – nghe lại xem máy đọc sai hay máy nghe nhầm).<br>
+<h1>Nghe thử giọng đọc VieNeu</h1>
+<p class="note">Đây là những câu của Chương trình CVCEC đang tạm đọc bằng giọng VieNeu-TTS (giọng nữ Ngọc Huyền), tạm dùng tới khi có bản thu giọng người thật (CVCEC 13-12-2026).<br>
+Đã có <b>${tong}</b> chỗ dùng giọng AI trong <b>${nhom.length}</b> bài. Robot đo từng tệp (có tiếng, độ dài hợp lý); câu viền cam / vàng là câu cần nghe kỹ (<b>${soCan}</b> / <b>${soNhe}</b>).<br>
 Câu nào đọc sai: ghi lại <b>mã</b> (chữ số nhỏ bên phải) và gửi cho người phụ trách, câu đó sẽ được bỏ hoặc đọc lại.</p>
 <label class="loc"><input type="checkbox" id="chiCan"> Chỉ hiện câu viền cam / vàng</label>
-${nhom.map(n => `<h2>${esc(n.tieuDe)} <a href="../${n.ten}/">↗</a></h2>\n` + n.ds.map(c => `<div class="row ${khac(c.ma)}"><button type="button" data-a="../am-ai/${c.ma}.mp3" aria-label="Nghe">▶</button><span class="t">${esc(c.chu)}${khac(c.ma) ? `<span class="w">Máy nghe thành: ${esc(loi[c.ma].nghe)}</span>` : ''}</span><span class="g">${mayCua(c.ma) === 'vbee' ? 'Vbee' : 'Gemini · ' + (TEN_GIONG[c.giong] || c.giong)}</span><span class="m">${c.ma}</span></div>`).join('\n')).join('\n')}
+${nhom.map(n => `<h2>${esc(n.tieuDe)} <a href="../${n.ten}/">↗</a></h2>\n` + n.ds.map(c => `<div class="row ${khac(c.ma)}"><button type="button" data-a="../am-ai/${c.ma}.mp3" aria-label="Nghe">▶</button><span class="t">${esc(c.chu)}${khac(c.ma) ? `<span class="w">Máy nghe thành: ${esc(loi[c.ma].nghe)}</span>` : ''}</span><span class="g">VieNeu · Ngọc Huyền</span><span class="m">${c.ma}</span></div>`).join('\n')).join('\n')}
 </div>
 <script src="../assets/js/bao-ve.js"></script>
 <script>
