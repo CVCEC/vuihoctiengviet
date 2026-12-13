@@ -13,6 +13,8 @@ var AM_AI = {"Kore|Bạn ơi, mình đã đến quán rồi. Bạn đang ở đ�
 "Kore|Chúc hai bạn trăm năm hạnh phúc!":"../../am-ai/7f79e9e199a0.mp3",
 "Kore|Chúc mừng bạn tốt nghiệp! Chúc bạn sớm tìm được việc tốt.":"../../am-ai/57c911d240b9.mp3",
 "Kore|nhà mới":"../../am-ai/18a4549d9d2d.mp3",
+"Kore|có em bé":"../../am-ai/66f784ff5c50.mp3",
+"Kore|Chúc mừng nhà mới! Chúc anh chị nhiều niềm vui ở tổ ấm mới.":"../../am-ai/6fcae7ea89f4.mp3",
 "Kore|Chào bạn, mình là Thảo đây.":"../../am-ai/089a3cb8dc29.mp3",
 "Kore|Mình đã mời các bạn trong lớp tiếng Việt, cả cô giáo nữa.":"../../am-ai/2dd7080ddf0f.mp3",
 "Kore|Trước khi đến, bạn nhắn cho mình một tin để mình xuống đón.":"../../am-ai/3bb8d9336e79.mp3",

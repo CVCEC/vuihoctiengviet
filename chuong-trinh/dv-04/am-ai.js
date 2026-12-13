@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Bà rán (chiên) trứng cho con.":"../../am-ai/2efd42c59d88.mp3",
+var AM_AI = {"Kore|Sáng nay mẹ nấu xôi.":"../../am-ai/6c857df0a945.mp3",
+"Kore|Bà rán (chiên) trứng cho con.":"../../am-ai/2efd42c59d88.mp3",
 "Kore|Cả nhà uống trà sau bữa cơm.":"../../am-ai/1ffdfd9074ce.mp3",
 "Kore|trứng":"../../am-ai/6582143147bc.mp3",
 "Kore|chuối":"../../am-ai/2b8ca1113b27.mp3",
@@ -8,5 +9,10 @@ var AM_AI = {"Kore|Bà rán (chiên) trứng cho con.":"../../am-ai/2efd42c59d88
 "Kore|trà":"../../am-ai/15400f38a10a.mp3",
 "Kore|rau xào":"../../am-ai/44deacbd9d4d.mp3",
 "Kore|Sáng nay mẹ nấu cháo gà cho cả nhà.":"../../am-ai/2230dbea49b2.mp3",
+"Kore|Mẹ xào rau muống với tỏi.":"../../am-ai/6da5eaab526e.mp3",
+"Kore|Tối nay mẹ nấu canh chua và sườn xào chua ngọt, món bố thích.":"../../am-ai/63b996af74fd.mp3",
+"Kore|Con vo gạo, nấu cơm giúp mẹ.":"../../am-ai/75baaf712d23.mp3",
+"Kore|Nhớ đừng cho nhiều nước quá, lần trước cơm hơi nhão.":"../../am-ai/6091f14e3517.mp3",
+"Kore|Còn chè đậu xanh thì để dành tráng miệng.":"../../am-ai/6f9b8acf2bea.mp3",
 "Kore|Em đi học về thì cho em uống sữa.":"../../am-ai/105b4e9674fc.mp3",
 "Kore|Nếu cần gì thì gọi cho mẹ nhé.":"../../am-ai/4f60fc55d7d7.mp3"};

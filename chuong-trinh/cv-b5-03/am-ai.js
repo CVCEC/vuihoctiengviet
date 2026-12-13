@@ -15,6 +15,10 @@ var AM_AI = {"Kore|Tôi đồng ý về mục tiêu. Tuy nhiên, thời hạn ba
 "Kore|Tôi đề xuất mở một gian hàng lớn ở hội chợ nông sản tại Thành phố Hồ Chí Minh vào tháng Ba.":"../../am-ai/2e62f00af241.mp3",
 "Kore|Năm ngoái, nhiều công ty cùng ngành có gian hàng ở hội chợ này và đón rất đông khách tham quan.":"../../am-ai/47d7962f6fb8.mp3",
 "Kore|Anh Minh: Ý tưởng này rất hay, khách đến hội chợ đều là người quan tâm đến thực phẩm sạch.":"../../am-ai/32b7da323ed7.mp3",
+"Kore|Hay là chúng ta thử làm một loạt video ngắn về cánh đồng và người nông dân trồng lúa?":"../../am-ai/6c81bc758687.mp3",
+"Kore|Chị Lan: Video thì gần gũi thật, nhưng liệu khách lớn tuổi có xem không nhỉ?":"../../am-ai/7961a53bf538.mp3",
+"Kore|Anh Minh: Vì vậy tôi nghĩ nên kết hợp: thuê một gian hàng nhỏ ở hội chợ và dành một phần ngân sách cho video.":"../../am-ai/693a45389c6c.mp3",
 "Kore|Chị Lan: Được, tôi thấy đây là phương án hợp lý nhất. Do đó, chúng ta thống nhất chọn cách kết hợp.":"../../am-ai/5dc52ecb02e0.mp3",
+"Kore|Thứ Sáu tuần sau, mỗi người gửi kế hoạch chi tiết cho tôi để trình giám đốc.":"../../am-ai/6bf476997080.mp3",
 "Kore|Xưa kia, dân làng họp ở sân đình để bàn việc chung: đắp đê, sửa đường, mở hội làng.":"../../am-ai/194592d0098c.mp3",
 "Kore|Việc chung của làng, cả làng cùng bàn.":"../../am-ai/291fe0cbcba8.mp3"};

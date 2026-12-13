@@ -6,6 +6,7 @@ var AM_AI = {"Kore|Mặt hồ lấp lánh dưới nắng sớm.":"../../am-ai/13
 "Kore|Trên cánh đồng, lúa rì rào trong gió.":"../../am-ai/32eff66bd109.mp3",
 "Kore|Cuối tuần, phố đi bộ đông vui, nhộn nhịp.":"../../am-ai/0e05daf3025f.mp3",
 "Kore|Từ trong bếp, mùi bánh bay ra thoang thoảng.":"../../am-ai/49e36c05fa8e.mp3",
+"Kore|Nước chảy róc rách bên chân cầu tre.":"../../am-ai/5e8fb5090ff6.mp3",
 "Kore|đèn lồng":"../../am-ai/2a280ad26e58.mp3",
 "Kore|phiên chợ":"../../am-ai/55dbf4dec445.mp3",
 "Kore|Đèn lồng lung linh dọc hai bờ sông Hoài.":"../../am-ai/52d814496c81.mp3",
@@ -13,10 +14,14 @@ var AM_AI = {"Kore|Mặt hồ lấp lánh dưới nắng sớm.":"../../am-ai/13
 "Kore|ngôi nhà vắng":"../../am-ai/51271cb4b5f4.mp3",
 "Kore|Ve kêu râm ran suốt buổi trưa hè.":"../../am-ai/17a72a6527f3.mp3",
 "Kore|nồi cơm":"../../am-ai/1ad14688c447.mp3",
+"Kore|Gió thổi rì rào trên cánh đồng lúa chín.":"../../am-ai/5e79887d401e.mp3",
 "Kore|Mùi cơm mới thoang thoảng trong gian bếp.":"../../am-ai/438fb9d15efc.mp3",
 "Kore|Hồi bác còn nhỏ, làng mình cứ năm ngày lại có một phiên chợ.":"../../am-ai/2f3d609a1f14.mp3",
 "Kore|Từ lúc trời còn tờ mờ, người các làng bên đã lũ lượt kéo về.":"../../am-ai/07207b7bc13f.mp3",
 "Kore|Tiếng gánh hàng kẽo kẹt, tiếng chào mời ríu rít, tiếng gà vịt quang quác.":"../../am-ai/39b0bd2607e1.mp3",
 "Kore|Nắng lên, mặt ao lấp lánh, gió thổi rì rào trong tán lá đa.":"../../am-ai/4fc9b628ac81.mp3",
 "Kore|Mẹ bác thường bán mấy rổ trứng gà, rồi mua cân thịt, ít mắm muối mang về.":"../../am-ai/3654e461b426.mp3",
-"Kore|Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.":"../../am-ai/0a9f56bf1cc4.mp3"};
+"Kore|Bây giờ làng có siêu thị nhỏ, có cửa hàng tiện lợi, mua gì cũng tiện.":"../../am-ai/655e87ece41c.mp3",
+"Kore|Chợ quê vẫn còn, nhưng không còn đông vui, nhộn nhịp như ngày xưa nữa.":"../../am-ai/7018299387be.mp3",
+"Kore|Thỉnh thoảng đi qua gốc đa, bác lại thấy lòng bồi hồi, nhớ những phiên chợ năm nào.":"../../am-ai/0a9f56bf1cc4.mp3",
+"Kore|Mỗi món có một tiếng rao riêng, nghe là biết: “Ai xôi nóng đây!”, “Bánh mì nóng giòn đây!”.":"../../am-ai/6fbe5bb5108c.mp3"};

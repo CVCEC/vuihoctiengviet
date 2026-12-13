@@ -11,13 +11,17 @@ var AM_AI = {"Kore|Hôm nay tôi học: rủ, mời, đề nghị bằng “nhé
 "Kore|Mời anh chị ăn cơm ạ.":"../../am-ai/16c54675c288.mp3",
 "Kore|đi xe máy":"../../am-ai/4b6c5068274f.mp3",
 "Kore|đi taxi":"../../am-ai/11b2aea30a6b.mp3",
+"Kore|đi phố":"../../am-ai/7a2aa9ad78b8.mp3",
 "Kore|ăn sô-cô-la":"../../am-ai/0688fe74224f.mp3",
 "Kore|uống nước ngọt":"../../am-ai/1b7aa4b38450.mp3",
 "Kore|Tối nay mình đi ăn phở nhé!":"../../am-ai/04be18b35d37.mp3",
+"Kore|Trời mưa to. Đừng quên mang ô!":"../../am-ai/73d7e968cdd3.mp3",
 "Kore|Phim này hay lắm, anh xem đi!":"../../am-ai/4a22c21933ca.mp3",
 "Kore|Đừng quên mang ô nhé.":"../../am-ai/30c1ea7c1467.mp3",
 "Kore|Nhóm mình đi ăn lẩu ở quán Bếp Nhà nhé.":"../../am-ai/13ffec195558.mp3",
 "Kore|Quán ở gần hồ, đi xe máy khoảng mười lăm phút.":"../../am-ai/542f77517c48.mp3",
+"Kore|Mình hẹn nhau lúc sáu giờ tối ở cửa quán nhé.":"../../am-ai/702a461fcf94.mp3",
 "Kore|À, đừng đi ô tô nhé, ở đó không có chỗ đỗ ô tô.":"../../am-ai/1dfa37505258.mp3",
 "Kore|Ăn xong, mình đi dạo quanh hồ một chút.":"../../am-ai/3399f9ae3b20.mp3",
-"Kore|Trước bữa ăn, người Việt hay mời mọi người: “Mời cả nhà ăn cơm ạ.”":"../../am-ai/2af42b0b54df.mp3"};
+"Kore|Trước bữa ăn, người Việt hay mời mọi người: “Mời cả nhà ăn cơm ạ.”":"../../am-ai/2af42b0b54df.mp3",
+"Kore|Miền Bắc nói “nhé”, miền Nam thường nói “nha”.":"../../am-ai/788571c2fb10.mp3"};

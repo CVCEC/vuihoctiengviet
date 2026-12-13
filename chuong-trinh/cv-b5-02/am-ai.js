@@ -1,8 +1,14 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Tôi muốn được gặp chính người phụ trách tuyển dụng để hỏi thêm.":"../../am-ai/5b9e763b1a2c.mp3",
+var AM_AI = {"Kore|Tôi tin rằng chính ba năm làm ở khách sạn đã giúp tôi bình tĩnh trước áp lực.":"../../am-ai/677b1632e26e.mp3",
+"Kore|Tôi học tiếng Việt rất chăm, đến cả khi đi du lịch tôi cũng mang theo sách ngữ pháp.":"../../am-ai/748cb6b086ca.mp3",
+"Kore|Tôi muốn được gặp chính người phụ trách tuyển dụng để hỏi thêm.":"../../am-ai/5b9e763b1a2c.mp3",
+"Kore|làm việc nhóm":"../../am-ai/6bcdfd62f3c8.mp3",
 "Kore|đúng giờ":"../../am-ai/0987e15330fc.mp3",
 "Kore|ngoại ngữ":"../../am-ai/51f2d575abc0.mp3",
+"Kore|Đến cả khi khách hàng nổi nóng, tôi vẫn giữ được bình tĩnh và mỉm cười.":"../../am-ai/697cc5640da0.mp3",
 "Kore|bình tĩnh":"../../am-ai/1a0547b6d619.mp3",
+"Kore|Ba năm qua, tôi chưa đi làm muộn buổi nào, đến cả những ngày mưa bão.":"../../am-ai/78091567cc36.mp3",
+"Kore|Tôi dễ bắt chuyện với người lạ, nên khách hàng mới thường tìm đến tôi.":"../../am-ai/6c76fadd14a7.mp3",
 "Kore|Chính kinh nghiệm này đã giúp tôi tự tin hơn.":"../../am-ai/3c8d9aca9261.mp3",
 "Kore|Tôi muốn học hỏi chính từ những đồng nghiệp giỏi.":"../../am-ai/2adc0bae6cfc.mp3",
 "Kore|Chào chị Emma, mời chị ngồi. Trước hết, chị hãy giới thiệu đôi nét về bản thân.":"../../am-ai/5cbe0ed94539.mp3",
@@ -11,7 +17,10 @@ var AM_AI = {"Kore|Tôi muốn được gặp chính người phụ trách tuy�
 "Kore|Vì sao chị muốn chuyển sang vị trí điều phối viên ở công ty chúng tôi?":"../../am-ai/2fe186deb041.mp3",
 "Kore|Hơn nữa, công ty mình có nhiều tour về làng nghề, đây chính là mảng tôi say mê nhất.":"../../am-ai/4cbb109c2b17.mp3",
 "Kore|Đến cả những vị khách khó tính nhất cũng viết thư cảm ơn công ty sau chuyến đi.":"../../am-ai/11361fc5e05a.mp3",
+"Kore|Tôi viết email tiếng Việt còn chậm, nên hiện tôi đang học một khoá viết thư trang trọng.":"../../am-ai/6ede1904a205.mp3",
+"Kore|Dạ có, tôi muốn biết nhân viên mới sẽ được đào tạo những gì trong tháng đầu tiên.":"../../am-ai/660bbf8434af.mp3",
 "Kore|Cảm ơn chị. Chúng tôi sẽ liên hệ lại với chị trong vòng một tuần.":"../../am-ai/3365755dd251.mp3",
 "Kore|Chính công việc này đã giúp tôi cẩn thận với từng con số.":"../../am-ai/0f8badeb6a1c.mp3",
 "Kore|Đến cả những ngày cuối năm bận rộn nhất, tôi cũng chưa nộp báo cáo muộn lần nào.":"../../am-ai/118db01c3e19.mp3",
-"Kore|Mỗi sản phẩm mang dấu ấn riêng của người thợ.":"../../am-ai/1302fe92922b.mp3"};
+"Kore|Mỗi sản phẩm mang dấu ấn riêng của người thợ.":"../../am-ai/1302fe92922b.mp3",
+"Kore|Chính bàn tay người thợ làm nên tiếng tăm của làng nghề.":"../../am-ai/6506bef1cf6e.mp3"};

@@ -1,11 +1,15 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Nghề nghiệp của tôi là y tá.":"../../am-ai/5c8eb6e95bdf.mp3",
+"Kore|Xin anh cho biết họ và tên.":"../../am-ai/62212b635d66.mp3",
 "Kore|họ và tên":"../../am-ai/3cd066b2be17.mp3",
 "Kore|địa chỉ":"../../am-ai/53ecbf38ffe2.mp3",
 "Kore|Số điện thoại của chị là bao nhiêu?":"../../am-ai/002aa8bfe7d1.mp3",
+"Kore|nghề nghiệp":"../../am-ai/61da653b8c8d.mp3",
+"Kore|Chị ghi địa chỉ email ở đây.":"../../am-ai/792f2023891d.mp3",
 "Kore|địa chỉ nhà":"../../am-ai/21c0863fbe8a.mp3",
 "Kore|Nghề nghiệp của tôi là kỹ sư.":"../../am-ai/5845a0569c13.mp3",
 "Kore|giáo viên":"../../am-ai/25fb5649d187.mp3",
+"Kore|dán ảnh":"../../am-ai/7749ba4267d9.mp3",
 "Kore|Đây là thẻ thư viện của anh.":"../../am-ai/5509205124a4.mp3",
 "Kore|thẻ thư viện":"../../am-ai/3839b83eb7bc.mp3",
 "Kore|quyển sách":"../../am-ai/66ca2e166850.mp3",
@@ -17,4 +21,7 @@ var AM_AI = {"Kore|Nghề nghiệp của tôi là y tá.":"../../am-ai/5c8eb6e95
 "Kore|Vâng, chị điền phiếu đăng ký này nhé. Tên của chị là gì ạ?":"../../am-ai/044e99d18a27.mp3",
 "Kore|Tên tôi là Anna Lee. Anna là tên, Lee là họ.":"../../am-ai/4d9744ef6422.mp3",
 "Kore|Số điện thoại của chị là bao nhiêu ạ?":"../../am-ai/2f715c6035f2.mp3",
-"Kore|Tôi là người Úc.":"../../am-ai/3df65ba06de3.mp3"};
+"Kore|Chị ký tên ở cuối phiếu nhé. Đây là thẻ thư viện của chị.":"../../am-ai/7563243d5cb4.mp3",
+"Kore|Tên tôi là Tom Smith, Smith là họ.":"../../am-ai/67e92b81bbb4.mp3",
+"Kore|Tôi là người Úc.":"../../am-ai/3df65ba06de3.mp3",
+"Kore|Tôi ký tên ở đâu ạ?":"../../am-ai/7cc75507a9d5.mp3"};

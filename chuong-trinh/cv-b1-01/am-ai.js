@@ -1,5 +1,7 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
-var AM_AI = {"Kore|Tôi muốn mua hai quả cam.":"../../am-ai/110bf0f517a4.mp3",
+var AM_AI = {"Kore|Hôm nay tôi học: nói muốn mua gì, mua mấy cái và nhờ người khác mua giúp.":"../../am-ai/7a8980a5409d.mp3",
+"Kore|Tôi muốn mua hai quả cam.":"../../am-ai/110bf0f517a4.mp3",
+"Kore|Chị ấy cần mua một cái ô.":"../../am-ai/607aee7c3ad9.mp3",
 "Kore|Cho tôi một chai nước nhé.":"../../am-ai/2ba50e5e5728.mp3",
 "Kore|ba quả cam":"../../am-ai/32465d1e57d9.mp3",
 "Kore|hai quả táo":"../../am-ai/2204c7f7ec28.mp3",
@@ -23,6 +25,8 @@ var AM_AI = {"Kore|Tôi muốn mua hai quả cam.":"../../am-ai/110bf0f517a4.mp3
 "Kore|Chị cần sáu quả trứng và một chai sữa.":"../../am-ai/3201f2fa0ae8.mp3",
 "Kore|Chị muốn mua hai quả xoài, em chọn xoài chín nhé.":"../../am-ai/2c6c98ff5504.mp3",
 "Kore|Bé Na thích ăn chuối, em mua cho bé năm quả chuối nhé.":"../../am-ai/2109d192c4d3.mp3",
+"Kore|Anh Nam cần một cái bàn chải đánh răng mới.":"../../am-ai/5e53b6121a6b.mp3",
+"Kore|Siêu thị ở gần nhà mình, bên cạnh ngân hàng.":"../../am-ai/7700d1758f7d.mp3",
 "Kore|Cảm ơn em nhiều!":"../../am-ai/4c2890850e65.mp3",
 "Kore|Ở chợ, người ta mua hoa quả theo cân hoặc theo quả.":"../../am-ai/23c6b120f63b.mp3",
 "Kore|Miền Bắc nói “quả cam”, miền Nam nói “trái cam”.":"../../am-ai/58e2fc4a29c3.mp3",

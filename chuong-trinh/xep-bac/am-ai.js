@@ -2,5 +2,6 @@
 var AM_AI = {"Kore|Đây là con mèo.":"../../am-ai/052d2ebd54d6.mp3",
 "Kore|Bây giờ là bảy giờ sáng.":"../../am-ai/0a15781c6ef2.mp3",
 "Kore|Chị ấy không thích uống cà phê.":"../../am-ai/1ca556a283e2.mp3",
+"Kore|Hôm qua trời mưa to nên tôi ở nhà.":"../../am-ai/7a77436c3bd4.mp3",
 "Kore|Anh đi thẳng, đến ngã tư thì rẽ trái.":"../../am-ai/434202a96997.mp3",
 "Kore|Nếu ngày mai trời đẹp thì chúng tôi sẽ đi cắm trại.":"../../am-ai/032bbe851359.mp3"};

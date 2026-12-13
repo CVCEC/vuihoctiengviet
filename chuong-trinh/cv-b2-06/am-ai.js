@@ -24,6 +24,7 @@ var AM_AI = {"Kore|Xin lỗi, cho tôi hỏi bưu điện ở đâu ạ?":"../..
 "Kore|Trạm xe buýt ở dưới chân cầu.":"../../am-ai/49287ae000f5.mp3",
 "Kore|Vé tàu ở trong ví của tôi.":"../../am-ai/3f2812427287.mp3",
 "Kore|Xin lỗi, nhà vệ sinh ở đâu ạ? – Ở cuối hành lang, bên trái.":"../../am-ai/5e54d6de1231.mp3",
+"Kore|Trời lạnh, bọn trẻ chơi trong nhà, không ra ngoài.":"../../am-ai/69b6ef64dc00.mp3",
 "Kore|Cho tôi hỏi, quầy đổi tiền ở tầng mấy ạ? – Ở tầng một, gần cửa ra.":"../../am-ai/4f3e8be9bbbe.mp3",
 "Kore|Đi thêm khoảng một trăm mét, cháu sẽ thấy một cái chợ ở bên trái.":"../../am-ai/18b97f9fb81d.mp3",
 "Kore|Xe máy thì để ở dưới tầng hầm, vào bằng cửa sau.":"../../am-ai/2b6edabef7fa.mp3",

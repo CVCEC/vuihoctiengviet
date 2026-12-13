@@ -1,5 +1,6 @@
 /* Giọng đọc AI cho câu của bài – tạo tự động bằng tools/thieu_tieng.js --gan */
 var AM_AI = {"Kore|Hôm nay tôi học: viết một đoạn nhật ký và tự soát chính tả.":"../../am-ai/00680037b6e0.mp3",
+"Kore|Buổi chiều, tôi giúp mẹ dọn nhà.":"../../am-ai/6c4bd71b77c3.mp3",
 "Kore|Tối đến, cả nhà cùng xem phim.":"../../am-ai/00e05cbe06d4.mp3",
 "Kore|cái kéo":"../../am-ai/3d3301effe72.mp3",
 "Kore|nghỉ ngơi":"../../am-ai/69382d4fe0f4.mp3",
@@ -10,9 +11,13 @@ var AM_AI = {"Kore|Hôm nay tôi học: viết một đoạn nhật ký và tự
 "Kore|Buổi chiều, trời mưa nên tôi ở nhà đọc sách.":"../../am-ai/2b20df476da5.mp3",
 "Kore|Tối đến, cả nhà cùng xem một bộ phim rất hay.":"../../am-ai/4970cff8f34c.mp3",
 "Kore|Trời mưa nên tôi ở nhà.":"../../am-ai/0c1d6a990a82.mp3",
+"Kore|Tôi đọc một truyện ngắn rất hay.":"../../am-ai/785798e6a7bf.mp3",
+"Kore|Thứ Bảy.":"../../am-ai/6d36d02c05d0.mp3",
 "Kore|Hôm nay tôi dậy sớm vì cả nhà định đi chợ phiên.":"../../am-ai/41548c169063.mp3",
+"Kore|Bố cầm búa, còn tôi giữ đinh, hơi sợ nhưng vui.":"../../am-ai/6cb6cb995b25.mp3",
 "Kore|Buổi trưa, mẹ nấu canh chua, tôi được nêm thử.":"../../am-ai/1f5221930973.mp3",
 "Kore|Chiều tạnh mưa, tôi đạp xe sang nhà bạn Giang để trả quyển truyện.":"../../am-ai/5316a72e4d9d.mp3",
+"Kore|Hai đứa ngồi nói chuyện đến lúc trời tối.":"../../am-ai/74f195dcc855.mp3",
 "Kore|Tối nay tôi viết nhật ký bằng tiếng Việt, rồi đọc lại để soát chính tả.":"../../am-ai/22aab941b055.mp3",
 "Kore|Tôi sửa được ba chữ sai: “trời”, “giữ” và “nghỉ”.":"../../am-ai/4a240835b344.mp3",
 "Kore|Mỗi giọng vùng miền đều đẹp; chữ viết thì cả nước dùng chung.":"../../am-ai/349f88e171b4.mp3"};

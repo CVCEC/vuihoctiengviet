@@ -8,10 +8,13 @@ var AM_AI = {"Kore|Bà ngoại ngồi trên ghế.":"../../am-ai/0646b11a7f0b.mp
 "Kore|nghe":"../../am-ai/531a150fc0b4.mp3",
 "Kore|nghỉ":"../../am-ai/30701f00fe93.mp3",
 "Kore|nghĩ":"../../am-ai/b2bc336b920a.mp3",
+"Kore|Mẹ bảo con nghỉ một lát rồi làm bài.":"../../am-ai/65cdfc9a9e63.mp3",
 "Kore|Em gái tôi thích vẽ tranh.":"../../am-ai/0569d3967ae7.mp3",
 "Kore|Cuối tuần, con ghé thăm ông bà.":"../../am-ai/02bd2f5bc822.mp3",
 "Kore|Đây là ảnh cả nhà mình chụp hôm Tết.":"../../am-ai/00e8ed776716.mp3",
+"Kore|Ông bảy mươi tuổi rồi nhưng vẫn khoẻ, sáng nào cũng đi bộ.":"../../am-ai/74d72e5e8610.mp3",
 "Kore|Đứng sau ghế của ông là bố mẹ mình.":"../../am-ai/085ca429fb56.mp3",
 "Kore|Cậu làm kỹ sư, hay đi công tác xa.":"../../am-ai/55dbcb86b1e8.mp3",
 "Kore|Cô gái mặc áo dài đỏ là dì Nga.":"../../am-ai/35dd7bb38d62.mp3",
+"Kore|Còn bé nhỏ nhất, ngồi trên ghế đẩu, là em Nghi, con gái của dì.":"../../am-ai/5f281c574dbb.mp3",
 "Kore|Hôm đó cả nhà ăn cơm, nghe ông kể chuyện ngày xưa, vui lắm.":"../../am-ai/111c1ca1ccd8.mp3"};
