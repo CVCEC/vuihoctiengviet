@@ -51,3 +51,16 @@
   .vh-bn2d .vh-banner-ruot { padding-top: 0; padding-bottom: 20px; flex-direction: column; }
   .vh-bn2d .vh-banner-the { max-width: none; margin-top: -14px; }
 }
+
+/* ================= Banner ảnh Trâu Con (CVCEC duyệt 14-12-2026) =================
+   #vh-banner có data-ttv-banner="van-mieu": bộ mẫu chèn img.ttv-banner-anh (con đầu tiên) và lớp ttv-co-banner.
+   Ảnh ở trên; thẻ trắng (tên góc, nút bậc, nút Sổ tay) đè nhẹ mép dưới ảnh. Tranh SVG và Trâu Con nhỏ cũ ẩn đi
+   (vẫn hiện nếu ảnh không tải được: bộ mẫu gỡ lớp ttv-co-banner). */
+.vh-bn2d.ttv-co-banner { background: transparent; }
+.vh-bn2d.ttv-co-banner .bn2d-tranh { display: none !important; }
+.vh-bn2d.ttv-co-banner .vh-banner-ruot { justify-content: center; padding-top: 0; padding-bottom: 24px; }
+.vh-bn2d.ttv-co-banner .vh-banner-the { flex: 1 1 auto; max-width: min(760px, 100%); margin-top: -40px; }
+@media (max-width: 760px) {
+  .vh-bn2d.ttv-co-banner .vh-banner-ruot { padding-bottom: 16px; }
+  .vh-bn2d.ttv-co-banner .vh-banner-the { margin-top: -20px; padding: 14px 16px; border-radius: 18px; }
+}
